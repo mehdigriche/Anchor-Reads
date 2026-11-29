@@ -1,0 +1,1005 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-29",
+  "cards": [
+    {
+      "id": "muqaddimah-asabiyya",
+      "category": "history",
+      "lang": "en",
+      "title": "Luxury kills the empire",
+      "body": "Ibn Khaldun argued that group solidarity ('asabiyya) is what lets a people found a state. Once in power, comfort and luxury slowly dissolve that bond. He estimated a dynasty's strength lasts about three generations before it fades.",
+      "book": "Al-Muqaddimah",
+      "author": "Ibn Khaldun",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-imitation",
+      "category": "history",
+      "lang": "ar",
+      "title": "المغلوب مولع بتقليد الغالب",
+      "body": "لاحظ ابن خلدون أن الأمم المهزومة تقلّد المنتصر في لباسه وعاداته وطريقة عيشه، لأنها تظن أن سرّ غلبته في كل ما يفعله. فإذا رأيت شعبًا يقلّد غيره في كل شيء، فاعلم أنه مهزوم من الداخل.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-taxes",
+      "category": "money",
+      "lang": "en",
+      "title": "Lower taxes, more revenue",
+      "body": "Ibn Khaldun observed that young dynasties collect large revenues from low tax rates, while declining ones raise rates and collect less. Heavy taxes kill people's will to work and trade. Economists rediscovered this idea six centuries later.",
+      "book": "Al-Muqaddimah",
+      "author": "Ibn Khaldun",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-injustice",
+      "category": "history",
+      "lang": "ar",
+      "title": "الظلم مؤذن بخراب العمران",
+      "body": "جعل ابن خلدون هذه العبارة عنوانًا لفصل كامل: إذا اعتُدي على أموال الناس انقطعت آمالهم في الكسب، فتركوا العمل والسعي، فتخرب المدن وتضعف الدولة. العدل عنده ليس فضيلة فقط، بل شرط لبقاء الحضارة.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-teaching",
+      "category": "family",
+      "lang": "ar",
+      "title": "الشدة على المتعلمين مضرة بهم",
+      "body": "يرى ابن خلدون أن القسوة مع الطفل في التعليم تُفسد نفسه: تجعله كسولًا، وتعلّمه الكذب والخداع خوفًا من العقاب. التربية بالرفق تبني إنسانًا صادقًا واثقًا بنفسه.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-social",
+      "category": "people",
+      "lang": "ar",
+      "title": "الإنسان مدني بالطبع",
+      "body": "ينقل ابن خلدون قول الحكماء إن الإنسان لا يستطيع وحده أن يوفّر طعامه ولا أن يدافع عن نفسه، فلا بد له من الاجتماع والتعاون. ومن هذه الحاجة تنشأ المدن والحِرف والدول.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377"
+    },
+    {
+      "id": "muqaddimah-method",
+      "category": "history",
+      "lang": "en",
+      "title": "Ask if the story is even possible",
+      "body": "Ibn Khaldun criticised historians who repeated reports without asking whether they were plausible, such as wildly exaggerated army sizes. He proposed testing every report against how societies, economies and nature actually work.",
+      "book": "Al-Muqaddimah",
+      "author": "Ibn Khaldun",
+      "year": "1377"
+    },
+    {
+      "id": "ghazali-munqidh",
+      "category": "islam",
+      "lang": "en",
+      "title": "Doubt as a road to certainty",
+      "body": "At the height of his fame in Baghdad, al-Ghazali fell into a crisis so deep he could no longer speak to teach. He left his prestigious post, spent years in travel and spiritual discipline, and wrote this short autobiography about his search for knowledge that is truly certain.",
+      "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
+      "author": "Al-Ghazali",
+      "year": "~1108"
+    },
+    {
+      "id": "ghazali-walad",
+      "category": "islam",
+      "lang": "ar",
+      "title": "علمٌ بلا عمل",
+      "body": "في رسالته إلى أحد تلاميذه يبيّن الغزالي أن العلم الذي لا يتحول إلى عمل لا ينفع صاحبه، وأن العمل بلا علم لا يستقيم. القيمة ليست في كثرة ما تعرف، بل فيما تعمل به.",
+      "book": "أيها الولد",
+      "author": "أبو حامد الغزالي"
+    },
+    {
+      "id": "ghazali-child",
+      "category": "family",
+      "lang": "ar",
+      "title": "الطفل أمانة",
+      "body": "يصف الغزالي قلب الطفل بأنه جوهرة نفيسة خالية من كل نقش، قابلة لكل ما يُنقش فيها. فإن عُوّد الخير نشأ عليه، وإن أُهمل نشأ على غيره، ويشترك والداه في أجره أو وزره.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي"
+    },
+    {
+      "id": "ghazali-money",
+      "category": "money",
+      "lang": "en",
+      "title": "Money is a mirror",
+      "body": "Al-Ghazali wrote that dirhams and dinars have no value in themselves. Like a mirror with no colour of its own, they exist to reflect and measure the value of other things. Hoarding them, he argued, is like imprisoning a judge so he can't do his job.",
+      "book": "Ihya Ulum al-Din",
+      "author": "Al-Ghazali"
+    },
+    {
+      "id": "ibnqayyim-thought",
+      "category": "mind",
+      "lang": "ar",
+      "title": "من الخاطرة إلى العادة",
+      "body": "يشرح ابن القيم أن الخاطرة إن لم تُدفع صارت فكرة، والفكرة صارت شهوة، والشهوة صارت عزيمة، ثم فعلًا، ثم عادة يصعب تركها. أسهل لحظة للتغيير هي أولها: عند الخاطرة.",
+      "book": "الفوائد",
+      "author": "ابن قيم الجوزية"
+    },
+    {
+      "id": "ibnqayyim-time",
+      "category": "mind",
+      "lang": "ar",
+      "title": "إضاعة الوقت أشد من الموت",
+      "body": "يقول ابن القيم إن الموت يقطعك عن الدنيا وأهلها، أما إضاعة الوقت فتقطعك عن الله والدار الآخرة. لذلك جعلها أشد من الموت نفسه.",
+      "book": "الفوائد",
+      "author": "ابن قيم الجوزية"
+    },
+    {
+      "id": "ibnqayyim-children",
+      "category": "family",
+      "lang": "ar",
+      "title": "فساد الأولاد يبدأ من الآباء",
+      "body": "لاحظ ابن القيم أن أكثر الأولاد إنما جاء فسادهم من إهمال الآباء لهم وترك تعليمهم فرائض الدين وسننه، فأضاعوهم صغارًا فلم ينتفعوا بأنفسهم ولم ينفعوا آباءهم كبارًا.",
+      "book": "تحفة المودود بأحكام المولود",
+      "author": "ابن قيم الجوزية"
+    },
+    {
+      "id": "ibnqayyim-zad",
+      "category": "islam",
+      "lang": "ar",
+      "title": "كتاب كُتب في السفر",
+      "body": "ألّف ابن القيم «زاد المعاد» وهو مسافر بعيد عن مكتبته، ومع ذلك جمع فيه هدي النبي ﷺ في العبادات والمعاملات والطب والغزوات. عِلمٌ محفوظ في الصدر يصحب صاحبه أينما ذهب.",
+      "book": "زاد المعاد في هدي خير العباد",
+      "author": "ابن قيم الجوزية"
+    },
+    {
+      "id": "ibnjawzi-sayd",
+      "category": "mind",
+      "lang": "ar",
+      "title": "قيّد الفكرة قبل أن تهرب",
+      "body": "كان ابن الجوزي يدوّن الأفكار التي تخطر له قبل أن تضيع، فجمعها في كتاب سمّاه «صيد الخاطر». الفكرة الجيدة كالصيد: إن لم تقيّدها هربت.",
+      "book": "صيد الخاطر",
+      "author": "ابن الجوزي"
+    },
+    {
+      "id": "ibnhazm-worry",
+      "category": "mind",
+      "lang": "ar",
+      "title": "الغاية التي يتفق عليها الجميع",
+      "body": "بحث ابن حزم عن غاية يتفق كل الناس على طلبها، فلم يجد إلا واحدة: طرد الهمّ. فالغني والفقير والعالم والجاهل كلهم يسعون في الحقيقة إلى دفع القلق عن أنفسهم، وإنما تختلف طرقهم.",
+      "book": "الأخلاق والسير في مداواة النفوس",
+      "author": "ابن حزم الأندلسي"
+    },
+    {
+      "id": "saadi-happy",
+      "category": "mind",
+      "lang": "ar",
+      "title": "عش في حدود يومك",
+      "body": "ينصح الشيخ السعدي بالانشغال بعمل اليوم الحاضر، وترك القلق من المستقبل والحزن على الماضي، وأن تنظر إلى من هو دونك في النعم لا إلى من هو فوقك، فبذلك يطمئن القلب.",
+      "book": "الوسائل المفيدة للحياة السعيدة",
+      "author": "عبد الرحمن السعدي"
+    },
+    {
+      "id": "latahzan",
+      "category": "mind",
+      "lang": "ar",
+      "title": "لا تحزن",
+      "body": "يدعو الشيخ عائض القرني إلى ترك القلق على ما فات وما لم يأتِ، والعيش في حدود اليوم، مستندًا إلى آيات وأحاديث وتجارب الناس. وصار من أكثر الكتب العربية انتشارًا في عصرنا.",
+      "book": "لا تحزن",
+      "author": "عائض القرني"
+    },
+    {
+      "id": "nawawi-intention",
+      "category": "islam",
+      "lang": "ar",
+      "title": "البداية بالنية",
+      "body": "افتتح الإمام النووي «رياض الصالحين» بباب الإخلاص وإحضار النية، وفيه حديث «إنما الأعمال بالنيات». فالعمل الواحد قد يكون عادة أو عبادة، والفرق هو النية.",
+      "book": "رياض الصالحين",
+      "author": "الإمام النووي"
+    },
+    {
+      "id": "nawawi-40",
+      "category": "islam",
+      "lang": "en",
+      "title": "The hadith that hold the religion",
+      "body": "Imam al-Nawawi gathered hadith that scholars considered foundations of Islam, each a principle on which much of the religion rests. Despite the title 'Forty', the collection actually contains 42.",
+      "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+      "author": "Imam al-Nawawi"
+    },
+    {
+      "id": "ibntaymiyya-leadership",
+      "category": "strategy",
+      "lang": "ar",
+      "title": "القوة والأمانة",
+      "body": "يرى ابن تيمية أن كل منصب يجب أن يُعطى للأصلح له، وأن الولاية تقوم على ركنين: القوة أي الكفاءة، والأمانة. واستشهد بقوله تعالى: ﴿إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ﴾.",
+      "book": "السياسة الشرعية",
+      "author": "ابن تيمية"
+    },
+    {
+      "id": "shatibi-maqasid",
+      "category": "islam",
+      "lang": "en",
+      "title": "What Islamic law protects",
+      "body": "Imam al-Shatibi built a full theory around the idea that the Shari'a aims to preserve five essentials: religion, life, intellect, lineage and wealth. Understanding these objectives (maqasid) makes the rulings read as one coherent system.",
+      "book": "Al-Muwafaqat",
+      "author": "Imam al-Shatibi"
+    },
+    {
+      "id": "shafii-risala",
+      "category": "islam",
+      "lang": "en",
+      "title": "The first rulebook for reasoning",
+      "body": "Al-Shafi'i's Al-Risala is considered the first work to lay out the method of Islamic jurisprudence: how the Qur'an, Sunnah, consensus and analogy relate to each other. It turned legal reasoning into a discipline with rules.",
+      "book": "Al-Risala",
+      "author": "Imam al-Shafi'i"
+    },
+    {
+      "id": "raheeq",
+      "category": "islam",
+      "lang": "en",
+      "title": "The Sealed Nectar",
+      "body": "Safiur Rahman al-Mubarakpuri's biography of the Prophet ﷺ won first prize in the Muslim World League's seerah competition. It is one of the most read seerah books today because it is concise, chronological and well sourced.",
+      "book": "Ar-Raheeq al-Makhtum",
+      "author": "Safiur Rahman al-Mubarakpuri"
+    },
+    {
+      "id": "ulwan-tarbiya",
+      "category": "family",
+      "lang": "ar",
+      "title": "تربية متكاملة",
+      "body": "قسّم الشيخ عبد الله ناصح علوان مسؤولية تربية الطفل إلى جوانب: الإيمانية، والخلقية، والجسمية، والعقلية، والنفسية، والاجتماعية. فالتربية عنده بناء للإنسان كله، لا للعبادة وحدها.",
+      "book": "تربية الأولاد في الإسلام",
+      "author": "عبد الله ناصح علوان"
+    },
+    {
+      "id": "bidaya",
+      "category": "history",
+      "lang": "ar",
+      "title": "من بدء الخلق إلى زمانه",
+      "body": "كتب ابن كثير تاريخًا يبدأ من بدء الخلق، مرورًا بقصص الأنبياء والسيرة والخلافة والدول، حتى زمانه في القرن الثامن الهجري، ثم ختمه بأشراط الساعة.",
+      "book": "البداية والنهاية",
+      "author": "ابن كثير"
+    },
+    {
+      "id": "usmani-money",
+      "category": "money",
+      "lang": "en",
+      "title": "Money is not a commodity",
+      "body": "Mufti Taqi Usmani explains that in Islamic finance money is a medium of exchange with no value of its own, so it can't be rented out for a guaranteed profit. Return has to come from sharing real business risk: trade, partnership or leasing real assets.",
+      "book": "An Introduction to Islamic Finance",
+      "author": "Muhammad Taqi Usmani"
+    },
+    {
+      "id": "bennabi-equation",
+      "category": "history",
+      "lang": "en",
+      "title": "Civilisation = Man + Soil + Time",
+      "body": "Malek Bennabi argued that every civilisation is built from three raw materials: people, land and time. Muslims already have all three. What's missing is the catalyst, a living idea that binds them together, which faith provided in Islam's first centuries.",
+      "book": "Les Conditions de la Renaissance",
+      "author": "Malek Bennabi",
+      "year": "1949"
+    },
+    {
+      "id": "bennabi-colonisability",
+      "category": "history",
+      "lang": "ar",
+      "title": "القابلية للاستعمار",
+      "body": "يرى مالك بن نبي أن الاستعمار لا يدخل إلا على شعب مهيّأ له من الداخل بالجهل والتخلف والتفرق. لذلك لا يكفي طرد المستعمر؛ يجب علاج القابلية للاستعمار في النفس أولًا.",
+      "book": "شروط النهضة",
+      "author": "مالك بن نبي",
+      "year": "1949"
+    },
+    {
+      "id": "ibnbattuta",
+      "category": "history",
+      "lang": "en",
+      "title": "Three decades on the road",
+      "body": "Ibn Battuta left Tangier at 21 to perform Hajj and kept travelling for nearly 30 years, covering an estimated 117,000 km across Africa, Arabia, India and China. Back in Morocco, the sultan had his account dictated to the scholar Ibn Juzayy.",
+      "book": "Al-Rihla",
+      "author": "Ibn Battuta",
+      "year": "1355"
+    },
+    {
+      "id": "khwarizmi",
+      "category": "tech",
+      "lang": "en",
+      "title": "The book that named algebra",
+      "body": "Al-Khwarizmi's treatise on al-jabr ('restoring') gave algebra its name, and his own name gave us the word 'algorithm'. He wrote it partly to solve practical problems Muslims faced, like dividing inheritances and measuring land.",
+      "book": "Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala",
+      "author": "Al-Khwarizmi",
+      "year": "~820"
+    },
+    {
+      "id": "ibnhaytham",
+      "category": "tech",
+      "lang": "en",
+      "title": "Test it, don't trust it",
+      "body": "Ibn al-Haytham showed that we see because light enters the eye, overturning the ancient idea that the eye sends out rays. More importantly, he insisted that claims be checked by controlled experiment, a core idea of the scientific method.",
+      "book": "Kitab al-Manazir (Book of Optics)",
+      "author": "Ibn al-Haytham",
+      "year": "~1021"
+    },
+    {
+      "id": "ibnsina-canon",
+      "category": "history",
+      "lang": "en",
+      "title": "A textbook for 600 years",
+      "body": "Ibn Sina's Canon of Medicine organised all the medical knowledge of his time into one system. Translated into Latin, it stayed a standard textbook in European universities until around the 17th century.",
+      "book": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
+      "author": "Ibn Sina",
+      "year": "1025"
+    },
+    {
+      "id": "hayy-ibn-yaqzan",
+      "category": "mind",
+      "lang": "en",
+      "title": "The boy who reasoned alone",
+      "body": "Ibn Tufayl's philosophical novel follows a child raised alone on an island who, through observation and reasoning, reaches knowledge of the Creator. It is often cited as an influence on later desert-island stories like Robinson Crusoe.",
+      "book": "Hayy ibn Yaqzan",
+      "author": "Ibn Tufayl",
+      "year": "12th c."
+    },
+    {
+      "id": "kalila",
+      "category": "people",
+      "lang": "ar",
+      "title": "الحكمة على لسان الحيوان",
+      "body": "نقل ابن المقفع «كليلة ودمنة» إلى العربية، فقدّم دروسًا في السياسة والصداقة والحذر من الماكرين على لسان الحيوانات. والفكرة أن الحكمة تصل إلى القلب أسرع حين تأتي في قصة.",
+      "book": "كليلة ودمنة",
+      "author": "ابن المقفع"
+    },
+    {
+      "id": "jahiz-misers",
+      "category": "people",
+      "lang": "ar",
+      "title": "كيف يبرّر الإنسان عيوبه",
+      "body": "جمع الجاحظ قصص البخلاء وحججهم بأسلوب ساخر، فأضحكنا منهم، وعلّمنا في الوقت نفسه كيف يجد الإنسان دائمًا منطقًا يبرّر به عيبه أمام نفسه.",
+      "book": "البخلاء",
+      "author": "الجاحظ"
+    },
+    {
+      "id": "babylon-pay-yourself",
+      "category": "money",
+      "lang": "en",
+      "title": "Pay yourself first",
+      "body": "Keep at least a tenth of everything you earn before you spend anything else. Wealth isn't built by what you earn, but by the part you keep and put to work.",
+      "book": "The Richest Man in Babylon",
+      "author": "George S. Clason",
+      "year": "1926"
+    },
+    {
+      "id": "babylon-guard",
+      "category": "money",
+      "lang": "en",
+      "title": "Guard your treasure from loss",
+      "body": "Before putting money into anything, take advice from people experienced in that exact field. A promise of large, quick returns is the first sign of a deal to walk away from.",
+      "book": "The Richest Man in Babylon",
+      "author": "George S. Clason",
+      "year": "1926"
+    },
+    {
+      "id": "housel-unseen",
+      "category": "money",
+      "lang": "en",
+      "title": "Wealth is what you don't see",
+      "body": "The car someone drives tells you what they spent, not what they have. Real wealth is the money that wasn't spent: savings and investments nobody can see.",
+      "book": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": "2020"
+    },
+    {
+      "id": "housel-enough",
+      "category": "money",
+      "lang": "en",
+      "title": "Know what 'enough' is",
+      "body": "Housel argues the hardest financial skill is getting the goalpost to stop moving. Without a sense of 'enough', you'll risk what you have and need for what you don't have and don't need.",
+      "book": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": "2020"
+    },
+    {
+      "id": "richdad-assets",
+      "category": "money",
+      "lang": "en",
+      "title": "Assets feed you, liabilities eat you",
+      "body": "Kiyosaki's simple definition: an asset puts money in your pocket, a liability takes money out. By that rule, a car or a house you live in is a liability, while property you rent out is an asset.",
+      "book": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "year": "1997"
+    },
+    {
+      "id": "millionaire-next-door",
+      "category": "money",
+      "lang": "en",
+      "title": "Big hat, no cattle",
+      "body": "Stanley and Danko found that most American millionaires live in ordinary neighbourhoods, drive used cars and spend well below their means. Many who look rich are high earners with little actual wealth.",
+      "book": "The Millionaire Next Door",
+      "author": "Thomas Stanley & William Danko",
+      "year": "1996"
+    },
+    {
+      "id": "graham-mr-market",
+      "category": "money",
+      "lang": "en",
+      "title": "Mr. Market is moody",
+      "body": "Graham pictured the stock market as a partner who offers you a different price every day depending on his mood. You don't have to trade with him. Use his panic to buy and his euphoria to sell.",
+      "book": "The Intelligent Investor",
+      "author": "Benjamin Graham",
+      "year": "1949",
+      "note": "Islamic note: apply this to Shariah-compliant shares. Interest-paying bonds are riba."
+    },
+    {
+      "id": "graham-margin",
+      "category": "money",
+      "lang": "en",
+      "title": "Margin of safety",
+      "body": "Only buy when the price is well below your estimate of the real value, so your mistakes can't ruin you. The same rule works for any decision: leave room for being wrong.",
+      "book": "The Intelligent Investor",
+      "author": "Benjamin Graham",
+      "year": "1949"
+    },
+    {
+      "id": "smith-pins",
+      "category": "money",
+      "lang": "en",
+      "title": "The pin factory",
+      "body": "Adam Smith described ten workers who, by splitting pin-making into 18 small steps, produced about 48,000 pins a day. Alone, each might make 20 at most. Division of labour is the engine of wealth.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776"
+    },
+    {
+      "id": "emyth",
+      "category": "money",
+      "lang": "en",
+      "title": "Work on your business, not in it",
+      "body": "Most small businesses are started by technicians who love the craft and end up owning a job. Gerber's fix: document systems so the business runs without you, like a franchise.",
+      "book": "The E-Myth Revisited",
+      "author": "Michael E. Gerber",
+      "year": "1995"
+    },
+    {
+      "id": "atomic-1percent",
+      "category": "mind",
+      "lang": "en",
+      "title": "1% better every day",
+      "body": "Improve by just 1% a day and you end the year about 37 times better. Get 1% worse each day and you decline to nearly zero. Small habits compound like interest.",
+      "book": "Atomic Habits",
+      "author": "James Clear",
+      "year": "2018"
+    },
+    {
+      "id": "atomic-identity",
+      "category": "mind",
+      "lang": "en",
+      "title": "Become the person, not the goal",
+      "body": "Instead of 'I want to read more', decide 'I am a reader'. Every action is a vote for the type of person you want to become. Habits stick when they're part of your identity.",
+      "book": "Atomic Habits",
+      "author": "James Clear",
+      "year": "2018"
+    },
+    {
+      "id": "atomic-systems",
+      "category": "mind",
+      "lang": "en",
+      "title": "Systems beat goals",
+      "body": "Winners and losers often have the same goals. What differs is the system: the daily process. You don't rise to the level of your goals; you fall to the level of your systems.",
+      "book": "Atomic Habits",
+      "author": "James Clear",
+      "year": "2018"
+    },
+    {
+      "id": "habit-loop",
+      "category": "mind",
+      "lang": "en",
+      "title": "Cue, routine, reward",
+      "body": "Every habit is a loop: a cue triggers a routine that delivers a reward. To change a habit, keep the cue and the reward but swap the routine, like reaching for a learning card instead of a feed.",
+      "book": "The Power of Habit",
+      "author": "Charles Duhigg",
+      "year": "2012"
+    },
+    {
+      "id": "deep-work",
+      "category": "mind",
+      "lang": "en",
+      "title": "Deep work is a superpower",
+      "body": "Newport defines deep work as focused, distraction-free effort that pushes your mind to its limit. It is becoming rare just as it becomes more valuable, so people who can do it will thrive.",
+      "book": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016"
+    },
+    {
+      "id": "attention-residue",
+      "category": "mind",
+      "lang": "en",
+      "title": "Attention residue",
+      "body": "When you switch tasks, part of your attention stays stuck on the previous one. A 'quick' phone check leaves residue that lowers the quality of whatever you do next.",
+      "book": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016"
+    },
+    {
+      "id": "digital-declutter",
+      "category": "mind",
+      "lang": "en",
+      "title": "The 30-day digital declutter",
+      "body": "Take a 30-day break from optional apps and sites. Then bring back only the ones that serve something you deeply value, with clear rules for how and when you use them.",
+      "book": "Digital Minimalism",
+      "author": "Cal Newport",
+      "year": "2019"
+    },
+    {
+      "id": "hooked-model",
+      "category": "mind",
+      "lang": "en",
+      "title": "Why feeds are so hard to put down",
+      "body": "Eyal's Hook model: a trigger, a simple action, a variable reward, then an investment that brings you back. Scrolling works because you never know what the next post holds. Use the same loop for good habits.",
+      "book": "Hooked",
+      "author": "Nir Eyal",
+      "year": "2014"
+    },
+    {
+      "id": "shallows",
+      "category": "mind",
+      "lang": "en",
+      "title": "The internet is rewiring your reading",
+      "body": "Carr argues that constant skimming and link-hopping train the brain for distraction, wearing down the ability to read deeply and think long thoughts. The brain becomes what it repeatedly does.",
+      "book": "The Shallows",
+      "author": "Nicholas Carr",
+      "year": "2010"
+    },
+    {
+      "id": "postman-huxley",
+      "category": "mind",
+      "lang": "en",
+      "title": "Amused, not oppressed",
+      "body": "Orwell feared that books would be banned. Huxley feared nobody would want to read one. Postman argued Huxley was closer to the truth: we're more likely to be ruined by what we love than by what we fear.",
+      "book": "Amusing Ourselves to Death",
+      "author": "Neil Postman",
+      "year": "1985"
+    },
+    {
+      "id": "kahneman-systems",
+      "category": "mind",
+      "lang": "en",
+      "title": "Two systems in your head",
+      "body": "System 1 is fast, automatic and emotional. System 2 is slow, effortful and logical. Most mistakes happen when System 1 answers a question that needed System 2.",
+      "book": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "year": "2011"
+    },
+    {
+      "id": "kahneman-loss",
+      "category": "mind",
+      "lang": "en",
+      "title": "Losses hurt twice as much",
+      "body": "Losing 100 dirhams hurts roughly twice as much as gaining 100 feels good. This loss aversion makes us hold bad investments too long and avoid good risks.",
+      "book": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "year": "2011"
+    },
+    {
+      "id": "frankl-freedom",
+      "category": "mind",
+      "lang": "en",
+      "title": "The last freedom",
+      "body": "Viktor Frankl survived the Nazi camps and observed that everything can be taken from a person except one thing: the freedom to choose their attitude in any situation. Meaning keeps people alive.",
+      "book": "Man's Search for Meaning",
+      "author": "Viktor Frankl",
+      "year": "1946"
+    },
+    {
+      "id": "make-it-stick-retrieval",
+      "category": "mind",
+      "lang": "en",
+      "title": "Test yourself, don't reread",
+      "body": "Pulling an answer out of memory strengthens it far more than rereading the page. Rereading feels productive but creates an illusion of knowing. Quiz yourself instead.",
+      "book": "Make It Stick",
+      "author": "Brown, Roediger & McDaniel",
+      "year": "2014"
+    },
+    {
+      "id": "make-it-stick-spacing",
+      "category": "mind",
+      "lang": "en",
+      "title": "Space it out",
+      "body": "Studying something in spaced sessions, with forgetting in between, builds longer-lasting memory than cramming. The effort of recalling half-forgotten material is what makes it stick.",
+      "book": "Make It Stick",
+      "author": "Brown, Roediger & McDaniel",
+      "year": "2014"
+    },
+    {
+      "id": "moonwalking-loci",
+      "category": "mind",
+      "lang": "en",
+      "title": "The memory palace works",
+      "body": "Journalist Joshua Foer trained for a year with the method of loci, placing vivid images along a familiar route in his mind, and won the 2006 US Memory Championship. Memory is a skill, not a gift.",
+      "book": "Moonwalking with Einstein",
+      "author": "Joshua Foer",
+      "year": "2011"
+    },
+    {
+      "id": "adler-levels",
+      "category": "mind",
+      "lang": "en",
+      "title": "Four levels of reading",
+      "body": "Elementary (what does it say), inspectional (skim the structure fast), analytical (understand it deeply), and syntopical (compare many books on one subject). Most people never go past the first.",
+      "book": "How to Read a Book",
+      "author": "Mortimer Adler",
+      "year": "1940"
+    },
+    {
+      "id": "peak-deliberate",
+      "category": "mind",
+      "lang": "en",
+      "title": "Practice is not repetition",
+      "body": "Ericsson showed experts aren't made by hours alone but by deliberate practice: specific goals, full focus, immediate feedback and constantly working just beyond your comfort zone.",
+      "book": "Peak",
+      "author": "Anders Ericsson & Robert Pool",
+      "year": "2016"
+    },
+    {
+      "id": "essentialism",
+      "category": "mind",
+      "lang": "en",
+      "title": "Less, but better",
+      "body": "If it isn't a clear yes, it's a no. Saying no to good opportunities is what makes room for the few great ones. You can do anything, but not everything.",
+      "book": "Essentialism",
+      "author": "Greg McKeown",
+      "year": "2014"
+    },
+    {
+      "id": "gtd-capture",
+      "category": "mind",
+      "lang": "en",
+      "title": "Your mind is for having ideas",
+      "body": "Allen's point: your mind is for having ideas, not holding them. Capture every open loop in a trusted system, and if something takes under two minutes, do it now.",
+      "book": "Getting Things Done",
+      "author": "David Allen",
+      "year": "2001"
+    },
+    {
+      "id": "pareto",
+      "category": "mind",
+      "lang": "en",
+      "title": "The 80/20 principle",
+      "body": "Pareto noticed 20% of Italians owned 80% of the land. The pattern repeats everywhere: a few customers bring most revenue, a few habits drive most results. Find your 20% and double down.",
+      "book": "The 80/20 Principle",
+      "author": "Richard Koch",
+      "year": "1997"
+    },
+    {
+      "id": "covey-circle",
+      "category": "mind",
+      "lang": "en",
+      "title": "Circle of influence",
+      "body": "Some things you worry about you can control; most you can't. Proactive people spend their energy on what they can influence, and that circle grows as they do.",
+      "book": "The 7 Habits of Highly Effective People",
+      "author": "Stephen Covey",
+      "year": "1989"
+    },
+    {
+      "id": "plato-cave",
+      "category": "mind",
+      "lang": "en",
+      "title": "The cave",
+      "body": "Prisoners chained in a cave see only shadows on a wall and take them for reality. One escapes, sees the sun, and returns, but the others mock him. Comfortable illusions resist the truth.",
+      "book": "The Republic",
+      "author": "Plato",
+      "year": "~375 BC"
+    },
+    {
+      "id": "carnegie-criticism",
+      "category": "people",
+      "lang": "en",
+      "title": "Don't criticise, condemn or complain",
+      "body": "Criticism makes people defensive and rarely changes behaviour. Carnegie's first rule: try to understand why people do what they do. It breeds sympathy and gets far better results.",
+      "book": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": "1936"
+    },
+    {
+      "id": "carnegie-name",
+      "category": "people",
+      "lang": "en",
+      "title": "The sweetest sound",
+      "body": "A person's name is, to them, the sweetest sound in any language. Remembering and using it makes people feel valued in a way almost nothing else does.",
+      "book": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": "1936"
+    },
+    {
+      "id": "carnegie-interests",
+      "category": "people",
+      "lang": "en",
+      "title": "Talk about what they want",
+      "body": "Nobody is interested in what you want. To persuade anyone, from a manager to a child, talk in terms of what they care about and show how it helps them get it.",
+      "book": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": "1936"
+    },
+    {
+      "id": "covey-understand",
+      "category": "people",
+      "lang": "en",
+      "title": "Seek first to understand",
+      "body": "Most people listen with the intent to reply. Covey's fifth habit: listen until you can restate the other person's view to their satisfaction. Only then present yours.",
+      "book": "The 7 Habits of Highly Effective People",
+      "author": "Stephen Covey",
+      "year": "1989"
+    },
+    {
+      "id": "nvc",
+      "category": "people",
+      "lang": "en",
+      "title": "Observation, feeling, need, request",
+      "body": "Rosenberg's formula for hard talks: state what you observed without judgement, how you feel, the need behind it, and a clear request. 'You're always late' becomes a conversation instead of a fight.",
+      "book": "Nonviolent Communication",
+      "author": "Marshall Rosenberg",
+      "year": "2003"
+    },
+    {
+      "id": "voss-labeling",
+      "category": "people",
+      "lang": "en",
+      "title": "Label their emotion",
+      "body": "Former FBI negotiator Chris Voss: name what the other side feels, as in 'It seems like you're worried about...'. Labelling calms emotions and makes people feel heard, which opens them up.",
+      "book": "Never Split the Difference",
+      "author": "Chris Voss",
+      "year": "2016"
+    },
+    {
+      "id": "voss-thats-right",
+      "category": "people",
+      "lang": "en",
+      "title": "Aim for 'That's right'",
+      "body": "'You're right' is often a polite way to end the talk. 'That's right' means the person feels truly understood. Summarise their view until you hear it, and real agreement follows.",
+      "book": "Never Split the Difference",
+      "author": "Chris Voss",
+      "year": "2016"
+    },
+    {
+      "id": "cialdini-reciprocity",
+      "category": "people",
+      "lang": "en",
+      "title": "Reciprocity",
+      "body": "People feel obliged to return favours, even small ones. That's why free samples work. Give first, sincerely, and doors open; but watch for others using the same trick on you.",
+      "book": "Influence",
+      "author": "Robert Cialdini",
+      "year": "1984"
+    },
+    {
+      "id": "faber-acknowledge",
+      "category": "family",
+      "lang": "en",
+      "title": "Acknowledge the feeling first",
+      "body": "When a child is upset, 'You're fine, stop crying' makes it worse. Naming the feeling, as in 'You're really disappointed', calms them faster, because a child who feels understood can listen.",
+      "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1980"
+    },
+    {
+      "id": "faber-describe",
+      "category": "family",
+      "lang": "en",
+      "title": "Describe, don't blame",
+      "body": "Instead of 'You always leave a mess!', describe the problem: 'The milk is out of the fridge.' Children respond better to information than to accusations, and learn to solve it themselves.",
+      "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1980"
+    },
+    {
+      "id": "wholebrain-connect",
+      "category": "family",
+      "lang": "en",
+      "title": "Connect, then redirect",
+      "body": "An upset child's emotional brain is in charge, so logic bounces off. Connect first with calm tone, touch and empathy. Once they settle, redirect and explain.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011"
+    },
+    {
+      "id": "wholebrain-name",
+      "category": "family",
+      "lang": "en",
+      "title": "Name it to tame it",
+      "body": "After a scary or painful moment, help your child tell the story of what happened. Putting the experience into words helps the brain make sense of it and calms the fear.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011"
+    },
+    {
+      "id": "dweck-praise",
+      "category": "family",
+      "lang": "en",
+      "title": "Praise effort, not intelligence",
+      "body": "Children praised for being smart start avoiding challenges so they don't look dumb. Children praised for effort and strategy seek harder problems. Praise the process.",
+      "book": "Mindset",
+      "author": "Carol Dweck",
+      "year": "2006"
+    },
+    {
+      "id": "suntzu-know",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Know the enemy, know yourself",
+      "body": "If you know both, you need not fear a hundred battles. If you know only yourself, you'll win some and lose some. If you know neither, you'll lose every time.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC"
+    },
+    {
+      "id": "suntzu-without-fighting",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Win without fighting",
+      "body": "The highest skill is not winning a hundred battles but defeating the opponent without fighting at all: through strategy, alliances and position.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC"
+    },
+    {
+      "id": "prince-feared",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Feared or loved?",
+      "body": "Machiavelli argued it's safer for a ruler to be feared than loved if he can't be both, because love is fickle. But he must never be hated, which comes from taking people's property and honour.",
+      "book": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "year": "1532"
+    },
+    {
+      "id": "goodtogreat-who",
+      "category": "strategy",
+      "lang": "en",
+      "title": "First who, then what",
+      "body": "Great companies first get the right people on the bus and the wrong people off, then decide where to drive. With the right people, direction is easier to find and change.",
+      "book": "Good to Great",
+      "author": "Jim Collins",
+      "year": "2001"
+    },
+    {
+      "id": "zerotoone-monopoly",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Competition is for losers",
+      "body": "Thiel argues that businesses competing head-to-head fight over shrinking profits. Lasting value comes from building something so different that you have no close competitor.",
+      "book": "Zero to One",
+      "author": "Peter Thiel",
+      "year": "2014"
+    },
+    {
+      "id": "zerotoone-secret",
+      "category": "strategy",
+      "lang": "en",
+      "title": "What do you believe that few agree with?",
+      "body": "Thiel's favourite interview question: what important truth do very few people agree with you on? Great companies are built on a secret about the world others haven't seen yet.",
+      "book": "Zero to One",
+      "author": "Peter Thiel",
+      "year": "2014"
+    },
+    {
+      "id": "innovators-dilemma",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Why great companies fail",
+      "body": "Leading companies fail not from bad management but from listening to their best customers. Disruptive products start worse and cheaper, so incumbents ignore them until it's too late.",
+      "book": "The Innovator's Dilemma",
+      "author": "Clayton Christensen",
+      "year": "1997"
+    },
+    {
+      "id": "lean-mvp",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Build, measure, learn",
+      "body": "Don't spend a year building in secret. Ship the smallest version that tests your key assumption, measure what real users do, and learn whether to keep going or change direction.",
+      "book": "The Lean Startup",
+      "author": "Eric Ries",
+      "year": "2011"
+    },
+    {
+      "id": "ggs-axis",
+      "category": "history",
+      "lang": "en",
+      "title": "Geography shaped history",
+      "body": "Diamond argues Eurasia pulled ahead partly because it stretches east to west: crops and animals could spread across the same climate. The Americas and Africa run north to south, which blocked that spread.",
+      "book": "Guns, Germs, and Steel",
+      "author": "Jared Diamond",
+      "year": "1997"
+    },
+    {
+      "id": "orwell-newspeak",
+      "category": "history",
+      "lang": "en",
+      "title": "Shrink the words, shrink the thoughts",
+      "body": "In 1984 the regime invents Newspeak, a language that keeps losing words, so that rebellious ideas literally become impossible to express. Whoever controls language controls thought.",
+      "book": "Nineteen Eighty-Four",
+      "author": "George Orwell",
+      "year": "1949"
+    },
+    {
+      "id": "animal-farm",
+      "category": "history",
+      "lang": "en",
+      "title": "Revolutions can eat their own",
+      "body": "The animals overthrow the farmer to be free and equal. Step by step, the pigs rewrite the rules until they're indistinguishable from the humans they replaced. Power corrupts the liberators too.",
+      "book": "Animal Farm",
+      "author": "George Orwell",
+      "year": "1945"
+    },
+    {
+      "id": "brooks-law",
+      "category": "tech",
+      "lang": "en",
+      "title": "Adding people makes it later",
+      "body": "Adding engineers to a late software project makes it later, because new people need onboarding and communication overhead grows with every person. Some tasks just can't be split.",
+      "book": "The Mythical Man-Month",
+      "author": "Fred Brooks",
+      "year": "1975"
+    },
+    {
+      "id": "pragmatic-broken-windows",
+      "category": "tech",
+      "lang": "en",
+      "title": "Don't live with broken windows",
+      "body": "One unrepaired window invites more damage. One ignored hack in a codebase signals that nobody cares, and quality rots fast. Fix small messes as soon as you see them.",
+      "book": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "year": "1999"
+    },
+    {
+      "id": "pragmatic-dry",
+      "category": "tech",
+      "lang": "en",
+      "title": "Don't repeat yourself",
+      "body": "Every piece of knowledge should have one single, clear representation in a system. Duplication means every change has to be made in several places, and one will eventually be missed.",
+      "book": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "year": "1999"
+    },
+    {
+      "id": "cleancode-one-thing",
+      "category": "tech",
+      "lang": "en",
+      "title": "Functions should do one thing",
+      "body": "A function should do one thing, do it well, and do only that. If you can extract another meaningful function from it, it's doing more than one thing.",
+      "book": "Clean Code",
+      "author": "Robert C. Martin",
+      "year": "2008"
+    },
+    {
+      "id": "gof-composition",
+      "category": "tech",
+      "lang": "en",
+      "title": "Composition over inheritance",
+      "body": "The Gang of Four's two core principles: program to an interface, not an implementation, and favour composing objects over inheriting from classes. Both keep systems flexible.",
+      "book": "Design Patterns",
+      "author": "Gamma, Helm, Johnson & Vlissides",
+      "year": "1994"
+    },
+    {
+      "id": "refactoring-small-steps",
+      "category": "tech",
+      "lang": "en",
+      "title": "Refactor in tiny steps",
+      "body": "Refactoring means changing a program's structure without changing what it does. Fowler's discipline: tiny steps, running tests after each, so you're never far from working code.",
+      "book": "Refactoring",
+      "author": "Martin Fowler",
+      "year": "1999"
+    },
+    {
+      "id": "accelerate-metrics",
+      "category": "tech",
+      "lang": "en",
+      "title": "Four numbers that predict delivery",
+      "body": "Deployment frequency, lead time for changes, change failure rate and time to restore. The research found top teams are both faster and more stable: speed and quality aren't a trade-off.",
+      "book": "Accelerate",
+      "author": "Nicole Forsgren, Jez Humble & Gene Kim",
+      "year": "2018"
+    },
+    {
+      "id": "ddia-three",
+      "category": "tech",
+      "lang": "en",
+      "title": "Reliable, scalable, maintainable",
+      "body": "Kleppmann frames every data system around three concerns: keep working when things fail, cope with growing load, and stay easy for future engineers to change. Most design choices trade between them.",
+      "book": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "year": "2017"
+    }
+  ]
+}
