@@ -31,6 +31,10 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
 - `book` and `author` in a translation are optional; Darija falls back to the Arabic names.
 - The app shows a switch (EN · عربي · دارجة) on each card. Older app builds ignore `translations`.
 
+### Book journeys
+
+Books with 3 or more cards (matched on the top-level `book` field) become **book journeys** in the app: read in the order they appear in this file. Use exactly the same `book` string for every card from one book, and aim for 5–7 distinct ideas per journey book.
+
 ## Content rules
 
 - Great books only: works that changed people, countries or ways of thinking, old and new.

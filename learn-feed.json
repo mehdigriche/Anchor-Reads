@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-01",
   "cards": [
     {
@@ -2224,6 +2224,355 @@
         "dr": {
           "title": "موثوق، كيكبر، وساهل فالصيانة",
           "body": "كليبمان كيبني أي نظام ديال الداتا على تلاتة ديال الهموم: يبقى خدام ملي الحوايج كيطيحو، يتحمل الضغط ملي كيكبر، ويبقى ساهل يبدلوه المهندسين اللي جايين. وأغلب قرارات التصميم هي موازنة بيناتهم."
+        }
+      }
+    },
+    {
+      "id": "atomic-four-laws",
+      "category": "mind",
+      "lang": "en",
+      "title": "Obvious, attractive, easy, satisfying",
+      "body": "Clear's four laws of behaviour change: make a good habit obvious, attractive, easy and satisfying. To break a bad one, flip them: make it invisible, unattractive, difficult and unsatisfying. When a habit isn't sticking, ask which law you are breaking.",
+      "book": "Atomic Habits",
+      "author": "James Clear",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "واضحة، جذابة، سهلة، مُرضية",
+          "body": "قوانين كلير الأربعة لتغيير السلوك: اجعل العادة الحسنة واضحة وجذابة وسهلة ومُرضية. ولكسر عادة سيئة اقلبها: اجعلها خفية ومنفّرة وصعبة وغير مُرضية. إذا لم تثبت عادة ما، فاسأل: أي قانون أخالفه؟",
+          "book": "العادات الذرية",
+          "author": "جيمس كلير"
+        },
+        "dr": {
+          "title": "بانت، زوينة، ساهلة، كتفرّح",
+          "body": "كلير عندو أربعة د القوانين: العادة الزوينة خاصها تكون باينة، كتجبد، ساهلة، وكتفرّحك ملي تديرها. والعادة الخايبة قلبها: خبّيها، خليها ما كتجبدش، صعيبة، وما فيهاش متعة. إلا شي عادة ما بغاتش تشد، سول راسك: شمن قانون فهادو ما خدّمتوش؟"
+        }
+      }
+    },
+    {
+      "id": "atomic-two-minute",
+      "category": "mind",
+      "lang": "en",
+      "title": "The two-minute rule",
+      "body": "When you start a new habit, shrink it until it takes less than two minutes: 'read before bed' becomes 'read one page'. The point isn't the page, it's showing up. A habit has to be established before it can be improved.",
+      "book": "Atomic Habits",
+      "author": "James Clear",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "قاعدة الدقيقتين",
+          "body": "عندما تبدأ عادة جديدة، صغّرها حتى لا تأخذ أكثر من دقيقتين: \"أقرأ قبل النوم\" تصبح \"أقرأ صفحة واحدة\". المهم ليس الصفحة، بل أن تحضر كل يوم. العادة يجب أن تترسخ أولًا قبل أن تُحسَّن.",
+          "book": "العادات الذرية",
+          "author": "جيمس كلير"
+        },
+        "dr": {
+          "title": "قاعدة جوج دقايق",
+          "body": "ملي تبدا عادة جديدة، صغّرها حتى ما تاخدش أكثر من جوج دقايق: \"نقرا قبل ما نعس\" تولّي \"نقرا صفحة وحدة\". المهم ماشي الصفحة، المهم تكون حاضر كل نهار. العادة خاصها تثبت عاد تحسّنها."
+        }
+      }
+    },
+    {
+      "id": "carnegie-smile",
+      "category": "people",
+      "lang": "en",
+      "title": "Smile",
+      "body": "Carnegie lists smiling as a basic way to make people like you. A real smile says 'I'm glad to see you' before you say a word, and it costs nothing. He adds that it works even on the phone: people can hear it in your voice.",
+      "book": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": "1936",
+      "translations": {
+        "ar": {
+          "title": "ابتسم",
+          "body": "يعدّ كارنيغي الابتسامة من أبسط الطرق لكسب محبة الناس. الابتسامة الصادقة تقول \"أنا سعيد برؤيتك\" قبل أن تنطق بكلمة، ولا تكلّفك شيئًا. ويضيف أنها تنفع حتى في الهاتف، لأن الناس يسمعونها في صوتك.",
+          "book": "كيف تكسب الأصدقاء وتؤثر في الناس",
+          "author": "ديل كارنيغي"
+        },
+        "dr": {
+          "title": "تبسّم",
+          "body": "كارنيغي كيقول بلي الضحكة من أسهل الطرق باش الناس يبغيوك. الضحكة من القلب كتقول \"فرحان بلي شفتك\" قبل ما تهضر، وما كتخسّرك والو. وزاد بلي حتى فالتيليفون كتبان، حيت الناس كيسمعوها فصوتك."
+        }
+      }
+    },
+    {
+      "id": "carnegie-listen",
+      "category": "people",
+      "lang": "en",
+      "title": "Be a good listener",
+      "body": "Carnegie tells of a dinner where he barely spoke and let a botanist talk about plants all evening. Afterwards the man called him a most interesting conversationalist. Encourage people to talk about themselves: being listened to is a rare compliment.",
+      "book": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": "1936",
+      "translations": {
+        "ar": {
+          "title": "كن مستمعًا جيدًا",
+          "body": "يروي كارنيغي أنه جلس في عشاء مع عالم نبات، فلم يتكلم تقريبًا وتركه يتحدث عن النباتات طوال السهرة. وبعدها وصفه الرجل بأنه محدّث بارع. شجّع الناس على الحديث عن أنفسهم، فالإصغاء إليهم مديح نادر.",
+          "book": "كيف تكسب الأصدقاء وتؤثر في الناس",
+          "author": "ديل كارنيغي"
+        },
+        "dr": {
+          "title": "سمع مزيان",
+          "body": "كارنيغي كيحكي بلي كان فعشا مع واحد عالم ديال النباتات، وتقريبًا ما هضرش، خلاه يهضر على النباتات طول الليل. ومن بعد الراجل قال عليه بلي هضرتو زوينة بزاف. خلي الناس يهضرو على راسهم، حيت ملي تسمع ليهم مزيان كتمدحهم بلا ما تقول والو."
+        }
+      }
+    },
+    {
+      "id": "housel-time",
+      "category": "money",
+      "lang": "en",
+      "title": "Time is the secret ingredient",
+      "body": "Housel points out that most of Warren Buffett's fortune came after his sixties. His skill is real, but the bigger secret is that he started as a child and never stopped. Good returns held for a very long time beat great returns you can't sustain.",
+      "book": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "الزمن هو السر",
+          "body": "يلاحظ هاوسل أن معظم ثروة وارن بافيت جاءت بعد أن تجاوز الستين. مهارته حقيقية، لكن السر الأكبر أنه بدأ طفلًا ولم يتوقف. عوائد جيدة تدوم طويلًا تتفوق على عوائد ممتازة لا تستطيع الاستمرار عليها.",
+          "book": "سيكولوجية المال",
+          "author": "مورغان هاوسل"
+        },
+        "dr": {
+          "title": "الوقت هو السر",
+          "body": "هاوسل كيقول بلي أغلب الفلوس ديال وارن بافيت جاو من بعد الستين عام. هو شاطر بصح، ولكن السر الكبير هو أنه بدا وهو صغير وما وقفش. ربح مزيان كيدوم بزاف خير من ربح كبير ما تقدرش تصبر عليه."
+        }
+      }
+    },
+    {
+      "id": "housel-room-for-error",
+      "category": "money",
+      "lang": "en",
+      "title": "Leave room for error",
+      "body": "Plans rarely go to plan, so Housel says the most important part of any plan is planning for it not to. Keep savings you don't need for anything specific, and don't stretch so far that one bad year forces you to sell or give up.",
+      "book": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "اترك هامشًا للخطأ",
+          "body": "نادرًا ما تسير الخطط كما رُسمت، لذلك يقول هاوسل إن أهم جزء في أي خطة هو أن تحسب حساب فشلها. احتفظ بمدخرات لا تحتاجها لشيء محدد، ولا تمدّ رجليك أبعد من لحافك حتى لا تجبرك سنة سيئة على البيع أو الاستسلام.",
+          "book": "سيكولوجية المال",
+          "author": "مورغان هاوسل"
+        },
+        "dr": {
+          "title": "خلي بلاصة للغلط",
+          "body": "الخطط نادرًا ما كيمشيو كيف بغيتي، داكشي علاش هاوسل كيقول أهم حاجة فأي خطة هي تحسب حساب ما تمشيش. خلي شي فلوس مجموعين ما محتاجهمش لحتى حاجة، وما تمدّش رجليك كثر من الحصيرة، باش عام خايب ما يجبرك تبيع ولا تحبس."
+        }
+      }
+    },
+    {
+      "id": "housel-reasonable",
+      "category": "money",
+      "lang": "en",
+      "title": "Reasonable beats rational",
+      "body": "A strategy that looks perfect on a spreadsheet is useless if you can't stick with it when you're scared. Housel argues for choosing a plan you can live with and sleep at night with, even if it isn't the mathematically best one.",
+      "book": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "المعقول أفضل من المثالي",
+          "body": "الاستراتيجية التي تبدو مثالية على الورق لا قيمة لها إن لم تستطع الالتزام بها وقت الخوف. يدعو هاوسل إلى اختيار خطة تستطيع التعايش معها والنوم مرتاحًا، حتى لو لم تكن الأفضل حسابيًا.",
+          "book": "سيكولوجية المال",
+          "author": "مورغان هاوسل"
+        },
+        "dr": {
+          "title": "المعقول خير من الكامل",
+          "body": "شي خطة كتبان كاملة فالورق ما كتسوا والو إلا ما قدرتيش تبقى عليها ملي تخاف. هاوسل كيقول ختار خطة تقدر تعيش معاها وتنعس مرتاح، واخا ماشي هي الأحسن فالحساب."
+        }
+      }
+    },
+    {
+      "id": "newport-shutdown",
+      "category": "mind",
+      "lang": "en",
+      "title": "Have a shutdown ritual",
+      "body": "Newport ends each workday with a fixed routine: review open tasks, write down the plan for tomorrow, then say a closing phrase. Once every loose end has a place, the mind can actually rest, and that rest is what makes tomorrow's focus possible.",
+      "book": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "طقس إنهاء العمل",
+          "body": "ينهي نيوبورت يوم عمله بروتين ثابت: يراجع المهام المفتوحة، ويكتب خطة الغد، ثم يقول عبارة ختام. فإذا وجد كل أمر معلّق مكانه، استطاع الذهن أن يرتاح حقًا، وهذه الراحة هي ما يجعل تركيز الغد ممكنًا.",
+          "book": "العمل العميق",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "سكّر نهارك بطقوس",
+          "body": "نيوبورت كيسالي الخدمة كل نهار بنفس الروتين: كيشوف المهام اللي باقيين، كيكتب شنو غادي يدير غدا، ومن بعد كيقول كلمة باش يسكّر. ملي كل حاجة كتلقى بلاصتها، الراس كيرتاح بصح، وهاد الراحة هي اللي كتخليك تركّز غدا."
+        }
+      }
+    },
+    {
+      "id": "newport-boredom",
+      "category": "mind",
+      "lang": "en",
+      "title": "Embrace boredom",
+      "body": "If you reach for your phone every time you're bored in a queue, your brain learns it can't stand a moment without novelty. Newport argues focus is a skill you train, so let yourself be bored sometimes instead of filling every gap.",
+      "book": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "تقبّل الملل",
+          "body": "إذا مددت يدك إلى هاتفك كلما شعرت بالملل في طابور، تعلّم دماغك أنه لا يحتمل لحظة بلا جديد. يرى نيوبورت أن التركيز مهارة تُدرَّب، فاسمح لنفسك أن تملّ أحيانًا بدل أن تملأ كل فراغ.",
+          "book": "العمل العميق",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "قبل الملل",
+          "body": "إلا كل مرة تقلق فالصف كتجبد التيليفون، الدماغ ديالك كيتعلم بلي ما يقدرش يصبر لحظة بلا حاجة جديدة. نيوبورت كيقول التركيز مهارة كتدرّبها، خلي راسك تملّ شوية مرة مرة عوض ما تعمّر كل فراغ."
+        }
+      }
+    },
+    {
+      "id": "newport-time-blocks",
+      "category": "mind",
+      "lang": "en",
+      "title": "Give every hour a job",
+      "body": "Newport plans his workday in blocks on paper, deciding in advance what each hour is for. Plans will change, and that's fine: you simply redraw the rest of the day. Without a plan, the day drifts toward email and whatever feels urgent.",
+      "book": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "لكل ساعة مهمة",
+          "body": "يخطط نيوبورت يوم عمله على الورق في كتل زمنية، ويقرر مسبقًا ما الذي ستُخصَّص له كل ساعة. الخطة ستتغير، ولا بأس: أعد رسم بقية اليوم فقط. وبدون خطة ينجرف اليوم نحو البريد وكل ما يبدو عاجلًا.",
+          "book": "العمل العميق",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "كل ساعة عندها خدمتها",
+          "body": "نيوبورت كيقسم نهار الخدمة فالورقة على بلوكات، وكيقرر من قبل شنو غادي يدير فكل ساعة. الخطة غادي تتبدل، وماشي مشكل: عاود رسم الباقي ديال النهار. وبلا خطة النهار كيمشي للإيمايلات ولكل حاجة كتبان مزروبة."
+        }
+      }
+    },
+    {
+      "id": "faber-choices",
+      "category": "family",
+      "lang": "en",
+      "title": "Offer a choice",
+      "body": "Instead of an order that invites a fight, give the child two options you're happy with: 'Do you want to wear the red shirt or the blue one?' A small choice gives children a sense of control, and they cooperate far more readily.",
+      "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "أعطه خيارًا",
+          "body": "بدل أمر يستدعي العناد، أعطِ الطفل خيارين يرضيانك: \"هل تريد القميص الأحمر أم الأزرق؟\" الخيار الصغير يمنح الطفل إحساسًا بأنه يتحكم في أمره، فيتعاون بسهولة أكبر.",
+          "book": "كيف تتحدث فيصغي الصغار إليك وتصغي إليهم عندما يتحدثون",
+          "author": "أديل فابر وإلين مازليش"
+        },
+        "dr": {
+          "title": "عطيه يختار",
+          "body": "عوض ما تعطيه أمر ويبدا العناد، عطي الدري جوج اختيارات بجوج عاجبينك: \"بغيتي القميجة الحمرا ولا الزرقا؟\" اختيار صغير كيحسّس الدري بلي هو اللي متحكم، وكيعاونك ساهل."
+        }
+      }
+    },
+    {
+      "id": "faber-one-word",
+      "category": "family",
+      "lang": "en",
+      "title": "Say it in one word",
+      "body": "Children tune out long lectures. Faber and Mazlish suggest a single word instead: 'Pyjamas!' or 'The dog!' It reminds without nagging, and it lets the child work out what needs doing on their own.",
+      "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "قلها بكلمة واحدة",
+          "body": "الأطفال لا يصغون إلى المواعظ الطويلة. تقترح فابر ومازليش كلمة واحدة بدلها: \"البيجامة!\" أو \"الكلب!\" فهي تذكّر دون إلحاح، وتترك للطفل أن يستنتج بنفسه ما يجب فعله.",
+          "book": "كيف تتحدث فيصغي الصغار إليك وتصغي إليهم عندما يتحدثون",
+          "author": "أديل فابر وإلين مازليش"
+        },
+        "dr": {
+          "title": "قولها فكلمة وحدة",
+          "body": "الدراري ما كيسمعوش للموعظة الطويلة. فابر ومازليش كيقترحو كلمة وحدة: \"البيجامة!\" ولا \"الكلب!\" كتفكّرو بلا ما تبقى تعاود، وكتخلي الدري يفهم بوحدو شنو خاصو يدير."
+        }
+      }
+    },
+    {
+      "id": "faber-describe-praise",
+      "category": "family",
+      "lang": "en",
+      "title": "Praise by describing",
+      "body": "'Good boy!' says little and can make a child uneasy. Describe what you see instead: 'You put every block back in the box.' The child then praises himself ('I'm tidy'), and that kind of praise builds lasting confidence.",
+      "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "امدح بالوصف",
+          "body": "عبارة \"ولد شاطر!\" لا تقول الكثير وقد تُربك الطفل. صِف ما تراه بدلها: \"أعدت كل المكعبات إلى العلبة.\" عندها يمدح الطفل نفسه (\"أنا مرتّب\")، وهذا النوع من المدح يبني ثقة تدوم.",
+          "book": "كيف تتحدث فيصغي الصغار إليك وتصغي إليهم عندما يتحدثون",
+          "author": "أديل فابر وإلين مازليش"
+        },
+        "dr": {
+          "title": "مدح بالوصف",
+          "body": "\"برافو عليك!\" ما كتقول والو بزاف وتقدر تحيّر الدري. وصف شنو شفتي: \"رجعتي كاع المكعبات للعلبة.\" تما الدري كيمدح راسو (\"أنا منظم\")، وهاد النوع د المدح كيبني ثقة كتدوم."
+        }
+      }
+    },
+    {
+      "id": "ghazali-change",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الأخلاق تقبل التغيير",
+      "body": "يرد الغزالي على من يزعم أن الطبع لا يتغير: لو كانت الأخلاق لا تقبل التغيير لبطلت الوصايا والمواعظ والتأديب. فالإنسان يستطيع بالمجاهدة والتعوّد أن يبدّل خلقه، كما يُروَّض الحيوان الشرس فيصير أليفًا.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Character can change",
+          "body": "Al-Ghazali answers those who say character is fixed: if it could not change, all advice, preaching and discipline would be pointless. With effort and practice a person can reshape his character, just as a wild animal can be tamed.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "الطبع كيتبدّل",
+          "body": "الغزالي كيرد على اللي كيقول الطبع ما كيتبدلش: إلا كانت الأخلاق ما كتتبدلش، علاش النصيحة والموعظة والتربية؟ الإنسان بالمجاهدة والتعوّد يقدر يبدّل خلاقو، بحال الحيوان الشرس اللي كيتروّض وكيولّي ظريف."
+        }
+      }
+    },
+    {
+      "id": "ghazali-opposite",
+      "category": "islam",
+      "lang": "ar",
+      "title": "العلاج بالضد",
+      "body": "يشبّه الغزالي أمراض النفس بأمراض البدن، وعلاجها بضدها: فالبخيل يتدرّب على البذل، والمتكبر على التواضع، والشره على الإمساك. ويكون ذلك بالتدريج، حتى يصير الفعل الحسن عادة لا يجد فيها مشقة.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Cure a trait with its opposite",
+          "body": "Al-Ghazali compares diseases of the soul to diseases of the body: each is treated with its opposite. The miser trains himself to give, the arrogant to be humble, the greedy to hold back. Done gradually, the good act becomes a habit that no longer feels hard.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "الدوا بالعكس",
+          "body": "الغزالي كيشبّه أمراض النفس بأمراض البدن، والدوا ديالها هو العكس ديالها: البخيل يتدرب يعطي، المتكبر يتواضع، والطمّاع يحبس راسو. وهادشي بشوية بشوية، حتى ولّي الفعل الزوين عادة ما بقاش صعيب عليك."
+        }
+      }
+    },
+    {
+      "id": "ghazali-teacher",
+      "category": "family",
+      "lang": "ar",
+      "title": "علّم على قدر الفهم",
+      "body": "من آداب المعلّم عند الغزالي أن يقتصر بالمتعلم على قدر فهمه، فلا يلقي إليه ما لا يبلغه عقله فينفّره أو يشوّش عليه. وأن يكون رفيقًا به كأنه ولده، يمنعه من سوء الخلق بالتعريض لا بالتصريح ما أمكن.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Teach at their level",
+          "body": "Among a teacher's duties, al-Ghazali says, is to teach each learner only what his mind can take in, since more than that confuses him or puts him off. The teacher should be gentle, like a father, and correct bad behaviour by hinting rather than scolding whenever he can.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "قرّي على قد الفهم",
+          "body": "من الآداب ديال المعلم عند الغزالي أنه يعطي للمتعلم غير داكشي اللي يقدر يفهمو، حيت إلا عطاه كثر كيتلف ولا كينفر. وخاصو يكون حنين معاه بحال باباه، ويصحّح ليه الغلط بالتلميح ماشي بالفضيحة قد ما يقدر."
         }
       }
     }
