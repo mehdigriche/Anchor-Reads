@@ -16,9 +16,20 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
   "book": "Book title",
   "author": "Author",
   "year": "optional",
-  "note": "optional caveat, e.g. a riba note on finance ideas"
+  "note": "optional caveat, e.g. a riba note on finance ideas",
+  "translations": {
+    "ar": { "title": "…", "body": "…", "book": "…", "author": "…", "note": "…" },
+    "dr": { "title": "…", "body": "…", "note": "…" }
+  }
 }
 ```
+
+### Languages
+
+- The top-level fields are the card's **original language**: `ar` for books written in Arabic (Ibn Khaldun, al-Ghazali, al-Nawawi…), `en` otherwise.
+- `translations` holds the other two of `en`, `ar` and `dr` (Moroccan Darija, written in Arabic script). Every card has all three.
+- `book` and `author` in a translation are optional; Darija falls back to the Arabic names.
+- The app shows a switch (EN · عربي · دارجة) on each card. Older app builds ignore `translations`.
 
 ## Content rules
 
