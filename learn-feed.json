@@ -1,16 +1,28 @@
 {
-  "version": 1,
-  "updatedAt": "2026-11-29",
+  "version": 2,
+  "updatedAt": "2026-12-01",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
       "category": "history",
-      "lang": "en",
-      "title": "Luxury kills the empire",
-      "body": "Ibn Khaldun argued that group solidarity ('asabiyya) is what lets a people found a state. Once in power, comfort and luxury slowly dissolve that bond. He estimated a dynasty's strength lasts about three generations before it fades.",
-      "book": "Al-Muqaddimah",
-      "author": "Ibn Khaldun",
-      "year": "1377"
+      "lang": "ar",
+      "title": "الترف يقتل الدولة",
+      "body": "يرى ابن خلدون أن العصبية، أي تضامن الجماعة، هي التي تمكّن قومًا من تأسيس دولة. فإذا ملكوا، أذاب الترف والدعة تلك الرابطة شيئًا فشيئًا. وقدّر أن قوة الدولة لا تتجاوز في الغالب ثلاثة أجيال.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Luxury kills the empire",
+          "body": "Ibn Khaldun argued that group solidarity ('asabiyya) is what lets a people found a state. Once in power, comfort and luxury slowly dissolve that bond. He estimated a dynasty's strength lasts about three generations before it fades.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "الترف كيقتل الدولة",
+          "body": "ابن خلدون كيقول بلي العصبية، يعني التضامن ديال الجماعة، هي اللي كتخلي ناس يبنيو دولة. ولكن ملي كيوصلو للحكم، الراحة والترف كيذوّبو داك الرابط بشوية بشوية. وقال بلي قوة الدولة غالبًا ما كتفوتش تلاتة ديال الأجيال."
+        }
+      }
     },
     {
       "id": "muqaddimah-imitation",
@@ -20,17 +32,41 @@
       "body": "لاحظ ابن خلدون أن الأمم المهزومة تقلّد المنتصر في لباسه وعاداته وطريقة عيشه، لأنها تظن أن سرّ غلبته في كل ما يفعله. فإذا رأيت شعبًا يقلّد غيره في كل شيء، فاعلم أنه مهزوم من الداخل.",
       "book": "المقدمة",
       "author": "ابن خلدون",
-      "year": "1377"
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "The defeated imitate the victor",
+          "body": "Ibn Khaldun observed that defeated nations copy the victor's dress, customs and way of life, believing the secret of his victory lies in everything he does. When a people imitates another in everything, it is defeated from within.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "المغلوب ديما كيقلّد الغالب",
+          "body": "ابن خلدون لاحظ بلي الشعوب المغلوبة كتقلّد الغالب فلبستو وعاداتو وطريقة عيشو، حيت كتحسب بلي السر ديال الغلبة ديالو كاين فكلشي اللي كيدير. إلا شفتي شعب كيقلّد الآخر فكلشي، راه مغلوب من الداخل."
+        }
+      }
     },
     {
       "id": "muqaddimah-taxes",
       "category": "money",
-      "lang": "en",
-      "title": "Lower taxes, more revenue",
-      "body": "Ibn Khaldun observed that young dynasties collect large revenues from low tax rates, while declining ones raise rates and collect less. Heavy taxes kill people's will to work and trade. Economists rediscovered this idea six centuries later.",
-      "book": "Al-Muqaddimah",
-      "author": "Ibn Khaldun",
-      "year": "1377"
+      "lang": "ar",
+      "title": "ضرائب أقل، دخل أكثر",
+      "body": "لاحظ ابن خلدون أن الدول في أولها تجبي دخلًا كبيرًا من ضرائب قليلة، وفي آخرها ترفع الضرائب فيقلّ ما تجبيه، لأن ثقل الجباية يقتل رغبة الناس في العمل والتجارة. وقد أعاد الاقتصاديون اكتشاف هذه الفكرة بعد ستة قرون.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Lower taxes, more revenue",
+          "body": "Ibn Khaldun observed that young dynasties collect large revenues from low tax rates, while declining ones raise rates and collect less. Heavy taxes kill people's will to work and trade. Economists rediscovered this idea six centuries later.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "ضرايب قليلة، مدخول كثر",
+          "body": "ابن خلدون لاحظ بلي الدولة فالبداية ديالها كتجمع فلوس بزاف من ضرايب قليلة، وفالأخير كتطلّع الضرايب وكتجمع قل. حيت الضريبة التقيلة كتقتل الرغبة ديال الناس فالخدمة والتجارة. والاقتصاديين عاودو لقاو هاد الفكرة من بعد ستة ديال القرون."
+        }
+      }
     },
     {
       "id": "muqaddimah-injustice",
@@ -40,7 +76,19 @@
       "body": "جعل ابن خلدون هذه العبارة عنوانًا لفصل كامل: إذا اعتُدي على أموال الناس انقطعت آمالهم في الكسب، فتركوا العمل والسعي، فتخرب المدن وتضعف الدولة. العدل عنده ليس فضيلة فقط، بل شرط لبقاء الحضارة.",
       "book": "المقدمة",
       "author": "ابن خلدون",
-      "year": "1377"
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Injustice ruins civilisation",
+          "body": "Ibn Khaldun gave this idea a whole chapter: when people's property is seized, they lose hope of earning, stop working and striving, cities decay and the state weakens. For him justice isn't only a virtue, it's a condition for a civilisation to survive.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "الظلم كيخرّب العمران",
+          "body": "ابن خلدون خصص لهاد الفكرة فصل كامل: إلا تعدّاو على فلوس الناس، كيقطعو الأمل فالربح، كيحبسو الخدمة، المدن كتخرب والدولة كتضعاف. العدل عندو ماشي غير فضيلة، راه شرط باش تبقى الحضارة."
+        }
+      }
     },
     {
       "id": "muqaddimah-teaching",
@@ -50,7 +98,19 @@
       "body": "يرى ابن خلدون أن القسوة مع الطفل في التعليم تُفسد نفسه: تجعله كسولًا، وتعلّمه الكذب والخداع خوفًا من العقاب. التربية بالرفق تبني إنسانًا صادقًا واثقًا بنفسه.",
       "book": "المقدمة",
       "author": "ابن خلدون",
-      "year": "1377"
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Harshness harms learners",
+          "body": "Ibn Khaldun held that harshness in teaching corrupts a child: it makes him lazy and teaches him to lie and deceive out of fear of punishment. Teaching with gentleness builds an honest, confident person.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "القسوحية كتضر المتعلم",
+          "body": "ابن خلدون كيشوف بلي القسوحية مع الدري فالقراية كتفسد نفسيتو: كتردّو كسول، وكتعلمو الكذوب والتحرميات بالخوف من العقاب. التربية بالرفق هي اللي كتبني إنسان صادق وواثق فراسو."
+        }
+      }
     },
     {
       "id": "muqaddimah-social",
@@ -60,27 +120,63 @@
       "body": "ينقل ابن خلدون قول الحكماء إن الإنسان لا يستطيع وحده أن يوفّر طعامه ولا أن يدافع عن نفسه، فلا بد له من الاجتماع والتعاون. ومن هذه الحاجة تنشأ المدن والحِرف والدول.",
       "book": "المقدمة",
       "author": "ابن خلدون",
-      "year": "1377"
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Humans are social by nature",
+          "body": "Ibn Khaldun quotes the philosophers: no one can feed or defend himself alone, so people must gather and cooperate. Cities, crafts and states all grow out of that need.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "الإنسان اجتماعي بطبعو",
+          "body": "ابن خلدون كينقل على الحكماء بلي حتى واحد ما يقدر يوفّر الماكلة ديالو ولا يدافع على راسو بوحدو، داكشي علاش خاص الناس يتجمعو ويتعاونو. ومن هاد الحاجة كيخرجو المدن والحرف والدول."
+        }
+      }
     },
     {
       "id": "muqaddimah-method",
       "category": "history",
-      "lang": "en",
-      "title": "Ask if the story is even possible",
-      "body": "Ibn Khaldun criticised historians who repeated reports without asking whether they were plausible, such as wildly exaggerated army sizes. He proposed testing every report against how societies, economies and nature actually work.",
-      "book": "Al-Muqaddimah",
-      "author": "Ibn Khaldun",
-      "year": "1377"
+      "lang": "ar",
+      "title": "اسأل: هل الخبر ممكن أصلًا؟",
+      "body": "انتقد ابن خلدون المؤرخين الذين ينقلون الأخبار دون أن يسألوا هل هي معقولة، كالمبالغة في أعداد الجيوش. واقترح أن يُعرض كل خبر على ما نعرفه من طبائع العمران والاقتصاد والطبيعة.",
+      "book": "المقدمة",
+      "author": "ابن خلدون",
+      "year": "1377",
+      "translations": {
+        "en": {
+          "title": "Ask if the story is even possible",
+          "body": "Ibn Khaldun criticised historians who repeated reports without asking whether they were plausible, such as wildly exaggerated army sizes. He proposed testing every report against how societies, economies and nature actually work.",
+          "book": "Al-Muqaddimah",
+          "author": "Ibn Khaldun"
+        },
+        "dr": {
+          "title": "سوّل: واش هاد الخبر ممكن أصلاً؟",
+          "body": "ابن خلدون انتقد المؤرخين اللي كينقلو الأخبار بلا ما يسوّلو واش معقولة، بحال المبالغة فعدد الجيوش. وقال خاص كل خبر نقارنوه مع داكشي اللي عارفين على كيفاش كيخدمو المجتمعات والاقتصاد والطبيعة."
+        }
+      }
     },
     {
       "id": "ghazali-munqidh",
       "category": "islam",
-      "lang": "en",
-      "title": "Doubt as a road to certainty",
-      "body": "At the height of his fame in Baghdad, al-Ghazali fell into a crisis so deep he could no longer speak to teach. He left his prestigious post, spent years in travel and spiritual discipline, and wrote this short autobiography about his search for knowledge that is truly certain.",
-      "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
-      "author": "Al-Ghazali",
-      "year": "~1108"
+      "lang": "ar",
+      "title": "الشك طريق إلى اليقين",
+      "body": "في ذروة شهرته ببغداد، وقع الغزالي في أزمة شك عميقة حتى عجز لسانه عن التدريس. فترك منصبه الرفيع، وقضى سنوات في السفر والمجاهدة، ثم كتب هذه السيرة القصيرة عن بحثه عن علم يقيني حقًّا.",
+      "book": "المنقذ من الضلال",
+      "author": "أبو حامد الغزالي",
+      "year": "~1108",
+      "translations": {
+        "en": {
+          "title": "Doubt as a road to certainty",
+          "body": "At the height of his fame in Baghdad, al-Ghazali fell into a crisis so deep he could no longer speak to teach. He left his prestigious post, spent years in travel and spiritual discipline, and wrote this short autobiography about his search for knowledge that is truly certain.",
+          "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "الشك طريق لليقين",
+          "body": "فوقت اللي كان الغزالي مشهور بزاف فبغداد، طاح فأزمة ديال الشك حتى ولّا ما قادرش يهضر ويدرّس. خلا المنصب ديالو، دوّز سنين فالسفر والمجاهدة، ومن بعد كتب هاد السيرة القصيرة على البحث ديالو على علم يقيني بصح."
+        }
+      }
     },
     {
       "id": "ghazali-walad",
@@ -89,7 +185,19 @@
       "title": "علمٌ بلا عمل",
       "body": "في رسالته إلى أحد تلاميذه يبيّن الغزالي أن العلم الذي لا يتحول إلى عمل لا ينفع صاحبه، وأن العمل بلا علم لا يستقيم. القيمة ليست في كثرة ما تعرف، بل فيما تعمل به.",
       "book": "أيها الولد",
-      "author": "أبو حامد الغزالي"
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Knowledge without action",
+          "body": "In his letter to a student, al-Ghazali explains that knowledge that never turns into action doesn't benefit its owner, and action without knowledge doesn't hold up. Value isn't in how much you know, but in what you act on.",
+          "book": "Ayyuha al-Walad (O Son)",
+          "author": "Abu Hamid al-Ghazali"
+        },
+        "dr": {
+          "title": "علم بلا عمل",
+          "body": "فالرسالة ديالو لواحد التلميذ، الغزالي كيبيّن بلي العلم اللي ما كيتحولش لعمل ما كينفعش مولاه، والعمل بلا علم ما كيستقامش. القيمة ماشي فشحال كتعرف، القيمة فداكشي اللي كتخدم بيه."
+        }
+      }
     },
     {
       "id": "ghazali-child",
@@ -98,16 +206,40 @@
       "title": "الطفل أمانة",
       "body": "يصف الغزالي قلب الطفل بأنه جوهرة نفيسة خالية من كل نقش، قابلة لكل ما يُنقش فيها. فإن عُوّد الخير نشأ عليه، وإن أُهمل نشأ على غيره، ويشترك والداه في أجره أو وزره.",
       "book": "إحياء علوم الدين",
-      "author": "أبو حامد الغزالي"
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "A child is a trust",
+          "body": "Al-Ghazali describes a child's heart as a precious, uncarved jewel that takes whatever is engraved on it. Raised on good, the child grows up on it; neglected, he grows up on something else, and the parents share in his reward or his burden.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Abu Hamid al-Ghazali"
+        },
+        "dr": {
+          "title": "الدري أمانة",
+          "body": "الغزالي كيوصف قلب الدري بحال جوهرة غالية ما منقوش فيها والو، وكتقبل أي حاجة تنقشها فيها. إلا تربّى على الخير كيكبر عليه، وإلا تهمل كيكبر على حاجة خرا، والوالدين كيتشاركو معاه فالأجر ولا فالوزر."
+        }
+      }
     },
     {
       "id": "ghazali-money",
       "category": "money",
-      "lang": "en",
-      "title": "Money is a mirror",
-      "body": "Al-Ghazali wrote that dirhams and dinars have no value in themselves. Like a mirror with no colour of its own, they exist to reflect and measure the value of other things. Hoarding them, he argued, is like imprisoning a judge so he can't do his job.",
-      "book": "Ihya Ulum al-Din",
-      "author": "Al-Ghazali"
+      "lang": "ar",
+      "title": "المال مرآة",
+      "body": "كتب الغزالي أن الدراهم والدنانير لا قيمة لها في ذاتها، فهي كالمرآة التي لا لون لها لكنها تعكس الألوان، خُلقت لتقدّر قيم الأشياء الأخرى. واعتبر كنزها كمن يحبس الحاكم فيمنعه من أداء عمله.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Money is a mirror",
+          "body": "Al-Ghazali wrote that dirhams and dinars have no value in themselves. Like a mirror with no colour of its own, they exist to reflect and measure the value of other things. Hoarding them, he argued, is like imprisoning a judge so he can't do his job.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "الفلوس بحال المرايا",
+          "body": "الغزالي كتب بلي الدراهم والدنانير ما عندهم حتى قيمة فراسهم، بحال المرايا اللي ما عندها لون ولكن كتبيّن الألوان، تخلقو باش نقيسو بيهم قيمة الحوايج الخرين. واللي كيخبّيهم وكيكنزهم بحال اللي حبس القاضي وما خلاهش يدير خدمتو."
+        }
+      }
     },
     {
       "id": "ibnqayyim-thought",
@@ -116,7 +248,19 @@
       "title": "من الخاطرة إلى العادة",
       "body": "يشرح ابن القيم أن الخاطرة إن لم تُدفع صارت فكرة، والفكرة صارت شهوة، والشهوة صارت عزيمة، ثم فعلًا، ثم عادة يصعب تركها. أسهل لحظة للتغيير هي أولها: عند الخاطرة.",
       "book": "الفوائد",
-      "author": "ابن قيم الجوزية"
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "From passing thought to habit",
+          "body": "Ibn al-Qayyim explains that a passing thought, if not pushed away, becomes a reflection; a reflection becomes a desire, then a resolve, then an action, then a habit that's hard to break. The easiest moment to change is the first one: the passing thought.",
+          "book": "Al-Fawa'id",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "من خاطرة لعادة",
+          "body": "ابن القيم كيشرح بلي الخاطرة إلا ما دفعتيهاش كتولّي فكرة، والفكرة كتولّي شهوة، ومن بعد عزيمة، ومن بعد فعل، ومن بعد عادة صعيب تخليها. أسهل وقت باش تبدّل هو اللول: ملي باقا غير خاطرة."
+        }
+      }
     },
     {
       "id": "ibnqayyim-time",
@@ -125,7 +269,19 @@
       "title": "إضاعة الوقت أشد من الموت",
       "body": "يقول ابن القيم إن الموت يقطعك عن الدنيا وأهلها، أما إضاعة الوقت فتقطعك عن الله والدار الآخرة. لذلك جعلها أشد من الموت نفسه.",
       "book": "الفوائد",
-      "author": "ابن قيم الجوزية"
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Wasting time is worse than death",
+          "body": "Ibn al-Qayyim says death cuts you off from this world and its people, but wasting time cuts you off from Allah and the Hereafter. That's why he called it worse than death itself.",
+          "book": "Al-Fawa'id",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "تضييع الوقت كثر من الموت",
+          "body": "ابن القيم كيقول بلي الموت كتقطعك على الدنيا وناسها، ولكن تضييع الوقت كيقطعك على الله وعلى الآخرة. داكشي علاش قال بلي هو أخطر من الموت براسها."
+        }
+      }
     },
     {
       "id": "ibnqayyim-children",
@@ -134,7 +290,19 @@
       "title": "فساد الأولاد يبدأ من الآباء",
       "body": "لاحظ ابن القيم أن أكثر الأولاد إنما جاء فسادهم من إهمال الآباء لهم وترك تعليمهم فرائض الدين وسننه، فأضاعوهم صغارًا فلم ينتفعوا بأنفسهم ولم ينفعوا آباءهم كبارًا.",
       "book": "تحفة المودود بأحكام المولود",
-      "author": "ابن قيم الجوزية"
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Children's ruin starts with parents",
+          "body": "Ibn al-Qayyim noted that most children who go astray do so because their parents neglected them and never taught them the obligations and practices of the faith. Lost while young, they neither benefit themselves nor their parents when grown.",
+          "book": "Tuhfat al-Mawdud",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "فساد الولاد كيبدا من الوالدين",
+          "body": "ابن القيم لاحظ بلي أغلب الولاد اللي كيتفسدو، السبب هو الإهمال ديال الوالدين وما علموهمش الفرائض والسنن ديال الدين. ضيّعوهم وهوما صغار، وملي كبرو ما نفعو لا راسهم لا والديهم."
+        }
+      }
     },
     {
       "id": "ibnqayyim-zad",
@@ -143,7 +311,19 @@
       "title": "كتاب كُتب في السفر",
       "body": "ألّف ابن القيم «زاد المعاد» وهو مسافر بعيد عن مكتبته، ومع ذلك جمع فيه هدي النبي ﷺ في العبادات والمعاملات والطب والغزوات. عِلمٌ محفوظ في الصدر يصحب صاحبه أينما ذهب.",
       "book": "زاد المعاد في هدي خير العباد",
-      "author": "ابن قيم الجوزية"
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "A book written while travelling",
+          "body": "Ibn al-Qayyim wrote Zad al-Ma'ad on a journey, far from his library, yet gathered in it the Prophet's ﷺ guidance in worship, dealings, medicine and campaigns. Knowledge held in the heart travels with its owner.",
+          "book": "Zad al-Ma'ad",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "كتاب تكتب فالسفر",
+          "body": "ابن القيم كتب «زاد المعاد» وهو مسافر وبعيد على المكتبة ديالو، ومع ذلك جمع فيه هدي النبي ﷺ فالعبادة والمعاملات والطب والغزوات. العلم اللي محفوظ فالصدر كيمشي مع مولاه فين ما مشى."
+        }
+      }
     },
     {
       "id": "ibnjawzi-sayd",
@@ -152,7 +332,19 @@
       "title": "قيّد الفكرة قبل أن تهرب",
       "body": "كان ابن الجوزي يدوّن الأفكار التي تخطر له قبل أن تضيع، فجمعها في كتاب سمّاه «صيد الخاطر». الفكرة الجيدة كالصيد: إن لم تقيّدها هربت.",
       "book": "صيد الخاطر",
-      "author": "ابن الجوزي"
+      "author": "ابن الجوزي",
+      "translations": {
+        "en": {
+          "title": "Catch the idea before it escapes",
+          "body": "Ibn al-Jawzi wrote down the thoughts that came to him before they slipped away, and collected them in a book he called 'Capturing the Passing Thought'. A good idea is like game: if you don't secure it, it runs off.",
+          "book": "Sayd al-Khatir",
+          "author": "Ibn al-Jawzi"
+        },
+        "dr": {
+          "title": "قيّد الفكرة قبل ما تهرب",
+          "body": "ابن الجوزي كان كيكتب الأفكار اللي كتجيه قبل ما تضيع، وجمعها فكتاب سمّاه «صيد الخاطر». الفكرة الزوينة بحال الصيد: إلا ما قيّدتيهاش كتهرب."
+        }
+      }
     },
     {
       "id": "ibnhazm-worry",
@@ -161,7 +353,19 @@
       "title": "الغاية التي يتفق عليها الجميع",
       "body": "بحث ابن حزم عن غاية يتفق كل الناس على طلبها، فلم يجد إلا واحدة: طرد الهمّ. فالغني والفقير والعالم والجاهل كلهم يسعون في الحقيقة إلى دفع القلق عن أنفسهم، وإنما تختلف طرقهم.",
       "book": "الأخلاق والسير في مداواة النفوس",
-      "author": "ابن حزم الأندلسي"
+      "author": "ابن حزم الأندلسي",
+      "translations": {
+        "en": {
+          "title": "The one goal everyone shares",
+          "body": "Ibn Hazm searched for a goal all people agree on and found only one: driving away worry. Rich and poor, learned and ignorant, all are really trying to push anxiety away; only their paths differ.",
+          "book": "Al-Akhlaq wa al-Siyar",
+          "author": "Ibn Hazm al-Andalusi"
+        },
+        "dr": {
+          "title": "الهدف اللي متافقين عليه كاملين",
+          "body": "ابن حزم قلّب على هدف كيتافقو عليه الناس كاملين، وما لقى غير واحد: يطردو الهم. الغني والفقير، العالم والجاهل، كاملين فالحقيقة كيحاولو يبعدو القلق على راسهم، غير الطرق اللي كتختالف."
+        }
+      }
     },
     {
       "id": "saadi-happy",
@@ -170,7 +374,19 @@
       "title": "عش في حدود يومك",
       "body": "ينصح الشيخ السعدي بالانشغال بعمل اليوم الحاضر، وترك القلق من المستقبل والحزن على الماضي، وأن تنظر إلى من هو دونك في النعم لا إلى من هو فوقك، فبذلك يطمئن القلب.",
       "book": "الوسائل المفيدة للحياة السعيدة",
-      "author": "عبد الرحمن السعدي"
+      "author": "عبد الرحمن السعدي",
+      "translations": {
+        "en": {
+          "title": "Live within today",
+          "body": "Sheikh al-Sa'di advises focusing on today's work, letting go of worry about the future and grief over the past, and looking at those who have less than you rather than more. That is how the heart finds rest.",
+          "book": "Al-Wasa'il al-Mufida lil-Hayat al-Sa'ida",
+          "author": "Abd al-Rahman al-Sa'di"
+        },
+        "dr": {
+          "title": "عيش فحدود نهارك",
+          "body": "الشيخ السعدي كينصح تلهى بالخدمة ديال اليوم، وتخلي القلق على المستقبل والحزن على اللي فات، وتشوف للي عندو قل منك فالنعم ماشي للي عندو كثر. هكا القلب كيرتاح."
+        }
+      }
     },
     {
       "id": "latahzan",
@@ -179,7 +395,19 @@
       "title": "لا تحزن",
       "body": "يدعو الشيخ عائض القرني إلى ترك القلق على ما فات وما لم يأتِ، والعيش في حدود اليوم، مستندًا إلى آيات وأحاديث وتجارب الناس. وصار من أكثر الكتب العربية انتشارًا في عصرنا.",
       "book": "لا تحزن",
-      "author": "عائض القرني"
+      "author": "عائض القرني",
+      "translations": {
+        "en": {
+          "title": "Don't be sad",
+          "body": "Sheikh Aaidh al-Qarni calls readers to stop worrying about what's gone and what hasn't come, and to live within today, drawing on verses, hadith and people's experiences. It became one of the most widely read Arabic books of our time.",
+          "book": "La Tahzan",
+          "author": "Aaidh al-Qarni"
+        },
+        "dr": {
+          "title": "ما تحزنش",
+          "body": "الشيخ عائض القرني كيدعي القارئ يخلي القلق على اللي فات واللي باقي ما جاش، ويعيش فحدود نهارو، معتمد على آيات وأحاديث وتجارب الناس. وولّا من أكثر الكتب العربية مقروءة فوقتنا."
+        }
+      }
     },
     {
       "id": "nawawi-intention",
@@ -188,16 +416,40 @@
       "title": "البداية بالنية",
       "body": "افتتح الإمام النووي «رياض الصالحين» بباب الإخلاص وإحضار النية، وفيه حديث «إنما الأعمال بالنيات». فالعمل الواحد قد يكون عادة أو عبادة، والفرق هو النية.",
       "book": "رياض الصالحين",
-      "author": "الإمام النووي"
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Start with intention",
+          "body": "Imam al-Nawawi opened Riyad al-Salihin with a chapter on sincerity and intention, including the hadith \"Actions are only by intentions.\" The same act can be a habit or an act of worship; the difference is the intention.",
+          "book": "Riyad al-Salihin",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "البداية بالنية",
+          "body": "الإمام النووي بدا «رياض الصالحين» بباب الإخلاص والنية، وفيه حديث «إنما الأعمال بالنيات». نفس العمل يقدر يكون عادة ولا عبادة، والفرق هو النية."
+        }
+      }
     },
     {
       "id": "nawawi-40",
       "category": "islam",
-      "lang": "en",
-      "title": "The hadith that hold the religion",
-      "body": "Imam al-Nawawi gathered hadith that scholars considered foundations of Islam, each a principle on which much of the religion rests. Despite the title 'Forty', the collection actually contains 42.",
-      "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
-      "author": "Imam al-Nawawi"
+      "lang": "ar",
+      "title": "أحاديث يقوم عليها الدين",
+      "body": "جمع الإمام النووي أحاديث عدّها العلماء من أصول الإسلام، كل حديث منها قاعدة يقوم عليها كثير من الدين. ورغم تسميتها «الأربعين»، فإنها تضم في الحقيقة اثنين وأربعين حديثًا.",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "The hadith that hold the religion",
+          "body": "Imam al-Nawawi gathered hadith that scholars considered foundations of Islam, each a principle on which much of the religion rests. Despite the title 'Forty', the collection actually contains 42.",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "أحاديث كيقوم عليها الدين",
+          "body": "الإمام النووي جمع أحاديث كيعتبرهم العلماء من الأصول ديال الإسلام، كل حديث فيهم قاعدة كيقوم عليها بزاف من الدين. وواخا سميتها «الأربعين»، فالحقيقة فيها اثنين وأربعين حديث."
+        }
+      }
     },
     {
       "id": "ibntaymiyya-leadership",
@@ -206,34 +458,82 @@
       "title": "القوة والأمانة",
       "body": "يرى ابن تيمية أن كل منصب يجب أن يُعطى للأصلح له، وأن الولاية تقوم على ركنين: القوة أي الكفاءة، والأمانة. واستشهد بقوله تعالى: ﴿إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ﴾.",
       "book": "السياسة الشرعية",
-      "author": "ابن تيمية"
+      "author": "ابن تيمية",
+      "translations": {
+        "en": {
+          "title": "Strength and trustworthiness",
+          "body": "Ibn Taymiyyah held that every post should go to the person best suited for it, and that authority rests on two pillars: strength, meaning competence, and trustworthiness. He cited the verse: \"The best one you can hire is the strong and trustworthy.\"",
+          "book": "Al-Siyasa al-Shar'iyya",
+          "author": "Ibn Taymiyyah"
+        },
+        "dr": {
+          "title": "القوة والأمانة",
+          "body": "ابن تيمية كيشوف بلي كل منصب خاصو يتعطى للي صالح ليه كثر، وبلي المسؤولية كتقوم على جوج: القوة يعني الكفاءة، والأمانة. واستشهد بقولو تعالى: ﴿إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ﴾."
+        }
+      }
     },
     {
       "id": "shatibi-maqasid",
       "category": "islam",
-      "lang": "en",
-      "title": "What Islamic law protects",
-      "body": "Imam al-Shatibi built a full theory around the idea that the Shari'a aims to preserve five essentials: religion, life, intellect, lineage and wealth. Understanding these objectives (maqasid) makes the rulings read as one coherent system.",
-      "book": "Al-Muwafaqat",
-      "author": "Imam al-Shatibi"
+      "lang": "ar",
+      "title": "ما الذي تحفظه الشريعة؟",
+      "body": "بنى الإمام الشاطبي نظرية كاملة على أن الشريعة جاءت لحفظ خمس ضروريات: الدين والنفس والعقل والنسل والمال. وفهم هذه المقاصد يجعل الأحكام تُقرأ نظامًا واحدًا متماسكًا.",
+      "book": "الموافقات",
+      "author": "الإمام الشاطبي",
+      "translations": {
+        "en": {
+          "title": "What Islamic law protects",
+          "body": "Imam al-Shatibi built a full theory around the idea that the Shari'a aims to preserve five essentials: religion, life, intellect, lineage and wealth. Understanding these objectives (maqasid) makes the rulings read as one coherent system.",
+          "book": "Al-Muwafaqat",
+          "author": "Imam al-Shatibi"
+        },
+        "dr": {
+          "title": "شنو اللي كتحفظ الشريعة؟",
+          "body": "الإمام الشاطبي بنى نظرية كاملة على أن الشريعة جات باش تحفظ خمسة ديال الضروريات: الدين، النفس، العقل، النسل والمال. ملي كتفهم هاد المقاصد، كتولي الأحكام كتبان ليك نظام واحد متماسك."
+        }
+      }
     },
     {
       "id": "shafii-risala",
       "category": "islam",
-      "lang": "en",
-      "title": "The first rulebook for reasoning",
-      "body": "Al-Shafi'i's Al-Risala is considered the first work to lay out the method of Islamic jurisprudence: how the Qur'an, Sunnah, consensus and analogy relate to each other. It turned legal reasoning into a discipline with rules.",
-      "book": "Al-Risala",
-      "author": "Imam al-Shafi'i"
+      "lang": "ar",
+      "title": "أول كتاب في قواعد الاستنباط",
+      "body": "يُعدّ كتاب «الرسالة» للشافعي أول كتاب يضع منهج أصول الفقه: كيف يرتبط القرآن والسنة والإجماع والقياس بعضها ببعض. فحوّل الاجتهاد الفقهي إلى علم له قواعد.",
+      "book": "الرسالة",
+      "author": "الإمام الشافعي",
+      "translations": {
+        "en": {
+          "title": "The first rulebook for reasoning",
+          "body": "Al-Shafi'i's Al-Risala is considered the first work to lay out the method of Islamic jurisprudence: how the Qur'an, Sunnah, consensus and analogy relate to each other. It turned legal reasoning into a discipline with rules.",
+          "book": "Al-Risala",
+          "author": "Imam al-Shafi'i"
+        },
+        "dr": {
+          "title": "أول كتاب فقواعد الاستنباط",
+          "body": "«الرسالة» ديال الشافعي كيعتبروها أول كتاب حط المنهج ديال أصول الفقه: كيفاش القرآن والسنة والإجماع والقياس مرتبطين بيناتهم. وبهاد الشي ولّا الاجتهاد الفقهي علم عندو قواعد."
+        }
+      }
     },
     {
       "id": "raheeq",
       "category": "islam",
-      "lang": "en",
-      "title": "The Sealed Nectar",
-      "body": "Safiur Rahman al-Mubarakpuri's biography of the Prophet ﷺ won first prize in the Muslim World League's seerah competition. It is one of the most read seerah books today because it is concise, chronological and well sourced.",
-      "book": "Ar-Raheeq al-Makhtum",
-      "author": "Safiur Rahman al-Mubarakpuri"
+      "lang": "ar",
+      "title": "الرحيق المختوم",
+      "body": "نالت سيرة النبي ﷺ التي كتبها صفي الرحمن المباركفوري الجائزة الأولى في مسابقة رابطة العالم الإسلامي للسيرة. وهي من أكثر كتب السيرة قراءة اليوم لأنها موجزة ومرتبة زمنيًّا وموثّقة المصادر.",
+      "book": "الرحيق المختوم",
+      "author": "صفي الرحمن المباركفوري",
+      "translations": {
+        "en": {
+          "title": "The Sealed Nectar",
+          "body": "Safiur Rahman al-Mubarakpuri's biography of the Prophet ﷺ won first prize in the Muslim World League's seerah competition. It is one of the most read seerah books today because it is concise, chronological and well sourced.",
+          "book": "Ar-Raheeq al-Makhtum",
+          "author": "Safiur Rahman al-Mubarakpuri"
+        },
+        "dr": {
+          "title": "الرحيق المختوم",
+          "body": "السيرة ديال النبي ﷺ اللي كتب صفي الرحمن المباركفوري ربحات الجائزة اللولة فمسابقة رابطة العالم الإسلامي ديال السيرة. وهي من أكثر كتب السيرة مقروءة اليوم حيت مختصرة، مرتبة بالتاريخ، وموثقة بالمصادر."
+        }
+      }
     },
     {
       "id": "ulwan-tarbiya",
@@ -242,7 +542,19 @@
       "title": "تربية متكاملة",
       "body": "قسّم الشيخ عبد الله ناصح علوان مسؤولية تربية الطفل إلى جوانب: الإيمانية، والخلقية، والجسمية، والعقلية، والنفسية، والاجتماعية. فالتربية عنده بناء للإنسان كله، لا للعبادة وحدها.",
       "book": "تربية الأولاد في الإسلام",
-      "author": "عبد الله ناصح علوان"
+      "author": "عبد الله ناصح علوان",
+      "translations": {
+        "en": {
+          "title": "Raising the whole child",
+          "body": "Sheikh Abdullah Nasih Ulwan divided a parent's responsibility into areas: faith, character, physical, intellectual, psychological and social. For him, raising a child means building the whole person, not worship alone.",
+          "book": "Tarbiyat al-Awlad fi al-Islam",
+          "author": "Abdullah Nasih Ulwan"
+        },
+        "dr": {
+          "title": "تربية متكاملة",
+          "body": "الشيخ عبد الله ناصح علوان قسّم المسؤولية ديال تربية الدري لجوانب: الإيمان، الأخلاق، الجسم، العقل، النفسية والعلاقات مع الناس. التربية عندو هي تبني الإنسان كامل، ماشي غير العبادة."
+        }
+      }
     },
     {
       "id": "bidaya",
@@ -251,7 +563,19 @@
       "title": "من بدء الخلق إلى زمانه",
       "body": "كتب ابن كثير تاريخًا يبدأ من بدء الخلق، مرورًا بقصص الأنبياء والسيرة والخلافة والدول، حتى زمانه في القرن الثامن الهجري، ثم ختمه بأشراط الساعة.",
       "book": "البداية والنهاية",
-      "author": "ابن كثير"
+      "author": "ابن كثير",
+      "translations": {
+        "en": {
+          "title": "From creation to his own time",
+          "body": "Ibn Kathir wrote a history that begins with the creation, runs through the prophets, the Sira, the caliphate and later dynasties up to his own 8th Islamic century, and ends with the signs of the Hour.",
+          "book": "Al-Bidaya wa al-Nihaya",
+          "author": "Ibn Kathir"
+        },
+        "dr": {
+          "title": "من بداية الخلق حتى لوقتو",
+          "body": "ابن كثير كتب تاريخ كيبدا من بداية الخلق، كيدوز على قصص الأنبياء والسيرة والخلافة والدول، حتى للوقت ديالو فالقرن الثامن الهجري، وختمو بعلامات الساعة."
+        }
+      }
     },
     {
       "id": "usmani-money",
@@ -260,17 +584,41 @@
       "title": "Money is not a commodity",
       "body": "Mufti Taqi Usmani explains that in Islamic finance money is a medium of exchange with no value of its own, so it can't be rented out for a guaranteed profit. Return has to come from sharing real business risk: trade, partnership or leasing real assets.",
       "book": "An Introduction to Islamic Finance",
-      "author": "Muhammad Taqi Usmani"
+      "author": "Muhammad Taqi Usmani",
+      "translations": {
+        "ar": {
+          "title": "المال ليس سلعة",
+          "body": "يوضّح المفتي تقي عثماني أن المال في التمويل الإسلامي وسيلة تبادل لا قيمة له في ذاته، فلا يجوز تأجيره بربح مضمون. والعائد يجب أن يأتي من مشاركة حقيقية في مخاطر النشاط: تجارة أو شراكة أو إجارة أصول حقيقية.",
+          "book": "مقدمة في التمويل الإسلامي",
+          "author": "محمد تقي العثماني"
+        },
+        "dr": {
+          "title": "الفلوس ماشي سلعة",
+          "body": "المفتي تقي عثماني كيشرح بلي الفلوس فالتمويل الإسلامي غير وسيلة ديال التبادل، ما عندها قيمة فراسها، وداكشي علاش ما يمكنش تكريها بربح مضمون. الربح خاصو يجي من المشاركة فالمخاطرة ديال الخدمة: تجارة، شراكة ولا كراء ديال أصول حقيقية."
+        }
+      }
     },
     {
       "id": "bennabi-equation",
       "category": "history",
-      "lang": "en",
-      "title": "Civilisation = Man + Soil + Time",
-      "body": "Malek Bennabi argued that every civilisation is built from three raw materials: people, land and time. Muslims already have all three. What's missing is the catalyst, a living idea that binds them together, which faith provided in Islam's first centuries.",
-      "book": "Les Conditions de la Renaissance",
-      "author": "Malek Bennabi",
-      "year": "1949"
+      "lang": "ar",
+      "title": "الحضارة = إنسان + تراب + وقت",
+      "body": "يرى مالك بن نبي أن كل حضارة تُبنى من ثلاث مواد: الإنسان والتراب والوقت، والمسلمون يملكونها جميعًا. الناقص هو المركّب الذي يجمعها، أي فكرة حيّة، وقد كان الدين هو هذا المركّب في القرون الأولى للإسلام.",
+      "book": "شروط النهضة",
+      "author": "مالك بن نبي",
+      "year": "1949",
+      "translations": {
+        "en": {
+          "title": "Civilisation = Man + Soil + Time",
+          "body": "Malek Bennabi argued that every civilisation is built from three raw materials: people, land and time. Muslims already have all three. What's missing is the catalyst, a living idea that binds them together, which faith provided in Islam's first centuries.",
+          "book": "Les Conditions de la Renaissance",
+          "author": "Malek Bennabi"
+        },
+        "dr": {
+          "title": "الحضارة = إنسان + تراب + وقت",
+          "body": "مالك بن نبي كيشوف بلي كل حضارة كتتبنى من تلاتة ديال المواد: الإنسان، التراب والوقت، والمسلمين عندهم كلشي. اللي ناقص هو داك الشي اللي كيجمعهم، يعني فكرة حية، والدين كان هو هاد الرابط فالقرون اللولة ديال الإسلام."
+        }
+      }
     },
     {
       "id": "bennabi-colonisability",
@@ -280,57 +628,129 @@
       "body": "يرى مالك بن نبي أن الاستعمار لا يدخل إلا على شعب مهيّأ له من الداخل بالجهل والتخلف والتفرق. لذلك لا يكفي طرد المستعمر؛ يجب علاج القابلية للاستعمار في النفس أولًا.",
       "book": "شروط النهضة",
       "author": "مالك بن نبي",
-      "year": "1949"
+      "year": "1949",
+      "translations": {
+        "en": {
+          "title": "Colonisability",
+          "body": "Malek Bennabi argued colonialism only enters a people already prepared for it from within, by ignorance, backwardness and division. Expelling the coloniser isn't enough; the inner 'colonisability' must be cured first.",
+          "book": "Les Conditions de la Renaissance",
+          "author": "Malek Bennabi"
+        },
+        "dr": {
+          "title": "القابلية للاستعمار",
+          "body": "مالك بن نبي كيشوف بلي الاستعمار ما كيدخل غير على شعب واجد ليه من الداخل، بالجهل والتخلف والتفرقة. ما كافيش تخرّج المستعمر؛ خاصك تداوي القابلية للاستعمار اللي فالنفس قبل."
+        }
+      }
     },
     {
       "id": "ibnbattuta",
       "category": "history",
-      "lang": "en",
-      "title": "Three decades on the road",
-      "body": "Ibn Battuta left Tangier at 21 to perform Hajj and kept travelling for nearly 30 years, covering an estimated 117,000 km across Africa, Arabia, India and China. Back in Morocco, the sultan had his account dictated to the scholar Ibn Juzayy.",
-      "book": "Al-Rihla",
-      "author": "Ibn Battuta",
-      "year": "1355"
+      "lang": "ar",
+      "title": "ثلاثون سنة على الطريق",
+      "body": "خرج ابن بطوطة من طنجة في الحادية والعشرين ليحج، وظل يرتحل قرابة ثلاثين سنة، قاطعًا نحو مئة وسبعة عشر ألف كيلومتر عبر إفريقيا وجزيرة العرب والهند والصين. ولما عاد إلى المغرب أمر السلطان بإملاء رحلته على العالم ابن جزي.",
+      "book": "رحلة ابن بطوطة",
+      "author": "ابن بطوطة",
+      "year": "1355",
+      "translations": {
+        "en": {
+          "title": "Three decades on the road",
+          "body": "Ibn Battuta left Tangier at 21 to perform Hajj and kept travelling for nearly 30 years, covering an estimated 117,000 km across Africa, Arabia, India and China. Back in Morocco, the sultan had his account dictated to the scholar Ibn Juzayy.",
+          "book": "Al-Rihla",
+          "author": "Ibn Battuta"
+        },
+        "dr": {
+          "title": "تلاتين عام فالطريق",
+          "body": "ابن بطوطة خرج من طنجة وعندو واحد وعشرين عام باش يحج، وبقا كيسافر قريب تلاتين عام، دار شي مية وسبعطاش ألف كيلومتر فإفريقيا والجزيرة العربية والهند والشينوا. وملي رجع للمغرب، السلطان أمر يتملّى الرحلة ديالو على العالم ابن جزي."
+        }
+      }
     },
     {
       "id": "khwarizmi",
       "category": "tech",
-      "lang": "en",
-      "title": "The book that named algebra",
-      "body": "Al-Khwarizmi's treatise on al-jabr ('restoring') gave algebra its name, and his own name gave us the word 'algorithm'. He wrote it partly to solve practical problems Muslims faced, like dividing inheritances and measuring land.",
-      "book": "Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala",
-      "author": "Al-Khwarizmi",
-      "year": "~820"
+      "lang": "ar",
+      "title": "الكتاب الذي سمّى الجبر",
+      "body": "أعطى كتاب الخوارزمي في «الجبر» هذا العلمَ اسمه، وأعطى اسمُه كلمة «الخوارزمية». وقد كتبه جزئيًّا لحل مسائل عملية واجهها المسلمون، كقسمة المواريث ومساحة الأراضي.",
+      "book": "الكتاب المختصر في حساب الجبر والمقابلة",
+      "author": "الخوارزمي",
+      "year": "~820",
+      "translations": {
+        "en": {
+          "title": "The book that named algebra",
+          "body": "Al-Khwarizmi's treatise on al-jabr ('restoring') gave algebra its name, and his own name gave us the word 'algorithm'. He wrote it partly to solve practical problems Muslims faced, like dividing inheritances and measuring land.",
+          "book": "Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala",
+          "author": "Al-Khwarizmi"
+        },
+        "dr": {
+          "title": "الكتاب اللي عطا الجبر سميتو",
+          "body": "الكتاب ديال الخوارزمي على «الجبر» هو اللي عطا لهاد العلم سميتو، والسمية ديالو هي اللي خرجات منها كلمة «الخوارزمية». كتبو باش يحل مسائل عملية كانت عند المسلمين، بحال قسمة الورث وقياس الأراضي."
+        }
+      }
     },
     {
       "id": "ibnhaytham",
       "category": "tech",
-      "lang": "en",
-      "title": "Test it, don't trust it",
-      "body": "Ibn al-Haytham showed that we see because light enters the eye, overturning the ancient idea that the eye sends out rays. More importantly, he insisted that claims be checked by controlled experiment, a core idea of the scientific method.",
-      "book": "Kitab al-Manazir (Book of Optics)",
-      "author": "Ibn al-Haytham",
-      "year": "~1021"
+      "lang": "ar",
+      "title": "جرّب ولا تسلّم",
+      "body": "أثبت ابن الهيثم أننا نبصر لأن الضوء يدخل العين، فنقض الفكرة القديمة بأن العين تُرسل أشعة. والأهم أنه أصرّ على اختبار كل دعوى بالتجربة المضبوطة، وهي فكرة أساسية في المنهج العلمي.",
+      "book": "كتاب المناظر",
+      "author": "ابن الهيثم",
+      "year": "~1021",
+      "translations": {
+        "en": {
+          "title": "Test it, don't trust it",
+          "body": "Ibn al-Haytham showed that we see because light enters the eye, overturning the ancient idea that the eye sends out rays. More importantly, he insisted that claims be checked by controlled experiment, a core idea of the scientific method.",
+          "book": "Kitab al-Manazir (Book of Optics)",
+          "author": "Ibn al-Haytham"
+        },
+        "dr": {
+          "title": "جرّب وما تسلّمش",
+          "body": "ابن الهيثم بيّن بلي كنشوفو حيت الضو كيدخل للعين، وردّ على الفكرة القديمة اللي كانت كتقول بلي العين هي اللي كتصيفط الشعاع. والمهم كثر هو أنه كان كيصر بلي أي ادعاء خاصو يتجرّب بتجربة مضبوطة، وهادي فكرة أساسية فالمنهج العلمي."
+        }
+      }
     },
     {
       "id": "ibnsina-canon",
       "category": "history",
-      "lang": "en",
-      "title": "A textbook for 600 years",
-      "body": "Ibn Sina's Canon of Medicine organised all the medical knowledge of his time into one system. Translated into Latin, it stayed a standard textbook in European universities until around the 17th century.",
-      "book": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
-      "author": "Ibn Sina",
-      "year": "1025"
+      "lang": "ar",
+      "title": "مرجع دام ستة قرون",
+      "body": "نظّم كتاب «القانون» لابن سينا معارف الطب في عصره في نظام واحد. وبعد ترجمته إلى اللاتينية ظل كتابًا مقررًا في جامعات أوروبا إلى نحو القرن السابع عشر.",
+      "book": "القانون في الطب",
+      "author": "ابن سينا",
+      "year": "1025",
+      "translations": {
+        "en": {
+          "title": "A textbook for 600 years",
+          "body": "Ibn Sina's Canon of Medicine organised all the medical knowledge of his time into one system. Translated into Latin, it stayed a standard textbook in European universities until around the 17th century.",
+          "book": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
+          "author": "Ibn Sina"
+        },
+        "dr": {
+          "title": "مرجع دام ستة قرون",
+          "body": "كتاب «القانون» ديال ابن سينا جمع المعارف ديال الطب فوقتو فنظام واحد. ومن بعد ما تترجم للاتينية، بقا كيتقرا فجامعات أوروبا حتى تقريبًا للقرن السابع عشر."
+        }
+      }
     },
     {
       "id": "hayy-ibn-yaqzan",
       "category": "mind",
-      "lang": "en",
-      "title": "The boy who reasoned alone",
-      "body": "Ibn Tufayl's philosophical novel follows a child raised alone on an island who, through observation and reasoning, reaches knowledge of the Creator. It is often cited as an influence on later desert-island stories like Robinson Crusoe.",
-      "book": "Hayy ibn Yaqzan",
-      "author": "Ibn Tufayl",
-      "year": "12th c."
+      "lang": "ar",
+      "title": "الفتى الذي فكّر وحده",
+      "body": "تتبع رواية ابن طفيل الفلسفية طفلًا نشأ وحيدًا في جزيرة، فبلغ بالملاحظة والتفكير معرفة الخالق. وكثيرًا ما تُذكر بوصفها مؤثرًا في قصص «الجزيرة المنعزلة» اللاحقة مثل روبنسون كروزو.",
+      "book": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "year": "12th c.",
+      "translations": {
+        "en": {
+          "title": "The boy who reasoned alone",
+          "body": "Ibn Tufayl's philosophical novel follows a child raised alone on an island who, through observation and reasoning, reaches knowledge of the Creator. It is often cited as an influence on later desert-island stories like Robinson Crusoe.",
+          "book": "Hayy ibn Yaqzan",
+          "author": "Ibn Tufayl"
+        },
+        "dr": {
+          "title": "الولد اللي فكّر بوحدو",
+          "body": "الرواية الفلسفية ديال ابن طفيل كتحكي على دري تربّى بوحدو فجزيرة، وبالملاحظة والتفكير وصل لمعرفة الخالق. وبزاف كيقولو بلي أثّرات فالقصص اللي جات من بعد على الجزر المعزولة بحال روبنسون كروزو."
+        }
+      }
     },
     {
       "id": "kalila",
@@ -339,7 +759,19 @@
       "title": "الحكمة على لسان الحيوان",
       "body": "نقل ابن المقفع «كليلة ودمنة» إلى العربية، فقدّم دروسًا في السياسة والصداقة والحذر من الماكرين على لسان الحيوانات. والفكرة أن الحكمة تصل إلى القلب أسرع حين تأتي في قصة.",
       "book": "كليلة ودمنة",
-      "author": "ابن المقفع"
+      "author": "ابن المقفع",
+      "translations": {
+        "en": {
+          "title": "Wisdom told by animals",
+          "body": "Ibn al-Muqaffa' brought Kalila and Dimna into Arabic: lessons in politics, friendship and guarding against schemers, told through animals. The idea is that wisdom reaches the heart faster when it comes as a story.",
+          "book": "Kalila wa Dimna",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "الحكمة على لسان الحيوانات",
+          "body": "ابن المقفع نقل «كليلة ودمنة» للعربية، كتاب فيه دروس فالسياسة والصحبة والحذر من الحرّافة على لسان الحيوانات. الفكرة هي أن الحكمة كتوصل للقلب دغيا ملي كتجي فقصة."
+        }
+      }
     },
     {
       "id": "jahiz-misers",
@@ -348,7 +780,19 @@
       "title": "كيف يبرّر الإنسان عيوبه",
       "body": "جمع الجاحظ قصص البخلاء وحججهم بأسلوب ساخر، فأضحكنا منهم، وعلّمنا في الوقت نفسه كيف يجد الإنسان دائمًا منطقًا يبرّر به عيبه أمام نفسه.",
       "book": "البخلاء",
-      "author": "الجاحظ"
+      "author": "الجاحظ",
+      "translations": {
+        "en": {
+          "title": "How we excuse our own flaws",
+          "body": "Al-Jahiz collected misers' stories and their arguments in a satirical style. He made us laugh at them while showing how a person always finds a logic to justify his own fault to himself.",
+          "book": "Al-Bukhala' (The Misers)",
+          "author": "Al-Jahiz"
+        },
+        "dr": {
+          "title": "كيفاش كنبرّرو عيوبنا",
+          "body": "الجاحظ جمع حكايات البخلاء والحجج ديالهم بطريقة ساخرة. ضحّكنا عليهم، وفنفس الوقت ورّانا كيفاش الإنسان ديما كيلقى شي منطق باش يبرّر العيب ديالو قدام راسو."
+        }
+      }
     },
     {
       "id": "babylon-pay-yourself",
@@ -358,7 +802,19 @@
       "body": "Keep at least a tenth of everything you earn before you spend anything else. Wealth isn't built by what you earn, but by the part you keep and put to work.",
       "book": "The Richest Man in Babylon",
       "author": "George S. Clason",
-      "year": "1926"
+      "year": "1926",
+      "translations": {
+        "ar": {
+          "title": "ادفع لنفسك أولًا",
+          "body": "احتفظ بعُشر ما تكسبه على الأقل قبل أن تنفق أي شيء آخر. فالثروة لا تُبنى بما تكسبه، بل بالجزء الذي تحتفظ به وتجعله يعمل لك.",
+          "book": "أغنى رجل في بابل",
+          "author": "جورج كلاسون"
+        },
+        "dr": {
+          "title": "خلّص راسك اللول",
+          "body": "خلّي على الأقل العُشر من كل داكشي اللي كتربح قبل ما تصرف أي حاجة. الغنى ماشي فشحال كتربح، الغنى فداك الجزء اللي كتخبّي وكتخدّمو ليك."
+        }
+      }
     },
     {
       "id": "babylon-guard",
@@ -368,7 +824,19 @@
       "body": "Before putting money into anything, take advice from people experienced in that exact field. A promise of large, quick returns is the first sign of a deal to walk away from.",
       "book": "The Richest Man in Babylon",
       "author": "George S. Clason",
-      "year": "1926"
+      "year": "1926",
+      "translations": {
+        "ar": {
+          "title": "احمِ مالك من الضياع",
+          "body": "قبل أن تضع مالك في أي شيء، استشر أهل الخبرة في ذلك المجال بعينه. ووعدُ الربح الكبير السريع هو أول علامة على صفقة يجب أن تبتعد عنها.",
+          "book": "أغنى رجل في بابل",
+          "author": "جورج كلاسون"
+        },
+        "dr": {
+          "title": "حضي فلوسك من الضياع",
+          "body": "قبل ما تحط فلوسك فشي حاجة، شاور الناس اللي عندهم التجربة فداك الميدان بالضبط. وإلا وعدوك بربح كبير وبالزربة، راها أول علامة باش تبعد من داك البيعة."
+        }
+      }
     },
     {
       "id": "housel-unseen",
@@ -378,7 +846,19 @@
       "body": "The car someone drives tells you what they spent, not what they have. Real wealth is the money that wasn't spent: savings and investments nobody can see.",
       "book": "The Psychology of Money",
       "author": "Morgan Housel",
-      "year": "2020"
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "الثروة هي ما لا تراه",
+          "body": "السيارة التي يقودها شخص تخبرك بما أنفقه لا بما يملكه. الثروة الحقيقية هي المال الذي لم يُنفق: مدخرات واستثمارات لا يراها أحد.",
+          "book": "سيكولوجية المال",
+          "author": "مورغان هاوسل"
+        },
+        "dr": {
+          "title": "الغنى هو داكشي اللي ما كيبانش",
+          "body": "الطوموبيل اللي كيسوق شي واحد كتقول ليك شحال صرف، ماشي شحال عندو. الغنى الحقيقي هو الفلوس اللي ما تصرفاتش: التخبية والاستثمار اللي حتى واحد ما كيشوفهم."
+        }
+      }
     },
     {
       "id": "housel-enough",
@@ -388,7 +868,19 @@
       "body": "Housel argues the hardest financial skill is getting the goalpost to stop moving. Without a sense of 'enough', you'll risk what you have and need for what you don't have and don't need.",
       "book": "The Psychology of Money",
       "author": "Morgan Housel",
-      "year": "2020"
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "اعرف حدّ «الكفاية»",
+          "body": "يرى هاوسل أن أصعب مهارة مالية هي أن يتوقف الهدف عن التحرك. فمن دون إحساس بالكفاية، ستخاطر بما تملكه وتحتاجه من أجل ما لا تملكه ولا تحتاجه.",
+          "book": "سيكولوجية المال",
+          "author": "مورغان هاوسل"
+        },
+        "dr": {
+          "title": "عرف فين كتوصل «الكفاية»",
+          "body": "هاوسل كيقول بلي أصعب مهارة فالفلوس هي توقّف الهدف ما يبقاش يتحرك. إلا ما عندكش الإحساس بالكفاية، غادي تخاطر بداكشي اللي عندك ومحتاجو، على حاجة ما عندكش وما محتاجهاش."
+        }
+      }
     },
     {
       "id": "richdad-assets",
@@ -398,7 +890,19 @@
       "body": "Kiyosaki's simple definition: an asset puts money in your pocket, a liability takes money out. By that rule, a car or a house you live in is a liability, while property you rent out is an asset.",
       "book": "Rich Dad Poor Dad",
       "author": "Robert Kiyosaki",
-      "year": "1997"
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "الأصول تُطعمك والخصوم تأكلك",
+          "body": "تعريف كيوساكي البسيط: الأصل يضع المال في جيبك، والخصم يُخرجه منه. وبهذه القاعدة، فالسيارة أو البيت الذي تسكنه خصم، بينما العقار الذي تؤجّره أصل.",
+          "book": "الأب الغني والأب الفقير",
+          "author": "روبرت كيوساكي"
+        },
+        "dr": {
+          "title": "الأصول كتوكّلك والخصوم كتاكلك",
+          "body": "التعريف البسيط ديال كيوساكي: الأصل كيدخّل الفلوس لجيبك، والخصم كيخرّجها. بهاد القاعدة، الطوموبيل ولا الدار اللي ساكن فيها خصم، والعقار اللي كتكريه أصل."
+        }
+      }
     },
     {
       "id": "millionaire-next-door",
@@ -408,7 +912,19 @@
       "body": "Stanley and Danko found that most American millionaires live in ordinary neighbourhoods, drive used cars and spend well below their means. Many who look rich are high earners with little actual wealth.",
       "book": "The Millionaire Next Door",
       "author": "Thomas Stanley & William Danko",
-      "year": "1996"
+      "year": "1996",
+      "translations": {
+        "ar": {
+          "title": "مظهر كبير بلا ثروة",
+          "body": "وجد ستانلي ودانكو أن معظم المليونيرات الأمريكيين يسكنون أحياء عادية، ويقودون سيارات مستعملة، وينفقون أقل بكثير من قدرتهم. وكثير ممن يبدون أغنياء دخلهم مرتفع لكن ثروتهم الفعلية قليلة.",
+          "book": "المليونير الذي يسكن بجوارك",
+          "author": "توماس ستانلي ووليام دانكو"
+        },
+        "dr": {
+          "title": "المظهر كبير والجيب خاوي",
+          "body": "ستانلي ودانكو لقاو بلي أغلب المليونيرات فأمريكا ساكنين فحومات عادية، كيسوقو طوموبيلات مستعملة، وكيصرفو قل بزاف من داكشي اللي يقدرو عليه. وبزاف من اللي كيبانو لابسين لباس الغنى، كيربحو مزيان ولكن ما عندهم غنى حقيقي."
+        }
+      }
     },
     {
       "id": "graham-mr-market",
@@ -419,7 +935,21 @@
       "book": "The Intelligent Investor",
       "author": "Benjamin Graham",
       "year": "1949",
-      "note": "Islamic note: apply this to Shariah-compliant shares. Interest-paying bonds are riba."
+      "note": "Islamic note: apply this to Shariah-compliant shares. Interest-paying bonds are riba.",
+      "translations": {
+        "ar": {
+          "title": "السيد «سوق» متقلّب المزاج",
+          "body": "تخيّل غراهام سوق الأسهم شريكًا يعرض عليك كل يوم سعرًا مختلفًا حسب مزاجه. لست مضطرًا للتعامل معه. استغل ذعره لتشتري، ونشوته لتبيع.",
+          "book": "المستثمر الذكي",
+          "author": "بنجامين غراهام",
+          "note": "تنبيه شرعي: طبّق هذا على الأسهم المتوافقة مع الشريعة. السندات ذات الفائدة ربا."
+        },
+        "dr": {
+          "title": "السيد «سوق» مزاجو متقلب",
+          "body": "غراهام تخيّل البورصة بحال شريك كيعرض عليك كل نهار ثمن مختلف على حساب المزاج ديالو. ماشي مجبور تتعامل معاه. ملي يخاف شري، وملي يفرح بزاف بيع.",
+          "note": "تنبيه شرعي: طبّق هادشي على الأسهم الحلال. السندات اللي فيها الفايدة ربا."
+        }
+      }
     },
     {
       "id": "graham-margin",
@@ -429,7 +959,19 @@
       "body": "Only buy when the price is well below your estimate of the real value, so your mistakes can't ruin you. The same rule works for any decision: leave room for being wrong.",
       "book": "The Intelligent Investor",
       "author": "Benjamin Graham",
-      "year": "1949"
+      "year": "1949",
+      "translations": {
+        "ar": {
+          "title": "هامش الأمان",
+          "body": "لا تشترِ إلا حين يكون السعر أقل بكثير من تقديرك للقيمة الحقيقية، حتى لا تُهلكك أخطاؤك. والقاعدة نفسها تصلح لأي قرار: اترك مكانًا لاحتمال الخطأ.",
+          "book": "المستثمر الذكي",
+          "author": "بنجامين غراهام"
+        },
+        "dr": {
+          "title": "هامش الأمان",
+          "body": "ما تشري حتى يكون الثمن تحت بزاف من القيمة الحقيقية اللي قدّرتي، باش الغلطات ديالك ما تهلككش. ونفس القاعدة صالحة لأي قرار: خلّي بلاصة باش تقدر تغلط."
+        }
+      }
     },
     {
       "id": "smith-pins",
@@ -439,7 +981,19 @@
       "body": "Adam Smith described ten workers who, by splitting pin-making into 18 small steps, produced about 48,000 pins a day. Alone, each might make 20 at most. Division of labour is the engine of wealth.",
       "book": "The Wealth of Nations",
       "author": "Adam Smith",
-      "year": "1776"
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "مصنع الدبابيس",
+          "body": "وصف آدم سميث عشرة عمال قسّموا صناعة الدبوس إلى ثماني عشرة خطوة صغيرة، فأنتجوا نحو ثمانية وأربعين ألف دبوس في اليوم، بينما لا يصنع الواحد منهم وحده عشرين على الأكثر. تقسيم العمل محرّك الثروة.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "معمل الإبر",
+          "body": "آدم سميث وصف عشرة ديال الخدامة قسمو صناعة الإبرة لثمنطاش ديال الخطوات صغار، وطلّعو تقريبًا ثمانية وأربعين ألف إبرة فالنهار، وكل واحد بوحدو ما يقدرش يصاوب كثر من عشرين. تقسيم الخدمة هو المحرك ديال الغنى."
+        }
+      }
     },
     {
       "id": "emyth",
@@ -449,7 +1003,19 @@
       "body": "Most small businesses are started by technicians who love the craft and end up owning a job. Gerber's fix: document systems so the business runs without you, like a franchise.",
       "book": "The E-Myth Revisited",
       "author": "Michael E. Gerber",
-      "year": "1995"
+      "year": "1995",
+      "translations": {
+        "ar": {
+          "title": "اعمل على مشروعك لا فيه",
+          "body": "تبدأ معظم المشاريع الصغيرة على يد حِرفيين يحبون صنعتهم فينتهي بهم الأمر إلى امتلاك وظيفة. حل غيربر: وثّق أنظمة العمل حتى يسير المشروع من دونك، كما في الامتياز التجاري.",
+          "book": "خرافة ريادة الأعمال",
+          "author": "مايكل غيربر"
+        },
+        "dr": {
+          "title": "خدم على المشروع ديالك ماشي فيه",
+          "body": "أغلب المشاريع الصغار كيبداوهم حرفيين كيبغيو الصنعة ديالهم، وفالأخير كيلقاو راسهم مالكين خدمة ماشي مشروع. الحل ديال غيربر: كتب الأنظمة ديال الخدمة باش المشروع يمشي بلا بيك، بحال الفرانشيز."
+        }
+      }
     },
     {
       "id": "atomic-1percent",
@@ -459,7 +1025,19 @@
       "body": "Improve by just 1% a day and you end the year about 37 times better. Get 1% worse each day and you decline to nearly zero. Small habits compound like interest.",
       "book": "Atomic Habits",
       "author": "James Clear",
-      "year": "2018"
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "تحسّن بنسبة ١٪ كل يوم",
+          "body": "تحسّن بنسبة واحد في المئة فقط كل يوم، وستنهي السنة أفضل بنحو سبعة وثلاثين ضعفًا. وإن تراجعت واحدًا في المئة كل يوم فستهبط إلى ما يقارب الصفر. العادات الصغيرة تتراكم كالفائدة المركّبة.",
+          "book": "العادات الذرية",
+          "author": "جيمس كلير"
+        },
+        "dr": {
+          "title": "حسّن ١٪ كل نهار",
+          "body": "إلا تحسّنتي غير بواحد فالمية كل نهار، غادي تسالي العام حسن بشي سبعة وتلاتين مرة. وإلا تراجعتي بواحد فالمية كل نهار، غادي توصل تقريبًا للصفر. العادات الصغيرة كتتجمع وتكبر مع الوقت."
+        }
+      }
     },
     {
       "id": "atomic-identity",
@@ -469,7 +1047,19 @@
       "body": "Instead of 'I want to read more', decide 'I am a reader'. Every action is a vote for the type of person you want to become. Habits stick when they're part of your identity.",
       "book": "Atomic Habits",
       "author": "James Clear",
-      "year": "2018"
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "كن الشخص لا الهدف",
+          "body": "بدلًا من «أريد أن أقرأ أكثر»، قرّر «أنا قارئ». فكل فعل صوتٌ لصالح الشخص الذي تريد أن تكونه. والعادات تثبت حين تصبح جزءًا من هويتك.",
+          "book": "العادات الذرية",
+          "author": "جيمس كلير"
+        },
+        "dr": {
+          "title": "كون داك الشخص، ماشي غير الهدف",
+          "body": "عوض ما تقول «بغيت نقرا كثر»، قرر «أنا واحد كيقرا». كل حاجة كدير هي صوت لصالح الشخص اللي بغيتي تولي. والعادات كتثبت ملي كتولي جزء من الهوية ديالك."
+        }
+      }
     },
     {
       "id": "atomic-systems",
@@ -479,7 +1069,19 @@
       "body": "Winners and losers often have the same goals. What differs is the system: the daily process. You don't rise to the level of your goals; you fall to the level of your systems.",
       "book": "Atomic Habits",
       "author": "James Clear",
-      "year": "2018"
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "الأنظمة تتغلب على الأهداف",
+          "body": "الفائزون والخاسرون كثيرًا ما تكون أهدافهم واحدة. الفرق في النظام: العملية اليومية. فأنت لا ترتفع إلى مستوى أهدافك، بل تهبط إلى مستوى أنظمتك.",
+          "book": "العادات الذرية",
+          "author": "جيمس كلير"
+        },
+        "dr": {
+          "title": "النظام كيغلب الهدف",
+          "body": "اللي ربحو واللي خسرو غالبًا عندهم نفس الأهداف. الفرق كاين فالنظام: داكشي اللي كدير كل نهار. ما كتطلعش لمستوى الأهداف ديالك، كتهبط لمستوى النظام ديالك."
+        }
+      }
     },
     {
       "id": "habit-loop",
@@ -489,7 +1091,19 @@
       "body": "Every habit is a loop: a cue triggers a routine that delivers a reward. To change a habit, keep the cue and the reward but swap the routine, like reaching for a learning card instead of a feed.",
       "book": "The Power of Habit",
       "author": "Charles Duhigg",
-      "year": "2012"
+      "year": "2012",
+      "translations": {
+        "ar": {
+          "title": "إشارة، روتين، مكافأة",
+          "body": "كل عادة حلقة: إشارة تطلق روتينًا يمنح مكافأة. ولتغيير العادة، احتفظ بالإشارة والمكافأة واستبدل الروتين، كأن تمد يدك إلى بطاقة تعلّم بدل التصفّح.",
+          "book": "قوة العادة",
+          "author": "تشارلز دويغ"
+        },
+        "dr": {
+          "title": "إشارة، روتين، مكافأة",
+          "body": "كل عادة هي دورة: إشارة كتطلق روتين كيعطيك مكافأة. باش تبدل عادة، خلّي الإشارة والمكافأة وبدّل الروتين، بحال ما تمد يدك لبطاقة ديال التعلم عوض ما تسكرولي."
+        }
+      }
     },
     {
       "id": "deep-work",
@@ -499,7 +1113,19 @@
       "body": "Newport defines deep work as focused, distraction-free effort that pushes your mind to its limit. It is becoming rare just as it becomes more valuable, so people who can do it will thrive.",
       "book": "Deep Work",
       "author": "Cal Newport",
-      "year": "2016"
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "العمل العميق قوة خارقة",
+          "body": "يعرّف نيوبورت العمل العميق بأنه جهد مركّز خالٍ من المشتتات يدفع عقلك إلى أقصى طاقته. وهو يصبح نادرًا في الوقت الذي تزداد فيه قيمته، لذلك سيزدهر من يتقنه.",
+          "book": "العمل العميق",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "الخدمة العميقة قوة كبيرة",
+          "body": "نيوبورت كيعرّف الخدمة العميقة بأنها مجهود مركّز بلا حتى شي تلهية، كيدفع العقل ديالك لآخر طاقة. وكتولي نادرة فنفس الوقت اللي كتولي فيه قيمتها كبيرة، داكشي علاش اللي كيقدر عليها غادي ينجح."
+        }
+      }
     },
     {
       "id": "attention-residue",
@@ -509,7 +1135,19 @@
       "body": "When you switch tasks, part of your attention stays stuck on the previous one. A 'quick' phone check leaves residue that lowers the quality of whatever you do next.",
       "book": "Deep Work",
       "author": "Cal Newport",
-      "year": "2016"
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "بقايا الانتباه",
+          "body": "حين تنتقل من مهمة إلى أخرى، يبقى جزء من انتباهك عالقًا بالسابقة. ونظرة «سريعة» إلى الهاتف تترك بقايا تُضعف جودة ما تفعله بعدها.",
+          "book": "العمل العميق",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "بقايا التركيز",
+          "body": "ملي كتبدل من خدمة لخدمة، شي جزء من التركيز ديالك كيبقى عالق فالأولى. وشوفة «صغيرة» فالتيليفون كتخلي بقايا كتنقص من الجودة ديال أي حاجة غادي دير من بعد."
+        }
+      }
     },
     {
       "id": "digital-declutter",
@@ -519,7 +1157,19 @@
       "body": "Take a 30-day break from optional apps and sites. Then bring back only the ones that serve something you deeply value, with clear rules for how and when you use them.",
       "book": "Digital Minimalism",
       "author": "Cal Newport",
-      "year": "2019"
+      "year": "2019",
+      "translations": {
+        "ar": {
+          "title": "تنظيف رقمي لثلاثين يومًا",
+          "body": "خذ استراحة لثلاثين يومًا من التطبيقات والمواقع غير الضرورية. ثم أعِد فقط ما يخدم شيئًا تقدّره بعمق، مع قواعد واضحة لكيف ومتى تستعمله.",
+          "book": "التقليلية الرقمية",
+          "author": "كال نيوبورت"
+        },
+        "dr": {
+          "title": "تنقية رقمية ديال تلاتين يوم",
+          "body": "خود راحة ديال تلاتين يوم من التطبيقات والسيتات اللي ماشي ضرورية. ومن بعد رجّع غير اللي كيخدم شي حاجة غالية عليك بزاف، مع قواعد واضحة: كيفاش وإمتى كتستعملها."
+        }
+      }
     },
     {
       "id": "hooked-model",
@@ -529,7 +1179,19 @@
       "body": "Eyal's Hook model: a trigger, a simple action, a variable reward, then an investment that brings you back. Scrolling works because you never know what the next post holds. Use the same loop for good habits.",
       "book": "Hooked",
       "author": "Nir Eyal",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "لماذا يصعب ترك التصفّح",
+          "body": "نموذج «الخطّاف» عند إيال: محفّز، ثم فعل بسيط، ثم مكافأة متغيرة، ثم استثمار يعيدك. ينجح التصفّح لأنك لا تعرف أبدًا ما يحمله المنشور التالي. استعمل الحلقة نفسها لعاداتك الجيدة.",
+          "book": "مدمَن",
+          "author": "نير إيال"
+        },
+        "dr": {
+          "title": "علاش صعيب تحبس السكرول",
+          "body": "نموذج «الصنارة» ديال إيال: محفّز، فعل ساهل، مكافأة متقلبة، ومن بعد استثمار كيرجعك. السكرول كيخدم حيت عمرك ما كتعرف آش جاي فالبوست الجاي. استعمل نفس الدورة للعادات الزوينة."
+        }
+      }
     },
     {
       "id": "shallows",
@@ -539,7 +1201,19 @@
       "body": "Carr argues that constant skimming and link-hopping train the brain for distraction, wearing down the ability to read deeply and think long thoughts. The brain becomes what it repeatedly does.",
       "book": "The Shallows",
       "author": "Nicholas Carr",
-      "year": "2010"
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "الإنترنت يعيد تشكيل قراءتك",
+          "body": "يرى كار أن التصفّح السريع المتواصل والقفز بين الروابط يدرّبان الدماغ على التشتت، فيُضعفان القدرة على القراءة العميقة والتفكير الطويل. فالدماغ يصبح ما يفعله مرارًا.",
+          "book": "السطحيون",
+          "author": "نيكولاس كار"
+        },
+        "dr": {
+          "title": "الأنترنيت كيبدل طريقة القراية ديالك",
+          "body": "كار كيقول بلي القراية بالزربة والنقز بين الروابط كيدرّبو الدماغ على التلهية، وكينقصو القدرة على القراية العميقة والتفكير الطويل. الدماغ كيولي هو داكشي اللي كيدير بزاف."
+        }
+      }
     },
     {
       "id": "postman-huxley",
@@ -549,7 +1223,19 @@
       "body": "Orwell feared that books would be banned. Huxley feared nobody would want to read one. Postman argued Huxley was closer to the truth: we're more likely to be ruined by what we love than by what we fear.",
       "book": "Amusing Ourselves to Death",
       "author": "Neil Postman",
-      "year": "1985"
+      "year": "1985",
+      "translations": {
+        "ar": {
+          "title": "مُسلَّون لا مقهورون",
+          "body": "خشي أورويل أن تُمنع الكتب، وخشي هكسلي ألّا يرغب أحد في قراءتها. ورأى بوستمان أن هكسلي كان أقرب إلى الصواب: فنحن أقرب إلى أن يُفسدنا ما نحبه من أن يُفسدنا ما نخافه.",
+          "book": "نسلّي أنفسنا حتى الموت",
+          "author": "نيل بوستمان"
+        },
+        "dr": {
+          "title": "متلهّيين ماشي مقموعين",
+          "body": "أورويل كان خايف يمنعو الكتب، وهكسلي كان خايف حتى واحد ما يبغي يقراها. وبوستمان قال بلي هكسلي كان قريب للصواب: احنا قراب نتفسدو بداكشي اللي كنبغيو، كثر من داكشي اللي كنخافو منو."
+        }
+      }
     },
     {
       "id": "kahneman-systems",
@@ -559,7 +1245,19 @@
       "body": "System 1 is fast, automatic and emotional. System 2 is slow, effortful and logical. Most mistakes happen when System 1 answers a question that needed System 2.",
       "book": "Thinking, Fast and Slow",
       "author": "Daniel Kahneman",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "نظامان في رأسك",
+          "body": "النظام الأول سريع وتلقائي وعاطفي، والنظام الثاني بطيء ومتأنٍّ ومنطقي. وتقع أغلب الأخطاء حين يجيب النظام الأول عن سؤال كان يحتاج إلى النظام الثاني.",
+          "book": "التفكير السريع والبطيء",
+          "author": "دانيال كانمان"
+        },
+        "dr": {
+          "title": "جوج أنظمة فراسك",
+          "body": "النظام اللول زربان، أوتوماتيكي وعاطفي. والتاني بطيء، كيحتاج مجهود ومنطقي. أغلب الغلطات كتوقع ملي النظام اللول كيجاوب على سؤال كان محتاج التاني."
+        }
+      }
     },
     {
       "id": "kahneman-loss",
@@ -569,7 +1267,19 @@
       "body": "Losing 100 dirhams hurts roughly twice as much as gaining 100 feels good. This loss aversion makes us hold bad investments too long and avoid good risks.",
       "book": "Thinking, Fast and Slow",
       "author": "Daniel Kahneman",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "الخسارة تؤلم ضعف الربح",
+          "body": "خسارة مئة درهم تؤلم تقريبًا ضعف ما يُفرح ربحُ مئة. ويجعلنا هذا النفور من الخسارة نتمسّك باستثمارات سيئة طويلًا ونتجنب مخاطر جيدة.",
+          "book": "التفكير السريع والبطيء",
+          "author": "دانيال كانمان"
+        },
+        "dr": {
+          "title": "الخسارة كتوجع جوج مرات كثر",
+          "body": "ملي كتخسر مية درهم كتوجعك تقريبًا جوج مرات كثر من الفرحة ديال ربح مية. هاد الخوف من الخسارة كيخلينا نشدّو فاستثمارات خايبة بزاف ديال الوقت، ونهربو من مخاطرة مزيانة."
+        }
+      }
     },
     {
       "id": "frankl-freedom",
@@ -579,7 +1289,19 @@
       "body": "Viktor Frankl survived the Nazi camps and observed that everything can be taken from a person except one thing: the freedom to choose their attitude in any situation. Meaning keeps people alive.",
       "book": "Man's Search for Meaning",
       "author": "Viktor Frankl",
-      "year": "1946"
+      "year": "1946",
+      "translations": {
+        "ar": {
+          "title": "الحرية الأخيرة",
+          "body": "نجا فيكتور فرانكل من المعتقلات النازية، ولاحظ أن كل شيء يمكن أن يُسلب من الإنسان إلا شيئًا واحدًا: حريته في اختيار موقفه في أي ظرف. والمعنى هو ما يُبقي الناس أحياء.",
+          "book": "الإنسان يبحث عن المعنى",
+          "author": "فيكتور فرانكل"
+        },
+        "dr": {
+          "title": "الحرية اللخرة",
+          "body": "فيكتور فرانكل نجا من المعتقلات النازية، ولاحظ بلي كلشي يقدرو ياخدوه من الإنسان إلا حاجة وحدة: الحرية ديالو باش يختار كيفاش يتعامل مع أي ظرف. المعنى هو اللي كيخلي الناس يعيشو."
+        }
+      }
     },
     {
       "id": "make-it-stick-retrieval",
@@ -589,7 +1311,19 @@
       "body": "Pulling an answer out of memory strengthens it far more than rereading the page. Rereading feels productive but creates an illusion of knowing. Quiz yourself instead.",
       "book": "Make It Stick",
       "author": "Brown, Roediger & McDaniel",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "اختبر نفسك ولا تُعد القراءة",
+          "body": "استخراج الجواب من الذاكرة يقوّيه أكثر بكثير من إعادة قراءة الصفحة. فإعادة القراءة توهمك بالإنجاز وتخلق وهم المعرفة. اختبر نفسك بدلًا من ذلك.",
+          "book": "اجعلها تثبت",
+          "author": "براون ورودِيغر وماكدانيل"
+        },
+        "dr": {
+          "title": "دير لراسك امتحان، ما تعاودش تقرا",
+          "body": "ملي كتجبد الجواب من الذاكرة كتقوّيه كثر بزاف من أنك تعاود تقرا الصفحة. إعادة القراية كتحسسك بلي خدمتي، ولكن كتعطيك وهم بلي فاهم. سوّل راسك عوض ما تعاود."
+        }
+      }
     },
     {
       "id": "make-it-stick-spacing",
@@ -599,7 +1333,19 @@
       "body": "Studying something in spaced sessions, with forgetting in between, builds longer-lasting memory than cramming. The effort of recalling half-forgotten material is what makes it stick.",
       "book": "Make It Stick",
       "author": "Brown, Roediger & McDaniel",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "باعِد بين المراجعات",
+          "body": "دراسة الشيء على جلسات متباعدة، مع شيء من النسيان بينها، تبني ذاكرة أطول عمرًا من الحشو. فالجهد المبذول في استرجاع ما نُسي نصفُه هو ما يجعله يثبت.",
+          "book": "اجعلها تثبت",
+          "author": "براون ورودِيغر وماكدانيل"
+        },
+        "dr": {
+          "title": "فرّق المراجعة على أيام",
+          "body": "ملي كتقرا حاجة على جلسات متفرقة، ويكون بيناتهم شوية ديال النسيان، كتبني ذاكرة كتبقى كثر من الحشو. المجهود اللي كتدير باش تفكر حاجة نسيتي نصها هو اللي كيخليها تثبت."
+        }
+      }
     },
     {
       "id": "moonwalking-loci",
@@ -609,7 +1355,19 @@
       "body": "Journalist Joshua Foer trained for a year with the method of loci, placing vivid images along a familiar route in his mind, and won the 2006 US Memory Championship. Memory is a skill, not a gift.",
       "book": "Moonwalking with Einstein",
       "author": "Joshua Foer",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "قصر الذاكرة يعمل",
+          "body": "تدرّب الصحفي جوشوا فوير سنة كاملة على طريقة المواضع، فوضع صورًا حية على طول طريق مألوف في ذهنه، وفاز ببطولة الذاكرة الأمريكية سنة ٢٠٠٦. الذاكرة مهارة لا موهبة.",
+          "book": "المشي على القمر مع أينشتاين",
+          "author": "جوشوا فوير"
+        },
+        "dr": {
+          "title": "قصر الذاكرة كيخدم بصح",
+          "body": "الصحفي جوشوا فوير تدرّب عام كامل بطريقة الأماكن: كيحط صور واضحة على طول طريق عارفو فراسو، وربح بطولة الذاكرة فأمريكا عام ٢٠٠٦. الذاكرة مهارة كتتعلم، ماشي موهبة."
+        }
+      }
     },
     {
       "id": "adler-levels",
@@ -619,7 +1377,19 @@
       "body": "Elementary (what does it say), inspectional (skim the structure fast), analytical (understand it deeply), and syntopical (compare many books on one subject). Most people never go past the first.",
       "book": "How to Read a Book",
       "author": "Mortimer Adler",
-      "year": "1940"
+      "year": "1940",
+      "translations": {
+        "ar": {
+          "title": "أربعة مستويات للقراءة",
+          "body": "الأولي (ماذا يقول النص)، والاستكشافي (تصفّح البنية بسرعة)، والتحليلي (فهمه بعمق)، والموضوعي المقارن (مقارنة كتب كثيرة في موضوع واحد). ومعظم الناس لا يتجاوزون المستوى الأول.",
+          "book": "كيف تقرأ كتابًا",
+          "author": "مورتيمر أدلر"
+        },
+        "dr": {
+          "title": "ربعة ديال المستويات فالقراية",
+          "body": "الأولي (شنو كيقول النص)، الاستكشافي (تشوف البنية بالزربة)، التحليلي (تفهمو مزيان)، والمقارن (تقارن بزاف ديال الكتب على نفس الموضوع). وأغلب الناس ما كيفوتوش المستوى اللول."
+        }
+      }
     },
     {
       "id": "peak-deliberate",
@@ -629,7 +1399,19 @@
       "body": "Ericsson showed experts aren't made by hours alone but by deliberate practice: specific goals, full focus, immediate feedback and constantly working just beyond your comfort zone.",
       "book": "Peak",
       "author": "Anders Ericsson & Robert Pool",
-      "year": "2016"
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "التدرّب ليس تكرارًا",
+          "body": "بيّن إريكسون أن الخبراء لا يصنعهم عدد الساعات وحده، بل التدرّب المتعمّد: أهداف محددة، وتركيز كامل، وتغذية راجعة فورية، والعمل دائمًا خارج منطقة الراحة بقليل.",
+          "book": "القمة",
+          "author": "أندرس إريكسون وروبرت بول"
+        },
+        "dr": {
+          "title": "التداريب ماشي تكرار",
+          "body": "إريكسون بيّن بلي الخبراء ما كيصنعهمش غير عدد الساعات، كيصنعهم التدريب المقصود: أهداف واضحة، تركيز كامل، ملاحظات فالحين، وديما خدام شوية برا المنطقة المريحة ديالك."
+        }
+      }
     },
     {
       "id": "essentialism",
@@ -639,7 +1421,19 @@
       "body": "If it isn't a clear yes, it's a no. Saying no to good opportunities is what makes room for the few great ones. You can do anything, but not everything.",
       "book": "Essentialism",
       "author": "Greg McKeown",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "أقل، لكن أفضل",
+          "body": "إن لم يكن الجواب «نعم» واضحة، فهو «لا». فرفض الفرص الجيدة هو ما يفسح المجال للقليل من الفرص العظيمة. تستطيع فعل أي شيء، لكن لا تستطيع فعل كل شيء.",
+          "book": "الجوهرية",
+          "author": "غريغ ماكيون"
+        },
+        "dr": {
+          "title": "قل، ولكن حسن",
+          "body": "إلا ما كانتش «إيه» واضحة، راها «لا». ملي كتقول لا لفرص مزيانة كتخلي البلاصة لشي فرص قليلة وعظيمة. تقدر دير أي حاجة، ولكن ما تقدرش دير كلشي."
+        }
+      }
     },
     {
       "id": "gtd-capture",
@@ -649,7 +1443,19 @@
       "body": "Allen's point: your mind is for having ideas, not holding them. Capture every open loop in a trusted system, and if something takes under two minutes, do it now.",
       "book": "Getting Things Done",
       "author": "David Allen",
-      "year": "2001"
+      "year": "2001",
+      "translations": {
+        "ar": {
+          "title": "عقلك لصنع الأفكار",
+          "body": "فكرة آلن: عقلك وُجد ليولّد الأفكار لا ليحفظها. دوّن كل أمر معلّق في نظام تثق به، وإن كان الشيء يستغرق أقل من دقيقتين فافعله الآن.",
+          "book": "إنجاز الأمور",
+          "author": "ديفيد آلن"
+        },
+        "dr": {
+          "title": "العقل ديالك باش يجيب الأفكار",
+          "body": "الفكرة ديال آلن: العقل ديالك تخلق باش يجيب الأفكار ماشي باش يحفظها. كتب أي حاجة معلّقة فنظام كتيق فيه، وإلا شي حاجة كتاخد أقل من دقيقتين، ديرها دابا."
+        }
+      }
     },
     {
       "id": "pareto",
@@ -659,7 +1465,19 @@
       "body": "Pareto noticed 20% of Italians owned 80% of the land. The pattern repeats everywhere: a few customers bring most revenue, a few habits drive most results. Find your 20% and double down.",
       "book": "The 80/20 Principle",
       "author": "Richard Koch",
-      "year": "1997"
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "مبدأ ٨٠/٢٠",
+          "body": "لاحظ باريتو أن عشرين في المئة من الإيطاليين يملكون ثمانين في المئة من الأرض. والنمط يتكرر في كل مكان: قلة من الزبائن تجلب معظم الدخل، وقلة من العادات تصنع معظم النتائج. اعرف العشرين في المئة الخاصة بك وضاعف الجهد فيها.",
+          "book": "مبدأ ٨٠/٢٠",
+          "author": "ريتشارد كوخ"
+        },
+        "dr": {
+          "title": "قاعدة ٨٠/٢٠",
+          "body": "باريتو لاحظ بلي عشرين فالمية من الطليان كانو مالكين ثمانين فالمية من الأرض. ونفس الشي كيتعاود فكل بلاصة: شوية ديال الكليان كيجيبو أغلب المدخول، وشوية ديال العادات كيصنعو أغلب النتائج. لقا العشرين فالمية ديالك وزيد فيها."
+        }
+      }
     },
     {
       "id": "covey-circle",
@@ -669,7 +1487,19 @@
       "body": "Some things you worry about you can control; most you can't. Proactive people spend their energy on what they can influence, and that circle grows as they do.",
       "book": "The 7 Habits of Highly Effective People",
       "author": "Stephen Covey",
-      "year": "1989"
+      "year": "1989",
+      "translations": {
+        "ar": {
+          "title": "دائرة التأثير",
+          "body": "بعض ما يقلقك تستطيع التحكم فيه، وأغلبه لا. والمبادرون يصرفون طاقتهم فيما يستطيعون التأثير فيه، فتتسع هذه الدائرة كلما نموا.",
+          "book": "العادات السبع للناس الأكثر فعالية",
+          "author": "ستيفن كوفي"
+        },
+        "dr": {
+          "title": "دايرة التأثير",
+          "body": "شي حوايج كتقلقك تقدر تتحكم فيهم، وأغلبهم لا. الناس اللي كيبادرو كيصرفو الطاقة ديالهم فداكشي اللي يقدرو يأثرو فيه، وهاد الدايرة كتكبر ملي كيكبرو هوما."
+        }
+      }
     },
     {
       "id": "plato-cave",
@@ -679,7 +1509,19 @@
       "body": "Prisoners chained in a cave see only shadows on a wall and take them for reality. One escapes, sees the sun, and returns, but the others mock him. Comfortable illusions resist the truth.",
       "book": "The Republic",
       "author": "Plato",
-      "year": "~375 BC"
+      "year": "~375 BC",
+      "translations": {
+        "ar": {
+          "title": "الكهف",
+          "body": "سجناء مقيّدون في كهف لا يرون إلا ظلالًا على الجدار فيحسبونها الحقيقة. يهرب أحدهم ويرى الشمس ثم يعود، فيسخر منه الآخرون. فالأوهام المريحة تقاوم الحقيقة.",
+          "book": "الجمهورية",
+          "author": "أفلاطون"
+        },
+        "dr": {
+          "title": "الكهف",
+          "body": "شي حباسة مربوطين فكهف ما كيشوفو غير الظلال على الحيط، وكيحسابلهم هي الحقيقة. واحد فيهم كيهرب، كيشوف الشمس وكيرجع، والآخرين كيضحكو عليه. الأوهام المريحة كتقاوم الحقيقة."
+        }
+      }
     },
     {
       "id": "carnegie-criticism",
@@ -689,7 +1531,19 @@
       "body": "Criticism makes people defensive and rarely changes behaviour. Carnegie's first rule: try to understand why people do what they do. It breeds sympathy and gets far better results.",
       "book": "How to Win Friends and Influence People",
       "author": "Dale Carnegie",
-      "year": "1936"
+      "year": "1936",
+      "translations": {
+        "ar": {
+          "title": "لا تنتقد ولا تَلُم ولا تشتكِ",
+          "body": "النقد يجعل الناس في موقف دفاع ونادرًا ما يغيّر سلوكهم. قاعدة كارنيغي الأولى: حاول أن تفهم لماذا يفعل الناس ما يفعلون. فهذا يولّد التعاطف ويأتي بنتائج أفضل بكثير.",
+          "book": "كيف تكسب الأصدقاء وتؤثر في الناس",
+          "author": "ديل كارنيغي"
+        },
+        "dr": {
+          "title": "ما تنتاقدش، ما تلومش، ما تشكيش",
+          "body": "الانتقاد كيخلي الناس يدافعو على راسهم ونادرًا ما كيبدل التصرف ديالهم. القاعدة اللولة ديال كارنيغي: حاول تفهم علاش الناس كيديرو داكشي اللي كيديرو. هادشي كيجيب التعاطف ونتائج حسن بزاف."
+        }
+      }
     },
     {
       "id": "carnegie-name",
@@ -699,7 +1553,19 @@
       "body": "A person's name is, to them, the sweetest sound in any language. Remembering and using it makes people feel valued in a way almost nothing else does.",
       "book": "How to Win Friends and Influence People",
       "author": "Dale Carnegie",
-      "year": "1936"
+      "year": "1936",
+      "translations": {
+        "ar": {
+          "title": "أعذب صوت",
+          "body": "اسم الإنسان عنده أعذب صوت في أي لغة. وتذكّرُه واستعماله يُشعِر الناس بقيمتهم كما لا يكاد يفعل شيء آخر.",
+          "book": "كيف تكسب الأصدقاء وتؤثر في الناس",
+          "author": "ديل كارنيغي"
+        },
+        "dr": {
+          "title": "أحلى صوت",
+          "body": "السمية ديال الإنسان هي أحلى صوت عندو فأي لغة. ملي كتفكرها وكتعيط عليه بيها، كيحس بالقيمة ديالو بطريقة قليل فين كتلقاها."
+        }
+      }
     },
     {
       "id": "carnegie-interests",
@@ -709,7 +1575,19 @@
       "body": "Nobody is interested in what you want. To persuade anyone, from a manager to a child, talk in terms of what they care about and show how it helps them get it.",
       "book": "How to Win Friends and Influence People",
       "author": "Dale Carnegie",
-      "year": "1936"
+      "year": "1936",
+      "translations": {
+        "ar": {
+          "title": "تحدّث عمّا يريدونه هم",
+          "body": "لا أحد يهتم بما تريده أنت. ولكي تُقنع أي شخص، من مديرك إلى طفلك، تحدّث بلغة ما يهمّه وأرِه كيف يساعده ذلك على نيله.",
+          "book": "كيف تكسب الأصدقاء وتؤثر في الناس",
+          "author": "ديل كارنيغي"
+        },
+        "dr": {
+          "title": "هضر على داكشي اللي باغيين هوما",
+          "body": "حتى واحد ما مسوّق لداكشي اللي باغي نتا. باش تقنع أي واحد، من الشاف ديالك حتى للدري ديالك، هضر على داكشي اللي كيهمو هو، وورّيه كيفاش هادشي غادي يعاونو يوصل ليه."
+        }
+      }
     },
     {
       "id": "covey-understand",
@@ -719,7 +1597,19 @@
       "body": "Most people listen with the intent to reply. Covey's fifth habit: listen until you can restate the other person's view to their satisfaction. Only then present yours.",
       "book": "The 7 Habits of Highly Effective People",
       "author": "Stephen Covey",
-      "year": "1989"
+      "year": "1989",
+      "translations": {
+        "ar": {
+          "title": "اسعَ إلى الفهم أولًا",
+          "body": "معظم الناس يستمعون بنية الرد. العادة الخامسة عند كوفي: استمع حتى تستطيع إعادة صياغة رأي الآخر بما يرضيه. عندها فقط اعرض رأيك.",
+          "book": "العادات السبع للناس الأكثر فعالية",
+          "author": "ستيفن كوفي"
+        },
+        "dr": {
+          "title": "حاول تفهم اللول",
+          "body": "أغلب الناس كيسمعو باش يجاوبو. العادة الخامسة ديال كوفي: سمع حتى تقدر تعاود الرأي ديال الآخر بطريقة يقول ليك «إيه هادا هو». عاد من بعد قول الرأي ديالك."
+        }
+      }
     },
     {
       "id": "nvc",
@@ -729,7 +1619,19 @@
       "body": "Rosenberg's formula for hard talks: state what you observed without judgement, how you feel, the need behind it, and a clear request. 'You're always late' becomes a conversation instead of a fight.",
       "book": "Nonviolent Communication",
       "author": "Marshall Rosenberg",
-      "year": "2003"
+      "year": "2003",
+      "translations": {
+        "ar": {
+          "title": "ملاحظة، شعور، حاجة، طلب",
+          "body": "صيغة روزنبرغ للحوارات الصعبة: صِف ما لاحظته دون حكم، ثم شعورك، ثم الحاجة التي وراءه، ثم طلبًا واضحًا. فتتحوّل عبارة «أنت تتأخر دائمًا» إلى حوار بدل شجار.",
+          "book": "التواصل اللاعنفي",
+          "author": "مارشال روزنبرغ"
+        },
+        "dr": {
+          "title": "ملاحظة، إحساس، حاجة، طلب",
+          "body": "الطريقة ديال روزنبرغ للهضرات الصعيبة: قول شنو لاحظتي بلا ما تحكم، كيفاش حاسّ، شنو الحاجة اللي مورا داك الإحساس، وطلب واضح. «ديما معطّل» كتولي هضرة عوض ما تولي مدابزة."
+        }
+      }
     },
     {
       "id": "voss-labeling",
@@ -739,7 +1641,19 @@
       "body": "Former FBI negotiator Chris Voss: name what the other side feels, as in 'It seems like you're worried about...'. Labelling calms emotions and makes people feel heard, which opens them up.",
       "book": "Never Split the Difference",
       "author": "Chris Voss",
-      "year": "2016"
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "سمِّ مشاعرهم",
+          "body": "كريس فوس، المفاوض السابق في مكتب التحقيقات الفيدرالي: سمِّ ما يشعر به الطرف الآخر، كأن تقول «يبدو أنك قلق بشأن...». فالتسمية تهدّئ المشاعر وتُشعر الناس بأنهم مسموعون، فينفتحون.",
+          "book": "لا تقسم الفارق أبدًا",
+          "author": "كريس فوس"
+        },
+        "dr": {
+          "title": "سمّي الإحساس ديالهم",
+          "body": "كريس فوس، المفاوض اللي كان فالإف بي آي: سمّي داكشي اللي حاس بيه الطرف الآخر، بحال «كيبان ليا بلي نتا قلقان على...». ملي كتسميه، الإحساس كيبرد والناس كيحسو بلي مسموعين، وكيتحلّو معاك."
+        }
+      }
     },
     {
       "id": "voss-thats-right",
@@ -749,7 +1663,19 @@
       "body": "'You're right' is often a polite way to end the talk. 'That's right' means the person feels truly understood. Summarise their view until you hear it, and real agreement follows.",
       "book": "Never Split the Difference",
       "author": "Chris Voss",
-      "year": "2016"
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "اسعَ إلى «هذا صحيح»",
+          "body": "عبارة «أنت محق» كثيرًا ما تكون طريقة مهذبة لإنهاء الحديث، أما «هذا صحيح» فتعني أن الشخص يشعر بأنه فُهم حقًّا. لخّص وجهة نظره حتى تسمعها، وسيتبعها اتفاق حقيقي.",
+          "book": "لا تقسم الفارق أبدًا",
+          "author": "كريس فوس"
+        },
+        "dr": {
+          "title": "قلّب على «هادا هو بالضبط»",
+          "body": "«عندك الصح» غالبًا كتكون طريقة مؤدبة باش تسالي الهضرة. أما «هادا هو بالضبط» فمعناها الشخص حاس بلي فهمتيه بصح. لخّص الرأي ديالو حتى تسمعها، والاتفاق الحقيقي غادي يجي من بعد."
+        }
+      }
     },
     {
       "id": "cialdini-reciprocity",
@@ -759,7 +1685,19 @@
       "body": "People feel obliged to return favours, even small ones. That's why free samples work. Give first, sincerely, and doors open; but watch for others using the same trick on you.",
       "book": "Influence",
       "author": "Robert Cialdini",
-      "year": "1984"
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "المعاملة بالمثل",
+          "body": "يشعر الناس بأنهم ملزمون بردّ الجميل ولو كان صغيرًا، ولهذا تنجح العيّنات المجانية. ابدأ بالعطاء بصدق تُفتح لك الأبواب، لكن انتبه لمن يستعمل الحيلة نفسها معك.",
+          "book": "التأثير",
+          "author": "روبرت سيالديني"
+        },
+        "dr": {
+          "title": "الخير بالخير",
+          "body": "الناس كيحسو بلي خاصهم يردّو الخير، حتى إلا كان صغير، داكشي علاش العينات الفابور كتخدم. عطي اللول بنية صافية، والأبواب كتحل؛ ولكن رد البال من اللي كيستعمل نفس الحيلة معاك."
+        }
+      }
     },
     {
       "id": "faber-acknowledge",
@@ -769,7 +1707,19 @@
       "body": "When a child is upset, 'You're fine, stop crying' makes it worse. Naming the feeling, as in 'You're really disappointed', calms them faster, because a child who feels understood can listen.",
       "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
       "author": "Adele Faber & Elaine Mazlish",
-      "year": "1980"
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "اعترف بالشعور أولًا",
+          "body": "حين يكون الطفل منزعجًا، فإن «أنت بخير، توقف عن البكاء» تزيد الأمر سوءًا. أما تسمية الشعور، كأن تقول «أنت محبط حقًّا»، فتهدّئه أسرع، لأن الطفل الذي يشعر بأنه مفهوم يستطيع أن يسمع.",
+          "book": "كيف تتحدث فيصغي الصغار إليك",
+          "author": "أديل فابر وإلين مازليش"
+        },
+        "dr": {
+          "title": "اعترف بالإحساس اللول",
+          "body": "ملي الدري كيكون مقلق، «راك لاباس، سكت ما تبكيش» كتزيد الطين بلة. ولكن ملي كتسمي الإحساس، بحال «راك متقلق بزاف»، كيهدن دغيا، حيت الدري اللي حاس بلي مفهوم كيقدر يسمع."
+        }
+      }
     },
     {
       "id": "faber-describe",
@@ -779,7 +1729,19 @@
       "body": "Instead of 'You always leave a mess!', describe the problem: 'The milk is out of the fridge.' Children respond better to information than to accusations, and learn to solve it themselves.",
       "book": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
       "author": "Adele Faber & Elaine Mazlish",
-      "year": "1980"
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "صِف ولا تلُم",
+          "body": "بدل «أنت تترك الفوضى دائمًا!»، صِف المشكلة: «الحليب خارج الثلاجة». فالأطفال يستجيبون للمعلومة أكثر من الاتهام، ويتعلمون حلّها بأنفسهم.",
+          "book": "كيف تتحدث فيصغي الصغار إليك",
+          "author": "أديل فابر وإلين مازليش"
+        },
+        "dr": {
+          "title": "وصف، ما تلومش",
+          "body": "عوض «ديما كتخلي الفوضى!»، وصف المشكل: «الحليب برا التلاجة». الدراري كيتجاوبو مع المعلومة كثر من الاتهام، وكيتعلمو يحلو المشكل بوحدهم."
+        }
+      }
     },
     {
       "id": "wholebrain-connect",
@@ -789,7 +1751,19 @@
       "body": "An upset child's emotional brain is in charge, so logic bounces off. Connect first with calm tone, touch and empathy. Once they settle, redirect and explain.",
       "book": "The Whole-Brain Child",
       "author": "Daniel Siegel & Tina Payne Bryson",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "تواصل ثم وجّه",
+          "body": "حين ينزعج الطفل يكون دماغه العاطفي هو المسيطر، فيرتدّ المنطق عنه. تواصل معه أولًا بنبرة هادئة ولمسة وتعاطف، وحين يهدأ وجّهه واشرح له.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "قرّب منو، ومن بعد وجّهو",
+          "body": "ملي الدري كيكون مقلق، الجزء العاطفي فالدماغ ديالو هو اللي حاكم، والمنطق ما كيدخلش. قرّب منو اللول بصوت هادي، لمسة وتعاطف. وملي يهدن، عاد وجّهو وفهّمو."
+        }
+      }
     },
     {
       "id": "wholebrain-name",
@@ -799,7 +1773,19 @@
       "body": "After a scary or painful moment, help your child tell the story of what happened. Putting the experience into words helps the brain make sense of it and calms the fear.",
       "book": "The Whole-Brain Child",
       "author": "Daniel Siegel & Tina Payne Bryson",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "سمِّه تُروِّضه",
+          "body": "بعد لحظة مخيفة أو مؤلمة، ساعد طفلك على رواية ما حدث. فوضع التجربة في كلمات يساعد الدماغ على فهمها ويهدّئ الخوف.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "سمّيه باش يهدن",
+          "body": "من بعد شي لحظة خوّفاتو ولا وجعاتو، عاون الدري ديالك يحكي شنو وقع. ملي كتحط التجربة فكلمات، الدماغ كيفهمها والخوف كيهدن."
+        }
+      }
     },
     {
       "id": "dweck-praise",
@@ -809,7 +1795,19 @@
       "body": "Children praised for being smart start avoiding challenges so they don't look dumb. Children praised for effort and strategy seek harder problems. Praise the process.",
       "book": "Mindset",
       "author": "Carol Dweck",
-      "year": "2006"
+      "year": "2006",
+      "translations": {
+        "ar": {
+          "title": "امدح الجهد لا الذكاء",
+          "body": "الأطفال الذين يُمدحون لذكائهم يبدؤون في تجنّب التحديات حتى لا يبدوا أغبياء، أما الذين يُمدحون لجهدهم وطريقتهم فيبحثون عن مسائل أصعب. امدح العملية.",
+          "book": "عقلية النجاح",
+          "author": "كارول دويك"
+        },
+        "dr": {
+          "title": "شكر المجهود ماشي الذكاء",
+          "body": "الدراري اللي كنشكروهم على الذكاء كيوليو يهربو من التحديات باش ما يبانوش ماشي عاقلين. واللي كنشكروهم على المجهود والطريقة كيقلّبو على مسائل صعيبة كثر. شكر الطريق ماشي غير النتيجة."
+        }
+      }
     },
     {
       "id": "suntzu-know",
@@ -819,7 +1817,19 @@
       "body": "If you know both, you need not fear a hundred battles. If you know only yourself, you'll win some and lose some. If you know neither, you'll lose every time.",
       "book": "The Art of War",
       "author": "Sun Tzu",
-      "year": "~5th c. BC"
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "اعرف عدوك واعرف نفسك",
+          "body": "إن عرفتهما معًا فلا تخشَ مئة معركة. وإن عرفت نفسك فقط فستربح بعضها وتخسر بعضها. وإن جهلتهما معًا فستخسر في كل مرة.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "عرف العدو ديالك وعرف راسك",
+          "body": "إلا عرفتي بجوج، ما تخافش من مية معركة. إلا عرفتي غير راسك، غادي تربح شي وتخسر شي. وإلا ما عرفتي حتى واحد، غادي تخسر كل مرة."
+        }
+      }
     },
     {
       "id": "suntzu-without-fighting",
@@ -829,7 +1839,19 @@
       "body": "The highest skill is not winning a hundred battles but defeating the opponent without fighting at all: through strategy, alliances and position.",
       "book": "The Art of War",
       "author": "Sun Tzu",
-      "year": "~5th c. BC"
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "انتصر دون قتال",
+          "body": "أعلى المهارة ليست أن تكسب مئة معركة، بل أن تهزم خصمك دون قتال أصلًا: بالخطة والتحالفات والموقع.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "ربح بلا ما تتقاتل",
+          "body": "المهارة الكبيرة ماشي تربح مية معركة، هي تغلب الخصم ديالك بلا ما تتقاتل أصلاً: بالخطة، بالتحالفات وبالبلاصة اللي واقف فيها."
+        }
+      }
     },
     {
       "id": "prince-feared",
@@ -839,7 +1861,19 @@
       "body": "Machiavelli argued it's safer for a ruler to be feared than loved if he can't be both, because love is fickle. But he must never be hated, which comes from taking people's property and honour.",
       "book": "The Prince",
       "author": "Niccolò Machiavelli",
-      "year": "1532"
+      "year": "1532",
+      "translations": {
+        "ar": {
+          "title": "مَهيب أم محبوب؟",
+          "body": "رأى مكيافيلي أن الأسلم للحاكم أن يُهاب على أن يُحب إن لم يجمعهما، لأن الحب متقلّب. لكن يجب ألّا يُكره أبدًا، والكراهية تأتي من سلب الناس أموالهم وأعراضهم.",
+          "book": "الأمير",
+          "author": "نيكولو مكيافيلي"
+        },
+        "dr": {
+          "title": "يخافو منو ولا يبغيوه؟",
+          "body": "مكيافيلي كيقول بلي أسلم للحاكم يخافو منو من أنهم يبغيوه إلا ما قدرش يجمع بجوج، حيت المحبة كتتقلب. ولكن ما خاصهمش يكرهوه أبدًا، والكره كيجي ملي كتاخد للناس فلوسهم وشرفهم."
+        }
+      }
     },
     {
       "id": "goodtogreat-who",
@@ -849,7 +1883,19 @@
       "body": "Great companies first get the right people on the bus and the wrong people off, then decide where to drive. With the right people, direction is easier to find and change.",
       "book": "Good to Great",
       "author": "Jim Collins",
-      "year": "2001"
+      "year": "2001",
+      "translations": {
+        "ar": {
+          "title": "مَن أولًا، ثم ماذا",
+          "body": "الشركات العظيمة تُصعد الأشخاص المناسبين إلى الحافلة وتُنزل غير المناسبين أولًا، ثم تقرّر إلى أين تتجه. فمع الأشخاص المناسبين يصبح إيجاد الاتجاه وتغييره أسهل.",
+          "book": "من جيد إلى عظيم",
+          "author": "جيم كولينز"
+        },
+        "dr": {
+          "title": "شكون اللول، ومن بعد شنو",
+          "body": "الشركات الكبيرة كتطلّع الناس المناسبين للطوبيس وكتهبّط اللي ماشي مناسبين اللول، ومن بعد كتقرر فين غادية. ملي يكونو عندك الناس المناسبين، كيولي ساهل تلقى الاتجاه وتبدلو."
+        }
+      }
     },
     {
       "id": "zerotoone-monopoly",
@@ -859,7 +1905,19 @@
       "body": "Thiel argues that businesses competing head-to-head fight over shrinking profits. Lasting value comes from building something so different that you have no close competitor.",
       "book": "Zero to One",
       "author": "Peter Thiel",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "المنافسة للخاسرين",
+          "body": "يرى ثيل أن الشركات المتنافسة وجهًا لوجه تتقاتل على أرباح تتقلص. والقيمة الدائمة تأتي من بناء شيء مختلف إلى درجة ألّا يكون لك منافس قريب.",
+          "book": "من الصفر إلى الواحد",
+          "author": "بيتر ثيل"
+        },
+        "dr": {
+          "title": "المنافسة ديال اللي خاسرين",
+          "body": "ثيل كيقول بلي الشركات اللي كتنافس وجه لوجه كتتقاتل على أرباح كتنقص. القيمة اللي كتدوم كتجي ملي كتبني حاجة مختلفة بزاف حتى ما يبقاش عندك منافس قريب."
+        }
+      }
     },
     {
       "id": "zerotoone-secret",
@@ -869,7 +1927,19 @@
       "body": "Thiel's favourite interview question: what important truth do very few people agree with you on? Great companies are built on a secret about the world others haven't seen yet.",
       "book": "Zero to One",
       "author": "Peter Thiel",
-      "year": "2014"
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "بماذا تؤمن ولا يوافقك عليه إلا قليل؟",
+          "body": "سؤال ثيل المفضّل في المقابلات: ما الحقيقة المهمة التي لا يوافقك عليها إلا قليلون؟ فالشركات العظيمة تُبنى على سرّ عن العالم لم يره الآخرون بعد.",
+          "book": "من الصفر إلى الواحد",
+          "author": "بيتر ثيل"
+        },
+        "dr": {
+          "title": "شنو كتآمن بيه وقليل اللي متافقين معاك؟",
+          "body": "السؤال اللي كيعجب ثيل فالمقابلات: شنو هي الحقيقة المهمة اللي قليل الناس اللي متافقين معاك عليها؟ الشركات الكبيرة كتتبنى على سر على الدنيا الناس باقي ما شافوهش."
+        }
+      }
     },
     {
       "id": "innovators-dilemma",
@@ -879,7 +1949,19 @@
       "body": "Leading companies fail not from bad management but from listening to their best customers. Disruptive products start worse and cheaper, so incumbents ignore them until it's too late.",
       "book": "The Innovator's Dilemma",
       "author": "Clayton Christensen",
-      "year": "1997"
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "لماذا تفشل الشركات العظيمة",
+          "body": "لا تفشل الشركات الرائدة بسبب سوء الإدارة، بل لأنها تستمع إلى أفضل زبائنها. فالمنتجات المُزعزِعة تبدأ أسوأ وأرخص، فيتجاهلها الكبار حتى يفوت الأوان.",
+          "book": "معضلة المبتكر",
+          "author": "كلايتون كريستنسن"
+        },
+        "dr": {
+          "title": "علاش الشركات الكبيرة كتطيح",
+          "body": "الشركات اللي فالمقدمة ما كتطيحش بسبب سوء التسيير، كتطيح حيت كتسمع لأحسن الكليان ديالها. المنتوجات اللي كتقلب السوق كتبدا خايبة ورخيصة، والكبار كيتجاهلوها حتى كيفوت الفوت."
+        }
+      }
     },
     {
       "id": "lean-mvp",
@@ -889,7 +1971,19 @@
       "body": "Don't spend a year building in secret. Ship the smallest version that tests your key assumption, measure what real users do, and learn whether to keep going or change direction.",
       "book": "The Lean Startup",
       "author": "Eric Ries",
-      "year": "2011"
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "ابنِ، قِس، تعلّم",
+          "body": "لا تقضِ سنة في البناء سرًّا. أطلق أصغر نسخة تختبر فرضيتك الأساسية، وقِس ما يفعله المستخدمون الحقيقيون، وتعلّم هل تواصل أم تغيّر الاتجاه.",
+          "book": "الشركة الناشئة المرنة",
+          "author": "إريك ريس"
+        },
+        "dr": {
+          "title": "بني، قيس، تعلّم",
+          "body": "ما تدوّزش عام كامل كتبني فالسر. طلّع أصغر نسخة كتجرب الفكرة الأساسية ديالك، قيس شنو كيديرو المستخدمين الحقيقيين، وتعلّم واش تكمل ولا تبدل الاتجاه."
+        }
+      }
     },
     {
       "id": "ggs-axis",
@@ -899,7 +1993,19 @@
       "body": "Diamond argues Eurasia pulled ahead partly because it stretches east to west: crops and animals could spread across the same climate. The Americas and Africa run north to south, which blocked that spread.",
       "book": "Guns, Germs, and Steel",
       "author": "Jared Diamond",
-      "year": "1997"
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "الجغرافيا صنعت التاريخ",
+          "body": "يرى دايموند أن أوراسيا تقدّمت جزئيًّا لأنها تمتد من الشرق إلى الغرب، فانتشرت المحاصيل والحيوانات عبر مناخ متشابه. أما الأمريكتان وإفريقيا فتمتد من الشمال إلى الجنوب، فعاق ذلك هذا الانتشار.",
+          "book": "أسلحة وجراثيم وفولاذ",
+          "author": "جاريد دايموند"
+        },
+        "dr": {
+          "title": "الجغرافيا هي اللي صنعات التاريخ",
+          "body": "دايموند كيقول بلي أوراسيا تقدمات جزئيًا حيت ممدودة من الشرق للغرب، والزرع والحيوانات قدرو ينتاشرو فنفس المناخ. أما أمريكا وإفريقيا ممدودين من الشمال للجنوب، وهادشي وقّف هاد الانتشار."
+        }
+      }
     },
     {
       "id": "orwell-newspeak",
@@ -909,7 +2015,19 @@
       "body": "In 1984 the regime invents Newspeak, a language that keeps losing words, so that rebellious ideas literally become impossible to express. Whoever controls language controls thought.",
       "book": "Nineteen Eighty-Four",
       "author": "George Orwell",
-      "year": "1949"
+      "year": "1949",
+      "translations": {
+        "ar": {
+          "title": "قلّص الكلمات تتقلّص الأفكار",
+          "body": "في رواية ١٩٨٤ يخترع النظام «اللغة الجديدة»، لغةً تفقد كلماتها باستمرار حتى يصبح التعبير عن أفكار التمرد مستحيلًا حرفيًّا. فمن يتحكم في اللغة يتحكم في التفكير.",
+          "book": "١٩٨٤",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "نقّص الكلمات، تنقص الأفكار",
+          "body": "فرواية ١٩٨٤، النظام كيخترع «اللغة الجديدة»، لغة كتضيّع الكلمات ديالها بشوية بشوية حتى كيولي مستحيل تعبّر على أي فكرة ديال التمرد. اللي متحكم فاللغة متحكم فالتفكير."
+        }
+      }
     },
     {
       "id": "animal-farm",
@@ -919,7 +2037,19 @@
       "body": "The animals overthrow the farmer to be free and equal. Step by step, the pigs rewrite the rules until they're indistinguishable from the humans they replaced. Power corrupts the liberators too.",
       "book": "Animal Farm",
       "author": "George Orwell",
-      "year": "1945"
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "الثورات قد تأكل أبناءها",
+          "body": "تطيح الحيوانات بالمزارع لتصبح حرة ومتساوية. وخطوة بعد خطوة تعيد الخنازير كتابة القواعد حتى لا يبقى فرق بينها وبين البشر الذين حلّت محلهم. فالسلطة تُفسد المحرِّرين أيضًا.",
+          "book": "مزرعة الحيوان",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "الثورة تقدر تاكل ولادها",
+          "body": "الحيوانات كيطيّحو الفلاح باش يوليو أحرار ومتساويين. وخطوة بخطوة، الحلاليف كيعاودو يكتبو القواعد حتى ما كيبقى حتى فرق بيناتهم وبين البنادم اللي خداو بلاصتهم. السلطة كتفسد حتى اللي حرّرو."
+        }
+      }
     },
     {
       "id": "brooks-law",
@@ -929,7 +2059,19 @@
       "body": "Adding engineers to a late software project makes it later, because new people need onboarding and communication overhead grows with every person. Some tasks just can't be split.",
       "book": "The Mythical Man-Month",
       "author": "Fred Brooks",
-      "year": "1975"
+      "year": "1975",
+      "translations": {
+        "ar": {
+          "title": "إضافة أشخاص تزيد التأخير",
+          "body": "إضافة مهندسين إلى مشروع برمجي متأخر تزيده تأخيرًا، لأن الجدد يحتاجون إلى تأهيل، وعبء التواصل يكبر مع كل شخص. وبعض المهام ببساطة لا تُقسَّم.",
+          "book": "شهر الرجل الأسطوري",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "زيد الناس، يزيد التعطال",
+          "body": "ملي كتزيد مهندسين لمشروع برمجي معطّل، كيتعطل كثر، حيت الجداد خاصهم يتعلمو، والهضرة والتنسيق كيكثرو مع كل واحد. وشي خدمات ببساطة ما كتتقسمش."
+        }
+      }
     },
     {
       "id": "pragmatic-broken-windows",
@@ -939,7 +2081,19 @@
       "body": "One unrepaired window invites more damage. One ignored hack in a codebase signals that nobody cares, and quality rots fast. Fix small messes as soon as you see them.",
       "book": "The Pragmatic Programmer",
       "author": "Andrew Hunt & David Thomas",
-      "year": "1999"
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "لا تتعايش مع النوافذ المكسورة",
+          "body": "نافذة واحدة لم تُصلَح تجلب مزيدًا من التخريب، وحيلة مؤقتة واحدة مُهمَلة في الشيفرة توحي بأن لا أحد يهتم، فتتعفن الجودة بسرعة. أصلح الفوضى الصغيرة فور رؤيتها.",
+          "book": "المبرمج العملي",
+          "author": "أندرو هانت وديفيد توماس"
+        },
+        "dr": {
+          "title": "ما تعيشش مع الشراجم المهرسين",
+          "body": "شرجم واحد مهرس ما تصلحش كيجيب تخريب كثر. وشي ترقيعة وحدة مهملة فالكود كتبيّن بلي حتى واحد ما مسوّق، والجودة كتخسر دغيا. صلّح الفوضى الصغيرة غير تشوفها."
+        }
+      }
     },
     {
       "id": "pragmatic-dry",
@@ -949,7 +2103,19 @@
       "body": "Every piece of knowledge should have one single, clear representation in a system. Duplication means every change has to be made in several places, and one will eventually be missed.",
       "book": "The Pragmatic Programmer",
       "author": "Andrew Hunt & David Thomas",
-      "year": "1999"
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "لا تكرّر نفسك",
+          "body": "يجب أن يكون لكل معلومة تمثيل واحد واضح في النظام. فالتكرار يعني أن كل تغيير يجب أن يُجرى في عدة أماكن، وسيُنسى أحدها في النهاية.",
+          "book": "المبرمج العملي",
+          "author": "أندرو هانت وديفيد توماس"
+        },
+        "dr": {
+          "title": "ما تعاودش راسك",
+          "body": "كل معلومة خاصها تكون فبلاصة وحدة واضحة فالنظام. التكرار معناه كل تبديل خاصك ديرو فبزاف ديال البلايص، وفالأخير غادي تنسى شي وحدة."
+        }
+      }
     },
     {
       "id": "cleancode-one-thing",
@@ -959,7 +2125,19 @@
       "body": "A function should do one thing, do it well, and do only that. If you can extract another meaningful function from it, it's doing more than one thing.",
       "book": "Clean Code",
       "author": "Robert C. Martin",
-      "year": "2008"
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "الدالة تفعل شيئًا واحدًا",
+          "body": "يجب أن تفعل الدالة شيئًا واحدًا، وأن تُحسنه، وألّا تفعل سواه. فإن استطعت أن تستخرج منها دالة أخرى ذات معنى، فهي تفعل أكثر من شيء.",
+          "book": "الشيفرة النظيفة",
+          "author": "روبرت سي. مارتن"
+        },
+        "dr": {
+          "title": "الفونكسيون دير حاجة وحدة",
+          "body": "الفونكسيون خاصها دير حاجة وحدة، ديرها مزيان، وما دير والو من غيرها. إلا قدرتي تخرّج منها فونكسيون أخرى عندها معنى، راها كدير كثر من حاجة."
+        }
+      }
     },
     {
       "id": "gof-composition",
@@ -969,7 +2147,19 @@
       "body": "The Gang of Four's two core principles: program to an interface, not an implementation, and favour composing objects over inheriting from classes. Both keep systems flexible.",
       "book": "Design Patterns",
       "author": "Gamma, Helm, Johnson & Vlissides",
-      "year": "1994"
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "التركيب قبل الوراثة",
+          "body": "مبدآن أساسيان عند «عصابة الأربعة»: برمج على الواجهة لا على التنفيذ، وفضّل تركيب الكائنات على الوراثة من الأصناف. وكلاهما يُبقي الأنظمة مرنة.",
+          "book": "أنماط التصميم",
+          "author": "غاما وهيلم وجونسون وفليسيدس"
+        },
+        "dr": {
+          "title": "التركيب قبل الوراثة",
+          "body": "جوج مبادئ أساسية عند «عصابة الأربعة»: برمج على الواجهة ماشي على التنفيذ، وفضّل تركّب الأوبجيات عوض الوراثة من الكلاسات. بجوج كيخليو النظام مرن."
+        }
+      }
     },
     {
       "id": "refactoring-small-steps",
@@ -979,7 +2169,19 @@
       "body": "Refactoring means changing a program's structure without changing what it does. Fowler's discipline: tiny steps, running tests after each, so you're never far from working code.",
       "book": "Refactoring",
       "author": "Martin Fowler",
-      "year": "1999"
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "أعد الهيكلة بخطوات صغيرة جدًا",
+          "body": "إعادة الهيكلة تعني تغيير بنية البرنامج دون تغيير ما يفعله. وانضباط فاولر: خطوات صغيرة جدًا، مع تشغيل الاختبارات بعد كل خطوة، حتى لا تبتعد أبدًا عن شيفرة تعمل.",
+          "book": "إعادة الهيكلة",
+          "author": "مارتن فاولر"
+        },
+        "dr": {
+          "title": "ريفاكتور بخطوات صغار بزاف",
+          "body": "الريفاكتورينغ هو تبدل البنية ديال البرنامج بلا ما تبدل شنو كيدير. الانضباط ديال فاولر: خطوات صغار بزاف، وكتدوّز التيستات من بعد كل خطوة، باش عمرك ما تبعد على كود خدّام."
+        }
+      }
     },
     {
       "id": "accelerate-metrics",
@@ -989,7 +2191,19 @@
       "body": "Deployment frequency, lead time for changes, change failure rate and time to restore. The research found top teams are both faster and more stable: speed and quality aren't a trade-off.",
       "book": "Accelerate",
       "author": "Nicole Forsgren, Jez Humble & Gene Kim",
-      "year": "2018"
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "أربعة أرقام تتنبأ بالتسليم",
+          "body": "تواتر النشر، والمدة من التعديل إلى الإنتاج، ونسبة التعديلات الفاشلة، ومدة الاستعادة. ووجد البحث أن أفضل الفرق أسرع وأكثر استقرارًا معًا: فالسرعة والجودة ليستا مقايضة.",
+          "book": "تسريع",
+          "author": "نيكول فورسغرن وجيز هامبل وجين كيم"
+        },
+        "dr": {
+          "title": "ربعة ديال الأرقام كيبيّنو مستوى التسليم",
+          "body": "شحال من مرة كتنشر، شحال كياخد التبديل حتى يوصل للإنتاج، نسبة التبديلات اللي كتفشل، وشحال كتاخد باش ترجّع الخدمة. البحث لقا بلي أحسن الفرق زربانين ومستقرين فنفس الوقت: السرعة والجودة ماشي ضد بعضياتهم."
+        }
+      }
     },
     {
       "id": "ddia-three",
@@ -999,7 +2213,19 @@
       "body": "Kleppmann frames every data system around three concerns: keep working when things fail, cope with growing load, and stay easy for future engineers to change. Most design choices trade between them.",
       "book": "Designing Data-Intensive Applications",
       "author": "Martin Kleppmann",
-      "year": "2017"
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "موثوق، قابل للتوسع، سهل الصيانة",
+          "body": "يبني كليبمان كل نظام بيانات حول ثلاثة هموم: أن يستمر في العمل حين تتعطل الأشياء، وأن يتحمّل الحمل المتزايد، وأن يبقى سهل التعديل على المهندسين القادمين. ومعظم قرارات التصميم موازنة بينها.",
+          "book": "تصميم التطبيقات كثيفة البيانات",
+          "author": "مارتن كليبمان"
+        },
+        "dr": {
+          "title": "موثوق، كيكبر، وساهل فالصيانة",
+          "body": "كليبمان كيبني أي نظام ديال الداتا على تلاتة ديال الهموم: يبقى خدام ملي الحوايج كيطيحو، يتحمل الضغط ملي كيكبر، ويبقى ساهل يبدلوه المهندسين اللي جايين. وأغلب قرارات التصميم هي موازنة بيناتهم."
+        }
+      }
     }
   ]
 }
