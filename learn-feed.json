@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-01",
+  "version": 4,
+  "updatedAt": "2026-12-03",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -2573,6 +2573,444 @@
         "dr": {
           "title": "قرّي على قد الفهم",
           "body": "من الآداب ديال المعلم عند الغزالي أنه يعطي للمتعلم غير داكشي اللي يقدر يفهمو، حيت إلا عطاه كثر كيتلف ولا كينفر. وخاصو يكون حنين معاه بحال باباه، ويصحّح ليه الغلط بالتلميح ماشي بالفضيحة قد ما يقدر."
+        }
+      }
+    },
+    {
+      "id": "ibnqayyim-ten-wasted",
+      "category": "islam",
+      "lang": "ar",
+      "title": "عشرة أشياء ضائعة",
+      "body": "عدّ ابن القيم في الفوائد عشرة أشياء ضائعة لا يُنتفع بها، منها: علم لا يُعمل به، وعمل بلا إخلاص ولا اتّباع، ومال لا يتمتع به صاحبه ولا يقدّمه لآخرته، ووقت معطّل عن الخير. فليست العبرة بما تملك، بل بما تُحسن استعماله.",
+      "book": "الفوائد",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Ten things that go to waste",
+          "body": "In Al-Fawa'id, Ibn al-Qayyim lists ten things that are wasted and bring no benefit, among them: knowledge not acted upon, a deed without sincerity or following the Sunnah, wealth its owner neither enjoys nor sends ahead for the Hereafter, and time left idle. What counts is not what you have, but how well you use it.",
+          "book": "Al-Fawa'id",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "عشرة ديال الحوايج ضايعين",
+          "body": "ابن القيم فالفوائد حسب عشرة ديال الحوايج ضايعين ما كينفعو فوالو، منهم: علم ما كتخدمش بيه، وعمل بلا إخلاص وبلا اتباع للسنة، وفلوس ما كيتمتع بيهم مولاهم وما كيقدّمهمش لآخرتو، ووقت ضايع بلا خير. المهم ماشي شنو عندك، المهم كيفاش كتستعملو."
+        }
+      }
+    },
+    {
+      "id": "ibnqayyim-patience-desire",
+      "category": "mind",
+      "lang": "ar",
+      "title": "الصبر قبل الشهوة أهون",
+      "body": "يقرر ابن القيم أن الصبر عن الشهوة أسهل من الصبر على ما تجرّه الشهوة بعد ذلك. فهي إما أن تجلب ألمًا أو عقوبة، أو تقطع لذة أكمل منها، أو تُضيّع وقتًا أو مالًا أو جاهًا. فالامتناع لحظةً أخفّ من ندم طويل.",
+      "book": "الفوائد",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Easier to resist than to repair",
+          "body": "Ibn al-Qayyim states that patience in holding back from a desire is easier than patience with what that desire brings afterwards. Giving in may bring pain or punishment, cut you off from a greater pleasure, or cost you time, money or standing. A moment of restraint is lighter than a long regret.",
+          "book": "Al-Fawa'id",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "الصبر قبل الشهوة ساهل",
+          "body": "ابن القيم كيقول بلي تصبر وما تتبعش الشهوة أسهل من أنك تصبر على داكشي اللي كتجيبو من بعد. حيت الشهوة يا إما كتجيب الوجع ولا العقوبة، يا إما كتحرمك من لذة حسن منها، ولا كتضيّع ليك الوقت ولا الفلوس ولا القيمة ديالك. تمنع راسك لحظة أخف من ندم طويل."
+        }
+      }
+    },
+    {
+      "id": "bennabi-accumulation",
+      "category": "history",
+      "lang": "ar",
+      "title": "البناء لا التكديس",
+      "body": "يرى مالك بن نبي أن الحضارة هي التي تصنع منتجاتها، لا العكس. فمن يشتري منتجات حضارة أخرى، من سيارات ومصانع ومبانٍ، لا يبني حضارة بل يكدّس أشياء. وطريق النهضة يبدأ بصناعة الإنسان والفكرة، لا بجمع الأشياء.",
+      "book": "شروط النهضة",
+      "author": "مالك بن نبي",
+      "year": "1949",
+      "translations": {
+        "en": {
+          "title": "Build, don't pile up",
+          "body": "Malek Bennabi argued that a civilisation produces its own products, not the other way round. A society that buys another civilisation's goods, its cars, factories and buildings, isn't building a civilisation but piling up things. Renewal starts with shaping people and ideas, not with collecting objects.",
+          "book": "Les Conditions de la Renaissance",
+          "author": "Malek Bennabi"
+        },
+        "dr": {
+          "title": "البني ماشي التكديس",
+          "body": "مالك بن نبي كيشوف بلي الحضارة هي اللي كتصنع المنتوجات ديالها، ماشي العكس. اللي كيشري المنتوجات ديال حضارة أخرى، طوموبيلات ومعامل وبني، راه ما كيبنيش حضارة، غير كيكدّس الحوايج. والنهضة كتبدا بتكوين الإنسان والفكرة، ماشي بجمع الحوايج."
+        }
+      }
+    },
+    {
+      "id": "ibntaymiyya-best-for-post",
+      "category": "strategy",
+      "lang": "ar",
+      "title": "الأصلح لكل منصب",
+      "body": "يقرر ابن تيمية أن اجتماع القوة والأمانة في شخص واحد قليل، فيُقدَّم في كل ولاية الأصلح لها. ونقل جواب الإمام أحمد عن أميرين للغزو، أحدهما قوي فاجر والآخر صالح ضعيف: يُغزى مع القوي، لأن قوته للمسلمين وفجوره على نفسه، وصلاح الآخر لنفسه وضعفه على المسلمين.",
+      "book": "السياسة الشرعية",
+      "author": "ابن تيمية",
+      "translations": {
+        "en": {
+          "title": "The right person for each post",
+          "body": "Ibn Taymiyyah notes that strength and trustworthiness rarely meet in one person, so each post goes to whoever suits it best. Asked about two commanders, one strong but sinful, one pious but weak, Imam Ahmad chose the strong: his strength serves the Muslims and his sin is his own, while the other's piety is his own and his weakness harms the Muslims.",
+          "book": "Al-Siyasa al-Shar'iyya",
+          "author": "Ibn Taymiyyah"
+        },
+        "dr": {
+          "title": "اللي صالح لكل منصب",
+          "body": "ابن تيمية كيقول بلي القوة والأمانة قليل فين كيتجمعو فشي واحد، داكشي علاش كل منصب كيتعطى للي صالح ليه كثر. وجاب جواب الإمام أحمد على جوج قواد: واحد قوي ولكن فاجر، وواحد صالح ولكن ضعيف. قال يمشيو مع القوي، حيت قوتو للمسلمين والفجور ديالو على راسو، والآخر الصلاح ديالو ليه والضعف ديالو على المسلمين."
+        }
+      }
+    },
+    {
+      "id": "saadi-short-life",
+      "category": "mind",
+      "lang": "ar",
+      "title": "الحياة أقصر من أن تُقصّرها بالهم",
+      "body": "ينبّه الشيخ السعدي إلى أن الحياة الحقيقية هي حياة الطمأنينة، وأنها قصيرة جدًا، فلا ينبغي أن تقصّرها أكثر بالهم والاسترسال مع المكدّرات. فإذا أصابك أمر مزعج فقارنه بما عندك من نعم، يصغر في عينك.",
+      "book": "الوسائل المفيدة للحياة السعيدة",
+      "author": "عبد الرحمن السعدي",
+      "translations": {
+        "en": {
+          "title": "Life is too short for worry",
+          "body": "Sheikh al-Sa'di reminds us that true life is a life of calm, and that it is very short, so you shouldn't shorten it further with worry and dwelling on troubles. When something upsets you, set it against the blessings you still have, and it shrinks in your eyes.",
+          "book": "Al-Wasa'il al-Mufida lil-Hayat al-Sa'ida",
+          "author": "Abd al-Rahman al-Sa'di"
+        },
+        "dr": {
+          "title": "الحياة قصيرة على الهم",
+          "body": "الشيخ السعدي كيفكّرنا بلي الحياة الحقيقية هي حياة الراحة والطمأنينة، وبلي قصيرة بزاف، فما خاصكش تقصّرها كثر بالهم والتخمام فالمشاكل. إلا وقعات ليك شي حاجة قلقاتك، قارنها مع النعم اللي باقين عندك، غادي تصغار فعينيك."
+        }
+      }
+    },
+    {
+      "id": "saadi-weigh-the-good",
+      "category": "family",
+      "lang": "ar",
+      "title": "إن كرهت منه خُلقًا",
+      "body": "يستشهد الشيخ السعدي بقول النبي ﷺ: «لا يَفْرَكْ مؤمنٌ مؤمنةً، إن كرِه منها خُلقًا رضِيَ منها آخَر» (رواه مسلم). ويرى أن هذا من أنفع ما يُعامَل به الزوج ومن تخالطه من قريب وصديق: وازِن عيبه بمحاسنه، فتبقى المودة ويرتاح قلبك.",
+      "book": "الوسائل المفيدة للحياة السعيدة",
+      "author": "عبد الرحمن السعدي",
+      "translations": {
+        "en": {
+          "title": "Weigh the flaw against the good",
+          "body": "Sheikh al-Sa'di cites the Prophet ﷺ, who told a believing husband not to hate his believing wife: \"if he dislikes one trait in her, he will be pleased with another\" (Muslim). He calls this one of the most useful rules with a spouse, relative or friend: weigh their flaw against their good, and affection lasts and your heart rests.",
+          "book": "Al-Wasa'il al-Mufida lil-Hayat al-Sa'ida",
+          "author": "Abd al-Rahman al-Sa'di"
+        },
+        "dr": {
+          "title": "إلا كرهتي فيه شي طبع",
+          "body": "الشيخ السعدي كيستشهد بقول النبي ﷺ: «لا يَفْرَكْ مؤمنٌ مؤمنةً، إن كرِه منها خُلقًا رضِيَ منها آخَر» (رواه مسلم). وكيقول بلي هادي من أنفع الحوايج فالتعامل مع الزوج ولا الزوجة، ومع أي قريب ولا صاحب: وزن العيب ديالو مع المزايا ديالو، تبقى المحبة والقلب ديالك يرتاح."
+        }
+      }
+    },
+    {
+      "id": "kennedy-overstretch",
+      "category": "history",
+      "lang": "en",
+      "title": "Empires overstretch",
+      "body": "Paul Kennedy traced five centuries of great powers and found a recurring pattern: military strength rests on economic strength. Powers that take on more commitments abroad than their economy can carry slowly fall behind rising rivals. He called this 'imperial overstretch'.",
+      "book": "The Rise and Fall of the Great Powers",
+      "author": "Paul Kennedy",
+      "year": "1987",
+      "translations": {
+        "ar": {
+          "title": "الإمبراطوريات تتمدد فوق طاقتها",
+          "body": "تتبّع بول كينيدي خمسة قرون من تاريخ القوى العظمى فوجد نمطًا يتكرر: القوة العسكرية تقوم على القوة الاقتصادية. والقوى التي تتحمل التزامات خارجية أكبر مما يطيقه اقتصادها تتراجع ببطء أمام منافسين صاعدين. وسمّى ذلك «التمدد الإمبراطوري المفرط».",
+          "book": "صعود وسقوط القوى العظمى",
+          "author": "بول كينيدي"
+        },
+        "dr": {
+          "title": "مد رجليك على قد لحافك",
+          "body": "بول كينيدي تبّع خمسة قرون ديال القوى العظمى ولقى واحد النمط كيتعاود: القوة العسكرية كتوقف على القوة الاقتصادية. والدول اللي كتاخد التزامات برا كثر من اللي يقدر يهزّ الاقتصاد ديالها، كتطيح بشوية بشوية قدام منافسين طالعين. وسمّى هادشي «التمدد الإمبراطوري الزايد»."
+        }
+      }
+    },
+    {
+      "id": "whynationsfail-institutions",
+      "category": "history",
+      "lang": "en",
+      "title": "Institutions make nations rich",
+      "body": "The city of Nogales is split by the US–Mexico border: same people, culture and climate, yet the northern half is far richer. Acemoglu and Robinson argue the difference is institutions. Inclusive ones protect property and let everyone compete; extractive ones let a small elite capture the wealth, and nations stay poor.",
+      "book": "Why Nations Fail",
+      "author": "Daron Acemoglu & James A. Robinson",
+      "year": "2012",
+      "translations": {
+        "ar": {
+          "title": "المؤسسات تصنع ثراء الأمم",
+          "body": "تقسم الحدود الأمريكية المكسيكية مدينة نوغاليس إلى نصفين: الناس والثقافة والمناخ واحد، لكن النصف الشمالي أغنى بكثير. ويرى عجم أوغلو وروبنسون أن الفرق في المؤسسات: الشاملة تحمي الملكية وتفتح المنافسة للجميع، والاستخراجية تترك نخبة صغيرة تستأثر بالثروة، فتبقى الأمم فقيرة.",
+          "book": "لماذا تفشل الأمم",
+          "author": "دارون عجم أوغلو وجيمس روبنسون"
+        },
+        "dr": {
+          "title": "المؤسسات هي اللي كتغني البلدان",
+          "body": "مدينة نوغاليس مقسومة بالحدود بين ميريكان والمكسيك: نفس الناس، نفس الثقافة ونفس الجو، ولكن الجيهة الشمالية غنية بزاف كثر. عجم أوغلو وروبنسون كيقولو بلي الفرق فالمؤسسات: اللي كتحمي الملكية وكتعطي الفرصة للكل كتغني البلاد، واللي كتخلي شي نخبة صغيرة تاكل الخير بوحدها كتخلي البلاد فقيرة."
+        }
+      }
+    },
+    {
+      "id": "smith-butcher",
+      "category": "money",
+      "lang": "en",
+      "title": "Your dinner and their interest",
+      "body": "Adam Smith observed that we don't get our dinner from the butcher's or the baker's kindness, but from their regard for their own interest. Trade works because each side gains something. Self-interest, channelled through free exchange, ends up feeding a whole city without anyone planning it.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "عشاؤك ومصلحتهم",
+          "body": "لاحظ آدم سميث أننا لا ننال عشاءنا من كرم الجزار أو الخباز، بل من حرصهما على مصلحتهما. فالتجارة تنجح لأن كل طرف يكسب شيئًا. والمصلحة الشخصية، حين تمر عبر التبادل الحر، تُطعم مدينة كاملة دون أن يخطط لذلك أحد.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "العشا ديالك والمصلحة ديالهم",
+          "body": "آدم سميث لاحظ بلي العشا ديالنا ما كنلقاوهش من كرم الكزار ولا الخباز، ولكن حيت كل واحد فيهم كيقلب على المصلحة ديالو. التجارة كتمشي حيت كل طرف كيربح شي حاجة. والمصلحة الشخصية، ملي كتدوز من البيع والشرا الحر، كتوكّل مدينة كاملة بلا ما حد يخطط ليها."
+        }
+      }
+    },
+    {
+      "id": "lynch-invest-what-you-know",
+      "category": "money",
+      "lang": "en",
+      "title": "Invest in what you know",
+      "body": "Peter Lynch argued ordinary people have an edge over professionals: they notice great products at work, in shops and at home long before analysts do. But a product you like is only a lead. Before buying the stock, study the company's earnings, debt and story until you can explain it in two minutes.",
+      "book": "One Up On Wall Street",
+      "author": "Peter Lynch",
+      "year": "1989",
+      "translations": {
+        "ar": {
+          "title": "استثمر فيما تعرفه",
+          "body": "يرى بيتر لينش أن الإنسان العادي يملك ميزة على المحترفين: فهو يلاحظ المنتجات الجيدة في عمله وفي المتاجر وفي بيته قبل المحللين بكثير. لكن المنتج الذي يعجبك مجرد خيط أول. قبل شراء السهم، ادرس أرباح الشركة وديونها وقصتها حتى تستطيع شرحها في دقيقتين.",
+          "book": "التفوق على وول ستريت",
+          "author": "بيتر لينش"
+        },
+        "dr": {
+          "title": "استثمر فاللي كتعرف",
+          "body": "بيتر لينش كيقول بلي الإنسان العادي عندو ميزة على المحترفين: كيشوف المنتوجات المزيانة فالخدمة، فالحوانت وفالدار قبل المحللين بزاف. ولكن المنتوج اللي عجبك غير راس الخيط. قبل ما تشري السهم، قرا مزيان الأرباح ديال الشركة، الديون ديالها والقصة ديالها حتى تقدر تشرحها فدقيقتين."
+        }
+      }
+    },
+    {
+      "id": "bogle-haystack",
+      "category": "money",
+      "lang": "en",
+      "title": "Buy the haystack",
+      "body": "Bogle showed that, after fees, most actively managed funds trail the overall market over the long run. Instead of hunting for the needle, he advised buying the whole haystack: a low-cost fund that owns the entire market, held for decades. Every percent saved on fees stays yours and compounds.",
+      "book": "The Little Book of Common Sense Investing",
+      "author": "John C. Bogle",
+      "year": "2007",
+      "note": "Islamic note: a standard index fund also holds banks and companies built on interest or haram business. Muslim investors apply the same low-cost idea through Shariah-screened index funds.",
+      "translations": {
+        "ar": {
+          "title": "اشترِ كومة القش كلها",
+          "body": "بيّن بوغل أن معظم الصناديق المُدارة بنشاط تتأخر عن السوق ككل على المدى الطويل بعد خصم الرسوم. فبدل البحث عن الإبرة، نصح بشراء كومة القش كلها: صندوق منخفض التكلفة يملك السوق بأكمله، والاحتفاظ به لعقود. فكل نسبة تُوفّرها من الرسوم تبقى لك وتتضاعف.",
+          "book": "الكتاب الصغير للاستثمار بالحس السليم",
+          "author": "جون بوغل",
+          "note": "ملاحظة شرعية: صندوق المؤشر العادي يضم أيضًا البنوك وشركات قائمة على الربا أو أنشطة محرمة، ويطبّق المستثمر المسلم الفكرة نفسها عبر صناديق مؤشرات متوافقة مع الشريعة."
+        },
+        "dr": {
+          "title": "شري الكومة ديال التبن كاملة",
+          "body": "بوغل بيّن بلي أغلب الصناديق اللي كيختار ليها شي مسيّر الأسهم، كيبقاو مور السوق كامل على المدى الطويل من بعد ما تحيد المصاريف. عوض ما تقلب على الإبرة، نصح تشري الكومة كاملة: صندوق رخيص فيه السوق كامل، وتخليه عندك سنين طويلة. كل نسبة كتوفّرها فالمصاريف كتبقى ليك وكتكبر.",
+          "note": "ملاحظة شرعية: صندوق المؤشر العادي فيه حتى البنوك وشركات مبنية على الربا ولا على حوايج حرام. المسلم يقدر يطبّق نفس الفكرة بصناديق مؤشرات متوافقة مع الشريعة."
+        }
+      }
+    },
+    {
+      "id": "wholebrain-engage",
+      "category": "family",
+      "lang": "en",
+      "title": "Engage, don't enrage",
+      "body": "Siegel and Bryson describe a thinking 'upstairs' brain and a reactive 'downstairs' brain. Barked orders in a tense moment trigger the downstairs brain and a fight. Instead, engage the upstairs brain: ask questions, offer options, invite the child to help find a solution.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "أشرِكه ولا تستفزّه",
+          "body": "يصف سيغل وبرايسون دماغًا «علويًا» يفكّر ودماغًا «سفليًا» يتفاعل بسرعة. الأوامر الحادة في لحظة توتر تُثير الدماغ السفلي فتبدأ المواجهة. بدلًا من ذلك، أشرِك الدماغ العلوي: اسأل، واعرض خيارات، وادعُ الطفل إلى المساعدة في إيجاد الحل.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "شاركو، ما تستفزّوش",
+          "body": "سيغل وبرايسون كيوصفو دماغ «فوقاني» كيفكر، ودماغ «تحتاني» كيرد بالزربة. ملي كتعطي أوامر بالغوات فوقت التوتر، كتفيّق الدماغ التحتاني وكتبدا الحرب. عوض هادشي، خاطب الدماغ الفوقاني: سولو، عطيه اختيارات، وطلب منو يعاونك تلقاو الحل."
+        }
+      }
+    },
+    {
+      "id": "siblings-dont-compare",
+      "category": "family",
+      "lang": "en",
+      "title": "Don't compare siblings",
+      "body": "Faber and Mazlish warn that comparing children, even favourably, feeds rivalry: 'Why can't you be like your sister?' breeds resentment, and 'You're the tidy one' pressures both. Instead, describe what you see in this child alone: what he did, and what's needed now.",
+      "book": "Siblings Without Rivalry",
+      "author": "Adele Faber & Elaine Mazlish",
+      "year": "1987",
+      "translations": {
+        "ar": {
+          "title": "لا تقارن بين الإخوة",
+          "body": "تحذّر فابر ومازليش من أن مقارنة الأطفال، ولو كانت مدحًا، تُغذّي التنافس بينهم: فعبارة «لماذا لا تكون مثل أختك؟» تزرع الضغينة، و«أنت المرتّب» تضغط على الاثنين. بدلًا من ذلك، صِف ما تراه في هذا الطفل وحده: ما فعله، وما المطلوب الآن.",
+          "book": "إخوة بلا تنافس",
+          "author": "أديل فابر وإيلين مازليش"
+        },
+        "dr": {
+          "title": "ما تقارنش بين الدراري",
+          "body": "فابر ومازليش كيحذّرو بلي المقارنة بين الدراري، واخا تكون مدح، كتشعل الغيرة بيناتهم: «علاش ما تكونش بحال ختك؟» كتزرع الحقد، و«نتا هو اللي منظّم» كتضغط على بجوج. عوض هادشي، وصف داكشي اللي كتشوف فهاد الدري بوحدو: شنو دار، وشنو خاصو يدير دابا."
+        }
+      }
+    },
+    {
+      "id": "gettingtoyes-interests",
+      "category": "people",
+      "lang": "en",
+      "title": "Interests, not positions",
+      "body": "Two men argue in a library: one wants the window open, the other closed. The librarian asks why. One wants fresh air, the other wants no draft, so she opens a window in the next room. Fisher and Ury's lesson: behind every position is an interest, and interests often fit together where positions clash.",
+      "book": "Getting to Yes",
+      "author": "Roger Fisher & William Ury",
+      "year": "1981",
+      "translations": {
+        "ar": {
+          "title": "المصالح لا المواقف",
+          "body": "رجلان يتشاجران في مكتبة: أحدهما يريد النافذة مفتوحة والآخر مغلقة. تسأل أمينة المكتبة عن السبب: الأول يريد هواءً نقيًا، والثاني لا يريد تيارًا باردًا، فتفتح نافذة في الغرفة المجاورة. درس فيشر ويوري: وراء كل موقف مصلحة، والمصالح كثيرًا ما تتوافق حيث تتصادم المواقف.",
+          "book": "الوصول إلى نعم",
+          "author": "روجر فيشر وويليام يوري"
+        },
+        "dr": {
+          "title": "المصلحة ماشي الموقف",
+          "body": "جوج رجال كيتخاصمو فمكتبة: واحد بغا الشرجم محلول والآخر بغاه مسدود. المسؤولة على المكتبة سولاتهم علاش: الأول بغا الهوا، والثاني ما بغاش البرد يضربو، فحلّات شرجم فالبيت اللي حداهم. الدرس ديال فيشر ويوري: مور كل موقف كاينة مصلحة، والمصالح بزاف ديال المرات كيتفاهمو فين المواقف كيتصادمو."
+        }
+      }
+    },
+    {
+      "id": "crucial-conversations-safety",
+      "category": "people",
+      "lang": "en",
+      "title": "When talk turns ugly, restore safety",
+      "body": "When stakes are high and emotions strong, people drift to silence or to attack. The authors read both as a sign the other person no longer feels safe. Step out of the topic, restore safety by showing you share a goal and respect them, then return to the issue.",
+      "book": "Crucial Conversations",
+      "author": "Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler",
+      "year": "2002",
+      "translations": {
+        "ar": {
+          "title": "حين يحتدّ الحوار، أعِد الأمان",
+          "body": "حين تكون المخاطر عالية والمشاعر قوية، ينجرف الناس إلى الصمت أو إلى الهجوم. ويرى المؤلفون في الحالتين علامة على أن الطرف الآخر لم يعد يشعر بالأمان. اخرج قليلًا من الموضوع، وأعِد الأمان بإظهار أن هدفكما مشترك وأنك تحترمه، ثم عُد إلى المسألة.",
+          "book": "حوارات حاسمة",
+          "author": "كيري باترسون وجوزيف غريني ورون ماكميلان وآل سويتزلر"
+        },
+        "dr": {
+          "title": "ملي تسخن الهضرة، رجّع الأمان",
+          "body": "ملي كيكون الموضوع مهم والأعصاب طالعة، الناس يا إما كيسكتو يا إما كيهجمو. الكتّاب كيشوفو فبجوج علامة بلي الآخر ما بقاش حاس بالأمان. خرج شوية من الموضوع، ورجّع الأمان: بيّن ليه بلي الهدف ديالكم واحد وبلي كتحترمو، ومن بعد رجع للمشكل."
+        }
+      }
+    },
+    {
+      "id": "munger-invert",
+      "category": "mind",
+      "lang": "en",
+      "title": "Invert, always invert",
+      "body": "Charlie Munger borrowed a mathematician's advice: invert, always invert. Instead of only asking how to succeed, ask what would guarantee failure, then avoid it. In one graduation talk he listed sure routes to misery, like envy, resentment and unreliability. Avoiding stupidity is often easier than chasing brilliance.",
+      "book": "Poor Charlie's Almanack",
+      "author": "Charlie Munger",
+      "year": "2005",
+      "translations": {
+        "ar": {
+          "title": "اقلب المسألة دائمًا",
+          "body": "أخذ تشارلي منغر نصيحة عالم رياضيات: اقلب المسألة، اقلبها دائمًا. بدل أن تسأل فقط كيف تنجح، اسأل ما الذي يضمن الفشل ثم تجنّبه. وفي خطاب تخرّج عدّد طرقًا مضمونة إلى التعاسة، كالحسد والضغينة وعدم الوفاء بالكلمة. فتجنّب الحماقة غالبًا أسهل من مطاردة العبقرية.",
+          "book": "تقويم تشارلي المسكين",
+          "author": "تشارلي منغر"
+        },
+        "dr": {
+          "title": "قلب المسألة ديما",
+          "body": "تشارلي منغر خدا نصيحة من عالم ديال الرياضيات: قلب المسألة، ديما قلبها. ماشي غير تسول كيفاش ننجح، سول شنو اللي غادي يضمن ليا الفشل وبعد منو. وفواحد الخطبة ديال التخرج عدّ طرق مضمونة للتعاسة، بحال الحسد والحقد وقلة الكلمة. تبعد من التبرهيش غالبًا أسهل من أنك تجري مور العبقرية."
+        }
+      }
+    },
+    {
+      "id": "brooks-conceptual-integrity",
+      "category": "tech",
+      "lang": "en",
+      "title": "One mind, one design",
+      "body": "Brooks called conceptual integrity the most important consideration in system design. A system that reflects one coherent set of ideas is easier to use and learn than one stuffed with good but unrelated features. That's why he wanted design decisions in the hands of one architect, or a few in close agreement.",
+      "book": "The Mythical Man-Month",
+      "author": "Fred Brooks",
+      "year": "1975",
+      "translations": {
+        "ar": {
+          "title": "عقل واحد، تصميم واحد",
+          "body": "اعتبر بروكس أن السلامة المفاهيمية أهم اعتبار في تصميم الأنظمة. فالنظام الذي يعكس مجموعة واحدة متماسكة من الأفكار أسهل في الاستخدام والتعلم من نظام محشوّ بميزات جيدة لكنها غير مترابطة. ولذلك أراد أن تكون قرارات التصميم بيد مهندس معماري واحد، أو قلة متفقة تمامًا.",
+          "book": "شهر الرجل الأسطوري",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "راس واحد، تصميم واحد",
+          "body": "بروكس قال بلي الانسجام ديال الفكرة هو أهم حاجة فتصميم أي نظام. النظام المبني على مجموعة وحدة ديال الأفكار متماسكة ساهل تستعملو وتتعلمو، كثر من نظام عامر بميزات مزيانين ولكن ما عندهم علاقة ببعضهم. داكشي علاش بغا قرارات التصميم تكون فيد مهندس واحد، ولا شي قلة متفقين مزيان."
+        }
+      }
+    },
+    {
+      "id": "ousterhout-deep-modules",
+      "category": "tech",
+      "lang": "en",
+      "title": "Make modules deep",
+      "body": "Ousterhout argues the best modules are deep: a simple interface hiding a lot of functionality, like Unix file I/O, where a handful of calls cover a huge amount of work. Shallow modules, whose interfaces are nearly as complex as what they do, add cost without hiding anything. Fight complexity by hiding it.",
+      "book": "A Philosophy of Software Design",
+      "author": "John Ousterhout",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "اجعل الوحدات عميقة",
+          "body": "يرى أوسترهاوت أن أفضل الوحدات البرمجية هي العميقة: واجهة بسيطة تُخفي وظائف كثيرة، مثل التعامل مع الملفات في يونكس، حيث تختبئ أعمال ضخمة خلف بضع دوال. أما الوحدات الضحلة، التي تكاد واجهتها تكون بتعقيد ما تفعله، فتضيف كلفة دون أن تُخفي شيئًا. حارب التعقيد بإخفائه.",
+          "book": "فلسفة تصميم البرمجيات",
+          "author": "جون أوسترهاوت"
+        },
+        "dr": {
+          "title": "خلّي الموديلات عميقة",
+          "body": "أوسترهاوت كيقول بلي أحسن الموديلات هوما العميقين: واجهة ساهلة مخبية موراها خدمة كبيرة، بحال الفيشيات فيونكس، شي دوال قلال وموراهم خدمة ضخمة. أما الموديلات السطحيين، اللي الواجهة ديالهم معقدة تقريبًا قد داكشي اللي كيديرو، كيزيدو التكلفة بلا ما يخبيو والو. حارب التعقيد بأنك تخبيه."
+        }
+      }
+    },
+    {
+      "id": "drucker-know-your-time",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Know where your time goes",
+      "body": "Drucker observed that effective executives don't start with their tasks but with their time. First record where it actually goes, since memory is a poor guide. Then cut what doesn't need doing, and gather what's left into large uninterrupted blocks. Time is the scarcest resource: it can't be stored or replaced.",
+      "book": "The Effective Executive",
+      "author": "Peter F. Drucker",
+      "year": "1967",
+      "translations": {
+        "ar": {
+          "title": "اعرف أين يذهب وقتك",
+          "body": "لاحظ دراكر أن المديرين الفعّالين لا يبدؤون بمهامهم بل بوقتهم. أولًا سجّل أين يذهب فعلًا، فالذاكرة دليل ضعيف. ثم احذف ما لا داعي لفعله، واجمع ما تبقى في كتل كبيرة دون مقاطعة. فالوقت أندر الموارد: لا يُخزَّن ولا يُعوَّض.",
+          "book": "المدير الفعّال",
+          "author": "بيتر دراكر"
+        },
+        "dr": {
+          "title": "عرف فين كيمشي ليك الوقت",
+          "body": "دراكر لاحظ بلي المسؤولين الناجحين ما كيبداوش بالمهام ديالهم، كيبداو بالوقت. اللول قيّد فين كيمشي بالصح، حيت الذاكرة ما كتعطيكش الحقيقة. من بعد حيد داكشي اللي ما محتاجش يتدار، وجمع اللي بقا فوقت طويل بلا تقطاع. الوقت هو أندر حاجة: ما كيتخزنش وما كيتعوضش."
+        }
+      }
+    },
+    {
+      "id": "goodtogreat-stockdale",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Faith and brutal facts",
+      "body": "Admiral Jim Stockdale spent over seven years as a prisoner of war. He told Collins the optimists who kept setting dates for their release broke as each date passed. Stockdale never lost faith he would get out, yet faced the brutal facts of his situation. Great companies, Collins found, hold both at once.",
+      "book": "Good to Great",
+      "author": "Jim Collins",
+      "year": "2001",
+      "translations": {
+        "ar": {
+          "title": "اليقين بالنجاة ومواجهة الحقائق",
+          "body": "قضى الأميرال جيم ستوكديل أكثر من سبع سنوات أسير حرب. وأخبر كولينز أن المتفائلين الذين ظلوا يحددون مواعيد لخروجهم انكسروا كلما مرّ موعد. أما هو فلم يفقد يقينه بأنه سيخرج، مع مواجهته لحقائق وضعه القاسية. ووجد كولينز أن الشركات العظيمة تجمع الأمرين معًا.",
+          "book": "من جيد إلى عظيم",
+          "author": "جيم كولينز"
+        },
+        "dr": {
+          "title": "اليقين ومواجهة الواقع",
+          "body": "الأميرال جيم ستوكديل دوّز كثر من سبع سنين أسير حرب. وقال لكولينز بلي المتفائلين اللي كانو كيحددو تواريخ للخروج تهرّسو ملي كان كيدوز كل تاريخ. أما هو عمرو ما فقد اليقين بلي غادي يخرج، ولكن كان كيواجه الواقع القاسي كيف ما هو. وكولينز لقى بلي الشركات الكبيرة كتجمع بجوج فنفس الوقت."
         }
       }
     }
