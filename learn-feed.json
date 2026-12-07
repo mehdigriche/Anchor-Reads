@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-07",
   "cards": [
     {
@@ -3454,6 +3454,441 @@
         "dr": {
           "title": "مركز العالم كان فطريق الحرير",
           "body": "بيتر فرانكوبان كيشوف بلي مركز العالم فأغلب التاريخ ما كانش أوروبا، كان هو البلدان اللي كتربط الشرق بالغرب، من شرق البحر الأبيض المتوسط حتى لآسيا الوسطى. مدن بحال بغداد وسمرقند ومرو كانو كيجبدو التجارة والعلماء والأفكار. ومن تما، الطلوع ديال أوروبا كيبان غير فصل متأخر، ماشي القصة كاملة."
+        }
+      }
+    },
+    {
+      "id": "ibnjawzi-idle-visits",
+      "category": "mind",
+      "lang": "ar",
+      "title": "أعمال خفيفة لأوقات الزيارات",
+      "body": "رأى ابن الجوزي أن أكثر الناس يدفعون الزمان دفعًا بحديث لا ينفع أو نوم طويل. ولمّا لم يستطع ترك لقاء الزوار، أعدّ لأوقاتهم أعمالًا لا تمنع الحديث: قطع الورق، وبري الأقلام، وحزم الدفاتر. فإن لم تملك وقتك كله، فلا تترك الوقت الضائع يضيع كله.",
+      "book": "صيد الخاطر",
+      "author": "ابن الجوزي",
+      "translations": {
+        "en": {
+          "title": "Light tasks for idle visits",
+          "body": "Ibn al-Jawzi saw that most people simply push time away with useless talk or long sleep. Since he couldn't avoid visitors, he kept tasks ready that didn't stop the conversation: cutting paper, sharpening pens and binding notebooks. If you can't control all your time, don't let the idle parts go entirely to waste.",
+          "book": "Sayd al-Khatir",
+          "author": "Ibn al-Jawzi"
+        },
+        "dr": {
+          "title": "خدمة خفيفة لوقت الزيارات",
+          "body": "ابن الجوزي شاف بلي أغلب الناس غير كيدوّزو الوقت بهضرة ما فيها فايدة ولا بنعاس طويل. وحيت ما قدرش يهرب من الزوار، وجّد لوقتهم خدمات ما كتمنعش الهضرة: يقطع الورق، يبري الأقلام، ويجمع الدفاتر. إلا ما قدرتيش تملك الوقت ديالك كامل، على الأقل ما تخليش الوقت الخاوي يمشي كامل خسارة."
+        }
+      }
+    },
+    {
+      "id": "nawawi40-love-for-brother",
+      "category": "islam",
+      "lang": "ar",
+      "title": "أحبّ لأخيك ما تحب لنفسك",
+      "body": "في الحديث الثالث عشر من الأربعين النووية، وهو متفق عليه، قال النبي ﷺ: «لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ». فهو مقياس بسيط في كل معاملة: هل تحب أن يُعامَل أخوك بما تحب أن تُعامَل به؟",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Love for your brother what you love",
+          "body": "The thirteenth hadith in al-Nawawi's Forty, reported by al-Bukhari and Muslim: \"None of you truly believes until he loves for his brother what he loves for himself.\" It is a simple measure for every dealing: do you want for your brother the same treatment you want for yourself?",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "بغي لخوك اللي كتبغي لراسك",
+          "body": "فالحديث التالت عشر من الأربعين النووية، واللي رواه البخاري ومسلم، قال النبي ﷺ: «لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ». هادا ميزان ساهل فكل معاملة: واش كتبغي لخوك نفس المعاملة اللي كتبغيها لراسك؟"
+        }
+      }
+    },
+    {
+      "id": "saadi-doing-good",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الإحسان إلى الناس يطرد الهم",
+      "body": "يعدّ الشيخ السعدي الإحسان إلى الخلق بالقول والفعل من أعظم أسباب انشراح الصدر وزوال الهم. فالله يدفع عن المحسن الهموم بحسب إحسانه، والمعطي ينال من الراحة أكثر مما يعطي. فإذا ضاق صدرك، فابحث عن أحد تنفعه.",
+      "book": "الوسائل المفيدة للحياة السعيدة",
+      "author": "عبد الرحمن السعدي",
+      "translations": {
+        "en": {
+          "title": "Doing good drives away worry",
+          "body": "Sheikh al-Sa'di counts doing good to people, in word and deed, among the greatest causes of an open heart and relief from worry. Allah lifts worries from the one who does good according to the good he does, and the giver gains more peace than he gives. When your chest feels tight, look for someone to help.",
+          "book": "Al-Wasa'il al-Mufida lil-Hayat al-Sa'ida",
+          "author": "Abd al-Rahman al-Sa'di"
+        },
+        "dr": {
+          "title": "الخير مع الناس كيطرد الهم",
+          "body": "الشيخ السعدي كيحسب الإحسان للناس، بالكلمة وبالفعل، من أكبر الأسباب اللي كتريّح القلب وكتحيّد الهم. الله كيحيّد الهموم على اللي كيدير الخير على قد الخير اللي دار، واللي كيعطي كيربح راحة كثر من داكشي اللي عطى. إلا تضايقتي، قلّب على شي واحد تنفعو."
+        }
+      }
+    },
+    {
+      "id": "ibnhazm-opponent-place",
+      "category": "people",
+      "lang": "ar",
+      "title": "ضع نفسك مكان خصمك",
+      "body": "ينصح ابن حزم من أراد الإنصاف أن يتخيّل نفسه في مكان خصمه، فعندها يظهر له وجه ظلمه وتعسّفه. فنحن نرى حجّتنا واضحة وحجّة غيرنا ضعيفة، ما دمنا ننظر من مكاننا وحده.",
+      "book": "الأخلاق والسير في مداواة النفوس",
+      "author": "ابن حزم الأندلسي",
+      "translations": {
+        "en": {
+          "title": "Stand where your opponent stands",
+          "body": "Ibn Hazm advises anyone who wants to be fair to imagine himself in his opponent's place: only then does his own unfairness become visible to him. As long as we look only from where we stand, our own case seems clear and the other side's seems weak.",
+          "book": "Al-Akhlaq wa al-Siyar",
+          "author": "Ibn Hazm al-Andalusi"
+        },
+        "dr": {
+          "title": "حط راسك فبلاصة خصمك",
+          "body": "ابن حزم كينصح اللي بغا يكون منصف يتخيّل راسو فبلاصة الخصم ديالو، تما عاد كيبان ليه فين ظلم وفين تعسّف. مادام كنشوفو غير من البلاصة ديالنا، الحجة ديالنا كتبان واضحة والحجة ديال الآخر كتبان ضعيفة."
+        }
+      }
+    },
+    {
+      "id": "ibnhazm-virtue-of-knowledge",
+      "category": "mind",
+      "lang": "ar",
+      "title": "لو لم يكن للعلم فضل إلا هذا",
+      "body": "يقول ابن حزم إنه لو لم يكن من فضل العلم إلا أن الجهّال يهابونك ويُجلّونك، وأن العلماء يحبونك ويكرمونك، لكان ذلك سببًا كافيًا لطلبه. فكيف وفضله في الدنيا والآخرة أعظم من ذلك بكثير؟",
+      "book": "الأخلاق والسير في مداواة النفوس",
+      "author": "ابن حزم الأندلسي",
+      "translations": {
+        "en": {
+          "title": "If knowledge offered only this",
+          "body": "Ibn Hazm says that even if the only benefit of knowledge were that the ignorant respect you and the learned love and honour you, that alone would be reason enough to seek it. How much more, then, when its benefit in this world and the next is far greater?",
+          "book": "Al-Akhlaq wa al-Siyar",
+          "author": "Ibn Hazm al-Andalusi"
+        },
+        "dr": {
+          "title": "واخا ما يكون للعلم غير هادي",
+          "body": "ابن حزم كيقول: واخا ما تكون فالعلم حتى فايدة غير أن الجاهلين كيحتارموك وكيقدّروك، والعلماء كيبغيوك وكيكرموك، كانت تكفي باش تقلّب عليه. وكيفاش ملي الفضل ديالو فالدنيا والآخرة كبر من هادشي بزاف؟"
+        }
+      }
+    },
+    {
+      "id": "idrisi-nuzhat",
+      "category": "history",
+      "lang": "ar",
+      "title": "خريطة العالم من سبتة إلى صقلية",
+      "body": "وُلد الشريف الإدريسي في سبتة، ودعاه روجر الثاني ملك صقلية ليصف له العالم. فجمع أخبار الرحّالة والتجّار سنين طويلة، ولم يُثبت إلا ما اتفقت عليه رواياتهم، ثم أتمّ سنة 1154 كتاب «نزهة المشتاق في اختراق الآفاق» مع خريطة للعالم بقيت مرجعًا قرونًا.",
+      "book": "نزهة المشتاق في اختراق الآفاق",
+      "author": "الشريف الإدريسي",
+      "year": "1154",
+      "translations": {
+        "en": {
+          "title": "Mapping the world from Ceuta to Sicily",
+          "body": "Al-Sharif al-Idrisi, born in Ceuta, was invited by King Roger II of Sicily to describe the world. He gathered the reports of travellers and merchants for years, keeping only what their accounts agreed on, and in 1154 completed Nuzhat al-Mushtaq with a world map that remained a reference for centuries.",
+          "book": "Nuzhat al-Mushtaq",
+          "author": "Al-Sharif al-Idrisi"
+        },
+        "dr": {
+          "title": "خريطة العالم من سبتة حتى لصقلية",
+          "body": "الشريف الإدريسي تزاد فسبتة، وعيّط عليه روجر التاني ملك صقلية باش يوصف ليه العالم. جمع الأخبار ديال الرحالة والتجار سنين طويلة، وما كتب غير داكشي اللي تافقو عليه، وفعام 1154 كمّل «نزهة المشتاق» مع خريطة ديال العالم بقات مرجع قرون."
+        }
+      }
+    },
+    {
+      "id": "naval-code-leverage",
+      "category": "money",
+      "lang": "en",
+      "title": "Code is leverage nobody has to grant",
+      "body": "Naval Ravikant argues you won't get rich renting out your time; you need ownership and leverage. Labour and capital need someone's permission, but code and media don't: an app or a piece of writing can work for thousands of people while you sleep. Build things that earn without your hours.",
+      "book": "The Almanack of Naval Ravikant",
+      "author": "Eric Jorgenson",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "الكود رافعة لا تحتاج إذنًا",
+          "body": "يرى نافال رافيكانت أنك لن تصبح غنيًا ببيع وقتك بالساعة، بل تحتاج إلى ملكية ورافعة. فالعمّال ورأس المال يحتاجان إلى إذن أحد، أما الكود والمحتوى فلا: تطبيق أو مقال يمكن أن يخدم آلاف الناس وأنت نائم. فاصنع أشياء تكسب دون ساعاتك.",
+          "book": "تقويم نافال رافيكانت",
+          "author": "إريك جورغنسون"
+        },
+        "dr": {
+          "title": "الكود رافعة ما كتحتاجش الإذن",
+          "body": "نافال رافيكانت كيقول بلي ما غاديش تغنى إلا كنتي غير كتكري الوقت ديالك بالساعة؛ خاصك الملكية والرافعة. الخدامة والرأسمال خاصهم الإذن ديال شي حد، ولكن الكود والمحتوى لا: أبليكاسيون ولا مقال يقدر يخدم آلاف الناس وانت ناعس. صايب حوايج كيربحو بلا ما ياكلو السوايع ديالك."
+        }
+      }
+    },
+    {
+      "id": "fisher-scuttlebutt",
+      "category": "money",
+      "lang": "en",
+      "title": "Ask around before you buy",
+      "body": "Philip Fisher's 'scuttlebutt' method: before buying shares in a company, talk to its customers, suppliers, competitors and former employees. Put together, these people reveal how good the business and its management really are, far better than the annual report alone.",
+      "book": "Common Stocks and Uncommon Profits",
+      "author": "Philip Fisher",
+      "year": "1958",
+      "translations": {
+        "ar": {
+          "title": "اسأل قبل أن تشتري",
+          "body": "طريقة «القيل والقال» عند فيليب فيشر: قبل أن تشتري أسهم شركة، تحدّث إلى عملائها ومورّديها ومنافسيها وموظفيها السابقين. فما يقوله هؤلاء مجتمعين يكشف حقيقة جودة الشركة وإدارتها أفضل بكثير من التقرير السنوي وحده.",
+          "book": "أسهم عادية وأرباح غير عادية",
+          "author": "فيليب فيشر"
+        },
+        "dr": {
+          "title": "سوّل قبل ما تشري",
+          "body": "الطريقة ديال فيليب فيشر سمّاها «القيل والقال»: قبل ما تشري أسهم فشي شركة، هضر مع الكليان ديالها، والموردين، والمنافسين، والناس اللي خدمو فيها قبل. داكشي اللي كيقولوه هادو كاملين كيبيّن واش الشركة والإدارة ديالها مزيانين بصح، حسن بزاف من التقرير السنوي بوحدو."
+        }
+      }
+    },
+    {
+      "id": "payne-simplicity",
+      "category": "family",
+      "lang": "en",
+      "title": "Children drown in too much",
+      "body": "Kim John Payne argues many children are overwhelmed: too many toys, too many choices, too many activities, too much adult information, all too fast. His remedy is to simplify four layers: the home environment, daily rhythm, the schedule, and filtering out the adult world. Less clutter gives children room to play and settle.",
+      "book": "Simplicity Parenting",
+      "author": "Kim John Payne",
+      "year": "2009",
+      "translations": {
+        "ar": {
+          "title": "الأطفال يغرقون في الكثرة",
+          "body": "يرى كيم جون باين أن كثيرًا من الأطفال مُثقلون: ألعاب كثيرة، وخيارات كثيرة، وأنشطة كثيرة، ومعلومات الكبار، وكل ذلك بسرعة. وعلاجه تبسيط أربع طبقات: بيئة البيت، وإيقاع اليوم، وجدول الأنشطة، وحجب عالم الكبار عنهم. فقلة الزحام تمنح الطفل مساحة ليلعب ويهدأ.",
+          "book": "التربية بالبساطة",
+          "author": "كيم جون باين"
+        },
+        "dr": {
+          "title": "الدراري غارقين فالكثرة",
+          "body": "كيم جون باين كيشوف بلي بزاف ديال الدراري تقال عليهم الحال: لعب بزاف، اختيارات بزاف، أنشطة بزاف، ومعلومات ديال الكبار، وكلشي بالزربة. الدوا ديالو هو تبسّط ربعة ديال الحوايج: الدار، الإيقاع ديال النهار، البرنامج، وتبعّد عليهم الدنيا ديال الكبار. ملي كيقل الزحام، الدري كيلقى بلاصة يلعب ويرتاح."
+        }
+      }
+    },
+    {
+      "id": "gottman-contempt",
+      "category": "family",
+      "lang": "en",
+      "title": "Contempt is the marriage killer",
+      "body": "John Gottman studied couples for decades and named four habits that predict a marriage will fail: criticism, contempt, defensiveness and stonewalling. Of these, contempt, such as mockery, sarcasm and eye-rolling, is the strongest sign of trouble. Its antidote is a habit of noticing and saying what you appreciate in your spouse.",
+      "book": "The Seven Principles for Making Marriage Work",
+      "author": "John Gottman & Nan Silver",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "الاحتقار قاتل الزواج",
+          "body": "درس جون غوتمان الأزواج عقودًا، وحدّد أربع عادات تنبئ بفشل الزواج: النقد، والاحتقار، والدفاعية، والتجاهل والانسحاب. وأقواها دلالة على الخطر الاحتقار، كالسخرية والتهكم ورفع العينين استخفافًا. وعلاجه أن تعتاد ملاحظة ما تقدّره في شريكك وأن تقوله له.",
+          "book": "المبادئ السبعة لإنجاح الزواج",
+          "author": "جون غوتمان ونان سيلفر"
+        },
+        "dr": {
+          "title": "الاحتقار كيقتل الزواج",
+          "body": "جون غوتمان قرا على الأزواج عشرات السنين، ولقى ربعة ديال العادات كيبيّنو بلي الزواج غادي يفشل: الانتقاد، الاحتقار، الدفاع على راسك ديما، والسكات والهروب من الهضرة. وأخطرهم هو الاحتقار، بحال التقشاب والتمسخير وتقلاب العينين. والدوا ديالو أنك تعوّد راسك تشوف شنو كيعجبك فشريكك وتقولهولو."
+        }
+      }
+    },
+    {
+      "id": "radical-candor",
+      "category": "people",
+      "lang": "en",
+      "title": "Care personally, challenge directly",
+      "body": "Kim Scott says good feedback needs two things at once: caring about the person and being willing to tell them hard truths. Challenge without care becomes obnoxious aggression. Care without challenge becomes 'ruinous empathy', the most common failure, where you stay silent to be nice and the person never improves.",
+      "book": "Radical Candor",
+      "author": "Kim Scott",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "اهتمّ بصدق، وواجه بوضوح",
+          "body": "تقول كيم سكوت إن الملاحظة الجيدة تحتاج أمرين معًا: أن تهتم بالشخص، وأن تكون مستعدًا لمصارحته بالحقائق الصعبة. فالمواجهة بلا اهتمام تصير عدوانية بغيضة، والاهتمام بلا مواجهة يصير «تعاطفًا مدمّرًا»، وهو الخطأ الأكثر شيوعًا: تسكت لتكون لطيفًا، فلا يتحسن الشخص أبدًا.",
+          "book": "الصراحة الجذرية",
+          "author": "كيم سكوت"
+        },
+        "dr": {
+          "title": "تهلّا بصح، وقول الحقيقة بالواضح",
+          "body": "كيم سكوت كتقول بلي الملاحظة المزيانة خاصها جوج حوايج فنفس الوقت: تكون كتهتم بالشخص، وتكون مستعد تقول ليه الحقيقة الصعيبة. الصراحة بلا اهتمام كتولّي عدوانية خايبة. والاهتمام بلا صراحة كيولّي «تعاطف كيخرّب»، وهادي هي الغلطة اللي كتوقع بزاف: كتسكت باش تبان ظريف، والشخص عمرو ما كيتحسّن."
+        }
+      }
+    },
+    {
+      "id": "meyer-low-high-context",
+      "category": "people",
+      "lang": "en",
+      "title": "Say it plainly in mixed teams",
+      "body": "Erin Meyer maps cultures from low-context, where good communication is explicit and repeated, to high-context, where much is left implied and read between the lines. Each side can find the other rude or vague. In a team that mixes cultures, she advises defaulting to the explicit style and confirming in writing.",
+      "book": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "في الفرق المختلطة، قلها بوضوح",
+          "body": "ترتّب إرين ماير الثقافات من «منخفضة السياق»، حيث التواصل الجيد صريح ومكرّر، إلى «عالية السياق»، حيث يُترك كثير من المعنى ضمنيًا ويُقرأ بين السطور. وقد يرى كل طرف الآخر فظًّا أو غامضًا. وفي فريق متعدد الثقافات تنصح باعتماد الأسلوب الصريح وتأكيد الاتفاق كتابة.",
+          "book": "خريطة الثقافات",
+          "author": "إرين ماير"
+        },
+        "dr": {
+          "title": "فالفرقة المخلطة، قولها بالواضح",
+          "body": "إرين ماير كترتّب الثقافات من اللي التواصل فيها صريح ومعاود، للي بزاف ديال المعنى فيها كيبقى مفهوم بلا ما يتقال وكيتقرا بين السطور. وكل جيهة تقدر تشوف الأخرى قاصحة ولا مضبّبة. وفشي فرقة فيها ثقافات مخلطة، كتنصح تمشي ديما بالأسلوب الواضح وتأكد الاتفاق بالكتابة."
+        }
+      }
+    },
+    {
+      "id": "duke-resulting",
+      "category": "mind",
+      "lang": "en",
+      "title": "Don't judge a decision by its result",
+      "body": "Former poker champion Annie Duke calls it 'resulting': judging a decision only by how it turned out. A good decision can end badly through bad luck, and a reckless one can end well. To learn, look at what you knew and how you reasoned at the time, not just at the outcome.",
+      "book": "Thinking in Bets",
+      "author": "Annie Duke",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "لا تحكم على القرار بنتيجته",
+          "body": "تسمّي بطلة البوكر السابقة آني ديوك هذا الخطأ «الحكم بالنتيجة»: أن تقيّم القرار بما انتهى إليه فقط. فالقرار الجيد قد ينتهي بسوء لسوء الحظ، والقرار المتهور قد ينتهي بخير. ولكي تتعلم، انظر إلى ما كنت تعرفه وكيف فكّرت وقتها، لا إلى النتيجة وحدها.",
+          "book": "التفكير بالرهانات",
+          "author": "آني ديوك"
+        },
+        "dr": {
+          "title": "ما تحكمش على القرار بالنتيجة ديالو",
+          "body": "آني ديوك، اللي كانت بطلة فالبوكر، كتسمي هاد الغلطة «الحكم بالنتيجة»: تقيّم القرار غير بفين سالا. القرار المزيان يقدر يسالي خايب بسبب الزهر، والقرار المتهوّر يقدر يسالي مزيان. باش تتعلم، شوف شنو كنتي عارف وكيفاش فكّرتي فداك الوقت، ماشي غير النتيجة."
+        }
+      }
+    },
+    {
+      "id": "epstein-kind-wicked",
+      "category": "mind",
+      "lang": "en",
+      "title": "Kind and wicked learning worlds",
+      "body": "David Epstein contrasts 'kind' learning environments, like chess or golf, where patterns repeat and feedback is quick and accurate, with 'wicked' ones, where rules are unclear and feedback is late or misleading. Early narrow practice works well in kind worlds. Most real work is wicked, and there broad experience and analogies from other fields help more.",
+      "book": "Range",
+      "author": "David Epstein",
+      "year": "2019",
+      "translations": {
+        "ar": {
+          "title": "عوالم تعلّم سهلة وأخرى خادعة",
+          "body": "يقارن ديفيد إبستين بين بيئات تعلّم «لطيفة»، مثل الشطرنج والغولف، حيث تتكرر الأنماط وتأتي التغذية الراجعة سريعة ودقيقة، وبيئات «خادعة» قواعدها غامضة وتغذيتها متأخرة أو مضلّلة. التخصص المبكر ينجح في الأولى، أما معظم العمل الحقيقي فمن النوع الثاني، وفيه تنفع الخبرة الواسعة والتشبيهات من مجالات أخرى أكثر.",
+          "book": "المدى",
+          "author": "ديفيد إبستين"
+        },
+        "dr": {
+          "title": "دنيا التعلم الساهلة والدنيا الغدّارة",
+          "body": "ديفيد إبستين كيقارن بين بلايص ساهلين للتعلم، بحال الشطرنج والغولف، فين الأنماط كتعاود والرد كيجيك دغيا ومضبوط، وبلايص غدّارين، القواعد فيهم مضبّبة والرد كيتعطّل ولا كيغلّطك. التخصص بكري كينفع فاللولين، ولكن أغلب الخدمة الحقيقية من النوع التاني، وتما الخبرة الواسعة والتشبيه من ميادين أخرى كينفعو كثر."
+        }
+      }
+    },
+    {
+      "id": "cleanarch-dependency-rule",
+      "category": "tech",
+      "lang": "en",
+      "title": "Dependencies point toward the core",
+      "body": "Robert C. Martin's dependency rule: source code dependencies must point inward, toward the business rules. The core logic should know nothing about the UI, the database or the framework. Then you can swap a screen, a storage layer or even a whole platform without rewriting what the app actually does.",
+      "book": "Clean Architecture",
+      "author": "Robert C. Martin",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "التبعيات تتجه نحو القلب",
+          "body": "قاعدة التبعية عند روبرت مارتن: يجب أن تتجه تبعيات الكود إلى الداخل، نحو قواعد العمل. فالمنطق الأساسي لا ينبغي أن يعرف شيئًا عن الواجهة أو قاعدة البيانات أو إطار العمل. عندها يمكنك تبديل شاشة أو طبقة تخزين أو حتى منصة كاملة دون إعادة كتابة ما يفعله التطبيق فعلًا.",
+          "book": "العمارة النظيفة",
+          "author": "روبرت سي. مارتن"
+        },
+        "dr": {
+          "title": "التبعيات كتمشي للقلب",
+          "body": "القاعدة ديال التبعية عند روبرت مارتن: التبعيات فالكود خاصها تمشي للداخل، لجيهة القواعد ديال البيزنس. المنطق الأساسي ما خاصو يعرف والو على الواجهة ولا الداتابيز ولا الفريمورك. هكا تقدر تبدّل شاشة، ولا طبقة ديال التخزين، ولا حتى بلاتفورم كاملة، بلا ما تعاود تكتب داكشي اللي كيدير الأبليكاسيون بصح."
+        }
+      }
+    },
+    {
+      "id": "team-topologies-conway",
+      "category": "tech",
+      "lang": "en",
+      "title": "Design teams for the architecture you want",
+      "body": "Skelton and Pais build on Conway's law: systems end up mirroring the communication structure of the teams that build them. So rather than fight it, shape the teams to match the architecture you want, a move called the 'reverse Conway manoeuvre', and keep each team's cognitive load small enough to own its part fully.",
+      "book": "Team Topologies",
+      "author": "Matthew Skelton & Manuel Pais",
+      "year": "2019",
+      "translations": {
+        "ar": {
+          "title": "صمّم الفرق على شكل البنية التي تريد",
+          "body": "ينطلق سكيلتون وبايس من قانون كونواي: الأنظمة تنتهي إلى محاكاة بنية التواصل بين الفرق التي تبنيها. فبدل مقاومته، شكّل الفرق على صورة البنية التي تريدها، وهي ما يسمى «مناورة كونواي العكسية»، واجعل العبء الذهني على كل فريق صغيرًا بما يكفي ليملك جزءه كاملًا.",
+          "book": "طوبولوجيا الفرق",
+          "author": "ماثيو سكيلتون ومانويل بايس"
+        },
+        "dr": {
+          "title": "قاد الفرق على قد البنية اللي بغيتي",
+          "body": "سكيلتون وبايس كيبنيو على قانون كونواي: السيستيمات كتولّي كتشبه للطريقة باش كيتواصلو الفرق اللي كيبنيوها. عوض ما تحارب هادشي، قاد الفرق على حساب البنية اللي بغيتي، وهادي كيسميوها «مناورة كونواي العكسية»، وخلّي الحمل الذهني على كل فرقة صغير باش تقدر تملك الجزء ديالها كامل."
+        }
+      }
+    },
+    {
+      "id": "nygard-circuit-breaker",
+      "category": "tech",
+      "lang": "en",
+      "title": "Add a circuit breaker",
+      "body": "Michael Nygard warns that integration points, the calls to other systems, are the top killer of production systems: one slow service can tie up every thread and spread failure. His circuit breaker pattern stops calling a dependency that keeps failing, fails fast instead, and tries again after a pause.",
+      "book": "Release It!",
+      "author": "Michael T. Nygard",
+      "year": "2007",
+      "translations": {
+        "ar": {
+          "title": "أضف قاطع دارة",
+          "body": "يحذّر مايكل نايغارد من أن نقاط التكامل، أي الاستدعاءات إلى أنظمة أخرى، هي أول قاتل لأنظمة الإنتاج: خدمة واحدة بطيئة قد تحجز كل الخيوط وتنشر العطل. ونمط «قاطع الدارة» يتوقف عن استدعاء خدمة تفشل مرارًا، ويفشل بسرعة بدل الانتظار، ثم يعيد المحاولة بعد مهلة.",
+          "book": "أطلقه!",
+          "author": "مايكل نايغارد"
+        },
+        "dr": {
+          "title": "زيد قاطع ديال التيار",
+          "body": "مايكل نايغارد كيحذّر بلي نقط التكامل، يعني ملي كتعيّط على سيستيمات أخرى، هي أول حاجة كتقتل السيستيمات فالبرود: سيرفيس واحد بطيء يقدر يحبس كاع الثريدات وينشر العطب. والباترن ديال «قاطع التيار» كيحبس ما يبقاش يعيّط على سيرفيس كيطيح بزاف، كيفشل دغيا عوض ما يتسنا، ومن بعد شوية كيعاود يجرب."
+        }
+      }
+    },
+    {
+      "id": "builttolast-clock-building",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Build the clock, don't tell the time",
+      "body": "Collins and Porras found that enduring companies were rarely built around one great idea or one charismatic leader. Their founders focused on 'clock building': creating an organisation with values and mechanisms that keep producing good ideas and leaders long after them. Telling the time once is impressive; building a clock lasts.",
+      "book": "Built to Last",
+      "author": "Jim Collins & Jerry Porras",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "ابنِ الساعة ولا تكتفِ بإخبار الوقت",
+          "body": "وجد كولينز وبوراس أن الشركات التي عمّرت طويلًا نادرًا ما بُنيت حول فكرة عظيمة واحدة أو قائد ملهم واحد. فقد ركّز مؤسسوها على «بناء الساعة»: إنشاء مؤسسة لها قيم وآليات تظل تُخرج أفكارًا جيدة وقادة بعد رحيلهم بزمن. إخبار الوقت مرة مُبهر، أما بناء الساعة فيدوم.",
+          "book": "بُنيت لتبقى",
+          "author": "جيم كولينز وجيري بوراس"
+        },
+        "dr": {
+          "title": "بني الساعة، ماشي غير تقول الوقت",
+          "body": "كولينز وبوراس لقاو بلي الشركات اللي عاشت بزاف قليل فين تبنات على فكرة كبيرة وحدة ولا على قائد واحد كيبهر. المؤسسين ديالها ركزو على «بني الساعة»: يديرو مؤسسة عندها قيم وطرق خدمة كتبقى تخرّج أفكار مزيانة وقادة حتى من بعد ما يمشيو. تقول الوقت مرة حاجة زوينة، ولكن تبني الساعة هادي اللي كتدوم."
+        }
+      }
+    },
+    {
+      "id": "grove-manager-output",
+      "category": "strategy",
+      "lang": "en",
+      "title": "A manager's output is the team's",
+      "body": "Andy Grove defined a manager's output as the output of their team plus the teams they influence. So the job is to pick high-leverage activities, and Grove counted training among the highest: a few hours preparing a class can raise the work of many people for years. Busy work that touches no one else is low leverage.",
+      "book": "High Output Management",
+      "author": "Andrew S. Grove",
+      "year": "1983",
+      "translations": {
+        "ar": {
+          "title": "إنتاج المدير هو إنتاج فريقه",
+          "body": "عرّف آندي غروف إنتاج المدير بأنه إنتاج فريقه وإنتاج الفرق التي يؤثر فيها. فمهمته أن يختار الأنشطة ذات الرافعة العالية، وعدّ غروف التدريب من أعلاها: ساعات قليلة في إعداد درس قد ترفع عمل كثير من الناس سنوات. أما الانشغال بما لا يمسّ أحدًا غيرك فرافعته ضعيفة.",
+          "book": "الإدارة عالية الإنتاج",
+          "author": "آندرو غروف"
+        },
+        "dr": {
+          "title": "الإنتاج ديال المدير هو الإنتاج ديال الفرقة",
+          "body": "آندي غروف قال بلي الإنتاج ديال المدير هو الإنتاج ديال الفرقة ديالو وديال الفرق اللي كيأثر فيهم. يعني الخدمة ديالو هي يختار الأنشطة اللي فيها رافعة كبيرة، وغروف حسب التكوين من أكبرهم: شي سوايع ديال الوجدان لدرس تقدر تطلّع الخدمة ديال بزاف ديال الناس سنين. أما التلهية بحوايج ما كتمس حتى واحد من غيرك، الرافعة ديالها ضعيفة."
+        }
+      }
+    },
+    {
+      "id": "tuchman-guns-of-august",
+      "category": "history",
+      "lang": "en",
+      "title": "Rigid plans can drag nations to war",
+      "body": "Barbara Tuchman showed how in August 1914 Europe's powers followed mobilisation plans so rigid that, once started, they were almost impossible to stop. Misjudgment and pride did the rest. President Kennedy had read the book, and during the Cuban Missile Crisis he was determined not to stumble into war the same way.",
+      "book": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "الخطط الجامدة تجرّ الأمم إلى الحرب",
+          "body": "بيّنت باربرا توكمان كيف اتبعت القوى الأوروبية في أغسطس 1914 خطط تعبئة جامدة إلى حدّ أنها كادت تستحيل إيقافها بعد أن بدأت، وأكمل سوء التقدير والكِبر الباقي. وكان الرئيس كينيدي قد قرأ الكتاب، فحرص خلال أزمة الصواريخ الكوبية ألا ينزلق إلى الحرب بالطريقة نفسها.",
+          "book": "مدافع أغسطس",
+          "author": "باربرا توكمان"
+        },
+        "dr": {
+          "title": "الخطط الجامدة كتجر البلدان للحرب",
+          "body": "باربرا توكمان بيّنات كيفاش القوات الأوروبية فغشت 1914 تبعو خطط ديال التعبئة جامدة بزاف، حتى ولّا تقريبا مستحيل يوقفوها ملي بداو، والغلط فالتقدير والتكبّر كمّلو الباقي. والرئيس كينيدي كان قاري الكتاب، وفأزمة الصواريخ ديال كوبا كان حاضي ما يطيحش فالحرب بنفس الطريقة."
         }
       }
     }
