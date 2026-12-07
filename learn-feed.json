@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-04",
+  "version": 6,
+  "updatedAt": "2026-12-07",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -3020,6 +3020,440 @@
         "dr": {
           "title": "اليقين ومواجهة الواقع",
           "body": "الأميرال جيم ستوكديل دوّز كثر من سبع سنين أسير حرب. وقال لكولينز بلي المتفائلين اللي كانو كيحددو تواريخ للخروج تهرّسو ملي كان كيدوز كل تاريخ. أما هو عمرو ما فقد اليقين بلي غادي يخرج، ولكن كان كيواجه الواقع القاسي كيف ما هو. وكولينز لقى بلي الشركات الكبيرة كتجمع بجوج فنفس الوقت."
+        }
+      }
+    },
+    {
+      "id": "ibnqayyim-sincerity-praise",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الإخلاص لا يجتمع مع حب المدح",
+      "body": "يقرر ابن القيم أن الإخلاص لا يجتمع في القلب مع حب المدح والطمع فيما عند الناس، إلا كما يجتمع الماء والنار. فإن أردت الإخلاص فاقطع الطمع باليأس مما في أيدي الناس، وازهد في المدح بعلمك أنه لا ينفع مدحُ أحد ولا يضر ذمُّه إلا الله وحده.",
+      "book": "الفوائد",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Sincerity and love of praise don't mix",
+          "body": "Ibn al-Qayyim says sincerity cannot live in a heart alongside love of praise and greed for what people own, any more than water and fire can. To reach sincerity, cut off greed by despairing of what is in people's hands, and stop chasing praise by knowing that only Allah's praise truly benefits and only His blame truly harms.",
+          "book": "Al-Fawa'id",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "الإخلاص وحب المديح ما كيتجمعوش",
+          "body": "ابن القيم كيقول بلي الإخلاص ما يمكنش يتجمع فالقلب مع حب المديح والطمع فداكشي اللي عند الناس، بحال الما والعافية ما كيتجمعوش. إلا بغيتي الإخلاص، قطع الطمع بأنك تيأس من داكشي اللي فيد الناس، وما تبقاش تجري مور المديح، حيت غير الله اللي المدح ديالو كينفع والذم ديالو كيضر."
+        }
+      }
+    },
+    {
+      "id": "ghazali-anger-balance",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لا تقتلع الغضب، بل هذّبه",
+      "body": "يبيّن الغزالي في كتاب ذم الغضب من الإحياء أن الغضب خُلق في الإنسان ليدفع به عن نفسه ودينه. والناس فيه ثلاثة: مُفرِط يغلب غضبُه عقلَه، ومُفرِّط لا يغضب ولو انتُهك الحق، ومعتدل يغضب حيث يأمره العقل والدين. فالمطلوب تهذيب الغضب لا اقتلاعه.",
+      "book": "إحياء علوم الدين",
+      "author": "أبو حامد الغزالي",
+      "translations": {
+        "en": {
+          "title": "Train your anger, don't uproot it",
+          "body": "In the Ihya's book on anger, al-Ghazali explains that anger was created in us to defend ourselves and our faith. People fall into three kinds: those whose anger overrules their reason, those who feel no anger even when truth is violated, and the balanced, who get angry only where reason and religion direct. The aim is to discipline anger, not erase it.",
+          "book": "Ihya Ulum al-Din",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "ما تقلعش الغضب، هذّبو",
+          "body": "الغزالي فالإحياء، فالكتاب ديال ذم الغضب، كيشرح بلي الغضب تخلق فينا باش ندافعو على راسنا وعلى ديننا. والناس فيه تلاتة: اللي الغضب ديالو كيغلب العقل، واللي ما كيغضبش حتى ملي كيتداس الحق، والمعتدل اللي كيغضب غير فين قالو العقل والدين. المطلوب تهذّب الغضب، ماشي تقلعو."
+        }
+      }
+    },
+    {
+      "id": "bennabi-half-hour",
+      "category": "history",
+      "lang": "ar",
+      "title": "نصف ساعة يوميًا تصنع الفرق",
+      "body": "يلاحظ مالك بن نبي أن الوقت يمرّ على الجميع بالقدر نفسه، لكنه يصير ثروة عند شعب وعدمًا عند آخر. واقترح أن يخصص كل فرد نصف ساعة يوميًا لواجب نافع، فتتحول ملايين أنصاف الساعات إلى ساعات عمل هائلة تبني المجتمع.",
+      "book": "شروط النهضة",
+      "author": "مالك بن نبي",
+      "year": "1949",
+      "translations": {
+        "en": {
+          "title": "Half an hour a day",
+          "body": "Malek Bennabi observed that time flows equally for everyone, yet it becomes wealth for one people and nothing for another. He proposed that each person devote half an hour a day to a useful duty: across millions of people, those half hours add up to an enormous amount of work that builds a society.",
+          "book": "Les Conditions de la Renaissance",
+          "author": "Malek Bennabi"
+        },
+        "dr": {
+          "title": "نص ساعة فالنهار كتفرق",
+          "body": "مالك بن نبي لاحظ بلي الوقت كيدوز على الناس كاملين بحال بحال، ولكن عند شي شعب كيولّي غنى وعند الآخر كيمشي خاوي. واقترح أن كل واحد يعطي نص ساعة فالنهار لشي خدمة نافعة، وملايين ديال هاد النص ساعات كيتجمعو ويوليو خدمة كبيرة كتبني المجتمع."
+        }
+      }
+    },
+    {
+      "id": "ibntaymiyya-shura",
+      "category": "strategy",
+      "lang": "ar",
+      "title": "لا غنى للقائد عن المشورة",
+      "body": "يقرر ابن تيمية أنه لا غنى لولي الأمر عن المشاورة، فقد أمر الله بها نبيه ﷺ فقال: ﴿وَشَاوِرْهُمْ فِي الْأَمْرِ﴾. فإذا أُمر بالمشورة من يأتيه الوحي، فكل من يتولى أمر الناس أحوج إليها، ليستفيد من عقولهم ويؤلّف قلوبهم.",
+      "book": "السياسة الشرعية",
+      "author": "ابن تيمية",
+      "translations": {
+        "en": {
+          "title": "No leader can skip consultation",
+          "body": "Ibn Taymiyyah states that no one in authority can do without consultation, for Allah commanded it of His Prophet ﷺ: \"and consult them in the matter\" (Al Imran 3:159). If the one who received revelation was told to consult, anyone leading people needs it even more, to benefit from their minds and win their hearts.",
+          "book": "Al-Siyasa al-Shar'iyya",
+          "author": "Ibn Taymiyyah"
+        },
+        "dr": {
+          "title": "حتى قائد ما يستغنى على الشورى",
+          "body": "ابن تيمية كيقول بلي اللي عندو شي مسؤولية ما يمكنش يستغنى على الشورى، حيت الله أمر بيها النبي ﷺ وقال: ﴿وَشَاوِرْهُمْ فِي الْأَمْرِ﴾. إلا كان النبي اللي كيجيه الوحي تأمر يشاور، فأي واحد مسؤول على الناس محتاجها كثر، باش يستافد من عقولهم ويربح قلوبهم."
+        }
+      }
+    },
+    {
+      "id": "nawawi40-speak-good",
+      "category": "people",
+      "lang": "ar",
+      "title": "قل خيرًا أو اصمت",
+      "body": "في الحديث الخامس عشر من الأربعين النووية، وهو متفق عليه، قال النبي ﷺ: «مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ». فهو ميزان قبل كل كلمة: إن كان فيها خير فقُلها، وإلا فالصمت أسلم.",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Speak good or stay silent",
+          "body": "The fifteenth hadith in al-Nawawi's Forty, reported by al-Bukhari and Muslim: \"Whoever believes in Allah and the Last Day, let him speak good or keep silent.\" It gives a test before every word: if it holds good, say it; if not, silence is safer.",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "قول الخير ولا سكت",
+          "body": "فالحديث الخامس عشر من الأربعين النووية، واللي رواه البخاري ومسلم، قال النبي ﷺ: «مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ». هادا ميزان قبل كل كلمة: إلا كان فيها الخير قولها، وإلا لا، السكات حسن ليك."
+        }
+      }
+    },
+    {
+      "id": "ibnjawzi-twenty-thousand",
+      "category": "mind",
+      "lang": "ar",
+      "title": "عشرون ألف مجلد",
+      "body": "يحكي ابن الجوزي في صيد الخاطر أنه لا يشبع من مطالعة الكتب، وأنه طالع أكثر من عشرين ألف مجلد وهو بعدُ في الطلب. واستفاد منها معرفة سِيَر العلماء السابقين وقدر هممهم وحفظهم وعباداتهم. فالقراءة في سير العظماء ترفع سقف همّتك.",
+      "book": "صيد الخاطر",
+      "author": "ابن الجوزي",
+      "translations": {
+        "en": {
+          "title": "Twenty thousand volumes",
+          "body": "In Sayd al-Khatir, Ibn al-Jawzi says he never had his fill of reading, and that he had read more than twenty thousand volumes while still a student. From them he learned the lives of earlier scholars: the height of their ambition, their memorisation and their worship. Reading the lives of great people raises your own ceiling.",
+          "book": "Sayd al-Khatir",
+          "author": "Ibn al-Jawzi"
+        },
+        "dr": {
+          "title": "عشرين ألف مجلد",
+          "body": "ابن الجوزي كيحكي فصيد الخاطر بلي عمرو ما كيشبع من القراية، وبلي قرا كثر من عشرين ألف مجلد وهو باقي طالب. ومن هاد الكتب عرف السيرة ديال العلماء اللي قبلو: شحال كانت الهمة ديالهم عالية، وكيفاش كانو كيحفظو وكيعبدو. ملي كتقرا على العظماء، الهمة ديالك كتطلع."
+        }
+      }
+    },
+    {
+      "id": "zahrawi-tasrif",
+      "category": "history",
+      "lang": "ar",
+      "title": "الجرّاح الذي رسم أدواته",
+      "body": "ألّف أبو القاسم الزهراوي في قرطبة موسوعة طبية من ثلاثين مقالة سمّاها «التصريف لمن عجز عن التأليف». وخصّ الجراحة بالمقالة الأخيرة، ورسم فيها نحو مئتي أداة جراحية. تُرجمت إلى اللاتينية، وبقيت مرجعًا لجراحي أوروبا قرونًا.",
+      "book": "التصريف لمن عجز عن التأليف",
+      "author": "أبو القاسم الزهراوي",
+      "translations": {
+        "en": {
+          "title": "The surgeon who drew his tools",
+          "body": "In Córdoba, Abu al-Qasim al-Zahrawi wrote a thirty-part medical encyclopedia, al-Tasrif. He devoted its final part to surgery and illustrated around two hundred surgical instruments. Translated into Latin, it remained a reference for European surgeons for centuries.",
+          "book": "Kitab al-Tasrif",
+          "author": "Abu al-Qasim al-Zahrawi"
+        },
+        "dr": {
+          "title": "الجرّاح اللي رسم الأدوات ديالو",
+          "body": "أبو القاسم الزهراوي كتب فقرطبة موسوعة فالطب فيها تلاتين جزء، سمّاها «التصريف لمن عجز عن التأليف». الجزء اللخر خلّاه للجراحة، ورسم فيه شي ميتين أداة ديال الجراحة. تترجم للاتينية، وبقا مرجع عند الجراحين فأوروبا قرون."
+        }
+      }
+    },
+    {
+      "id": "kahneman-planning-fallacy",
+      "category": "mind",
+      "lang": "en",
+      "title": "The planning fallacy",
+      "body": "Kahneman once helped write a school curriculum; his team guessed it would take about two years. A colleague then admitted that similar teams had needed seven to ten years, and many never finished. It took eight. We plan from the best case of our own project; better forecasts start from how long similar projects really took.",
+      "book": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "مغالطة التخطيط",
+          "body": "شارك كانمان في تأليف منهج دراسي، وقدّر فريقه أن العمل سيستغرق نحو سنتين. ثم اعترف زميل بأن فرقًا مشابهة احتاجت من سبع إلى عشر سنوات، وكثير منها لم يُكمل. استغرق المشروع ثماني سنوات. نحن نخطط من أفضل سيناريو لمشروعنا، والتقدير الأصح يبدأ من المدة التي استغرقتها مشاريع مشابهة فعلًا.",
+          "book": "التفكير السريع والبطيء",
+          "author": "دانيال كانمان"
+        },
+        "dr": {
+          "title": "الغلطة ديال التخطيط",
+          "body": "كانمان كان كيكتب واحد البرنامج ديال القراية مع فريق، وقدّرو بلي غادي ياخد شي عامين. من بعد واحد الزميل اعترف بلي فرق بحالهم داو من سبع حتى لعشر سنين، وبزاف منهم ما كملوش. المشروع دا تمن سنين. حنا كنخططو على أحسن حالة، والتقدير الصحيح كيبدا من شحال دات مشاريع بحالو فالحقيقة."
+        }
+      }
+    },
+    {
+      "id": "babylon-control-expenses",
+      "category": "money",
+      "lang": "en",
+      "title": "Expenses grow to eat your income",
+      "body": "Arkad's second cure for a lean purse: what we call 'necessary expenses' always grow to equal our income unless we deliberately stop them. So list what you want to spend on, keep what is truly necessary, and budget so you live on nine-tenths of what you earn.",
+      "book": "The Richest Man in Babylon",
+      "author": "George S. Clason",
+      "year": "1926",
+      "translations": {
+        "ar": {
+          "title": "النفقات تكبر حتى تبتلع دخلك",
+          "body": "العلاج الثاني الذي يقدمه أركاد للجيب الفارغ: ما نسميه «نفقات ضرورية» يكبر دائمًا حتى يساوي دخلنا، ما لم نوقفه عن قصد. فاكتب ما تريد الإنفاق عليه، واحتفظ بالضروري حقًا، وضع ميزانية تعيش بها على تسعة أعشار ما تكسب.",
+          "book": "أغنى رجل في بابل",
+          "author": "جورج كلاسون"
+        },
+        "dr": {
+          "title": "المصاريف كتكبر حتى كتاكل الدخل",
+          "body": "الدوا التاني اللي كيعطي أركاد للجيب الخاوي: داكشي اللي كنسميوه «مصاريف ضرورية» ديما كيكبر حتى كيولّي قد الدخل ديالنا، إلا ما وقفناهش بالعاني. كتب شنو بغيتي تصرف عليه، خلّي غير الضروري بصح، ودير ميزانية باش تعيش بتسعة على عشرة من داكشي اللي كتربح."
+        }
+      }
+    },
+    {
+      "id": "millionaire-expected-wealth",
+      "category": "money",
+      "lang": "en",
+      "title": "A simple test of your wealth",
+      "body": "Stanley and Danko offer a rule of thumb: multiply your age by your household's yearly income and divide by ten. That's your expected net worth. Those with twice that amount or more are strong wealth builders; those with half or less earn well but turn little of it into wealth.",
+      "book": "The Millionaire Next Door",
+      "author": "Thomas Stanley & William Danko",
+      "year": "1996",
+      "translations": {
+        "ar": {
+          "title": "اختبار بسيط لثروتك",
+          "body": "يقدّم ستانلي ودانكو قاعدة تقريبية: اضرب عمرك في دخل أسرتك السنوي ثم اقسم على عشرة، فتحصل على صافي الثروة المتوقع لك. من يملك ضعف هذا الرقم أو أكثر بارع في بناء الثروة، ومن يملك نصفه أو أقل يكسب جيدًا لكنه لا يحوّل إلا القليل منه إلى ثروة.",
+          "book": "المليونير الذي يسكن بجوارك",
+          "author": "توماس ستانلي ووليام دانكو"
+        },
+        "dr": {
+          "title": "تيست ساهل للغنى ديالك",
+          "body": "ستانلي ودانكو كيعطيو قاعدة تقريبية: ضرب العمر ديالك فالدخل ديال الدار فالعام، ومن بعد قسم على عشرة، هادي هي الثروة اللي خاصها تكون عندك. اللي عندو جوج مرات هاد الرقم ولا كثر راه كيعرف يجمع، واللي عندو النص ولا قل كيربح مزيان ولكن قليل فين كيحوّلو لثروة."
+        }
+      }
+    },
+    {
+      "id": "ymoyl-life-energy",
+      "category": "money",
+      "lang": "en",
+      "title": "Price things in hours of life",
+      "body": "Robin and Dominguez define money as something we trade our life energy for. Work out your real hourly wage: subtract commuting, work clothes and other job costs from your pay, and add the hours they take. Then ask of each purchase: was it worth that many hours of my life?",
+      "book": "Your Money or Your Life",
+      "author": "Vicki Robin & Joe Dominguez",
+      "year": "1992",
+      "translations": {
+        "ar": {
+          "title": "احسب الأشياء بساعات من عمرك",
+          "body": "يعرّف روبن ودومينغيز المال بأنه شيء نبادل به طاقة حياتنا. احسب أجرك الحقيقي في الساعة: اطرح من راتبك تكاليف التنقل وملابس العمل وغيرها من نفقات الوظيفة، وأضف الساعات التي تستهلكها. ثم اسأل عند كل شراء: هل يستحق هذا كل تلك الساعات من عمري؟",
+          "book": "مالك أو حياتك",
+          "author": "فيكي روبن وجو دومينغيز"
+        },
+        "dr": {
+          "title": "حسب الحوايج بسوايع من عمرك",
+          "body": "روبن ودومينغيز كيقولو بلي الفلوس هي حاجة كنبدلو بيها الطاقة ديال حياتنا. حسب شحال كتربح بصح فالساعة: نقص من الخلصة مصاريف الطريق وحوايج الخدمة وكل مصروف جا بسبب الخدمة، وزيد السوايع اللي كياكلو ليك. ومن بعد، قبل ما تشري شي حاجة، سول راسك: واش كتستاهل هاد السوايع كاملين من عمري؟"
+        }
+      }
+    },
+    {
+      "id": "nelsen-kind-firm",
+      "category": "family",
+      "lang": "en",
+      "title": "Kind and firm at the same time",
+      "body": "Jane Nelsen asks where we got the strange idea that children must feel worse before they can do better. She proposes discipline that is kind and firm at once: kind to respect the child, firm to respect the rule and the situation. In her view, children who feel encouraged, not humiliated, are the ones who improve.",
+      "book": "Positive Discipline",
+      "author": "Jane Nelsen",
+      "year": "1981",
+      "translations": {
+        "ar": {
+          "title": "لطيف وحازم في الوقت نفسه",
+          "body": "تتساءل جين نيلسن: من أين جئنا بفكرة غريبة أن الطفل يجب أن يشعر بالسوء قبل أن يتحسن؟ وتقترح تأديبًا لطيفًا وحازمًا معًا: لطيفًا احترامًا للطفل، وحازمًا احترامًا للقاعدة والموقف. وترى أن الطفل الذي يشعر بالتشجيع لا بالإهانة هو الذي يتحسن.",
+          "book": "الانضباط الإيجابي",
+          "author": "جين نيلسن"
+        },
+        "dr": {
+          "title": "حنين وحازم فنفس الوقت",
+          "body": "جين نيلسن كتسول: منين جبنا هاد الفكرة الغريبة بلي الدري خاصو يحس بالذل باش يتصلح؟ وكتقترح تربية فيها الحنان والحزم بجوج: الحنان احتراما للدري، والحزم احتراما للقاعدة وللموقف. وكتشوف بلي الدري اللي كيحس بالتشجيع، ماشي بالإهانة، هو اللي كيتصلح بصح."
+        }
+      }
+    },
+    {
+      "id": "neufeld-peer-orientation",
+      "category": "family",
+      "lang": "en",
+      "title": "Don't lose your kids to their peers",
+      "body": "Neufeld and Maté warn of 'peer orientation': children who look to friends rather than parents for direction, values and identity. A parent's influence flows from the child's attachment, not from rules or rewards. So the first task is to keep the relationship warm and close, so the child wants to stay connected to you.",
+      "book": "Hold On to Your Kids",
+      "author": "Gordon Neufeld & Gabor Maté",
+      "year": "2004",
+      "translations": {
+        "ar": {
+          "title": "لا تترك أبناءك لأقرانهم",
+          "body": "يحذّر نيوفيلد وماتيه من «التوجّه نحو الأقران»: أن يأخذ الطفل وجهته وقيمه وهويته من أصدقائه بدل والديه. فتأثير الوالدين ينبع من تعلّق الطفل بهما، لا من القوانين والمكافآت. لذا فالمهمة الأولى أن تبقى العلاقة دافئة وقريبة، حتى يرغب الطفل في البقاء متصلًا بك.",
+          "book": "تمسّك بأطفالك",
+          "author": "غوردون نيوفيلد وغابور ماتيه"
+        },
+        "dr": {
+          "title": "ما تخليش ولادك لصحابهم",
+          "body": "نيوفيلد وماتيه كيحذّرو من حاجة سمّاوها «التوجّه نحو الأقران»: الدري كياخد الطريق ديالو والقيم ديالو وشكون هو من صحابو، ماشي من الواليدين. التأثير ديال الواليدين كيجي من التعلق ديال الدري بيهم، ماشي من القوانين ولا الكادوات. داكشي علاش أول خدمة هي تبقى العلاقة سخونة وقريبة، باش الدري يبغي يبقى مرتابط بيك."
+        }
+      }
+    },
+    {
+      "id": "difficult-conversations-three",
+      "category": "people",
+      "lang": "en",
+      "title": "Every hard talk is three talks",
+      "body": "Stone, Patton and Heen found that every difficult conversation is really three: what happened (who's right, who's to blame), the feelings involved, and what it says about who we are. We usually argue only about the first. Dealing openly with the other two is what moves the talk forward.",
+      "book": "Difficult Conversations",
+      "author": "Douglas Stone, Bruce Patton & Sheila Heen",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "كل حوار صعب هو ثلاثة حوارات",
+          "body": "وجد ستون وباتون وهين أن كل حوار صعب هو في الحقيقة ثلاثة: حوار «ماذا حدث؟» ومن المحق ومن المخطئ، وحوار المشاعر، وحوار الهوية، أي ماذا يقول الموقف عنّا. وعادةً لا نتجادل إلا في الأول، بينما التعامل الصريح مع الآخرَين هو ما يدفع الحوار إلى الأمام.",
+          "book": "محادثات صعبة",
+          "author": "دوغلاس ستون وبروس باتون وشيلا هين"
+        },
+        "dr": {
+          "title": "كل هضرة صعيبة فيها تلاتة",
+          "body": "ستون وباتون وهين لقاو بلي كل هضرة صعيبة هي فالحقيقة تلاتة: هضرة «شنو وقع؟» وشكون اللي معاه الحق وشكون الغالط، وهضرة المشاعر، وهضرة الهوية، يعني شنو كيقول داكشي علينا حنا. وعادةً كنتجادلو غير فاللولة، ولكن ملي كتتعامل بالواضح مع الجوج الخرين، الهضرة كتمشي لقدام."
+        }
+      }
+    },
+    {
+      "id": "cialdini-social-proof",
+      "category": "people",
+      "lang": "en",
+      "title": "We copy the crowd",
+      "body": "Cialdini's principle of social proof: when we're unsure what to do, we look at what others are doing and assume it's right. That's why canned laughter makes jokes seem funnier, and why a crowd can stand by while someone needs help, each waiting for the others to act. Before following the crowd, ask whether it really knows more than you.",
+      "book": "Influence",
+      "author": "Robert Cialdini",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "نقلّد الجماعة",
+          "body": "مبدأ «الدليل الاجتماعي» عند سيالديني: حين لا نعرف ما نفعل، ننظر إلى ما يفعله الآخرون ونفترض أنه الصواب. لهذا تجعل الضحكات المسجلة النكتة تبدو أطرف، ولهذا قد يقف جمع من الناس متفرجين على من يحتاج المساعدة، كلٌّ ينتظر غيره. قبل أن تتبع الجماعة، اسأل: هل تعرف حقًا أكثر مني؟",
+          "book": "التأثير",
+          "author": "روبرت سيالديني"
+        },
+        "dr": {
+          "title": "كنتبعو الجماعة",
+          "body": "سيالديني كيسمي هاد المبدأ «الدليل الاجتماعي»: ملي ما كنعرفوش شنو نديرو، كنشوفو شنو كيديرو الناس وكنقولو هادا هو الصح. داكشي علاش الضحك المسجل كيخلي النكتة تبان مضحكة كثر، وعلاش بزاف ديال الناس يقدرو يبقاو غير كيتفرجو فواحد محتاج العاونة، كل واحد كيتسنا الآخر. قبل ما تتبع الجماعة، سول: واش بصح كيعرفو كثر مني؟"
+        }
+      }
+    },
+    {
+      "id": "evans-ubiquitous-language",
+      "category": "tech",
+      "lang": "en",
+      "title": "Speak the business's language in code",
+      "body": "Eric Evans urges developers and domain experts to build one shared 'ubiquitous language' and use it everywhere: in conversations, diagrams and the code itself. When the code says 'record' but the business says 'shipment', every discussion needs translation and meaning gets lost. When the language changes, rename the code too.",
+      "book": "Domain-Driven Design",
+      "author": "Eric Evans",
+      "year": "2003",
+      "translations": {
+        "ar": {
+          "title": "اكتب الكود بلغة أهل المجال",
+          "body": "يدعو إريك إيفانز المطورين وخبراء المجال إلى بناء «لغة مشتركة» واحدة واستعمالها في كل مكان: في النقاش والمخططات والكود نفسه. فحين يقول الكود «سجل» ويقول أهل العمل «شحنة»، يحتاج كل نقاش إلى ترجمة ويضيع المعنى. وإذا تغيرت اللغة فغيّر أسماء الكود معها.",
+          "book": "التصميم الموجّه بالمجال",
+          "author": "إريك إيفانز"
+        },
+        "dr": {
+          "title": "كتب الكود بلغة ناس الميدان",
+          "body": "إريك إيفانز كيقول للمطورين وللناس اللي فاهمين الميدان يبنيو «لغة مشتركة» وحدة ويستعملوها فكل بلاصة: فالهضرة، فالمخططات، وفالكود براسو. ملي الكود كيقول «سجل» والناس ديال البيزنس كيقولو «شحنة»، كل نقاش كيحتاج الترجمة والمعنى كيضيع. وإلا تبدلات اللغة، بدّل حتى الأسماء فالكود."
+        }
+      }
+    },
+    {
+      "id": "feathers-legacy-tests",
+      "category": "tech",
+      "lang": "en",
+      "title": "Legacy code is code without tests",
+      "body": "Michael Feathers defines legacy code simply: code without tests. Without tests, every change is a guess, so people fear touching it. His method: find a 'seam' where you can break a dependency, wrap the code you need to change in tests, then change it safely.",
+      "book": "Working Effectively with Legacy Code",
+      "author": "Michael Feathers",
+      "year": "2004",
+      "translations": {
+        "ar": {
+          "title": "الكود الموروث كود بلا اختبارات",
+          "body": "يعرّف مايكل فيذرز الكود الموروث تعريفًا بسيطًا: كود بلا اختبارات. فبدون اختبارات يصير كل تعديل تخمينًا، ويخاف الجميع من لمسه. وطريقته: ابحث عن «نقطة فصل» تكسر عندها التبعية، وأحِط الجزء الذي ستغيّره باختبارات، ثم غيّره بأمان.",
+          "book": "العمل بفعالية مع الكود الموروث",
+          "author": "مايكل فيذرز"
+        },
+        "dr": {
+          "title": "الكود القديم هو كود بلا تيستات",
+          "body": "مايكل فيذرز كيعرّف الكود الموروث ببساطة: كود ما فيهش التيستات. بلا تيستات، كل تبديل كيولّي تخمين، والناس كيخافو يقيسوه. الطريقة ديالو: قلّب على شي «نقطة فصل» فين تقدر تقطع التبعية، حوّط الجزء اللي غادي تبدّل بالتيستات، ومن بعد بدّلو وانت مرتاح."
+        }
+      }
+    },
+    {
+      "id": "sre-error-budget",
+      "category": "tech",
+      "lang": "en",
+      "title": "Spend your error budget",
+      "body": "Google's SRE book argues that 100% reliability is the wrong target: users can't tell the difference, and chasing it freezes progress. Instead, set a target such as 99.9% and treat the remaining 0.1% as an error budget. While budget remains, ship features; once it's spent, slow down and invest in stability.",
+      "book": "Site Reliability Engineering",
+      "author": "Betsy Beyer, Chris Jones, Jennifer Petoff & Niall Richard Murphy",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "أنفق ميزانية الأخطاء",
+          "body": "يرى كتاب هندسة الموثوقية من غوغل أن الموثوقية بنسبة 100% هدف خاطئ: فالمستخدم لا يلحظ الفرق، وملاحقتها تجمّد التطوير. بدلًا من ذلك ضع هدفًا مثل 99.9% واعتبر الـ0.1% الباقية «ميزانية أخطاء». ما دامت الميزانية باقية فأطلق الميزات، وإذا نفدت فتمهّل واستثمر في الاستقرار.",
+          "book": "هندسة موثوقية المواقع",
+          "author": "بيتسي باير وكريس جونز وجينيفر بيتوف ونيال ريتشارد مورفي"
+        },
+        "dr": {
+          "title": "صرف الميزانية ديال الأخطاء",
+          "body": "الكتاب ديال SRE من غوغل كيقول بلي 100% ديال الموثوقية هدف غالط: المستخدم ما كيحسش بالفرق، والجري موراها كيوقف التطوير. عوض هادشي، حط هدف بحال 99.9%، وداك 0.1% اللي بقات اعتابرها «ميزانية ديال الأخطاء». مادام الميزانية باقا، طلّق الفيتشرز؛ وإلا سالات، نقص السرعة وخدم على الاستقرار."
+        }
+      }
+    },
+    {
+      "id": "rumelt-kernel",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Goals are not a strategy",
+      "body": "Rumelt warns that much of what passes for strategy is fluff and a list of goals. A real strategy has a kernel of three parts: a diagnosis of the main challenge, a guiding policy for dealing with it, and coherent actions that support each other. If you can't name the obstacle, you don't have a strategy yet.",
+      "book": "Good Strategy Bad Strategy",
+      "author": "Richard Rumelt",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "الأهداف ليست استراتيجية",
+          "body": "يحذّر روملت من أن كثيرًا مما يسمى استراتيجية مجرد كلام منمّق وقائمة أهداف. فالاستراتيجية الحقيقية لها نواة من ثلاثة أجزاء: تشخيص للتحدي الأهم، وسياسة موجِّهة للتعامل معه، وأفعال متناسقة يدعم بعضها بعضًا. وإن لم تستطع تسمية العقبة، فليست لديك استراتيجية بعد.",
+          "book": "استراتيجية جيدة، استراتيجية سيئة",
+          "author": "ريتشارد روملت"
+        },
+        "dr": {
+          "title": "الأهداف ماشي استراتيجية",
+          "body": "روملت كيحذّر بلي بزاف ديال داكشي اللي كيتسمى استراتيجية غير هضرة مزوقة وليستة ديال الأهداف. الاستراتيجية بصح عندها نواة فيها تلاتة: تشخيص للمشكل الكبير، وسياسة كتوجّهك كيفاش تتعامل معاه، وأفعال متناسقة كتعاون بعضها. إلا ما قدرتيش تسمي العقبة، راه باقا ما عندكش استراتيجية."
+        }
+      }
+    },
+    {
+      "id": "frankopan-silk-roads",
+      "category": "history",
+      "lang": "en",
+      "title": "History's centre lay along the Silk Roads",
+      "body": "Peter Frankopan argues that for most of history the centre of the world was not Europe but the lands linking East and West, from the eastern Mediterranean to Central Asia. Cities like Baghdad, Samarkand and Merv drew trade, scholars and ideas. Seen from there, Europe's rise looks like a late chapter, not the whole story.",
+      "book": "The Silk Roads",
+      "author": "Peter Frankopan",
+      "year": "2015",
+      "translations": {
+        "ar": {
+          "title": "مركز العالم كان على طرق الحرير",
+          "body": "يرى بيتر فرانكوبان أن مركز العالم في أغلب التاريخ لم يكن أوروبا، بل البلاد التي تربط الشرق بالغرب، من شرق المتوسط إلى آسيا الوسطى. فمدن مثل بغداد وسمرقند ومرو جذبت التجارة والعلماء والأفكار. ومن هناك يبدو صعود أوروبا فصلًا متأخرًا، لا القصة كلها.",
+          "book": "طرق الحرير",
+          "author": "بيتر فرانكوبان"
+        },
+        "dr": {
+          "title": "مركز العالم كان فطريق الحرير",
+          "body": "بيتر فرانكوبان كيشوف بلي مركز العالم فأغلب التاريخ ما كانش أوروبا، كان هو البلدان اللي كتربط الشرق بالغرب، من شرق البحر الأبيض المتوسط حتى لآسيا الوسطى. مدن بحال بغداد وسمرقند ومرو كانو كيجبدو التجارة والعلماء والأفكار. ومن تما، الطلوع ديال أوروبا كيبان غير فصل متأخر، ماشي القصة كاملة."
         }
       }
     }
