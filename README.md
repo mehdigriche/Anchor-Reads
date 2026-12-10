@@ -9,7 +9,7 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
 ```json
 {
   "id": "stable-unique-slug",
-  "category": "islam | history | money | family | people | mind | tech | strategy",
+  "category": "islam | history | money | family | people | mind | tech | strategy | science | culture",
   "lang": "en | ar",
   "title": "Short, big idea",
   "body": "2–4 sentence explanation in our own words.",
@@ -17,12 +17,19 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
   "author": "Author",
   "year": "optional",
   "note": "optional caveat, e.g. a riba note on finance ideas",
+  "image": "optional https URL of a public-domain or freely licensed picture",
+  "imageCredit": "optional credit line, e.g. 'Wikimedia Commons, public domain'",
   "translations": {
     "ar": { "title": "…", "body": "…", "book": "…", "author": "…", "note": "…" },
     "dr": { "title": "…", "body": "…", "note": "…" }
   }
 }
 ```
+
+- `science`: science and nature (physics, biology, the brain, space, medicine, maths).
+- `culture`: art, architecture, literature, philosophy, languages, geography and ideas.
+- Older app versions show unknown categories as Mind & Habits, so new ones are safe.
+- `image`: a direct `https://upload.wikimedia.org/...` file URL (or another stable host) for a picture whose licence is public domain or CC BY / CC BY-SA, with `imageCredit` naming the source and licence. Maps, manuscript pages, historical paintings, diagrams, photos of places. Leave both out when unsure.
 
 ### Languages
 
