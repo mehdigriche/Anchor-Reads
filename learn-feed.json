@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-10",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -3889,6 +3889,314 @@
         "dr": {
           "title": "الخطط الجامدة كتجر البلدان للحرب",
           "body": "باربرا توكمان بيّنات كيفاش القوات الأوروبية فغشت 1914 تبعو خطط ديال التعبئة جامدة بزاف، حتى ولّا تقريبا مستحيل يوقفوها ملي بداو، والغلط فالتقدير والتكبّر كمّلو الباقي. والرئيس كينيدي كان قاري الكتاب، وفأزمة الصواريخ ديال كوبا كان حاضي ما يطيحش فالحرب بنفس الطريقة."
+        }
+      }
+    },
+    {
+      "id": "reilly-three-maps",
+      "category": "tech",
+      "lang": "en",
+      "title": "Draw the three maps",
+      "body": "Tanya Reilly says senior engineers need three maps: where you stand, how the land really works (who decides, what's fragile), and where the treasure is, the goal worth walking to. Most people only have the first. At work: sketch all three for your team this week and see which one is blank.",
+      "book": "The Staff Engineer's Path",
+      "author": "Tanya Reilly",
+      "year": "2022",
+      "translations": {
+        "ar": {
+          "title": "ارسم الخرائط الثلاث",
+          "body": "تقول تانيا رايلي إن المهندس الأقدم يحتاج إلى ثلاث خرائط: أين يقف، وكيف تسير الأمور فعلًا (من يقرّر وما الهشّ)، وأين الكنز أي الهدف الذي يستحق المسير. وأكثر الناس لا يملكون إلا الأولى. في العمل: ارسم الخرائط الثلاث لفريقك هذا الأسبوع وانظر أيّها فارغة.",
+          "book": "مسار مهندس الـStaff",
+          "author": "تانيا رايلي"
+        },
+        "dr": {
+          "title": "رسم الخرائط التلاتة",
+          "body": "تانيا رايلي كتقول بلّي المهندس الكبير خاصو تلاتة ديال الخرايط: فين واقف، وكيفاش الأمور كدور بصح (شكون كيقرّر وشنو اللي ضعيف)، وفين الكنز يعني الهدف اللي يستاهل تمشي ليه. وبزاف دالناس عندهم غير الأولى. فالخدمة: رسم التلاتة لفريقك هاد السيمانة وشوف شمن وحدة خاوية."
+        }
+      }
+    },
+    {
+      "id": "reilly-glue-work",
+      "category": "tech",
+      "lang": "en",
+      "title": "Make the glue work visible",
+      "body": "Onboarding people, unblocking reviews, writing the doc nobody owns: this 'glue work' keeps projects alive but rarely shows up in promotions. Reilly's advice is to do it on purpose, time-box it, and name it so it counts. At work: list the glue you did this month and put it in your next update.",
+      "book": "The Staff Engineer's Path",
+      "author": "Tanya Reilly",
+      "year": "2022",
+      "translations": {
+        "ar": {
+          "title": "اجعل عمل الربط مرئيًّا",
+          "body": "تأهيل الزملاء الجدد، وفكّ المراجعات العالقة، وكتابة الوثيقة التي لا يملكها أحد: هذا «عمل الربط» يُبقي المشاريع حيّة لكنه نادرًا ما يظهر في الترقيات. تنصح رايلي بأن تقوم به عن قصد، في وقت محدود، وأن تسمّيه كي يُحسب. في العمل: اكتب ما قمت به من هذا العمل هذا الشهر وضعه في تقريرك القادم.",
+          "book": "مسار مهندس الـStaff",
+          "author": "تانيا رايلي"
+        },
+        "dr": {
+          "title": "خلّي خدمة الربط باينة",
+          "body": "تعليم الناس الجداد، وحلّ المراجعات اللي واقفة، وكتابة الوثيقة اللي ما عندها مول: هاد «خدمة الربط» كتخلّي المشاريع حيّة ولكن قليل فين كتبان فالترقية. رايلي كتنصح تديرها بالقصد، بوقت محدود، وتسمّيها باش تتحسب. فالخدمة: كتب شنو درتي من هاد الخدمة هاد الشهر وحطّها فالتقرير الجاي."
+        }
+      }
+    },
+    {
+      "id": "reilly-good-decisions",
+      "category": "tech",
+      "lang": "en",
+      "title": "Write the decision down",
+      "body": "A staff engineer's work is often a decision rather than code. Reilly suggests short written records: the problem, the options, what was chosen and why, so the reasoning survives after people move on. At work: turn your next technical choice into a one-page decision record.",
+      "book": "The Staff Engineer's Path",
+      "author": "Tanya Reilly",
+      "year": "2022",
+      "translations": {
+        "ar": {
+          "title": "دوّن القرار",
+          "body": "عمل المهندس الأقدم كثيرًا ما يكون قرارًا لا شيفرة. تقترح رايلي سجلّات مكتوبة قصيرة: المشكلة، والخيارات، وما اختير ولماذا، كي يبقى التعليل بعد رحيل أصحابه. في العمل: حوّل اختيارك التقني القادم إلى سجلّ قرار في صفحة واحدة.",
+          "book": "مسار مهندس الـStaff",
+          "author": "تانيا رايلي"
+        },
+        "dr": {
+          "title": "كتب القرار",
+          "body": "خدمة المهندس الكبير بزاف دالمرات كتكون قرار ماشي كود. رايلي كتقترح تكتب سجلات قصار: المشكل، والاختيارات، شنو تختار وعلاش، باش يبقى التفسير حتى ملي يمشيو مولاه. فالخدمة: الاختيار التقني الجاي ديالك ردّو سجل قرار فصفحة وحدة."
+        }
+      }
+    },
+    {
+      "id": "larson-work-on-what-matters",
+      "category": "tech",
+      "lang": "en",
+      "title": "Work on what matters",
+      "body": "Will Larson warns against two traps: snacking (easy, low-impact tasks) and preening (visible work that changes little). Senior time is best spent on problems that could sink the company, or on growing other engineers. At work: check this week's calendar and drop one snack.",
+      "book": "Staff Engineer",
+      "author": "Will Larson",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "اشتغل على ما يهمّ",
+          "body": "يحذّر ويل لارسن من فخّين: التسلّي بالمهام السهلة قليلة الأثر، والتباهي بعمل ظاهر لا يغيّر شيئًا. ووقت المهندس الأقدم أنفع في المشكلات التي قد تُغرق الشركة، أو في تنمية مهندسين آخرين. في العمل: راجع جدول هذا الأسبوع واحذف مهمة تسلٍّ واحدة.",
+          "book": "مهندس الـStaff",
+          "author": "ويل لارسن"
+        },
+        "dr": {
+          "title": "خدم على اللي مهم",
+          "body": "ويل لارسن كيحذّر من جوج فخاخ: تتسلّى بخدمات ساهلة وما فيهاش أثر، ولا تبان بخدمة كتبان ولكن ما كتبدّل والو. ووقت المهندس الكبير أحسن يمشي للمشاكل اللي يقدرو يغرّقو الشركة، ولا لتكبير مهندسين آخرين. فالخدمة: شوف أجندة هاد السيمانة وحيّد خدمة تسلية وحدة."
+        }
+      }
+    },
+    {
+      "id": "larson-strategy-from-docs",
+      "category": "tech",
+      "lang": "en",
+      "title": "Strategy is five design docs, summed up",
+      "body": "Larson's recipe for engineering strategy is plain: write five design docs, look at what they have in common, and write that down as the strategy. Then a vision is several strategies stretched a few years ahead. At work: reread your last few designs and name the rule they share.",
+      "book": "Staff Engineer",
+      "author": "Will Larson",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "الاستراتيجية خلاصة خمس وثائق تصميم",
+          "body": "وصفة لارسن للاستراتيجية الهندسية بسيطة: اكتب خمس وثائق تصميم، وانظر ما المشترك بينها، ودوّنه بوصفه الاستراتيجية. ثم الرؤية هي عدة استراتيجيات ممدودة بضع سنين إلى الأمام. في العمل: أعد قراءة آخر تصاميمك وسمِّ القاعدة التي تجمعها.",
+          "book": "مهندس الـStaff",
+          "author": "ويل لارسن"
+        },
+        "dr": {
+          "title": "الاستراتيجية هي خلاصة خمسة دالتصاميم",
+          "body": "الوصفة ديال لارسن ساهلة: كتب خمسة دالوثائق ديال التصميم، شوف شنو اللي مشترك بيناتهم، وكتبو هو الاستراتيجية. ومن بعد الرؤية هي شي استراتيجيات ممدودة لعامين ولا تلاتة لقدّام. فالخدمة: عاود قرا آخر التصاميم ديالك وسمّي القاعدة اللي جامعاهم."
+        }
+      }
+    },
+    {
+      "id": "larson-sponsor",
+      "category": "tech",
+      "lang": "en",
+      "title": "Find a sponsor, not just a mentor",
+      "body": "A mentor gives advice; a sponsor spends their own credibility to put you in the room and on the hard project. Larson notes that most staff promotions come with a sponsor who argued for them. At work: tell your manager which project would show the next level, and ask for it.",
+      "book": "Staff Engineer",
+      "author": "Will Larson",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "ابحث عن راعٍ لا عن ناصح فقط",
+          "body": "الناصح يقدّم المشورة، أما الراعي فيصرف من رصيده ليُدخلك الاجتماع ويضعك على المشروع الصعب. ويلاحظ لارسن أن أغلب ترقيات المهندسين الكبار يقف وراءها راعٍ دافع عنهم. في العمل: أخبر مديرك بالمشروع الذي يُظهر المستوى التالي، واطلبه.",
+          "book": "مهندس الـStaff",
+          "author": "ويل لارسن"
+        },
+        "dr": {
+          "title": "قلّب على شي حد يدافع عليك",
+          "body": "اللي كينصحك كيعطيك الرأي، ولكن اللي كيدافع عليك كيخسر من سمعتو باش يدخّلك للاجتماع ويعطيك المشروع الصعيب. ولارسن كيلاحظ بلّي أغلب الترقيات الكبيرة كيكون موراها شي حد دافع. فالخدمة: قول لمديرك شمن مشروع غادي يبيّن المستوى الجاي، وطلبو."
+        }
+      }
+    },
+    {
+      "id": "swe-google-hyrum",
+      "category": "tech",
+      "lang": "en",
+      "title": "Someone depends on every behaviour",
+      "body": "Hyrum's Law: with enough users, every observable behaviour of your code will be depended on by somebody, documented or not. That's why changing a 'harmless' detail breaks things far away. At work: before changing a shared API in the app, list who calls it and what they might rely on.",
+      "book": "Software Engineering at Google",
+      "author": "Titus Winters, Tom Manshreck, Hyrum Wright",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "هناك من يعتمد على كل سلوك",
+          "body": "قانون هايروم: مع كثرة المستخدمين سيعتمد أحدهم على كل سلوك يمكن ملاحظته في شيفرتك، موثّقًا كان أو لا. ولهذا يكسر تغيير تفصيل «بريء» أشياء بعيدة. في العمل: قبل تغيير واجهة مشتركة في التطبيق، اكتب من يستدعيها وعلامَ قد يعتمد.",
+          "book": "هندسة البرمجيات في غوغل",
+          "author": "تايتس وينترز وتوم مانشريك وهايروم رايت"
+        },
+        "dr": {
+          "title": "كاين اللي معوّل على كل سلوك",
+          "body": "قانون هايروم: ملي يكثرو المستعملين، شي واحد غادي يعوّل على كل سلوك كيبان فالكود ديالك، مكتوب ولا لا. وهادشي علاش تبديل شي تفصيل «بسيط» كيهرّس حوايج بعاد. فالخدمة: قبل ما تبدّل شي API مشترك فالتطبيق، كتب شكون كيعيّط ليه وشنو يقدر يكون معوّل عليه."
+        }
+      }
+    },
+    {
+      "id": "swe-google-time",
+      "category": "tech",
+      "lang": "en",
+      "title": "Software is programming over time",
+      "body": "The book's core idea: programming is writing code, software engineering is keeping it working for years as people, tools and requirements change. The question to ask of any choice is how long this code needs to live. At work: for your current feature, write down its expected lifespan and test it accordingly.",
+      "book": "Software Engineering at Google",
+      "author": "Titus Winters, Tom Manshreck, Hyrum Wright",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "البرمجيات برمجةٌ عبر الزمن",
+          "body": "الفكرة الأساسية في الكتاب: البرمجة كتابة شيفرة، أما هندسة البرمجيات فإبقاؤها تعمل سنوات بينما يتغير الناس والأدوات والمتطلبات. والسؤال أمام أي اختيار: كم يجب أن تعيش هذه الشيفرة؟ في العمل: اكتب العمر المتوقع لميزتك الحالية واختبرها على قدره.",
+          "book": "هندسة البرمجيات في غوغل",
+          "author": "تايتس وينترز وتوم مانشريك وهايروم رايت"
+        },
+        "dr": {
+          "title": "البرمجيات هي البرمجة مع الوقت",
+          "body": "الفكرة الكبيرة فالكتاب: البرمجة هي تكتب الكود، وهندسة البرمجيات هي تخلّيه خدّام سنين وهوما كيتبدلو الناس والأدوات والطلبات. والسؤال قدّام أي اختيار: شحال خاص هاد الكود يعيش؟ فالخدمة: كتب شحال غادي تعيش الميزة اللي خدام عليها ودير ليها التيستات على قدّها."
+        }
+      }
+    },
+    {
+      "id": "swe-google-small-reviews",
+      "category": "tech",
+      "lang": "en",
+      "title": "Small changes, fast reviews",
+      "body": "At Google most code changes are small and reviewed within a day; big changes get slow, shallow reviews and hide bugs. A review is also how knowledge spreads through a team. At work: split your next pull request so each part can be read in ten minutes.",
+      "book": "Software Engineering at Google",
+      "author": "Titus Winters, Tom Manshreck, Hyrum Wright",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "تغييرات صغيرة ومراجعات سريعة",
+          "body": "في غوغل أغلب التغييرات صغيرة وتُراجَع خلال يوم، أما التغييرات الكبيرة فتنال مراجعات بطيئة وسطحية وتخفي الأخطاء. والمراجعة أيضًا طريق انتشار المعرفة في الفريق. في العمل: قسّم طلب الدمج القادم بحيث يُقرأ كل جزء في عشر دقائق.",
+          "book": "هندسة البرمجيات في غوغل",
+          "author": "تايتس وينترز وتوم مانشريك وهايروم رايت"
+        },
+        "dr": {
+          "title": "تبديلات صغار ومراجعة دغيا",
+          "body": "فغوغل أغلب التبديلات صغار وكيتراجعو فنهار، والتبديلات الكبار كيتراجعو بالشوية وسطحي وكيخبّيو الغلطات. والمراجعة زادة هي الطريق باش المعرفة كتدور فالفريق. فالخدمة: قسم الـpull request الجاي باش كل جزء يتقرا فعشر دقايق."
+        }
+      }
+    },
+    {
+      "id": "orosz-no-rollback",
+      "category": "tech",
+      "lang": "en",
+      "title": "You can't roll back an app",
+      "body": "Gergely Orosz points out that a shipped mobile binary lives on users' phones for months; there is no undo like on a server. So mobile teams lean on feature flags, staged rollouts and forced-update paths. At work: make sure the next risky feature ships behind a remote flag.",
+      "book": "Building Mobile Apps at Scale",
+      "author": "Gergely Orosz",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "لا يمكنك سحب تطبيق",
+          "body": "يذكّر غيرغيلي أوروش بأن نسخة التطبيق المنشورة تبقى على هواتف المستخدمين شهورًا، ولا تراجع فيها كما على الخادم. لذا تعتمد فرق الجوّال على مفاتيح الميزات والنشر المتدرّج ومسارات التحديث الإجباري. في العمل: تأكّد أن الميزة الخطرة القادمة تُنشر خلف مفتاح يُتحكّم فيه عن بُعد.",
+          "book": "بناء تطبيقات الجوّال على نطاق واسع",
+          "author": "غيرغيلي أوروش"
+        },
+        "dr": {
+          "title": "ما تقدرش ترجّع التطبيق",
+          "body": "غيرغيلي أوروش كيفكّر بلّي النسخة ديال التطبيق ملي كتخرج كتبقى فتيليفونات الناس شهور، وما كاينش رجوع بحال فالسيرفر. داكشي علاش فرق الموبايل كيعتمدو على feature flags والنشر بالتدريج والتحديث الإجباري. فالخدمة: تأكد بلّي الميزة الخطيرة الجاية خارجة من ورا flag كتحكم فيه من بعيد."
+        }
+      }
+    },
+    {
+      "id": "orosz-staged-rollout",
+      "category": "tech",
+      "lang": "en",
+      "title": "Release to 1% first",
+      "body": "Both stores let you release to a small share of users and watch crash rates before going wide. Orosz's teams treat the first percent as the real test, with clear numbers that stop the rollout. At work: write the crash and ANR thresholds that would halt your next release.",
+      "book": "Building Mobile Apps at Scale",
+      "author": "Gergely Orosz",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "انشر لواحد في المئة أولًا",
+          "body": "يتيح المتجران نشر التحديث لنسبة صغيرة من المستخدمين ومراقبة معدّل الأعطال قبل التعميم. وتعامل فرق أوروش النسبة الأولى على أنها الاختبار الحقيقي، بأرقام واضحة توقف النشر. في العمل: اكتب حدود الأعطال وعدم الاستجابة التي توقف إصدارك القادم.",
+          "book": "بناء تطبيقات الجوّال على نطاق واسع",
+          "author": "غيرغيلي أوروش"
+        },
+        "dr": {
+          "title": "نشر لواحد فالمية الأول",
+          "body": "جوج المتاجر كيخلّيوك تنشر لنسبة صغيرة دالناس وتشوف شحال كيطيح التطبيق قبل ما تعمّم. وفرق أوروش كيعتبرو هاد النسبة الأولى هي التيست الحقيقي، بأرقام واضحة كتوقف النشر. فالخدمة: كتب الحدود ديال الكراشات والـANR اللي غادي يوقفو الإصدار الجاي."
+        }
+      }
+    },
+    {
+      "id": "orosz-build-times",
+      "category": "tech",
+      "lang": "en",
+      "title": "Guard the build time",
+      "body": "As mobile codebases grow, build and test times creep up until engineers wait more than they code. Orosz shows large teams treating build time as a product metric with an owner and a budget. At work: measure your clean and incremental build times today, and note them as a baseline.",
+      "book": "Building Mobile Apps at Scale",
+      "author": "Gergely Orosz",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "احرس زمن البناء",
+          "body": "مع كبر قواعد شيفرة الجوّال يزحف زمن البناء والاختبار حتى ينتظر المهندسون أكثر مما يكتبون. ويبيّن أوروش أن الفرق الكبيرة تعامل زمن البناء مقياسًا للمنتج له مسؤول وميزانية. في العمل: قِس اليوم زمن البناء الكامل والتدريجي ودوّنهما خطَّ أساس.",
+          "book": "بناء تطبيقات الجوّال على نطاق واسع",
+          "author": "غيرغيلي أوروش"
+        },
+        "dr": {
+          "title": "عسّ على وقت البناء",
+          "body": "ملي كيكبر الكود ديال الموبايل، وقت البناء والتيستات كيطلع بشوية حتى ولّاو المهندسين كيتسناو كثر ما كيكتبو. وأوروش كيبيّن بلّي الفرق الكبار كيعاملو وقت البناء بحال مقياس عندو مسؤول وميزانية. فالخدمة: قيس اليوم وقت البناء الكامل والتدريجي وكتبهم باش تقارن من بعد."
+        }
+      }
+    },
+    {
+      "id": "lau-leverage",
+      "category": "tech",
+      "lang": "en",
+      "title": "Measure work by leverage",
+      "body": "Edmond Lau defines leverage as impact produced per hour spent. Tools, automation, faster feedback loops and teaching others all raise it; meetings without decisions lower it. At work: pick one task you repeat weekly and automate or template it.",
+      "book": "The Effective Engineer",
+      "author": "Edmond Lau",
+      "year": "2015",
+      "translations": {
+        "ar": {
+          "title": "قِس العمل بالرافعة",
+          "body": "يعرّف إدموند لاو الرافعة بأنها الأثر الناتج عن كل ساعة. وترفعها الأدوات والأتمتة وتسريع حلقات التغذية الراجعة وتعليم الآخرين، وتخفضها الاجتماعات التي لا تنتهي بقرار. في العمل: اختر مهمة تكرّرها كل أسبوع وأتمِتها أو اجعل لها قالبًا.",
+          "book": "المهندس الفعّال",
+          "author": "إدموند لاو"
+        },
+        "dr": {
+          "title": "قيس الخدمة بالأثر فكل ساعة",
+          "body": "إدموند لاو كيعرّف الرافعة بلّي هي الأثر اللي كتجيب على كل ساعة. والأدوات والأتمتة والرجوع السريع دالنتيجة وتعليم الآخرين كيطلعوها، والاجتماعات اللي ما فيهاش قرار كيهبطوها. فالخدمة: ختار خدمة كتعاودها كل سيمانة ودير ليها أتمتة ولا قالب."
+        }
+      }
+    },
+    {
+      "id": "richards-ford-tradeoffs",
+      "category": "tech",
+      "lang": "en",
+      "title": "Everything is a trade-off",
+      "body": "Mark Richards and Neal Ford's first law of architecture: every choice trades one quality for another, so 'best practice' without context is a warning sign. The job is to name what you gain and what you give up. At work: in your next design review, add a line for what each option costs.",
+      "book": "Fundamentals of Software Architecture",
+      "author": "Mark Richards, Neal Ford",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "كل شيء مقايضة",
+          "body": "القانون الأول للمعمارية عند مارك ريتشاردز ونيل فورد: كل اختيار يقايض صفة بأخرى، ولذا فـ«أفضل ممارسة» بلا سياق علامة تحذير. والمهمة أن تسمّي ما تكسبه وما تتخلّى عنه. في العمل: أضف في مراجعة التصميم القادمة سطرًا عمّا يكلّفه كل خيار.",
+          "book": "أساسيات معمارية البرمجيات",
+          "author": "مارك ريتشاردز ونيل فورد"
+        },
+        "dr": {
+          "title": "كلشي فيه ربح وخسارة",
+          "body": "القانون الأول دالمعمارية عند مارك ريتشاردز ونيل فورد: كل اختيار كيبدّل صفة بصفة أخرى، داكشي علاش «أحسن ممارسة» بلا سياق خاصها تخلّعك. والخدمة هي تسمّي شنو ربحتي وشنو خلّيتي. فالخدمة: فمراجعة التصميم الجاية زيد سطر على شحال كيكلّف كل اختيار."
         }
       }
     }
