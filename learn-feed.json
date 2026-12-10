@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-10",
   "cards": [
     {
@@ -4197,6 +4197,820 @@
         "dr": {
           "title": "كلشي فيه ربح وخسارة",
           "body": "القانون الأول دالمعمارية عند مارك ريتشاردز ونيل فورد: كل اختيار كيبدّل صفة بصفة أخرى، داكشي علاش «أحسن ممارسة» بلا سياق خاصها تخلّعك. والخدمة هي تسمّي شنو ربحتي وشنو خلّيتي. فالخدمة: فمراجعة التصميم الجاية زيد سطر على شحال كيكلّف كل اختيار."
+        }
+      }
+    },
+    {
+      "id": "outlive-healthspan",
+      "category": "mind",
+      "lang": "en",
+      "title": "Healthspan, not just lifespan",
+      "body": "Peter Attia's aim is not only living longer but staying strong and clear-headed in the last decade of life. He asks you to picture what you want to still do at 80, carrying a grandchild, climbing stairs, praying standing, and train backwards from it. Try: write three things you want to do at 80 and pick one exercise that protects each.",
+      "book": "Outlive",
+      "author": "Peter Attia",
+      "year": "2023",
+      "translations": {
+        "ar": {
+          "title": "سنوات الصحة لا سنوات العمر فقط",
+          "body": "لا يهدف بيتر عطية إلى إطالة العمر فحسب، بل إلى البقاء قويًا صافي الذهن في العقد الأخير منه. يطلب منك أن تتخيّل ما تريد أن تفعله في الثمانين، كحمل حفيد أو صعود الدرج أو الصلاة قائمًا، ثم تتدرّب انطلاقًا منه. جرّب: اكتب ثلاثة أشياء تريد فعلها في الثمانين واختر تمرينًا يحمي كلًا منها.",
+          "book": "أطول عمرًا",
+          "author": "بيتر عطية"
+        },
+        "dr": {
+          "title": "سنين الصحة ماشي غير سنين العمر",
+          "body": "بيتر عطية ما باغيش غير تعيش كثر، باغيك تبقى قوي وراسك صافي فآخر عشر سنين من حياتك. كيقول ليك تخيّل شنو باغي تدير فالثمانين: تهز حفيدك، تطلع الدروج، تصلي واقف، ومن تما ترجع لور وتوجد ليه. جرّب: كتب تلاتة حوايج باغي تديرهم فالثمانين وختار تمرين كيحمي كل واحد."
+        }
+      }
+    },
+    {
+      "id": "outlive-zone2",
+      "category": "mind",
+      "lang": "en",
+      "title": "Zone 2 is the base of the pyramid",
+      "body": "Attia puts easy, steady cardio at the bottom of fitness: a pace where you can still talk in full sentences, about three hours a week. It trains the mitochondria to burn fat and clears lactate, which supports everything harder. Try: turn one walk this week into 45 minutes at a pace where talking is possible but singing isn't.",
+      "book": "Outlive",
+      "author": "Peter Attia",
+      "year": "2023",
+      "translations": {
+        "ar": {
+          "title": "المنطقة الثانية قاعدة الهرم",
+          "body": "يضع عطية التمرين الهوائي السهل المنتظم في أساس اللياقة: وتيرة تستطيع فيها الكلام بجمل كاملة، نحو ثلاث ساعات في الأسبوع. فهو يدرّب الميتوكوندريا على حرق الدهون ويزيل اللاكتات، وذلك يسند كل جهد أشدّ. جرّب: اجعل مشية واحدة هذا الأسبوع 45 دقيقة بوتيرة تسمح بالكلام لا بالغناء.",
+          "book": "أطول عمرًا",
+          "author": "بيتر عطية"
+        },
+        "dr": {
+          "title": "الزون 2 هي الأساس",
+          "body": "عطية كيدير الكارديو الساهل والمنتظم فالأساس ديال اللياقة: سرعة تقدر تهضر فيها بجمل كاملة، شي تلاتة ساعات فالسيمانة. هادشي كيدرّب الميتوكوندري يحرق الدهون ويحيّد اللاكتات، وهادشي كيعاون كل مجهود صعيب. جرّب: ردّ وحدة من المشيات هاد السيمانة 45 دقيقة بسرعة تقدر تهضر فيها ولكن ما تقدرش تغني."
+        }
+      }
+    },
+    {
+      "id": "outlive-vo2max",
+      "category": "mind",
+      "lang": "en",
+      "title": "VO2 max predicts more than you think",
+      "body": "In the studies Attia cites, people with low cardiorespiratory fitness die earlier than those with high fitness, a bigger gap than smoking shows. The top of the pyramid is short, hard intervals: four minutes hard, four easy, repeated four times, once a week. Try: add one interval session in a week you're rested, and stop if it feels unsafe.",
+      "book": "Outlive",
+      "author": "Peter Attia",
+      "year": "2023",
+      "translations": {
+        "ar": {
+          "title": "الحدّ الأقصى للأكسجين يتنبأ بأكثر مما تظن",
+          "body": "في الدراسات التي يستشهد بها عطية، يموت أصحاب اللياقة القلبية التنفسية المنخفضة أبكر من أصحاب اللياقة العالية، بفارق أكبر مما يظهره التدخين. وقمة الهرم فترات قصيرة شاقّة: أربع دقائق بجهد عالٍ وأربع سهلة، أربع مرات، مرة في الأسبوع. جرّب: أضف حصة فترات واحدة في أسبوع تكون فيه مرتاحًا، وتوقّف إن شعرت بخطر.",
+          "book": "أطول عمرًا",
+          "author": "بيتر عطية"
+        },
+        "dr": {
+          "title": "VO2 max كيبيّن كثر مما كتظن",
+          "body": "فالدراسات اللي كيذكر عطية، الناس اللي اللياقة ديال القلب والتنفس عندهم ضعيفة كيموتو بكري على اللي عندهم قوية، والفرق كبر من الفرق ديال التدخين. والقمة ديال الهرم هي فترات قصيرة وصعيبة: ربع دقايق قاصح، ربعة ساهل، ربع مرات، مرة فالسيمانة. جرّب: زيد حصة فترات وحدة فسيمانة تكون فيها مرتاح، وحبس إلا حسّيتي بشي خطر."
+        }
+      }
+    },
+    {
+      "id": "outlive-strength",
+      "category": "mind",
+      "lang": "en",
+      "title": "Strength is a retirement account",
+      "body": "Muscle and grip strength fall quietly after forty, and Attia treats strength training as savings for old age: the more you build now, the more you keep later. He stresses carrying heavy things, pulling, hinging and stepping up, not only machines. Try: end each session with two rounds of farmer's carries using your heaviest kettlebells.",
+      "book": "Outlive",
+      "author": "Peter Attia",
+      "year": "2023",
+      "translations": {
+        "ar": {
+          "title": "القوة حساب تقاعد",
+          "body": "تتراجع الكتلة العضلية وقوة القبضة بهدوء بعد الأربعين، ويعامل عطية تمارين القوة كادّخار للشيخوخة: كلما بنيت الآن احتفظت بأكثر لاحقًا. ويركّز على حمل الأثقال والسحب والانحناء من الورك وصعود الدرج، لا على الأجهزة وحدها. جرّب: اختم كل حصة بجولتين من المشي حاملًا أثقل كيتلبل عندك.",
+          "book": "أطول عمرًا",
+          "author": "بيتر عطية"
+        },
+        "dr": {
+          "title": "القوة بحال حساب ديال التقاعد",
+          "body": "العضلات وقوة اليد كيطيحو بشوية من بعد الربعين، وعطية كيشوف التمارين ديال القوة بحال توفير للكبر: كل ما بنيتي دابا كل ما بقى ليك كثر من بعد. وكيركّز على هزّان التقيل، والجرّ، والانحناء من الورك، والطلوع للدروج، ماشي غير الماكينات. جرّب: سالي كل حصة بجوج دورات ديال المشي هازّ أتقل كيتلبل عندك."
+        }
+      }
+    },
+    {
+      "id": "outlive-stability",
+      "category": "mind",
+      "lang": "en",
+      "title": "Stability before load",
+      "body": "Attia found that many injuries in fit people come from poor control, not weak muscles: feet that collapse, a spine that rounds under load. He spends time on breathing, foot strength and slow, controlled movement before adding weight. Try: before squats, do two slow sets of ten with only your body weight, feet gripping the floor.",
+      "book": "Outlive",
+      "author": "Peter Attia",
+      "year": "2023",
+      "translations": {
+        "ar": {
+          "title": "الثبات قبل الحِمل",
+          "body": "وجد عطية أن كثيرًا من إصابات الرياضيين تأتي من ضعف التحكّم لا من ضعف العضلات: قدمان تنهاران وعمود فقري ينحني تحت الثقل. لذلك يخصّص وقتًا للتنفس وقوة القدمين والحركة البطيئة المضبوطة قبل زيادة الوزن. جرّب: قبل القرفصاء، أدِّ مجموعتين بطيئتين من عشر بوزن جسمك فقط، والقدمان قابضتان على الأرض.",
+          "book": "أطول عمرًا",
+          "author": "بيتر عطية"
+        },
+        "dr": {
+          "title": "الثبات قبل التقل",
+          "body": "عطية لقى بلّي بزاف دالإصابات عند الناس الرياضيين كتجي من قلّة التحكم ماشي من ضعف العضلات: رجلين كيطيحو، وضهر كيتقوّس تحت التقل. داكشي علاش كيعطي وقت للتنفس، وقوة الرجلين، والحركة بشوية ومضبوطة قبل ما يزيد الوزن. جرّب: قبل السكوات، دير جوج مجموعات بشوية ديال عشرة بوزن جسمك، ورجليك شادين الأرض."
+        }
+      }
+    },
+    {
+      "id": "walker-two-processes",
+      "category": "mind",
+      "lang": "en",
+      "title": "Two clocks decide when you sleep",
+      "body": "Matthew Walker explains that sleepiness comes from two things: your body clock, which rises and falls over 24 hours, and sleep pressure, a chemical called adenosine that builds every hour you're awake. Caffeine works by blocking adenosine, not by removing it. Try: notice your afternoon dip after Dhuhr; it's the clock, not laziness.",
+      "book": "Why We Sleep",
+      "author": "Matthew Walker",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "ساعتان تقرّران متى تنام",
+          "body": "يشرح ماثيو ووكر أن النعاس يأتي من أمرين: ساعتك البيولوجية التي ترتفع وتنخفض خلال 24 ساعة، وضغط النوم، أي مادة الأدينوزين التي تتراكم مع كل ساعة يقظة. والكافيين يعمل بحجب الأدينوزين لا بإزالته. جرّب: لاحظ هبوطك بعد الظهر؛ إنها الساعة لا الكسل.",
+          "book": "لماذا ننام",
+          "author": "ماثيو ووكر"
+        },
+        "dr": {
+          "title": "جوج ساعات كيقرّرو فوقاش تنعس",
+          "body": "ماثيو ووكر كيشرح بلّي النعاس كيجي من جوج حوايج: الساعة البيولوجية ديالك اللي كتطلع وتهبط فـ24 ساعة، والضغط ديال النعاس، يعني مادة الأدينوزين اللي كتجمع مع كل ساعة فايق. والقهوة كتخدم حيت كتغطي الأدينوزين ماشي كتحيّدو. جرّب: لاحظ الطيحة ديالك من بعد الظهر؛ راها الساعة ماشي الكسل."
+        }
+      }
+    },
+    {
+      "id": "walker-caffeine",
+      "category": "mind",
+      "lang": "en",
+      "title": "Caffeine has a long tail",
+      "body": "Walker notes caffeine's half-life is around five to six hours, so half of a 4 pm coffee is still active near 10 pm. You may fall asleep anyway, but deep sleep is lighter. Try: move your last coffee before Dhuhr for one week and compare how you feel after Fajr.",
+      "book": "Why We Sleep",
+      "author": "Matthew Walker",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "للكافيين ذيلٌ طويل",
+          "body": "يذكر ووكر أن نصف عمر الكافيين نحو خمس إلى ست ساعات، فنصف قهوة الرابعة عصرًا ما يزال فاعلًا قرب العاشرة ليلًا. قد تنام رغم ذلك، لكن نومك العميق يصير أخفّ. جرّب: اجعل آخر قهوة قبل الظهر أسبوعًا كاملًا وقارن شعورك بعد الفجر.",
+          "book": "لماذا ننام",
+          "author": "ماثيو ووكر"
+        },
+        "dr": {
+          "title": "القهوة عندها ذيل طويل",
+          "body": "ووكر كيقول بلّي نص العمر ديال الكافيين تقريبًا خمسة حتى ستة ساعات، يعني نص قهوة الربعة دالعشية باقي خدّام قريب للعشرة دالليل. يقدر تنعس عادي، ولكن النعاس العميق كيولي خفيف. جرّب: خلّي آخر قهوة قبل الظهر سيمانة كاملة وقارن كيفاش كتحس من بعد الفجر."
+        }
+      }
+    },
+    {
+      "id": "walker-learning",
+      "category": "mind",
+      "lang": "en",
+      "title": "Sleep after learning saves it",
+      "body": "In Walker's lab, sleep after learning helped people keep new material, and missing that first night cost them even after catch-up sleep. During deep sleep the brain moves memories from short-term to long-term storage. Try: review a Learn card or an iOS topic before Isha rather than first thing tomorrow.",
+      "book": "Why We Sleep",
+      "author": "Matthew Walker",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "النوم بعد التعلّم يحفظه",
+          "body": "في مختبر ووكر، ساعد النوم بعد التعلّم على الاحتفاظ بالمادة الجديدة، وفقدانُ الليلة الأولى أضرّ بها حتى بعد تعويض النوم. ففي النوم العميق ينقل الدماغ الذكريات من التخزين القصير إلى الطويل. جرّب: راجع بطاقة من «تعلّم» أو موضوعًا في iOS قبل العشاء لا صباح الغد.",
+          "book": "لماذا ننام",
+          "author": "ماثيو ووكر"
+        },
+        "dr": {
+          "title": "النعاس من بعد القراية كيحفظها",
+          "body": "فالمختبر ديال ووكر، النعاس من بعد ما تقرا عاون الناس يحفظو الجديد، واللي ضيّع الليلة الأولى خسر حتى ملي عوّض النعاس. حيت فالنعاس العميق الدماغ كينقل الذكريات من القصير للطويل. جرّب: راجع شي بطاقة ولا شي موضوع ديال iOS قبل العشا ماشي غدّا الصباح."
+        }
+      }
+    },
+    {
+      "id": "walker-regularity",
+      "category": "mind",
+      "lang": "en",
+      "title": "The same time beats more time",
+      "body": "Walker's first tip is not longer sleep but a fixed schedule: going to bed and waking at the same time, weekends included. An irregular schedule confuses the body clock the way jet lag does. Try: keep your bedtime within 30 minutes of the same time every night this week, Friday too.",
+      "book": "Why We Sleep",
+      "author": "Matthew Walker",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "الموعد الثابت يغلب الوقت الأطول",
+          "body": "أول نصيحة عند ووكر ليست نومًا أطول بل جدولًا ثابتًا: أن تنام وتستيقظ في الوقت نفسه، حتى في العطلة. فالجدول المضطرب يربك الساعة البيولوجية كما يربكها السفر بين المناطق الزمنية. جرّب: اجعل موعد نومك في حدود 30 دقيقة من الموعد نفسه كل ليلة هذا الأسبوع، والجمعة أيضًا.",
+          "book": "لماذا ننام",
+          "author": "ماثيو ووكر"
+        },
+        "dr": {
+          "title": "نفس الوقت أحسن من وقت كثر",
+          "body": "أول نصيحة عند ووكر ماشي تنعس كثر، ولكن جدول ثابت: تنعس وتفيق فنفس الوقت، حتى فالويكاند. الجدول المخربق كيخلط الساعة البيولوجية بحال السفر بين البلدان. جرّب: خلّي وقت النعاس ديالك فـ30 دقيقة من نفس الوقت كل ليلة هاد السيمانة، حتى الجمعة."
+        }
+      }
+    },
+    {
+      "id": "walker-temperature",
+      "category": "mind",
+      "lang": "en",
+      "title": "A cooler room, a quicker sleep",
+      "body": "Your core temperature has to drop about one degree to fall asleep, Walker explains, which is why a warm bath before bed helps: it pulls heat to the skin and away from the core. He suggests a bedroom around 18 °C. Try: a warm shower an hour before bed, then a cooler room.",
+      "book": "Why We Sleep",
+      "author": "Matthew Walker",
+      "year": "2017",
+      "translations": {
+        "ar": {
+          "title": "غرفة أبرد ونوم أسرع",
+          "body": "يشرح ووكر أن حرارة الجسم الداخلية يجب أن تنخفض نحو درجة واحدة لتنام، ولهذا يساعد الحمّام الدافئ قبل النوم: فهو يسحب الحرارة إلى الجلد بعيدًا عن الداخل. ويقترح غرفة نوم في حدود 18 درجة. جرّب: دوش دافئ قبل النوم بساعة، ثم غرفة أبرد.",
+          "book": "لماذا ننام",
+          "author": "ماثيو ووكر"
+        },
+        "dr": {
+          "title": "بيت بارد ونعاس دغيا",
+          "body": "ووكر كيشرح بلّي الحرارة الداخلية ديال الجسم خاصها تهبط شي درجة باش تنعس، داكشي علاش الدوش السخون قبل النعاس كيعاون: كيجبد السخانة للجلدة ويبعدها من الداخل. وكيقترح بيت النعاس يكون فشي 18 درجة. جرّب: دوش سخون ساعة قبل النعاس، ومن بعد بيت بارد شوية."
+        }
+      }
+    },
+    {
+      "id": "mawardi-aql-hawa",
+      "category": "islam",
+      "lang": "ar",
+      "title": "العقل يدلّ والهوى يصدّ",
+      "body": "يفتتح الماوردي كتابه بالعقل: منه ما يولد مع الإنسان، ومنه ما يكتسبه بالتجربة والعلم، والثاني ينمو ما دام صاحبه يتعلّم. وأخطر ما يعطّل العقل عنده الهوى، لأنه يزيّن للمرء ما يشتهي حتى يراه صوابًا. جرّب: قبل قرار مهم اليوم، اسأل نفسك هل تختاره لأنه صواب أم لأنك تشتهيه.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "year": "1058",
+      "translations": {
+        "en": {
+          "title": "Reason guides, desire blocks",
+          "body": "Al-Mawardi opens with reason: part of it is born with you, part is earned through experience and learning, and the earned part keeps growing as long as you learn. What most disables it, he says, is desire, because it dresses up what you want until it looks right. Try: before an important decision today, ask whether you're choosing it because it's right or because you want it.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "العقل كيدلّ والهوى كيصدّ",
+          "body": "الماوردي كيبدا بالعقل: شي حاجة منو كتزاد معاك، وشي حاجة كتكسبها بالتجربة والقراية، وهادي كتكبر ما دمتي كتعلّم. وأخطر حاجة كتعطّل العقل عندو هي الهوى، حيت كيزيّن ليك داكشي اللي باغي حتى تشوفو صحيح. جرّب: قبل شي قرار مهم اليوم، سوّل راسك واش مختارو حيت صحيح ولا حيت باغيه."
+        }
+      }
+    },
+    {
+      "id": "mawardi-talab-ilm",
+      "category": "islam",
+      "lang": "ar",
+      "title": "العلم يُطلب بالتدرّج",
+      "body": "في باب أدب العلم ينبّه الماوردي إلى أن من طلب العلم كله دفعة واحدة فاته أكثره، وأن الصواب أن يبدأ بالأصل ثم يبني عليه شيئًا فشيئًا. ويعدّ الكِبر والحياء في غير موضعه من أكبر موانع التعلّم، فالمتكبّر لا يسأل والمستحيي لا يتعلّم. جرّب: اسأل اليوم زميلًا عن شيء لا تعرفه بدل أن تتظاهر بفهمه.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "year": "1058",
+      "translations": {
+        "en": {
+          "title": "Knowledge comes in steps",
+          "body": "In his chapter on learning, al-Mawardi warns that whoever tries to take all knowledge at once loses most of it; the right way is to start from the foundation and build on it bit by bit. He counts pride and misplaced shyness among the biggest barriers: the proud won't ask, and the shy won't learn. Try: ask a colleague today about something you don't know instead of pretending to follow.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "العلم كيتطلب بالتدريج",
+          "body": "فالباب ديال أدب العلم، الماوردي كينبّه بلّي اللي بغا ياخد العلم كامل مرة وحدة كيفوتو أغلبو، والصواب تبدا بالأساس وتبني عليه بشوية بشوية. وكيعتبر التكبّر والحشمة فغير بلاصتها من أكبر الموانع: المتكبّر ما كيسوّلش، واللي كيحشم ما كيتعلّمش. جرّب: سوّل اليوم شي زميل على حاجة ما كتعرفهاش بلا ما تبان بحال إلا فاهم."
+        }
+      }
+    },
+    {
+      "id": "mawardi-qasd-ibada",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الاقتصاد في العمل يدوم",
+      "body": "في أدب الدين يرى الماوردي أن خير العمل ما داوم عليه صاحبه وإن قلّ، وأن من حمّل نفسه فوق طاقتها في البداية ملّ وانقطع. فالقصد والاعتدال طريق الثبات. جرّب: اختر وردًا صغيرًا من القرآن أو الذكر تقدر عليه كل يوم، ولا تزده حتى يصير عادة.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "year": "1058",
+      "translations": {
+        "en": {
+          "title": "A steady little lasts",
+          "body": "On religious practice, al-Mawardi holds that the best deed is the one kept up, even if small, and that whoever loads himself beyond his strength at the start grows tired and stops. Moderation is the path to steadiness. Try: pick a small daily portion of Qur'an or dhikr you can really keep, and don't raise it until it's a habit.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "القليل الدايم كيبقى",
+          "body": "فأدب الدين، الماوردي كيشوف بلّي أحسن عمل هو اللي كيداوم عليه مولاه واخا قليل، واللي حمّل راسو كثر من طاقتو فاللول كيعيا ويقطع. فالاعتدال هو طريق الثبات. جرّب: ختار ورد صغير من القرآن ولا الذكر تقدر عليه كل نهار، وما تزيدوش حتى يولي عادة."
+        }
+      }
+    },
+    {
+      "id": "mawardi-salah-dunya",
+      "category": "islam",
+      "lang": "ar",
+      "title": "ستة أشياء تُصلح الدنيا",
+      "body": "يعدّ الماوردي قواعد صلاح الدنيا العامة ستًّا: دين متَّبع، وسلطان قاهر يحفظ النظام، وعدل شامل، وأمن عام، وخصب دائم، وأمل فسيح يدفع الناس إلى العمل والبناء. ثم يجعل صلاح حال الفرد في نفس مطيعة، وألفة تجمعه بالناس، ومادة تكفيه. جرّب: انظر أيّ الثلاثة الأخيرة أضعف عندك هذا الشهر واعمل عليه.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "year": "1058",
+      "translations": {
+        "en": {
+          "title": "Six things set the world right",
+          "body": "Al-Mawardi lists six foundations for a sound society: a religion that is followed, an authority strong enough to keep order, justice for all, general security, lasting prosperity, and wide hope that pushes people to work and build. For the individual he names three: a self that obeys reason, ties that bind you to others, and enough means to live. Try: see which of those three is weakest for you this month and work on it.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "ستة حوايج كيصلحو الدنيا",
+          "body": "الماوردي كيعدّ ستة دالقواعد باش تصلح الدنيا: دين متّبع، وسلطة قوية كتحفظ النظام، وعدل للجميع، وأمن عام، ورخاء دايم، وأمل واسع كيدفع الناس يخدمو ويبنيو. وللفرد كيذكر تلاتة: نفس كتطيع العقل، وألفة كتجمعك مع الناس، ورزق كيكفيك. جرّب: شوف شمن وحدة من هاد التلاتة ضعيفة عندك هاد الشهر وخدم عليها."
+        }
+      }
+    },
+    {
+      "id": "mawardi-kalam",
+      "category": "islam",
+      "lang": "ar",
+      "title": "للكلام شروط أربعة",
+      "body": "في أدب النفس يضع الماوردي للكلام شروطًا: أن يكون لداعٍ يدعو إليه، وأن يأتي في وقته، وأن يُقتصر منه على قدر الحاجة، وأن تُختار له الألفاظ. فإن فقد شرطًا منها صار الصمت أولى. جرّب: في اجتماع اليوم، قل ما يلزم في جملتين ثم توقّف.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "year": "1058",
+      "translations": {
+        "en": {
+          "title": "Four conditions for speaking",
+          "body": "On self-discipline, al-Mawardi sets conditions for speech: there should be a reason for it, it should come at the right time, it should be limited to what's needed, and its words should be chosen. If one is missing, silence is better. Try: in today's meeting, say what's needed in two sentences, then stop.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "الهضرة عندها ربع شروط",
+          "body": "فأدب النفس، الماوردي كيدير للهضرة شروط: يكون عندها سبب، وتجي فوقتها، وتكون على قد الحاجة، وتختار ليها الكلمات. وإلا نقص شي شرط، السكات أحسن. جرّب: فالاجتماع ديال اليوم، قول اللي خاص فجوج جمل وحبس."
+        }
+      }
+    },
+    {
+      "id": "alkhateeb-house-of-wisdom",
+      "category": "history",
+      "lang": "en",
+      "title": "Baghdad's House of Wisdom",
+      "body": "Firas Alkhateeb describes how the Abbasid caliphs, al-Ma'mun above all, paid scholars to translate Greek, Persian and Indian works into Arabic in 9th-century Baghdad. The point was not to copy but to test and extend: algebra, optics and medicine grew from that work. Try: when you study a topic, write one question the source doesn't answer.",
+      "book": "Lost Islamic History",
+      "author": "Firas Alkhateeb",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "بيت الحكمة في بغداد",
+          "body": "يصف فراس الخطيب كيف موّل الخلفاء العباسيون، والمأمون خاصة، العلماءَ لترجمة الكتب اليونانية والفارسية والهندية إلى العربية في بغداد القرن التاسع. ولم يكن الهدف النقل وحده بل الاختبار والزيادة، فنشأ من ذلك الجبر والبصريات والطب. جرّب: حين تدرس موضوعًا، اكتب سؤالًا واحدًا لا يجيب عنه مصدرك.",
+          "book": "التاريخ الإسلامي المنسي",
+          "author": "فراس الخطيب"
+        },
+        "dr": {
+          "title": "بيت الحكمة فبغداد",
+          "body": "فراس الخطيب كيوصف كيفاش الخلفاء العباسيين، وخصوصًا المأمون، خلصو العلماء باش يترجمو الكتب اليونانية والفارسية والهندية للعربية فبغداد فالقرن التاسع. وما كانش الهدف غير النقل، ولكن التجريب والزيادة، ومن تما خرج الجبر والبصريات والطب. جرّب: ملي تقرا شي موضوع، كتب سؤال واحد ما جاوبش عليه المصدر."
+        }
+      }
+    },
+    {
+      "id": "alkhateeb-andalus",
+      "category": "history",
+      "lang": "en",
+      "title": "Al-Andalus passed knowledge to Europe",
+      "body": "In Muslim Spain, Córdoba had libraries and street lighting when most European towns had neither, Alkhateeb notes. After Toledo fell in 1085, scholars there translated Arabic books into Latin, and that is how much of Ibn Rushd's and Ibn Sina's work reached European universities. Try: next time you read about the 'Renaissance', look for which Arabic sources it built on.",
+      "book": "Lost Islamic History",
+      "author": "Firas Alkhateeb",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "الأندلس نقلت المعرفة إلى أوروبا",
+          "body": "يذكر الخطيب أن قرطبة في الأندلس كانت فيها مكتبات وشوارع مضاءة حين خلت منها أغلب مدن أوروبا. وبعد سقوط طليطلة سنة 1085 ترجم علماؤها الكتب العربية إلى اللاتينية، وبذلك وصل كثير من أعمال ابن رشد وابن سينا إلى جامعات أوروبا. جرّب: حين تقرأ عن «النهضة» الأوروبية، ابحث عن المصادر العربية التي بُنيت عليها.",
+          "book": "التاريخ الإسلامي المنسي",
+          "author": "فراس الخطيب"
+        },
+        "dr": {
+          "title": "الأندلس دّات المعرفة لأوروبا",
+          "body": "الخطيب كيذكر بلّي قرطبة فالأندلس كانت فيها خزاين ديال الكتب وزناقي مضوية فوقت ما كانوش فأغلب مدن أوروبا. ومن بعد ما طاحت طليطلة عام 1085، العلماء تما ترجمو الكتب العربية للاتينية، وهكا وصلو بزاف دالخدمات ديال ابن رشد وابن سينا للجامعات ديال أوروبا. جرّب: ملي تقرا على «النهضة» الأوروبية، قلّب على المصادر العربية اللي تبنات عليها."
+        }
+      }
+    },
+    {
+      "id": "alkhateeb-mansa-musa",
+      "category": "history",
+      "lang": "en",
+      "title": "Mansa Musa and Timbuktu",
+      "body": "When Mansa Musa of Mali went on hajj in 1324, he spent so much gold in Cairo that its value fell there for years, Alkhateeb recounts. He came home with scholars and architects, and Timbuktu grew into a city of mosques, manuscripts and teaching that drew students from across Africa. Try: look up Timbuktu's manuscripts and how they were saved in 2012.",
+      "book": "Lost Islamic History",
+      "author": "Firas Alkhateeb",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "منسا موسى وتمبكتو",
+          "body": "يروي الخطيب أن منسا موسى ملك مالي حين حجّ سنة 1324 أنفق في القاهرة من الذهب ما جعل قيمته تنخفض فيها سنوات. وعاد ومعه علماء ومهندسون، فصارت تمبكتو مدينة مساجد ومخطوطات وتعليم يقصدها الطلاب من أنحاء إفريقيا. جرّب: ابحث عن مخطوطات تمبكتو وكيف أُنقذت سنة 2012.",
+          "book": "التاريخ الإسلامي المنسي",
+          "author": "فراس الخطيب"
+        },
+        "dr": {
+          "title": "منسا موسى وتمبكتو",
+          "body": "الخطيب كيحكي بلّي منسا موسى ملك مالي ملي حجّ عام 1324، صرف فالقاهرة بزاف دالذهب حتى طاحت القيمة ديالو تما سنين. ورجع ومعاه علماء ومهندسين، وولّات تمبكتو مدينة ديال الجوامع والمخطوطات والقراية، كيجيوها الطلبة من كاع إفريقيا. جرّب: قلّب على المخطوطات ديال تمبكتو وكيفاش تنقذو عام 2012."
+        }
+      }
+    },
+    {
+      "id": "alkhateeb-ain-jalut",
+      "category": "history",
+      "lang": "en",
+      "title": "After Baghdad fell: Ain Jalut",
+      "body": "The Mongols sacked Baghdad in 1258 and ended the Abbasid caliphate, and many thought Islamic civilisation was finished. Two years later the Mamluks of Egypt stopped them at Ain Jalut in Palestine, Alkhateeb writes, and within a few generations many Mongol rulers had become Muslim themselves. Try: when a project collapses, ask what the next two years could rebuild.",
+      "book": "Lost Islamic History",
+      "author": "Firas Alkhateeb",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "بعد سقوط بغداد: عين جالوت",
+          "body": "دمّر المغول بغداد سنة 1258 وأنهوا الخلافة العباسية، فظنّ كثيرون أن الحضارة الإسلامية انتهت. وبعد عامين أوقفهم المماليك من مصر في عين جالوت بفلسطين، كما يكتب الخطيب، وفي أجيال قليلة أسلم كثير من حكّام المغول أنفسهم. جرّب: حين ينهار مشروع، اسأل ما الذي يمكن بناؤه في العامين التاليين.",
+          "book": "التاريخ الإسلامي المنسي",
+          "author": "فراس الخطيب"
+        },
+        "dr": {
+          "title": "من بعد ما طاحت بغداد: عين جالوت",
+          "body": "المغول خرّبو بغداد عام 1258 وسالاو الخلافة العباسية، وبزاف ظنّو بلّي الحضارة الإسلامية سالات. ومن بعد عامين، المماليك ديال مصر وقفوهم فعين جالوت ففلسطين، كيما كيكتب الخطيب، وفشي أجيال قليلة بزاف من الحكام المغول ولّاو مسلمين. جرّب: ملي يطيح ليك شي مشروع، سوّل شنو يقدر يتبنى فالعامين الجايين."
+        }
+      }
+    },
+    {
+      "id": "nodrama-teach",
+      "category": "family",
+      "lang": "en",
+      "title": "Discipline means to teach",
+      "body": "Siegel and Bryson point out that the root of 'discipline' is the Latin word for teaching. The goal of a correction is not to make a child pay but to build a skill they don't have yet, like waiting or calming down. Try: next time your child breaks a rule, ask yourself what skill she's missing before you react.",
+      "book": "No-Drama Discipline",
+      "author": "Daniel J. Siegel, Tina Payne Bryson",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "التأديب يعني التعليم",
+          "body": "يشير سيغل وبرايسون إلى أن أصل كلمة «الانضباط» في اللاتينية يعني التعليم. فالغاية من التصحيح ليست أن يدفع الطفل الثمن، بل أن يبني مهارة لم يملكها بعد، كالانتظار أو الهدوء. جرّب: حين يخالف طفلك قاعدة، اسأل نفسك أيّ مهارة تنقصه قبل أن تردّ.",
+          "book": "تأديب بلا دراما",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "التربية هي التعليم",
+          "body": "سيغل وبرايسون كيبيّنو بلّي أصل الكلمة ديال «الانضباط» باللاتينية معناها التعليم. الهدف من التصحيح ماشي الدري يخلّص، ولكن يبني مهارة باقي ما عندوش، بحال يتسنى ولا يهدن. جرّب: ملي يخالف ولدك شي قاعدة، سوّل راسك شنو المهارة اللي ناقصاه قبل ما تجاوب."
+        }
+      }
+    },
+    {
+      "id": "nodrama-connect",
+      "category": "family",
+      "lang": "en",
+      "title": "Connect first, then redirect",
+      "body": "A child in the middle of a meltdown can't learn, the authors explain, because the upset part of the brain is in charge. So first connect: get down to their eye level, a calm voice, a hand on the back. Only once they're calm do you talk about what happened and what to do next time. Try: kneel before you speak at the next tantrum.",
+      "book": "No-Drama Discipline",
+      "author": "Daniel J. Siegel, Tina Payne Bryson",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "اتصل أولًا ثم وجّه",
+          "body": "يشرح المؤلفان أن الطفل في ذروة نوبة الغضب لا يستطيع أن يتعلّم، لأن الجزء المنفعل من دماغه هو المسيطر. فابدأ بالاتصال: انزل إلى مستوى عينيه، وتكلّم بصوت هادئ، وضع يدك على ظهره. وحين يهدأ فقط تحدّث عمّا جرى وما يُفعل في المرة القادمة. جرّب: اركع قبل أن تتكلّم في نوبة الغضب القادمة.",
+          "book": "تأديب بلا دراما",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "قرّب ليه اللول ومن بعد وجّهو",
+          "body": "الكاتبين كيشرحو بلّي الدري فوسط الغضب ما يقدرش يتعلّم، حيت الجزء المتعصّب من الدماغ هو اللي حاكم. داكشي علاش بدا بالقرب: هبط لمستوى عينيه، هضر بصوت هادئ، حط يدك على ضهرو. وملي يهدن عاد هضر على شنو وقع وشنو يدير المرة الجاية. جرّب: ركع قبل ما تهضر فالغضبة الجاية."
+        }
+      }
+    },
+    {
+      "id": "nodrama-why-what-how",
+      "category": "family",
+      "lang": "en",
+      "title": "Three questions before you react",
+      "body": "Before responding to misbehaviour, Siegel and Bryson suggest three quick questions: why did my child act this way, what lesson do I want to teach, and how can I best teach it right now? Often the answer to 'why' is simply tired or hungry. Try: ask the three questions silently once this week before you speak.",
+      "book": "No-Drama Discipline",
+      "author": "Daniel J. Siegel, Tina Payne Bryson",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "ثلاثة أسئلة قبل أن تردّ",
+          "body": "قبل الردّ على سوء السلوك يقترح سيغل وبرايسون ثلاثة أسئلة سريعة: لماذا تصرّف طفلي هكذا، وما الدرس الذي أريد أن أعلّمه، وكيف أعلّمه الآن على أفضل وجه؟ وكثيرًا ما يكون جواب «لماذا» أنه متعب أو جائع فحسب. جرّب: اطرح الأسئلة الثلاثة في سرّك مرة هذا الأسبوع قبل أن تتكلّم.",
+          "book": "تأديب بلا دراما",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "تلاتة دالأسئلة قبل ما تجاوب",
+          "body": "قبل ما تجاوب على تصرّف خايب، سيغل وبرايسون كيقترحو تلاتة دالأسئلة دغيا: علاش ولدي دار هكا، شنو الدرس اللي باغي نعلّمو، وكيفاش نعلّمو دابا مزيان؟ وبزاف دالمرات الجواب ديال «علاش» هو غير عيان ولا جيعان. جرّب: سوّل التلاتة فراسك مرة هاد السيمانة قبل ما تهضر."
+        }
+      }
+    },
+    {
+      "id": "nodrama-shark-music",
+      "category": "family",
+      "lang": "en",
+      "title": "Turn off the shark music",
+      "body": "The authors borrow an image from film: the same calm beach feels frightening when the shark music plays. Our own childhood fears and worries are that music, and they make us overreact to what is, in fact, a small thing. Try: when you feel a strong reaction to your child, ask whether it's about today or about something older.",
+      "book": "No-Drama Discipline",
+      "author": "Daniel J. Siegel, Tina Payne Bryson",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "أطفئ موسيقى القرش",
+          "body": "يستعير المؤلفان صورة من السينما: الشاطئ الهادئ نفسه يصير مخيفًا حين تُعزف موسيقى القرش. ومخاوفنا وهواجسنا القديمة من طفولتنا هي تلك الموسيقى، فتجعلنا نبالغ في الردّ على أمر صغير في حقيقته. جرّب: حين تشعر بانفعال قوي تجاه طفلك، اسأل هل الأمر عن اليوم أم عن شيء أقدم.",
+          "book": "تأديب بلا دراما",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "طفي الموسيقى ديال القرش",
+          "body": "الكاتبين كياخدو صورة من الأفلام: نفس البحر الهادئ كيولي مخوّف ملي كتبدا الموسيقى ديال القرش. والخوف القديم ديالنا من الصغر هو داك الموسيقى، وكيخلّينا نبالغو فحاجة صغيرة فالحقيقة. جرّب: ملي تحسّ بغضب قوي على ولدك، سوّل واش على اليوم ولا على شي حاجة قديمة."
+        }
+      }
+    },
+    {
+      "id": "coaching-kickstart",
+      "category": "people",
+      "lang": "en",
+      "title": "Start with 'What's on your mind?'",
+      "body": "Michael Bungay Stanier suggests opening one-to-ones with a simple, open question: what's on your mind? It skips small talk without forcing an agenda, and the other person picks what matters most to them. Try: open your next 1:1 or catch-up with that exact question and wait.",
+      "book": "The Coaching Habit",
+      "author": "Michael Bungay Stanier",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "ابدأ بسؤال: ما الذي يشغلك؟",
+          "body": "يقترح مايكل بانغاي ستانيير افتتاح اللقاءات الفردية بسؤال مفتوح بسيط: ما الذي يشغل بالك؟ فهو يتجاوز المجاملات دون أن يفرض جدولًا، ويترك للطرف الآخر أن يختار ما يهمّه أكثر. جرّب: افتتح لقاءك الفردي القادم بهذا السؤال نفسه وانتظر.",
+          "book": "عادة التوجيه",
+          "author": "مايكل بانغاي ستانيير"
+        },
+        "dr": {
+          "title": "بدا بسؤال: شنو اللي شاغلك؟",
+          "body": "مايكل بانغاي ستانيير كيقترح تبدا اللقاءات الفردية بسؤال مفتوح ساهل: شنو اللي شاغل بالك؟ كيدوّز المجاملات بلا ما يفرض برنامج، وكيخلّي الآخر يختار شنو اللي مهم عندو كثر. جرّب: بدا الـ1:1 الجاي ديالك بهاد السؤال بالضبط وتسنى."
+        }
+      }
+    },
+    {
+      "id": "coaching-and-what-else",
+      "category": "people",
+      "lang": "en",
+      "title": "'And what else?'",
+      "body": "The first answer is rarely the real one, Bungay Stanier writes. Asking 'and what else?' two or three times draws out more options and slows down your urge to jump in with advice. Try: when a teammate brings you a problem, ask 'and what else?' twice before you suggest anything.",
+      "book": "The Coaching Habit",
+      "author": "Michael Bungay Stanier",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "«وماذا أيضًا؟»",
+          "body": "يكتب بانغاي ستانيير أن الجواب الأول نادرًا ما يكون الحقيقي. وسؤال «وماذا أيضًا؟» مرتين أو ثلاثًا يستخرج خيارات أكثر ويكبح رغبتك في التسرّع بالنصيحة. جرّب: حين يعرض عليك زميل مشكلة، اسأل «وماذا أيضًا؟» مرتين قبل أن تقترح شيئًا.",
+          "book": "عادة التوجيه",
+          "author": "مايكل بانغاي ستانيير"
+        },
+        "dr": {
+          "title": "«وشنو آخر؟»",
+          "body": "بانغاي ستانيير كيكتب بلّي الجواب الأول قليل فين كيكون هو الحقيقي. والسؤال «وشنو آخر؟» جوج ولا تلاتة دالمرات كيخرّج اختيارات كثر وكيحبس الرغبة ديالك تزرب بالنصيحة. جرّب: ملي يجيبك شي زميل بمشكل، سوّل «وشنو آخر؟» جوج مرات قبل ما تقترح والو."
+        }
+      }
+    },
+    {
+      "id": "coaching-real-challenge",
+      "category": "people",
+      "lang": "en",
+      "title": "Find the real challenge",
+      "body": "People often bring the first problem they see, not the one that matters. Bungay Stanier's focus question is: what's the real challenge here for you? The 'for you' keeps it personal and stops the talk drifting into complaints about others. Try: use it when a review discussion starts going in circles.",
+      "book": "The Coaching Habit",
+      "author": "Michael Bungay Stanier",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "ابحث عن التحدّي الحقيقي",
+          "body": "كثيرًا ما يأتي الناس بأول مشكلة يرونها لا بالمشكلة المهمة. وسؤال التركيز عند بانغاي ستانيير هو: ما التحدّي الحقيقي هنا بالنسبة إليك؟ وعبارة «بالنسبة إليك» تُبقي الحديث شخصيًا وتمنعه من الانجراف إلى الشكوى من الآخرين. جرّب: استعمله حين يبدأ نقاش مراجعة بالدوران في حلقة.",
+          "book": "عادة التوجيه",
+          "author": "مايكل بانغاي ستانيير"
+        },
+        "dr": {
+          "title": "قلّب على التحدي الحقيقي",
+          "body": "بزاف دالناس كيجيبو أول مشكل كيشوفو، ماشي المشكل المهم. والسؤال ديال التركيز عند بانغاي ستانيير هو: شنو التحدي الحقيقي هنا بالنسبة ليك؟ و«بالنسبة ليك» كتخلّي الهضرة شخصية وكتمنعها تمشي للشكوى من الناس. جرّب: استعملو ملي يبدا شي نقاش ديال المراجعة يدور فدوّامة."
+        }
+      }
+    },
+    {
+      "id": "coaching-saying-no",
+      "category": "people",
+      "lang": "en",
+      "title": "Every yes is a no to something",
+      "body": "His strategic question: if you're saying yes to this, what are you saying no to? A yes uses time and attention that were going somewhere else, and naming the cost makes the choice honest. Try: before accepting the next extra task, write down what it will push out of your week.",
+      "book": "The Coaching Habit",
+      "author": "Michael Bungay Stanier",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "كل «نعم» هي «لا» لشيء آخر",
+          "body": "سؤاله الاستراتيجي: إن كنت تقول «نعم» لهذا، فلأيّ شيء تقول «لا»؟ فالموافقة تستهلك وقتًا وانتباهًا كانا ذاهبين إلى شيء آخر، وتسمية الكلفة تجعل الاختيار صادقًا. جرّب: قبل أن تقبل المهمة الإضافية القادمة، اكتب ما الذي ستزيحه من أسبوعك.",
+          "book": "عادة التوجيه",
+          "author": "مايكل بانغاي ستانيير"
+        },
+        "dr": {
+          "title": "كل «إيه» هي «لا» لشي حاجة أخرى",
+          "body": "السؤال الاستراتيجي ديالو: إلا كنتي كتقول «إيه» لهادي، لشمن حاجة كتقول «لا»؟ حيت الموافقة كتاكل وقت وانتباه كانو غاديين لشي حاجة أخرى، والتسمية ديال الثمن كتخلّي الاختيار صادق. جرّب: قبل ما تقبل الخدمة الزايدة الجاية، كتب شنو غادي تحيّد من السيمانة ديالك."
+        }
+      }
+    },
+    {
+      "id": "perkins-memory-dividend",
+      "category": "money",
+      "lang": "en",
+      "title": "Experiences pay a memory dividend",
+      "body": "Bill Perkins argues that an experience keeps paying after it ends: every time you remember or retell it, you get a little of its value back. That is why a trip or a family day early in life can be worth more than the same money spent later. Try: plan one small family outing this month and take a few photos to revisit.",
+      "book": "Die With Zero",
+      "author": "Bill Perkins",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "التجارب تمنح أرباحًا من الذكريات",
+          "body": "يرى بيل بيركنز أن التجربة تظل تدرّ قيمة بعد انتهائها: فكل مرة تتذكّرها أو ترويها تستعيد شيئًا من قيمتها. ولهذا قد تساوي رحلة أو يوم عائلي في بداية العمر أكثر مما يساويه المال نفسه إذا أُنفق لاحقًا. جرّب: خطّط لنزهة عائلية صغيرة هذا الشهر والتقط صورًا لتعود إليها.",
+          "book": "مت بلا رصيد",
+          "author": "بيل بيركنز"
+        },
+        "dr": {
+          "title": "التجارب كتعطي أرباح ديال الذكريات",
+          "body": "بيل بيركنز كيقول بلّي التجربة كتبقى تعطي من بعد ما تسالا: كل مرة تتفكّرها ولا تحكيها كترجع ليك شوية من القيمة ديالها. داكشي علاش شي سفر ولا نهار مع العائلة فبداية العمر يقدر يسوى كثر من نفس الفلوس إلا تصرفو من بعد. جرّب: نظّم خرجة عائلية صغيرة هاد الشهر وخود شي تصاور ترجع ليهم."
+        }
+      }
+    },
+    {
+      "id": "perkins-time-buckets",
+      "category": "money",
+      "lang": "en",
+      "title": "Some experiences have a window",
+      "body": "Perkins suggests splitting life into five- or ten-year buckets and asking what you want to do in each. Some things close for good: carrying your children, their first trips, travelling while your knees are young. Try: list three things that belong to the next five years with your children while they're small.",
+      "book": "Die With Zero",
+      "author": "Bill Perkins",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "لبعض التجارب نافذة زمنية",
+          "body": "يقترح بيركنز تقسيم العمر إلى سلال من خمس أو عشر سنوات وسؤال نفسك عمّا تريد فعله في كل منها. فبعض الأشياء يُغلق بابها إلى الأبد: حمل أطفالك، وأسفارهم الأولى، والسفر وركبتاك ما زالتا شابّتين. جرّب: اكتب ثلاثة أشياء تخصّ السنوات الخمس القادمة مع أطفالك ما داموا صغارًا.",
+          "book": "مت بلا رصيد",
+          "author": "بيل بيركنز"
+        },
+        "dr": {
+          "title": "شي تجارب عندها وقتها",
+          "body": "بيركنز كيقترح تقسم العمر لسلال ديال خمسة ولا عشرة دالعوام وتسوّل راسك شنو باغي دير فكل وحدة. حيت شي حوايج كيتسدّ الباب ديالهم للأبد: تهز ولادك، السفريات اللولى ديالهم، والسفر وركابيك باقين صغار. جرّب: كتب تلاتة حوايج ديال الخمس سنين الجايين مع ولادك ما داموا صغار."
+        }
+      }
+    },
+    {
+      "id": "perkins-give-early",
+      "category": "money",
+      "lang": "en",
+      "title": "Give when it helps most",
+      "body": "Many parents leave money to children at death, when the children are already in their fifties, Perkins notes. A gift for education, a first home or a business at 25 to 35 often changes far more. In Islam, inheritance shares are fixed, but gifts during life (hiba) are open, treated fairly between children. Try: talk with your wife about one thing you'd like to help the kids with in their twenties.",
+      "book": "Die With Zero",
+      "author": "Bill Perkins",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "أعطِ حين يكون العطاء أنفع",
+          "body": "يلاحظ بيركنز أن كثيرًا من الآباء يتركون المال لأبنائهم عند الموت، وقد بلغوا الخمسين. بينما العطاء للتعليم أو أول بيت أو مشروع بين الخامسة والعشرين والخامسة والثلاثين كثيرًا ما يغيّر أكثر بكثير. وفي الإسلام أنصبة الميراث محددة، أما الهبة في الحياة فبابها مفتوح مع العدل بين الأولاد. جرّب: تحدّث مع زوجتك عن أمر تودّان مساعدة الأولاد فيه في عشريناتهم.",
+          "book": "مت بلا رصيد",
+          "author": "بيل بيركنز"
+        },
+        "dr": {
+          "title": "عطي فالوقت اللي كينفع كثر",
+          "body": "بيركنز كيلاحظ بلّي بزاف دالواليدين كيخلّيو الفلوس لولادهم ملي كيموتو، والولاد ديجا فالخمسين. والعطا للقراية ولا أول دار ولا مشروع بين 25 و35 عام كيبدّل كثر بزاف. وفالإسلام الميراث محدود، ولكن الهبة فالحياة الباب ديالها محلول مع العدل بين الولاد. جرّب: هضر مع مرتك على حاجة باغين تعاونو فيها الولاد فالعشرينات ديالهم."
+        }
+      }
+    },
+    {
+      "id": "perkins-health-buys",
+      "category": "money",
+      "lang": "en",
+      "title": "Health is what money can't rebuy",
+      "body": "Perkins shows that the value you get from money depends on health: the same holiday is worth less at 75 than at 35, because you can do less with it. So spending on health now, sleep, training, good food, raises the value of everything later. Try: count your gym kit and sleep as investments, not costs, in this month's budget.",
+      "book": "Die With Zero",
+      "author": "Bill Perkins",
+      "year": "2020",
+      "translations": {
+        "ar": {
+          "title": "الصحة ما لا يُشترى ثانية",
+          "body": "يبيّن بيركنز أن ما تجنيه من المال يتوقّف على صحتك: فالعطلة نفسها تساوي في الخامسة والسبعين أقل مما تساويه في الخامسة والثلاثين، لأنك تقدر على أقل. فالإنفاق على الصحة الآن، النوم والتمرين والطعام الجيد، يرفع قيمة كل ما يأتي بعده. جرّب: احسب معدات التمرين والنوم استثمارًا لا كلفة في ميزانية هذا الشهر.",
+          "book": "مت بلا رصيد",
+          "author": "بيل بيركنز"
+        },
+        "dr": {
+          "title": "الصحة ما كتشراش عاوتاني",
+          "body": "بيركنز كيبيّن بلّي شحال كتستافد من الفلوس كيتعلّق بالصحة ديالك: نفس العطلة كتسوى فالـ75 قل من الـ35، حيت كتقدر دير قل. داكشي علاش الصرف على الصحة دابا، النعاس والتمرين والماكلة المزيانة، كيطلّع القيمة ديال كلشي من بعد. جرّب: حسب الماتريال ديال التمرين والنعاس استثمار ماشي مصروف فالميزانية ديال هاد الشهر."
+        }
+      }
+    },
+    {
+      "id": "ayyam-blindness",
+      "category": "history",
+      "lang": "ar",
+      "title": "طفلٌ يعرف عالمه بيديه",
+      "body": "يفتتح طه حسين سيرته بطفل فقد بصره صغيرًا في قرية بصعيد مصر، فصار يعرف العالم بالسمع واللمس، ويقيس المسافات بعدد الخطوات. ويصف كيف كان الحرمان نفسه دافعًا إلى حفظ القرآن صغيرًا والتعلّق بالكلمة. جرّب: لاحظ اليوم شيئًا واحدًا تعرفه بحاسّة غير البصر.",
+      "book": "الأيام",
+      "author": "طه حسين",
+      "year": "1929",
+      "translations": {
+        "en": {
+          "title": "A child who knew his world by touch",
+          "body": "Taha Hussein opens his memoir with a boy who lost his sight young in a village in Upper Egypt, learning the world through sound and touch and measuring distance in steps. He shows how that loss pushed him to memorise the Qur'an early and fall in love with words. Try: notice one thing today you know through a sense other than sight.",
+          "book": "The Days",
+          "author": "Taha Hussein"
+        },
+        "dr": {
+          "title": "دري كيعرف الدنيا بيدّيه",
+          "body": "طه حسين كيبدا السيرة ديالو بدري تعمى صغير فدوار فالصعيد ديال مصر، ولّى كيعرف الدنيا بالسمع واللمس، وكيقيس المسافات بعدد الخطوات. وكيوصف كيفاش هاد الحرمان نيت دفعو يحفظ القرآن صغير ويتعلّق بالكلمة. جرّب: لاحظ اليوم حاجة وحدة كتعرفها بشي حاسة من غير العين."
+        }
+      }
+    },
+    {
+      "id": "ayyam-azhar",
+      "category": "history",
+      "lang": "ar",
+      "title": "في الأزهر: السؤال قبل الحفظ",
+      "body": "ينتقل الفتى إلى القاهرة ليدرس في الأزهر، فيحبّ حلقات العلم ويضيق بالحفظ الذي لا يصحبه فهم. ويروي كيف قادته الأسئلة إلى الجامعة الأهلية ثم إلى فرنسا. جرّب: حين تقرأ شيئًا جديدًا، اكتب سؤالًا واحدًا عنه قبل أن تحفظه.",
+      "book": "الأيام",
+      "author": "طه حسين",
+      "year": "1929",
+      "translations": {
+        "en": {
+          "title": "At al-Azhar: questions before memorising",
+          "body": "The young man moves to Cairo to study at al-Azhar. He loves the study circles but chafes at memorising without understanding, and his questions lead him to the new Egyptian University and then to France. Try: when you read something new, write one question about it before you memorise it.",
+          "book": "The Days",
+          "author": "Taha Hussein"
+        },
+        "dr": {
+          "title": "فالأزهر: السؤال قبل الحفظ",
+          "body": "الشاب كيمشي للقاهرة يقرا فالأزهر، كيبغي الحلقات ديال العلم ولكن كيضيق بالحفظ بلا فهم. وكيحكي كيفاش الأسئلة دّاتو للجامعة الأهلية ومن بعد لفرنسا. جرّب: ملي تقرا شي حاجة جديدة، كتب سؤال واحد عليها قبل ما تحفظها."
+        }
+      }
+    },
+    {
+      "id": "ayyam-mother",
+      "category": "family",
+      "lang": "ar",
+      "title": "عطف الأم وقسوة الخوف",
+      "body": "يصف طه حسين أمًّا تحبّه وتخاف عليه، فتمنعه من أشياء كثيرة خوفًا، فيشعر بالعجز أكثر مما يحتاج. ويكتب عن لحظة أدرك فيها أن الشفقة الزائدة تُضعف أكثر مما تحمي. جرّب: اترك لطفلك هذا الأسبوع مهمة صغيرة يظنّ الكبار أنها أصعب منه.",
+      "book": "الأيام",
+      "author": "طه حسين",
+      "year": "1929",
+      "translations": {
+        "en": {
+          "title": "A mother's love and the weight of worry",
+          "body": "Taha Hussein describes a mother who loved him and feared for him, and kept him from many things, so he felt more helpless than he needed to. He writes of the moment he understood that too much pity weakens more than it protects. Try: this week, give your child a small task adults think is beyond them.",
+          "book": "The Days",
+          "author": "Taha Hussein"
+        },
+        "dr": {
+          "title": "حنان الأم وتقل الخوف",
+          "body": "طه حسين كيوصف أم كتبغيه وكتخاف عليه، وكتمنعو من بزاف دالحوايج بالخوف، حتى ولّى كيحس بالعجز كثر من اللازم. وكيكتب على لحظة فهم فيها بلّي الشفقة الزايدة كتضعّف كثر ما كتحمي. جرّب: خلّي لولدك هاد السيمانة شي مهمة صغيرة كيظنّو الكبار صعيبة عليه."
+        }
+      }
+    },
+    {
+      "id": "goldratt-bottleneck",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Find the bottleneck",
+      "body": "In Goldratt's novel, a plant manager learns that a system moves only as fast as its slowest step. An hour lost at the bottleneck is an hour lost for the whole plant; an hour saved anywhere else is a mirage. Try: map your team's release flow and mark the one step where work waits longest.",
+      "book": "The Goal",
+      "author": "Eliyahu M. Goldratt",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "ابحث عن عنق الزجاجة",
+          "body": "في رواية غولدرات يتعلّم مدير مصنع أن النظام لا يسير أسرع من أبطأ خطوة فيه. فالساعة الضائعة عند عنق الزجاجة ضائعة على المصنع كله، والساعة الموفّرة في غيره سراب. جرّب: ارسم مسار إصدار فريقك وعلّم الخطوة التي ينتظر فيها العمل أطول وقت.",
+          "book": "الهدف",
+          "author": "إلياهو غولدرات"
+        },
+        "dr": {
+          "title": "قلّب على عنق القرعة",
+          "body": "فالرواية ديال غولدرات، مدير معمل كيتعلّم بلّي النظام ما كيمشيش أسرع من أبطأ خطوة فيه. الساعة اللي كتضيع فعنق القرعة ضاعت على المعمل كامل، والساعة اللي كتربحها فبلاصة أخرى غير وهم. جرّب: رسم الطريق ديال الإصدار ديال الفريق وعلّم الخطوة اللي كتسنى فيها الخدمة كثر."
+        }
+      }
+    },
+    {
+      "id": "goldratt-five-steps",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Five steps to lift the limit",
+      "body": "Goldratt's method: identify the constraint, get the most out of it, make everything else follow its pace, then expand it, and when it's no longer the limit, start again with the new one. Adding capacity elsewhere first only builds piles of waiting work. Try: for one week, protect the reviewer or tester who is your bottleneck from other meetings.",
+      "book": "The Goal",
+      "author": "Eliyahu M. Goldratt",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "خمس خطوات لرفع القيد",
+          "body": "منهج غولدرات: حدّد القيد، واستخرج منه أقصى ما يمكن، واجعل كل شيء آخر يسير على إيقاعه، ثم وسّعه، فإذا لم يعد هو الحدّ فابدأ من جديد مع القيد الجديد. أما زيادة القدرة في غيره أولًا فلا تصنع إلا أكوامًا من العمل المنتظر. جرّب: احمِ أسبوعًا كاملًا المراجعَ أو المختبرَ الذي يمثّل عنق الزجاجة من الاجتماعات الأخرى.",
+          "book": "الهدف",
+          "author": "إلياهو غولدرات"
+        },
+        "dr": {
+          "title": "خمس خطوات باش ترفع الحدّ",
+          "body": "الطريقة ديال غولدرات: عرّف القيد، خرّج منو أقصى ما يمكن، خلّي كلشي يمشي على الإيقاع ديالو، من بعد وسّعو، وملي ما يبقاش هو الحد، عاود من الأول مع القيد الجديد. أما تزيد القدرة فبلاصة أخرى اللول، غير كتجمع كوام ديال الخدمة كتسنى. جرّب: حمي سيمانة كاملة الريفيور ولا التستور اللي هو عنق القرعة من الاجتماعات الأخرى."
+        }
+      }
+    },
+    {
+      "id": "goldratt-local-efficiency",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Busy isn't the same as productive",
+      "body": "The plant in The Goal kept every machine busy and still shipped late, because busy machines fed piles of parts the bottleneck couldn't use. Goldratt's point: measure what the whole system delivers, not how busy each part looks. Try: next sprint, judge the team by what reached users, not by tickets closed.",
+      "book": "The Goal",
+      "author": "Eliyahu M. Goldratt",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "الانشغال ليس إنتاجًا",
+          "body": "أبقى المصنع في رواية «الهدف» كل آلاته مشغولة ومع ذلك تأخّر في التسليم، لأن الآلات المشغولة كدّست قطعًا لا يستطيع عنق الزجاجة استعمالها. وخلاصة غولدرات: قِس ما يسلّمه النظام كله، لا مدى انشغال كل جزء. جرّب: في الدورة القادمة، احكم على الفريق بما وصل إلى المستخدمين لا بعدد المهام المغلقة.",
+          "book": "الهدف",
+          "author": "إلياهو غولدرات"
+        },
+        "dr": {
+          "title": "المشغول ماشي هو المنتج",
+          "body": "المعمل فرواية «الهدف» خلّى كاع الماكينات خدّامة ومع ذلك تعطّل فالتسليم، حيت الماكينات المشغولة جمعات قطع ما يقدرش عنق القرعة يستعملها. والخلاصة ديال غولدرات: قيس شنو كيسلّم النظام كامل، ماشي شحال كيبان كل جزء مشغول. جرّب: فالسبرينت الجاي، حكم على الفريق بشنو وصل للمستعملين ماشي بعدد التيكيتات اللي تسدّو."
         }
       }
     }
