@@ -42,6 +42,19 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
 
 Books with 3 or more cards (matched on the top-level `book` field) become **book journeys** in the app: read in the order they appear in this file. Use exactly the same `book` string for every card from one book, and aim for 5–7 distinct ideas per journey book.
 
+### Subject paths
+
+`paths` (after `cards`) are curated reading paths across books, shown in the app's Library:
+
+```json
+{ "id": "science-how-we-know", "title": "How science finds the truth", "subtitle": "…",
+  "translations": { "ar": { "title": "…", "subtitle": "…" }, "dr": { "title": "…", "subtitle": "…" } },
+  "cards": ["card-id-1", "card-id-2"] }
+```
+
+- `cards` lists existing card ids in reading order (missing ids are skipped by the app). A card can be in several paths.
+- When adding cards, append them to the path they fit (ids never change). Keep each path between 8 and 25 cards; start a new path for a new subject.
+
 ## Content rules
 
 - Great books only: works that changed people, countries or ways of thinking, old and new.

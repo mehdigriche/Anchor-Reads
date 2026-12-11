@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updatedAt": "2026-12-11",
   "cards": [
     {
@@ -5555,6 +5555,256 @@
       },
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TabulaRogeriana.jpg/1024px-TabulaRogeriana.jpg",
       "imageCredit": "Al-Idrisi's world map (1929 copy by Konrad Miller), Wikimedia Commons, public domain"
+    }
+  ],
+  "paths": [
+    {
+      "id": "science-how-we-know",
+      "title": "How science finds the truth",
+      "subtitle": "Measuring the Earth, fighting cholera, trusting data",
+      "translations": {
+        "ar": {
+          "title": "كيف يصل العلم إلى الحقيقة",
+          "subtitle": "قياس الأرض، ومواجهة الكوليرا، والثقة بالبيانات"
+        },
+        "dr": {
+          "title": "كيفاش العلم كيوصل للحقيقة",
+          "subtitle": "قياس الأرض، الكوليرا، والثقة فالمعطيات"
+        }
+      },
+      "cards": [
+        "sagan-eratosthenes",
+        "khalili-biruni-earth",
+        "khalili-ibn-al-haytham",
+        "sagan-kepler-eight-minutes",
+        "ghostmap-miasma",
+        "ghostmap-snow-map",
+        "ghostmap-whitehead",
+        "ghostmap-pump-handle",
+        "cajal-not-only-geniuses",
+        "cajal-respect-not-worship",
+        "cajal-patience-sees-more",
+        "cajal-diseases-of-the-will",
+        "walker-two-processes",
+        "walker-learning",
+        "outlive-vo2max"
+      ]
+    },
+    {
+      "id": "islamic-civilisation",
+      "title": "Scholars and scientists of Islam",
+      "subtitle": "Baghdad, al-Andalus, Fez and beyond",
+      "translations": {
+        "ar": {
+          "title": "علماء الحضارة الإسلامية",
+          "subtitle": "من بغداد إلى الأندلس وفاس وما بعدها"
+        },
+        "dr": {
+          "title": "علماء الحضارة الإسلامية",
+          "subtitle": "من بغداد للأندلس وفاس وكثر"
+        }
+      },
+      "cards": [
+        "alkhateeb-house-of-wisdom",
+        "khalili-house-of-wisdom",
+        "khwarizmi",
+        "khalili-al-khwarizmi",
+        "ibnhaytham",
+        "khalili-biruni-earth",
+        "ibnsina-canon",
+        "zahrawi-tasrif",
+        "alkhateeb-andalus",
+        "hayy-ibn-yaqzan",
+        "idrisi-nuzhat",
+        "idrisi-south-up-map",
+        "jazari-elephant-clock",
+        "jazari-knowledge-and-practice",
+        "alkhateeb-mansa-musa",
+        "ibnbattuta",
+        "muqaddimah-method"
+      ]
+    },
+    {
+      "id": "learn-to-see",
+      "title": "Learn to see",
+      "subtitle": "Art, maps and pictures that explain",
+      "translations": {
+        "ar": {
+          "title": "تعلّم أن ترى",
+          "subtitle": "الفن والخرائط والصور التي تشرح"
+        },
+        "dr": {
+          "title": "تعلّم تشوف",
+          "subtitle": "الفن والخرايط والتصاور اللي كتشرح"
+        }
+      },
+      "cards": [
+        "gombrich-only-artists",
+        "gombrich-islamic-pattern",
+        "gombrich-sfumato",
+        "gombrich-japanese-prints",
+        "idrisi-south-up-map",
+        "ghostmap-snow-map",
+        "tufte-minard-map",
+        "tufte-data-ink",
+        "tufte-small-multiples"
+      ]
+    },
+    {
+      "id": "think-clearly",
+      "title": "Think more clearly",
+      "subtitle": "Biases, doubt and better decisions",
+      "translations": {
+        "ar": {
+          "title": "فكّر بوضوح أكبر",
+          "subtitle": "التحيّزات والشك والقرارات الأفضل"
+        },
+        "dr": {
+          "title": "فكّر بوضوح كثر",
+          "subtitle": "التحيزات والشك والقرارات المزيانة"
+        }
+      },
+      "cards": [
+        "kahneman-systems",
+        "kahneman-loss",
+        "kahneman-planning-fallacy",
+        "duke-resulting",
+        "munger-invert",
+        "epstein-kind-wicked",
+        "muqaddimah-method",
+        "ghazali-munqidh",
+        "plato-cave",
+        "postman-huxley",
+        "orwell-newspeak",
+        "shallows"
+      ]
+    },
+    {
+      "id": "learn-to-learn",
+      "title": "Learn faster, remember longer",
+      "subtitle": "Reading, memory and practice",
+      "translations": {
+        "ar": {
+          "title": "تعلّم أسرع وتذكّر أطول",
+          "subtitle": "القراءة والذاكرة والتمرين"
+        },
+        "dr": {
+          "title": "تعلّم بالزربة وعقل مدة كثر",
+          "subtitle": "القراية والذاكرة والتمرين"
+        }
+      },
+      "cards": [
+        "adler-levels",
+        "make-it-stick-retrieval",
+        "make-it-stick-spacing",
+        "moonwalking-loci",
+        "peak-deliberate",
+        "walker-learning",
+        "mawardi-talab-ilm",
+        "ibnjawzi-sayd",
+        "ibnjawzi-twenty-thousand",
+        "ibnhazm-virtue-of-knowledge",
+        "ghazali-walad",
+        "cajal-patience-sees-more"
+      ]
+    },
+    {
+      "id": "raising-children",
+      "title": "Raising children",
+      "subtitle": "Talking, discipline and connection",
+      "translations": {
+        "ar": {
+          "title": "تربية الأولاد",
+          "subtitle": "الحوار والتأديب والقرب"
+        },
+        "dr": {
+          "title": "تربية الولاد",
+          "subtitle": "الهضرة، التأديب والقرب"
+        }
+      },
+      "cards": [
+        "ghazali-child",
+        "faber-acknowledge",
+        "faber-describe",
+        "faber-choices",
+        "faber-describe-praise",
+        "dweck-praise",
+        "wholebrain-name",
+        "wholebrain-connect",
+        "nodrama-why-what-how",
+        "nodrama-connect",
+        "nodrama-teach",
+        "nelsen-kind-firm",
+        "siblings-dont-compare",
+        "payne-simplicity",
+        "neufeld-peer-orientation",
+        "ghazali-teacher",
+        "muqaddimah-teaching",
+        "ibnqayyim-children"
+      ]
+    },
+    {
+      "id": "money-wisely",
+      "title": "Money, wisely",
+      "subtitle": "Enough, saving, investing and giving",
+      "translations": {
+        "ar": {
+          "title": "المال بحكمة",
+          "subtitle": "الكفاية والادّخار والاستثمار والعطاء"
+        },
+        "dr": {
+          "title": "الفلوس بالعقل",
+          "subtitle": "الكفاية، التوفير، الاستثمار والعطا"
+        }
+      },
+      "cards": [
+        "usmani-money",
+        "ghazali-money",
+        "housel-enough",
+        "housel-unseen",
+        "housel-room-for-error",
+        "babylon-pay-yourself",
+        "babylon-control-expenses",
+        "millionaire-next-door",
+        "ymoyl-life-energy",
+        "housel-time",
+        "richdad-assets",
+        "emyth",
+        "perkins-memory-dividend",
+        "perkins-give-early",
+        "muqaddimah-taxes"
+      ]
+    },
+    {
+      "id": "lead-and-grow",
+      "title": "Lead and grow at work",
+      "subtitle": "From your own time to leading a team",
+      "translations": {
+        "ar": {
+          "title": "القيادة والنمو في العمل",
+          "subtitle": "من وقتك أنت إلى قيادة فريق"
+        },
+        "dr": {
+          "title": "القيادة والتطور فالخدمة",
+          "subtitle": "من الوقت ديالك حتى لقيادة فريق"
+        }
+      },
+      "cards": [
+        "drucker-know-your-time",
+        "grove-manager-output",
+        "ibntaymiyya-leadership",
+        "ibntaymiyya-best-for-post",
+        "ibntaymiyya-shura",
+        "goodtogreat-who",
+        "coaching-kickstart",
+        "coaching-real-challenge",
+        "radical-candor",
+        "larson-work-on-what-matters",
+        "reilly-glue-work",
+        "reilly-good-decisions",
+        "rumelt-kernel",
+        "goldratt-bottleneck"
+      ]
     }
   ]
 }
