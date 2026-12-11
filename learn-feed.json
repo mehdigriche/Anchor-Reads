@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-10",
+  "version": 10,
+  "updatedAt": "2026-12-11",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -5013,6 +5013,548 @@
           "body": "المعمل فرواية «الهدف» خلّى كاع الماكينات خدّامة ومع ذلك تعطّل فالتسليم، حيت الماكينات المشغولة جمعات قطع ما يقدرش عنق القرعة يستعملها. والخلاصة ديال غولدرات: قيس شنو كيسلّم النظام كامل، ماشي شحال كيبان كل جزء مشغول. جرّب: فالسبرينت الجاي، حكم على الفريق بشنو وصل للمستعملين ماشي بعدد التيكيتات اللي تسدّو."
         }
       }
+    },
+    {
+      "id": "cajal-not-only-geniuses",
+      "category": "science",
+      "lang": "en",
+      "title": "Discoveries aren't only for geniuses",
+      "body": "Cajal attacks the belief that only rare geniuses discover anything. Most advances, he says, come from ordinary minds that pick one question and stay with it for years. Talent helps; stubborn, focused work matters more. Try: choose one small question you're curious about and give it 20 minutes a day for a month.",
+      "book": "Advice for a Young Investigator",
+      "author": "Santiago Ramón y Cajal",
+      "year": "1897",
+      "translations": {
+        "ar": {
+          "title": "الاكتشاف ليس حكرًا على العباقرة",
+          "body": "يهاجم كاخال الاعتقاد بأن العباقرة النادرين وحدهم يكتشفون. فأكثر التقدّم في نظره يأتي من عقول عادية اختارت سؤالًا واحدًا ولازمته سنوات. الموهبة تعين، لكن العمل المركّز العنيد أهم. جرّب: اختر سؤالًا صغيرًا يثير فضولك وأعطه عشرين دقيقة يوميًا لمدة شهر.",
+          "book": "نصائح لباحث شاب",
+          "author": "سانتياغو رامون إي كاخال"
+        },
+        "dr": {
+          "title": "الاكتشاف ماشي غير ديال العباقرة",
+          "body": "كاخال كيرد على الفكرة اللي كتقول غير العباقرة اللي كيكتاشفو. بالنسبة ليه، أغلب التقدم كيجي من عقول عادية ختارت سؤال واحد وبقات معاه سنين. الموهبة كتعاون، ولكن الخدمة المركزة والعناد أهم. جرّب: ختار سؤال صغير كيهمّك وعطيه 20 دقيقة فالنهار لمدة شهر."
+        }
+      }
+    },
+    {
+      "id": "cajal-respect-not-worship",
+      "category": "science",
+      "lang": "en",
+      "title": "Respect the masters, don't worship them",
+      "body": "Beginners often freeze in front of famous names, assuming everything important is already known. Cajal says admiration should not become paralysis: great authorities were often wrong, and many questions are still open. Try: the next time an expert claim matters to you, ask what evidence it rests on.",
+      "book": "Advice for a Young Investigator",
+      "author": "Santiago Ramón y Cajal",
+      "year": "1897",
+      "translations": {
+        "ar": {
+          "title": "احترم الكبار ولا تقدّسهم",
+          "body": "كثيرًا ما يتجمّد المبتدئ أمام الأسماء الشهيرة ظانًّا أن كل مهم قد عُرف. يقول كاخال إن الإعجاب لا ينبغي أن يصير شللًا: فالكبار أخطؤوا كثيرًا، وأسئلة كثيرة ما زالت مفتوحة. جرّب: حين يهمّك قول خبير في المرة القادمة، اسأل على أي دليل يقوم.",
+          "book": "نصائح لباحث شاب",
+          "author": "سانتياغو رامون إي كاخال"
+        },
+        "dr": {
+          "title": "احترم الكبار وماتقدسهمش",
+          "body": "المبتدئ بزاف ديال المرات كيتجمد قدام الأسماء الكبيرة وكيظن بلي كلشي مهم راه تعرف. كاخال كيقول الإعجاب ماخاصوش يولي شلل: الكبار غلطو بزاف، وبزاف ديال الأسئلة باقا محلولة. جرّب: المرة الجاية فاش يهمّك كلام شي خبير، سول على أش مبني."
+        }
+      }
+    },
+    {
+      "id": "cajal-diseases-of-the-will",
+      "category": "science",
+      "lang": "en",
+      "title": "The diseases of the will",
+      "body": "Cajal sketches people who never finish research: the contemplator who admires but never works, the bibliophile who reads everything and produces nothing, the megalomaniac who only starts giant projects, and the one waiting for perfect equipment. Try: spot which one you are in a side project, and ship a small piece this week.",
+      "book": "Advice for a Young Investigator",
+      "author": "Santiago Ramón y Cajal",
+      "year": "1897",
+      "translations": {
+        "ar": {
+          "title": "أمراض الإرادة",
+          "body": "يرسم كاخال صور من لا يُتمّون بحثًا أبدًا: المتأمّل الذي يُعجَب ولا يعمل، ومحبّ الكتب الذي يقرأ كل شيء ولا يُنتج، والمصاب بجنون العظمة الذي لا يبدأ إلا مشاريع ضخمة، ومن ينتظر أدوات كاملة. جرّب: اعرف أيّهم أنت في مشروع جانبي، وأنجز منه جزءًا صغيرًا هذا الأسبوع.",
+          "book": "نصائح لباحث شاب",
+          "author": "سانتياغو رامون إي كاخال"
+        },
+        "dr": {
+          "title": "أمراض الإرادة",
+          "body": "كاخال كيوصف ناس عمرهم ما كيكمّلو بحث: اللي كيتأمل وكيعجبو الحال وما كيخدمش، واللي كيقرا كلشي وما كينتج والو، واللي ما كيبدا غير مشاريع ضخمة، واللي كيتسنا الأدوات تكون كاملة. جرّب: شوف شكون فيهم نتا فشي مشروع جانبي، وكمّل منو حاجة صغيرة هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "cajal-patience-sees-more",
+      "category": "science",
+      "lang": "en",
+      "title": "Patient looking beats clever guessing",
+      "body": "For Cajal, the researcher's real gifts are independent judgment, curiosity and, above all, perseverance: looking at the same thing again and again until it gives up its secret. His own drawings of brain cells, made over long hours at the microscope, are still used in classrooms. Try: look at one thing around you for five full minutes and note what you missed.",
+      "book": "Advice for a Young Investigator",
+      "author": "Santiago Ramón y Cajal",
+      "year": "1897",
+      "translations": {
+        "ar": {
+          "title": "التأمّل الصبور يغلب التخمين الذكي",
+          "body": "مواهب الباحث الحقيقية عند كاخال: استقلال الرأي والفضول، وفوقهما المثابرة، أي النظر في الشيء نفسه مرة بعد مرة حتى يبوح بسرّه. ورسومه لخلايا الدماغ، التي صنعها في ساعات طويلة أمام المجهر، ما زالت تُدرَّس. جرّب: تأمّل شيئًا حولك خمس دقائق كاملة ودوّن ما فاتك.",
+          "book": "نصائح لباحث شاب",
+          "author": "سانتياغو رامون إي كاخال"
+        },
+        "dr": {
+          "title": "الشوفة بالصبر كتغلب التخمين",
+          "body": "المواهب الحقيقية ديال الباحث عند كاخال: يكون عندو رأيو، والفضول، وفوق كلشي الصبر، يعني يشوف فنفس الحاجة مرة ومرة حتى تبان ليه. والرسومات ديالو لخلايا الدماغ، اللي دارها فساعات طويلة قدام الميكروسكوب، باقا كتقرّا. جرّب: شوف فشي حاجة حداك خمس دقايق كاملين وكتب شنو كان فايتك."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/PurkinjeCell.jpg",
+      "imageCredit": "Cajal's drawing of brain cells (1899), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "gombrich-only-artists",
+      "category": "culture",
+      "lang": "en",
+      "title": "There are only artists",
+      "body": "Gombrich opens by saying there is no such thing as Art with a capital A, only artists: people solving problems of shape, colour and balance. Judging a picture only by whether its subject is pretty, he warns, blinds us to what was achieved. Try: in front of any picture or building, ask what problem its maker was trying to solve.",
+      "book": "The Story of Art",
+      "author": "E. H. Gombrich",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "لا يوجد إلا فنانون",
+          "body": "يفتتح غومبريتش كتابه بأنه لا يوجد «فنّ» بمعنى مجرّد، بل فنانون: أناس يحلّون مسائل الشكل واللون والتوازن. ويحذّر من الحكم على اللوحة بجمال موضوعها وحده، لأن ذلك يعمينا عمّا أُنجز فيها. جرّب: أمام أي لوحة أو مبنى، اسأل ما المسألة التي كان صانعه يحاول حلّها.",
+          "book": "قصة الفن",
+          "author": "إرنست غومبريتش"
+        },
+        "dr": {
+          "title": "كاينين غير الفنانين",
+          "body": "غومبريتش كيبدا كتابو بلي ماكاينش «الفن» كحاجة مجردة، كاينين غير الفنانين: ناس كيحلّو مشاكل ديال الشكل واللون والتوازن. وكيحذّر من أننا نحكمو على اللوحة غير بزين الموضوع ديالها، حيت هادشي كيعمينا على شنو تدار فيها. جرّب: قدام أي لوحة ولا بني، سول شنو المشكل اللي كان صاحبو باغي يحلّ."
+        }
+      }
+    },
+    {
+      "id": "gombrich-islamic-pattern",
+      "category": "culture",
+      "lang": "en",
+      "title": "When images step back, pattern speaks",
+      "body": "In his chapter on the East, Gombrich explains that Islamic art, avoiding images of living beings, poured its genius into pattern: interlacing lines, arabesques, tiles and carpets of astonishing precision. Restriction, he suggests, sharpened invention rather than killing it. Try: next time you're at a mosque, follow one line of the zellige or plaster and see where it leads.",
+      "book": "The Story of Art",
+      "author": "E. H. Gombrich",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "حين يتراجع التصوير يتكلّم النقش",
+          "body": "يشرح غومبريتش في فصله عن الشرق أن الفن الإسلامي، بتجنّبه تصوير ذوات الأرواح، صبّ عبقريته في الزخرفة: خطوط متشابكة وأرابيسك وزليج وسجّاد بدقّة مدهشة. والقيد، كما يلمّح، شحذ الإبداع ولم يقتله. جرّب: في المسجد المرة القادمة، تتبّع خطًا واحدًا في الزليج أو الجبص وانظر إلى أين يقودك.",
+          "book": "قصة الفن",
+          "author": "إرنست غومبريتش"
+        },
+        "dr": {
+          "title": "ملي كيتراجع التصوير، كيهضر النقش",
+          "body": "غومبريتش كيشرح فالفصل ديال الشرق بلي الفن الإسلامي، حيت كيتجنب تصوير الكائنات الحية، حط العبقرية ديالو فالزواق: خطوط مشبكة وأرابيسك وزليج وزرابي بدقة كتحيّر. والقيد، بحال اللي كيلمّح، شحذ الإبداع وما قتلوش. جرّب: فالجامع المرة الجاية، تبّع خط واحد فالزليج ولا الجبص وشوف فين كيوصلك."
+        }
+      }
+    },
+    {
+      "id": "gombrich-sfumato",
+      "category": "culture",
+      "lang": "en",
+      "title": "Leave a little for the viewer",
+      "body": "Gombrich shows how Leonardo made the Mona Lisa feel alive with sfumato: blurred outlines and soft shadows, especially at the corners of the mouth and eyes. Because the exact expression is left uncertain, our mind keeps completing it, and she seems to change as we look. Try: in your next talk or message, leave one question for the listener to finish.",
+      "book": "The Story of Art",
+      "author": "E. H. Gombrich",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "اترك شيئًا للناظر",
+          "body": "يبيّن غومبريتش كيف جعل ليوناردو الموناليزا تبدو حيّة بتقنية «السفوماتو»: حدود ضبابية وظلال ناعمة، خاصة عند زاويتي الفم والعينين. ولأن التعبير الدقيق يبقى غير محسوم، يظل عقلنا يكمله فتبدو كأنها تتغير ونحن ننظر. جرّب: في حديثك أو رسالتك القادمة، اترك سؤالًا واحدًا يكمله السامع.",
+          "book": "قصة الفن",
+          "author": "إرنست غومبريتش"
+        },
+        "dr": {
+          "title": "خلّي شوية للي كيشوف",
+          "body": "غومبريتش كيبيّن كيفاش ليوناردو خلّا الموناليزا تبان حية بتقنية «السفوماتو»: حدود مضبّبة وظلال رطبة، خصوصًا فجناب الفم والعينين. وحيت التعبير بالضبط كيبقى ماشي محسوم، العقل ديالنا كيبقى يكمّلو، وكتبان بحال إلا كتبدل وحنا كنشوفو. جرّب: فالهضرة ولا الميساج الجاي، خلّي سؤال واحد يكمّلو اللي كيسمعك."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "imageCredit": "Leonardo da Vinci, Mona Lisa, Wikimedia Commons, public domain"
+    },
+    {
+      "id": "gombrich-japanese-prints",
+      "category": "culture",
+      "lang": "en",
+      "title": "A cheap print that changed European art",
+      "body": "When Japanese colour woodcuts reached Europe in the mid-1800s, Gombrich explains, painters were struck by their boldness: figures cut off by the frame, unusual viewpoints, flat bright colour. Artists like Degas learned that a picture need not show everything neatly centred. Try: take your next photo from an unusual angle, with the subject off-centre.",
+      "book": "The Story of Art",
+      "author": "E. H. Gombrich",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "مطبوعة رخيصة غيّرت الفن الأوروبي",
+          "body": "حين وصلت المطبوعات اليابانية الملوّنة إلى أوروبا في منتصف القرن التاسع عشر، كما يشرح غومبريتش، أدهشت الرسامين بجرأتها: أشخاص يقطعهم إطار الصورة، وزوايا نظر غريبة، وألوان مسطّحة زاهية. وتعلّم فنانون مثل ديغا أن اللوحة لا يلزمها أن تُظهر كل شيء في الوسط. جرّب: التقط صورتك القادمة من زاوية غير معتادة والموضوع خارج الوسط.",
+          "book": "قصة الفن",
+          "author": "إرنست غومبريتش"
+        },
+        "dr": {
+          "title": "طبعة رخيصة بدّلات الفن الأوروبي",
+          "body": "ملي وصلو الطبعات اليابانية الملوّنة لأوروبا فنص القرن 19، كيشرح غومبريتش، الرسامين تصدمو بالجرأة ديالها: ناس مقطوعين بالإطار، زوايا غريبة، وألوان مسطّحة وزاهية. وفنانين بحال ديغا تعلمو بلي اللوحة ماشي ضروري تبيّن كلشي فالوسط. جرّب: صوّر التصويرة الجاية من زاوية ماشي عادية والموضوع ماشي فالوسط."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1024px-Tsunami_by_hokusai_19th_century.jpg",
+      "imageCredit": "Hokusai, The Great Wave off Kanagawa (about 1831), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "ghostmap-miasma",
+      "category": "science",
+      "lang": "en",
+      "title": "The wrong idea everyone agreed on",
+      "body": "In 1854 London, doctors and officials were sure cholera spread through bad-smelling air, or 'miasma'. Acting on it, they flushed cesspools into the Thames, the very river many drank from, and made the epidemic worse. Johnson's lesson: a theory shared by every expert can still be wrong. Try: name one belief everyone in your field holds and ask what evidence supports it.",
+      "book": "The Ghost Map",
+      "author": "Steven Johnson",
+      "year": "2006",
+      "translations": {
+        "ar": {
+          "title": "الفكرة الخاطئة التي اتفق عليها الجميع",
+          "body": "في لندن عام 1854 كان الأطباء والمسؤولون واثقين أن الكوليرا تنتشر عبر الهواء الفاسد أو «الميازما». وبناءً على ذلك صرّفوا الحفر الصحية في نهر التايمز الذي يشرب منه كثيرون، فزاد الوباء سوءًا. ودرس جونسون: قد تكون نظرية يتبنّاها كل الخبراء خاطئة. جرّب: سمِّ قناعة يتبنّاها الجميع في مجالك واسأل ما الدليل عليها.",
+          "book": "خريطة الشبح",
+          "author": "ستيفن جونسون"
+        },
+        "dr": {
+          "title": "الفكرة الغالطة اللي تافقو عليها كاملين",
+          "body": "فلندن عام 1854، الطبّة والمسؤولين كانو متأكدين بلي الكوليرا كتنتاشر من الهوا الخانز ولا «الميازما». وعلى هاد الأساس خواو المطامر فنهر التايمز اللي كانو كيشربو منو بزاف، والوباء زاد كفس. الدرس ديال جونسون: نظرية متافقين عليها كاع الخبراء تقدر تكون غالطة. جرّب: سمّي قناعة كاملين فالمجال ديالك متافقين عليها وسول شنو الدليل ديالها."
+        }
+      }
+    },
+    {
+      "id": "ghostmap-snow-map",
+      "category": "science",
+      "lang": "en",
+      "title": "Put the deaths on a map",
+      "body": "Dr John Snow marked each cholera death as a small bar on a street map of Soho. The bars piled up around one water pump on Broad Street. The exceptions convinced him further: brewery workers who drank beer, and a workhouse with its own well, stayed mostly healthy. Try: before guessing the cause of a problem, put the cases on a map or a chart.",
+      "book": "The Ghost Map",
+      "author": "Steven Johnson",
+      "year": "2006",
+      "translations": {
+        "ar": {
+          "title": "ضع الوفيات على خريطة",
+          "body": "علّم الطبيب جون سنو كل وفاة بالكوليرا بخط صغير على خريطة شوارع حي سوهو، فتكدّست الخطوط حول مضخة ماء واحدة في شارع برود. وزادته الاستثناءات اقتناعًا: عمّال مصنع جعة شربوا منه لا من المضخة، وملجأ له بئر خاص، نجوا في الغالب. جرّب: قبل أن تخمّن سبب مشكلة، ضع الحالات على خريطة أو رسم بياني.",
+          "book": "خريطة الشبح",
+          "author": "ستيفن جونسون"
+        },
+        "dr": {
+          "title": "حط الموتى على خريطة",
+          "body": "الطبيب جون سنو علّم كل واحد مات بالكوليرا بخط صغير على خريطة ديال زناقي سوهو، والخطوط تجمعو حدا بومبة ديال الما وحدة فزنقة برود. والحالات الشاذة زادتو يقين: خدامة معمل كانو كيشربو من عندهم ماشي من البومبة، وملجأ عندو بير ديالو، أغلبهم ما مرضوش. جرّب: قبل ما تخمّن السبب ديال شي مشكل، حط الحالات على خريطة ولا مبيان."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Snow-cholera-map-1.jpg/1024px-Snow-cholera-map-1.jpg",
+      "imageCredit": "John Snow's cholera map (1854), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "ghostmap-whitehead",
+      "category": "science",
+      "lang": "en",
+      "title": "The doubter who proved the case",
+      "body": "Henry Whitehead, a local curate, set out to show Snow was wrong. But he knew every family in the parish, went door to door, and his findings ended up confirming the pump. He even traced the likely first case: a baby whose soiled nappies had been rinsed into a cesspool beside the well. Try: when you doubt a claim, go and collect the facts yourself, then accept where they lead.",
+      "book": "The Ghost Map",
+      "author": "Steven Johnson",
+      "year": "2006",
+      "translations": {
+        "ar": {
+          "title": "المشكّك الذي أثبت الحجّة",
+          "body": "انطلق هنري وايتهيد، وهو قسّ الحيّ، ليثبت أن سنو مخطئ. لكنه كان يعرف كل عائلة في الحي، فطاف بيتًا بيتًا، وانتهت نتائجه إلى تأكيد دور المضخة. بل تتبّع الحالة الأولى المرجّحة: رضيعة غُسلت حفاضاتها الملوّثة في حفرة بجوار البئر. جرّب: حين تشكّ في دعوى، اجمع الوقائع بنفسك ثم اقبل ما تقود إليه.",
+          "book": "خريطة الشبح",
+          "author": "ستيفن جونسون"
+        },
+        "dr": {
+          "title": "اللي شكّ هو اللي ثبّت الحجة",
+          "body": "هنري وايتهيد، قسيس ديال الحومة، بدا باغي يبيّن بلي سنو غالط. ولكن كان كيعرف كل عائلة، ودار دار بدار، والنتائج ديالو كمّلات أكدات دور البومبة. وحتى لقى الحالة اللولة المحتملة: بنت صغيرة تغسلو الحفاضات ديالها فمطمورة حدا البير. جرّب: ملي تشك فشي ادعاء، جمع الوقائع بيدك ومن بعد قبل فين وصلوك."
+        }
+      }
+    },
+    {
+      "id": "ghostmap-pump-handle",
+      "category": "science",
+      "lang": "en",
+      "title": "Remove the handle, then fix the city",
+      "body": "On 8 September 1854 the parish board removed the Broad Street pump handle on Snow's advice. The outbreak was already fading, and officials stayed unconvinced for years. Real change came after the 'Great Stink' of 1858, when London built Bazalgette's sewers and cholera faded from the city. Try: if you can't win the argument today, fix the immediate danger and keep the evidence for later.",
+      "book": "The Ghost Map",
+      "author": "Steven Johnson",
+      "year": "2006",
+      "translations": {
+        "ar": {
+          "title": "انزع الذراع ثم أصلح المدينة",
+          "body": "في 8 سبتمبر 1854 نزع مجلس الحي ذراع مضخة شارع برود بنصيحة من سنو. كان الوباء يخفّ أصلًا، وبقي المسؤولون غير مقتنعين سنوات. وجاء التغيير الحقيقي بعد «الرائحة الكبرى» عام 1858، حين بنت لندن مجاري بازالجيت فانحسرت الكوليرا عنها. جرّب: إن لم تكسب النقاش اليوم، فأزل الخطر العاجل واحفظ الأدلة لوقتها.",
+          "book": "خريطة الشبح",
+          "author": "ستيفن جونسون"
+        },
+        "dr": {
+          "title": "حيّد الذراع ومن بعد صلح المدينة",
+          "body": "ف8 شتنبر 1854 مجلس الحومة حيّد الذراع ديال البومبة ديال زنقة برود بنصيحة من سنو. الوباء أصلًا كان بدا كينقص، والمسؤولين بقاو ماشي مقتنعين سنين. والتغيير الحقيقي جا من بعد «الريحة الكبيرة» عام 1858، ملي لندن بنات القوادس ديال بازالجيت والكوليرا مشات. جرّب: إلا ما ربحتيش النقاش اليوم، حيّد الخطر العاجل وخبّي الأدلة لوقتها."
+        }
+      }
+    },
+    {
+      "id": "tufte-minard-map",
+      "category": "culture",
+      "lang": "en",
+      "title": "One picture, six kinds of data",
+      "body": "Tufte singles out Charles Minard's 1869 map of Napoleon's march on Moscow as perhaps the finest statistical graphic ever made. A band shrinks from about 422,000 men to some 10,000, while showing route, direction, dates and the freezing temperatures of the retreat. Try: next time you present numbers, ask how many dimensions one clear picture could carry.",
+      "book": "The Visual Display of Quantitative Information",
+      "author": "Edward Tufte",
+      "year": "1983",
+      "translations": {
+        "ar": {
+          "title": "صورة واحدة وستة أنواع من البيانات",
+          "body": "يرى تافتي أن خريطة شارل مينار لزحف نابليون على موسكو (1869) قد تكون أفضل رسم إحصائي صُنع على الإطلاق. شريط يضيق من نحو 422 ألف جندي إلى قرابة 10 آلاف، ويُظهر معه المسار والاتجاه والتواريخ وبرد الانسحاب القارس. جرّب: حين تعرض أرقامًا، اسأل كم بُعدًا يمكن أن تحمله صورة واحدة واضحة.",
+          "book": "العرض المرئي للمعلومات الكمية",
+          "author": "إدوارد تافتي"
+        },
+        "dr": {
+          "title": "تصويرة وحدة وستة أنواع ديال المعطيات",
+          "body": "تافتي كيشوف بلي خريطة شارل مينار ديال الزحف ديال نابليون على موسكو (1869) يمكن تكون أحسن رسم إحصائي تدار. شريط كيضياق من 422 ألف عسكري تقريبًا حتى لـ10 آلاف، وكيبيّن معاه الطريق والاتجاه والتواريخ والبرد القاسح فالرجوع. جرّب: ملي تعرض أرقام، سول شحال من بُعد تقدر تهز تصويرة وحدة واضحة."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Minard.png/1024px-Minard.png",
+      "imageCredit": "Charles Minard, map of Napoleon's Russian campaign (1869), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "tufte-data-ink",
+      "category": "culture",
+      "lang": "en",
+      "title": "Spend the ink on the data",
+      "body": "Tufte's 'data-ink' rule: most of the ink in a chart should show data. Heavy gridlines, frames, shadows and 3D effects add ink that says nothing, and the eye has to fight through it. Erase what carries no information, then erase what repeats. Try: take one chart you made and delete every line that isn't data; see if it reads faster.",
+      "book": "The Visual Display of Quantitative Information",
+      "author": "Edward Tufte",
+      "year": "1983",
+      "translations": {
+        "ar": {
+          "title": "اصرف الحبر على البيانات",
+          "body": "قاعدة تافتي في «حبر البيانات»: معظم الحبر في الرسم البياني يجب أن يعرض بيانات. فخطوط الشبكة الثقيلة والإطارات والظلال والمؤثرات ثلاثية الأبعاد حبرٌ لا يقول شيئًا، وتُتعب العين. احذف ما لا يحمل معلومة، ثم احذف ما يتكرّر. جرّب: خذ رسمًا صنعته واحذف كل خط ليس بيانات، وانظر هل صار أسرع قراءة.",
+          "book": "العرض المرئي للمعلومات الكمية",
+          "author": "إدوارد تافتي"
+        },
+        "dr": {
+          "title": "صرف المداد على المعطيات",
+          "body": "القاعدة ديال تافتي فـ«مداد المعطيات»: أغلب المداد فالمبيان خاصو يبيّن معطيات. الخطوط التقيلة والإطارات والظلال والـ3D مداد ما كيقول والو، والعين كتعيا باش تفوتو. مسح اللي ما فيه حتى معلومة، ومن بعد مسح اللي كيتعاود. جرّب: خود مبيان درتيه ومسح كل خط ماشي معطيات، وشوف واش ولّا كيتقرا أسرع."
+        }
+      }
+    },
+    {
+      "id": "tufte-small-multiples",
+      "category": "culture",
+      "lang": "en",
+      "title": "Small multiples: compare at a glance",
+      "body": "Instead of one crowded chart, Tufte recommends small multiples: the same small graphic repeated for each place, group or time, on the same scale. Because the design stays constant, the eye only notices what changes. Try: show a week as seven small identical charts, one per day, instead of one tangled line.",
+      "book": "The Visual Display of Quantitative Information",
+      "author": "Edward Tufte",
+      "year": "1983",
+      "translations": {
+        "ar": {
+          "title": "المضاعفات الصغيرة: قارن بنظرة",
+          "body": "بدل رسم واحد مزدحم، ينصح تافتي بـ«المضاعفات الصغيرة»: الرسم الصغير نفسه مكرّرًا لكل مكان أو فئة أو زمن، بالمقياس نفسه. ولأن التصميم ثابت، لا تلحظ العين إلا ما يتغيّر. جرّب: اعرض أسبوعًا في سبعة رسوم صغيرة متطابقة، لكل يوم رسم، بدل خط واحد متشابك.",
+          "book": "العرض المرئي للمعلومات الكمية",
+          "author": "إدوارد تافتي"
+        },
+        "dr": {
+          "title": "المبيانات الصغيرة المتكررة: قارن بشوفة",
+          "body": "عوض مبيان واحد عامر، تافتي كينصح بـ«المضاعفات الصغيرة»: نفس المبيان الصغير متكرر لكل بلاصة ولا مجموعة ولا وقت، بنفس السلم. وحيت التصميم ثابت، العين ما كتشد غير داكشي اللي كيتبدل. جرّب: بيّن السيمانة فسبعة ديال المبيانات صغار بحال بحال، واحد لكل نهار، عوض خط واحد مخبّل."
+        }
+      }
+    },
+    {
+      "id": "khalili-house-of-wisdom",
+      "category": "history",
+      "lang": "en",
+      "title": "Baghdad's translation engine",
+      "body": "Al-Khalili describes how, under the Abbasids and especially al-Ma'mun, Baghdad paid scholars to translate Greek, Persian and Indian works into Arabic. Paper, made in Baghdad's new mills, made books cheaper. Translation was only the start: scholars checked, corrected and went beyond what they inherited. Try: read one classic in translation this month and note where you'd disagree.",
+      "book": "Pathfinders: The Golden Age of Arabic Science",
+      "author": "Jim Al-Khalili",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "محرّك الترجمة في بغداد",
+          "body": "يصف الخليلي كيف موّلت بغداد في عهد العباسيين، وخاصة المأمون، علماء يترجمون الكتب اليونانية والفارسية والهندية إلى العربية. وجعل الورقُ المصنوع في مطاحن بغداد الجديدة الكتبَ أرخص. ولم تكن الترجمة إلا البداية: فقد راجع العلماء ما ورثوه وصحّحوه وتجاوزوه. جرّب: اقرأ هذا الشهر كتابًا كلاسيكيًا مترجمًا ودوّن ما تخالفه فيه.",
+          "book": "الروّاد: العصر الذهبي للعلم العربي",
+          "author": "جيم الخليلي"
+        },
+        "dr": {
+          "title": "الماكينة ديال الترجمة فبغداد",
+          "body": "الخليلي كيوصف كيفاش بغداد فوقت العباسيين، وخصوصًا المأمون، كانت كتخلّص علماء يترجمو الكتب اليونانية والفارسية والهندية للعربية. والكاغط اللي ولّا كيتصاوب فبغداد رخّص الكتوبا. والترجمة كانت غير البداية: العلماء راجعو داكشي اللي ورثو وصححوه وفاتوه. جرّب: قرا هاد الشهر كتاب كلاسيكي مترجم وكتب فين ما متافقش معاه."
+        }
+      }
+    },
+    {
+      "id": "khalili-al-khwarizmi",
+      "category": "history",
+      "lang": "en",
+      "title": "Algebra and the algorithm",
+      "body": "Al-Khwarizmi, working in Baghdad's House of Wisdom, wrote a book on 'al-jabr' (restoring) and 'al-muqabala' (balancing) to solve practical problems like inheritance and land division. Its title gave us 'algebra', and the Latin form of his name gave us 'algorithm'. His arithmetic book also spread the Hindu numerals with zero westward. Try: next time you write a loop, remember whose name it carries.",
+      "book": "Pathfinders: The Golden Age of Arabic Science",
+      "author": "Jim Al-Khalili",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "الجبر والخوارزمية",
+          "body": "كتب الخوارزمي في بيت الحكمة ببغداد كتابًا في «الجبر» و«المقابلة» لحلّ مسائل عملية كالمواريث وقسمة الأراضي. ومن عنوانه جاءت كلمة «algebra»، ومن الصيغة اللاتينية لاسمه جاءت «algorithm». ونشر كتابه في الحساب الأرقامَ الهندية مع الصفر نحو الغرب. جرّب: حين تكتب حلقة برمجية في المرة القادمة، تذكّر اسم من تحمل.",
+          "book": "الروّاد: العصر الذهبي للعلم العربي",
+          "author": "جيم الخليلي"
+        },
+        "dr": {
+          "title": "الجبر والخوارزمية",
+          "body": "الخوارزمي كتب فبيت الحكمة فبغداد كتاب فـ«الجبر» و«المقابلة» باش يحل مسائل عملية بحال الورث وتقسيم الأرض. ومن العنوان ديالو جات كلمة «algebra»، ومن السمية ديالو باللاتيني جات «algorithm». والكتاب ديالو فالحساب نشر الأرقام الهندية مع الصفر للغرب. جرّب: المرة الجاية فاش تكتب شي loop، عقل على السمية اللي كتهز."
+        }
+      }
+    },
+    {
+      "id": "khalili-biruni-earth",
+      "category": "history",
+      "lang": "en",
+      "title": "Measuring the Earth from one mountain",
+      "body": "Al-Biruni found the Earth's size alone, without a team marching across deserts. He measured a mountain's height, then from its top measured how far the horizon dipped below level. With trigonometry he got a radius less than one percent off the modern value. Try: when a problem looks too big, look for one clever measurement that unlocks it.",
+      "book": "Pathfinders: The Golden Age of Arabic Science",
+      "author": "Jim Al-Khalili",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "قياس الأرض من جبل واحد",
+          "body": "وجد البيروني حجم الأرض وحده، دون فريق يقطع الصحارى. قاس ارتفاع جبل، ثم قاس من قمته مقدار انخفاض الأفق عن المستوى، وبحساب المثلثات بلغ نصف قطر لا يبعد عن القيمة الحديثة إلا بأقل من واحد في المئة. جرّب: حين تبدو مشكلة أكبر منك، ابحث عن قياس ذكي واحد يفتحها.",
+          "book": "الروّاد: العصر الذهبي للعلم العربي",
+          "author": "جيم الخليلي"
+        },
+        "dr": {
+          "title": "قاس الأرض من جبل واحد",
+          "body": "البيروني لقى القد ديال الأرض بوحدو، بلا فريق يقطع الصحرا. قاس الطول ديال جبل، ومن الفوق قاس شحال الأفق هابط على المستوى، وبحساب المثلثات وصل لنص قطر ما بعيدش على القيمة ديال دابا غير بأقل من واحد فالمية. جرّب: ملي يبان ليك شي مشكل كبير عليك، قلّب على قياس ذكي واحد يحلّو."
+        }
+      }
+    },
+    {
+      "id": "khalili-ibn-al-haytham",
+      "category": "history",
+      "lang": "en",
+      "title": "Test it, don't just argue it",
+      "body": "Al-Khalili calls Ibn al-Haytham perhaps the first true scientist. Against the old view that the eye sends out rays, he showed with experiments, including light through a small hole into a dark room, that light travels from objects into the eye. His method was to doubt, test and only then conclude. Try: settle your next small disagreement with a quick test, not a longer argument.",
+      "book": "Pathfinders: The Golden Age of Arabic Science",
+      "author": "Jim Al-Khalili",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "جرّب ولا تكتفِ بالجدل",
+          "body": "يصف الخليلي ابنَ الهيثم بأنه ربما أول عالِم حقيقي. فخلافًا للرأي القديم بأن العين تُرسل أشعة، أثبت بالتجارب، ومنها مرور الضوء من ثقب صغير إلى غرفة مظلمة، أن الضوء ينتقل من الأشياء إلى العين. ومنهجه: أن يشكّ ثم يختبر ثم يحكم. جرّب: احسم خلافك الصغير القادم باختبار سريع لا بجدل أطول.",
+          "book": "الروّاد: العصر الذهبي للعلم العربي",
+          "author": "جيم الخليلي"
+        },
+        "dr": {
+          "title": "جرّب وماتبقاش غير تجادل",
+          "body": "الخليلي كيقول على ابن الهيثم يمكن هو أول عالِم حقيقي. ضد الفكرة القديمة اللي كتقول العين كتصيفط أشعة، بيّن بالتجارب، منها الضو اللي كيدوز من تقب صغير لبيت مظلمة، بلي الضو كيمشي من الحوايج للعين. والطريقة ديالو: يشك، يجرّب، ومن بعد يحكم. جرّب: الخلاف الصغير الجاي حلّو بتجربة سريعة ماشي بجدال طويل."
+        }
+      }
+    },
+    {
+      "id": "sagan-eratosthenes",
+      "category": "science",
+      "lang": "en",
+      "title": "A stick, a shadow and the size of the Earth",
+      "body": "Sagan tells how Eratosthenes, in Alexandria, heard that at noon on the longest day a stick in Syene cast no shadow. In Alexandria a stick did, at about seven degrees, roughly one fiftieth of a circle. Multiplying the distance between the cities by fifty, he estimated the Earth at about 40,000 km around. Try: explain this to your child with two sticks and a torch.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "عصا وظلّ وحجم الأرض",
+          "body": "يروي ساغان أن إراتوستينس في الإسكندرية سمع أن عصا في أسوان لا تُلقي ظلًا عند ظهر أطول أيام السنة، بينما ألقت عصا في الإسكندرية ظلًا بزاوية نحو سبع درجات، أي قرابة جزء من خمسين من الدائرة. فضرب المسافة بين المدينتين في خمسين، وقدّر محيط الأرض بنحو 40 ألف كيلومتر. جرّب: اشرح هذا لطفلك بعصوين ومصباح.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "عصا وظل والقد ديال الأرض",
+          "body": "ساغان كيحكي بلي إراتوستينس فالإسكندرية سمع بلي عصا فأسوان ما كتطيّحش ظل فالضهر ديال أطول نهار فالعام، وعصا فالإسكندرية طيّحات ظل بزاوية تقريبًا سبعة درجات، يعني جزء من خمسين من الدايرة. ضرب المسافة بين المدينتين فخمسين، وقدّر الدورة ديال الأرض بحوالي 40 ألف كيلومتر. جرّب: شرح هادشي لولدك بجوج عصيان وضو."
+        }
+      }
+    },
+    {
+      "id": "sagan-kepler-eight-minutes",
+      "category": "science",
+      "lang": "en",
+      "title": "Eight minutes of arc",
+      "body": "Kepler spent years trying to fit Mars to a circle, the shape everyone believed perfect. His best circle missed Tycho Brahe's careful observations by just eight minutes of arc. Rather than blame the data, he trusted it, dropped the circle and found that planets move in ellipses. Try: when results disagree with your favourite idea by a little, take the little seriously.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "ثماني دقائق قوسية",
+          "body": "قضى كبلر سنوات يحاول أن يطابق مدار المريخ مع دائرة، الشكل الذي ظنّه الجميع كاملًا. فأخطأت أفضل دائرة لديه أرصاد تيخو براهي الدقيقة بثماني دقائق قوسية فقط. وبدل أن يتّهم البيانات وثق بها، وترك الدائرة، فوجد أن الكواكب تسير في قطوع ناقصة. جرّب: حين تخالف النتائجُ فكرتك المفضّلة قليلًا، خذ ذلك القليل بجدّ.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "ثمنية دقايق قوسية",
+          "body": "كبلر دوّز سنين وهو باغي يطابق المدار ديال المريخ مع دايرة، الشكل اللي كانو كاملين كيظنوه كامل. وأحسن دايرة عندو غلطات فالأرصاد الدقيقة ديال تيخو براهي غير بثمنية دقايق قوسية. وعوض ما يتهم المعطيات، تيّق فيها، وخلّا الدايرة، ولقى بلي الكواكب كتدور فشكل بيضاوي. جرّب: ملي النتائج كتخالف الفكرة اللي عاجباك بشوية، خود داك الشوية بالجد."
+        }
+      }
+    },
+    {
+      "id": "jazari-elephant-clock",
+      "category": "science",
+      "lang": "ar",
+      "title": "ساعة الفيل",
+      "body": "في كتاب الجزري وصفٌ لساعة مائية على هيئة فيل: إناء مثقوب يطفو في حوض ويغوص ببطء خلال نصف ساعة، فيشدّ حبالًا تُطلق كرة، فتتحرك التماثيل ويُعلَن مرور نصف الساعة. والأهم أنه كتب كل جزء بمقاساته حتى يستطيع الصانع بناءها. جرّب: اشرح لطفلك كيف يمكن للماء أن يقيس الزمن بكأس مثقوبة.",
+      "book": "الجامع بين العلم والعمل النافع في صناعة الحيل",
+      "author": "بديع الزمان الجزري",
+      "year": "1206",
+      "translations": {
+        "en": {
+          "title": "The elephant clock",
+          "body": "Al-Jazari describes a water clock shaped like an elephant: a pierced bowl floats in a tank and slowly sinks over half an hour, pulling cords that release a ball, so the figures move and announce the half hour. Above all, he wrote every part with its measurements so a craftsman could build it. Try: show your child how a cup with a hole can measure time.",
+          "book": "The Book of Knowledge of Ingenious Mechanical Devices",
+          "author": "Ismail al-Jazari"
+        },
+        "dr": {
+          "title": "ساعة الفيل",
+          "body": "فالكتاب ديال الجزري كاين وصف ديال ساعة ديال الما على شكل فيل: طاسة مثقوبة عايمة فحوض وكتغطس بشوية فنص ساعة، كتجبد حبال كيطلقو كورة، والتماثيل كيتحركو وكيعلنو بلي داز نص ساعة. والمهم أنه كتب كل قطعة بالقياسات ديالها باش الصانع يقدر يبنيها. جرّب: ورّي لولدك كيفاش كاس مثقوب يقدر يقيس الوقت."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Al-jazari_elephant_clock.png/800px-Al-jazari_elephant_clock.png",
+      "imageCredit": "Al-Jazari's elephant clock, manuscript page, Wikimedia Commons, public domain"
+    },
+    {
+      "id": "jazari-knowledge-and-practice",
+      "category": "science",
+      "lang": "ar",
+      "title": "العلم والعمل في كتاب واحد",
+      "body": "عنوان كتاب الجزري نفسه برنامج: «الجامع بين العلم والعمل النافع». فهو لا يكتفي بالفكرة، بل يرسم كل آلة ويذكر أجزاءها وترتيب تركيبها، من آلات رفع الماء إلى إبريق الوضوء الآلي، ليعيد غيره صنعها. والمعرفة عنده لا تكتمل حتى تُبنى. جرّب: وثّق عملك القادم بحيث يستطيع زميل أن يعيد بناءه دون أن يسألك.",
+      "book": "الجامع بين العلم والعمل النافع في صناعة الحيل",
+      "author": "بديع الزمان الجزري",
+      "year": "1206",
+      "translations": {
+        "en": {
+          "title": "Theory and practice in one book",
+          "body": "The very title of al-Jazari's book is a programme: 'combining knowledge with useful practice'. He doesn't stop at the idea; he draws each machine, lists its parts and the order of assembly, from water-raising machines to an automatic ablution jug, so others can build it again. For him, knowledge isn't complete until it's built. Try: document your next piece of work so a colleague could rebuild it without asking you.",
+          "book": "The Book of Knowledge of Ingenious Mechanical Devices",
+          "author": "Ismail al-Jazari"
+        },
+        "dr": {
+          "title": "العلم والخدمة فكتاب واحد",
+          "body": "العنوان ديال الكتاب ديال الجزري راسو برنامج: «الجامع بين العلم والعمل النافع». ما كيوقفش عند الفكرة، كيرسم كل ماكينة وكيذكر الطرفات ديالها والترتيب ديال التركيب، من ماكينات طلوع الما حتى لإبريق الوضوء الأوتوماتيكي، باش غيرو يعاود يصاوبها. والمعرفة عندو ما كتكملش حتى تتبنى. جرّب: وثّق الخدمة الجاية ديالك بحيث صاحبك يقدر يعاود يبنيها بلا ما يسولك."
+        }
+      }
+    },
+    {
+      "id": "idrisi-south-up-map",
+      "category": "history",
+      "lang": "ar",
+      "title": "خريطة العالم ورأسها الجنوب",
+      "body": "أتمّ الإدريسي كتابه عام 1154 للملك روجر الثاني في صقلية، بعد سنوات من جمع أخبار الرحّالة والتجّار والتحقّق منها. قسّم المعمور إلى سبعة أقاليم وكل إقليم إلى عشرة أجزاء، فكانت سبعين خريطة، والجنوب في أعلاها على عادة الجغرافيين المسلمين. جرّب: اقلب خريطة المغرب رأسًا على عقب وانظر كيف يتغيّر إحساسك بالمكان.",
+      "book": "نزهة المشتاق في اختراق الآفاق",
+      "author": "الشريف الإدريسي",
+      "year": "1154",
+      "translations": {
+        "en": {
+          "title": "A world map with south on top",
+          "body": "Al-Idrisi finished his book in 1154 for King Roger II of Sicily, after years of gathering and checking reports from travellers and merchants. He divided the known world into seven climes, each in ten sections: seventy maps, with south at the top as Muslim geographers drew it. Try: turn a map of Morocco upside down and notice how your sense of the place changes.",
+          "book": "Nuzhat al-Mushtaq (Tabula Rogeriana)",
+          "author": "Muhammad al-Idrisi"
+        },
+        "dr": {
+          "title": "خريطة الدنيا والجنوب فالفوق",
+          "body": "الإدريسي كمّل الكتاب ديالو عام 1154 للملك روجر الثاني فصقلية، من بعد سنين وهو كيجمع الأخبار من الرحّالة والتجّار وكيتأكد منها. قسّم الدنيا المعروفة لسبعة أقاليم وكل إقليم لعشرة أجزاء: سبعين خريطة، والجنوب فالفوق بحال ما كانو كيرسمو الجغرافيين المسلمين. جرّب: قلب خريطة المغرب وشوف كيفاش كيتبدل الإحساس ديالك بالبلاصة."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TabulaRogeriana.jpg/1024px-TabulaRogeriana.jpg",
+      "imageCredit": "Al-Idrisi's world map (1929 copy by Konrad Miller), Wikimedia Commons, public domain"
     }
   ]
 }
