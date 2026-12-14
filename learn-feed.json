@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "updatedAt": "2026-12-14",
   "cards": [
     {
@@ -6083,6 +6083,536 @@
           "body": "فعام 1854، عالم الرياضيات جورج بول نشر «قوانين الفكر»، وتعامل مع المنطق بحال الجبر بـ«و» و«ولا» و«لا». وبتزولد كيتبّع العلاقة اللي شافها كلود شانون فالثلاثينات: جوج بوطونات وحدة مورا لوخرى كيخدمو بحال «و»، حيت التيار ما كيدوزش غير إلا تسدّو بجوج، وجوج بوطونات جنب بعضياتهم كيخدمو بحال «ولا». وإلا ربطتي منهم بزاف، الدارة كتقدر تدير المنطق. جرّب: كتب القاعدة ديال الدار الليلة بجملة منطقية، بحال «الواجب سالا و السنان تغسلو»."
         }
       }
+    },
+    {
+      "id": "sagan-cosmic-calendar",
+      "category": "science",
+      "lang": "en",
+      "title": "The whole universe in one year",
+      "body": "Sagan squeezes the universe's history into a single calendar year. The Big Bang is 1 January, the Sun and Earth form in September, dinosaurs appear around Christmas, and humans only show up late on 31 December. All of recorded history fits into the last seconds before midnight. Try: draw this calendar with your child on one sheet and mark where humans arrive.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "الكون كله في سنة واحدة",
+          "body": "يضغط ساغان تاريخ الكون في سنة تقويمية واحدة: الانفجار العظيم في الأول من يناير، والشمس والأرض تتكوّنان في سبتمبر، والديناصورات تظهر قرب الخامس والعشرين من ديسمبر، والإنسان لا يظهر إلا في آخر ليلة من السنة. وكل التاريخ المكتوب يقع في الثواني الأخيرة قبل منتصف الليل. جرّب: ارسم هذا التقويم مع طفلك على ورقة وضع علامة حيث يظهر الإنسان.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "الكون كامل فعام واحد",
+          "body": "ساغان كيجمع تاريخ الكون كامل فعام واحد: الانفجار العظيم نهار 1 يناير، الشمس والأرض كيتكوّنو فشتنبر، الديناصورات كيبانو قريب من 25 دجنبر، والإنسان ما كيبانش حتى لآخر ليلة فالعام. والتاريخ المكتوب كامل كيدخل فآخر ثواني قبل نص الليل. جرّب: رسم هاد التقويم مع ولدك فورقة وحدة وعلّم فين كيبان الإنسان."
+        }
+      }
+    },
+    {
+      "id": "sagan-heike-crab",
+      "category": "science",
+      "lang": "en",
+      "title": "Fishermen who bred a face",
+      "body": "Sagan tells of crabs in Japan whose shells look like an angry warrior's face. Fishermen, honouring warriors drowned in a battle of 1185, threw such crabs back into the sea and ate the others. Over centuries, the face-like crabs survived and multiplied. Sagan uses the story to show selection at work: whatever is kept, generation after generation, spreads. Try: notice which small habits you keep each day; those are the ones that will spread.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "صيادون صنعوا وجهًا دون قصد",
+          "body": "يحكي ساغان عن سرطانات في اليابان تشبه ظهورُها وجه محارب غاضب. فقد كان الصيادون، إكرامًا لمحاربين غرقوا في معركة سنة 1185، يعيدون هذه السرطانات إلى البحر ويأكلون غيرها. ومع القرون نجت السرطانات الشبيهة بالوجه وتكاثرت. ويستعمل ساغان القصة ليبيّن عمل الانتقاء: ما يُحفظ جيلًا بعد جيل ينتشر. جرّب: لاحظ أي العادات الصغيرة تحفظها كل يوم، فهي التي ستنتشر في حياتك.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "صيادة صنعو وجه بلا ما يقصدو",
+          "body": "ساغان كيحكي على قبقوب فاليابان، الظهر ديالو كيشبه لوجه محارب مقلق. الصيادة، احترامًا لمحاربين غرقو فمعركة عام 1185، كانو كيرجعو هاد القبقوب للبحر وكياكلو لاخر. ومع القرون، القبقوب اللي كيشبه للوجه عاش وكثر. وساغان كيستعمل القصة باش يبيّن الانتقاء: داكشي اللي كيتحفظ جيل من مور جيل هو اللي كينتاشر. جرّب: شوف شنو هوما العادات الصغار اللي كتحافظ عليهم كل نهار، حيت هوما اللي غادي يكبرو فحياتك."
+        }
+      }
+    },
+    {
+      "id": "sagan-light-is-the-past",
+      "category": "science",
+      "lang": "en",
+      "title": "Every star you see is the past",
+      "body": "Light is fast but not instant, Sagan explains. Sunlight takes about eight minutes to reach us, so we see the Sun as it was eight minutes ago. The faint glow of the Andromeda galaxy left it some two million years ago. Looking up at night is literally looking back in time. Try: on a clear night, point out a bright star to your child and explain that its light is older than they are.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "translations": {
+        "ar": {
+          "title": "كل نجم تراه هو الماضي",
+          "body": "يوضح ساغان أن الضوء سريع لكنه ليس فوريًّا. فضوء الشمس يستغرق نحو ثماني دقائق ليصلنا، فنحن نرى الشمس كما كانت قبل ثماني دقائق. والضوء الخافت لمجرة أندروميدا خرج منها قبل نحو مليوني سنة. فالنظر إلى السماء ليلًا نظرٌ إلى الماضي حرفيًّا. جرّب: في ليلة صافية أشر لطفلك إلى نجم لامع واشرح له أن ضوءه أقدم من عمره.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "كل نجمة كتشوفها راه الماضي",
+          "body": "ساغان كيشرح بلي الضو سريع ولكن ماشي فدقة. ضو الشمس كياخد تقريبًا تمن دقايق باش يوصل لينا، يعني كنشوفو الشمس كيف كانت قبل تمن دقايق. والضو الضعيف ديال مجرة أندروميدا خرج منها هادي شي مليونين عام. يعني ملي كتشوف السما فالليل، راك كتشوف الماضي. جرّب: فليلة صافية، ورّي لولدك نجمة كتضوي وفهمو بلي الضو ديالها قدم منو."
+        }
+      }
+    },
+    {
+      "id": "sagan-star-stuff",
+      "category": "science",
+      "lang": "en",
+      "title": "Made of star-stuff",
+      "body": "The early universe was almost all hydrogen and helium, Sagan explains. Heavier atoms, like the carbon in our cells, the oxygen we breathe and the iron in our blood, were forged inside stars and scattered when big stars exploded. The Crab Nebula, from a star seen exploding in 1054, is one such cloud. Try: next time you eat, think of where the iron in that meal was first made.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/1024px-Crab_Nebula.jpg",
+      "imageCredit": "Crab Nebula, NASA, ESA, J. Hester and A. Loll, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "مصنوعون من مادة النجوم",
+          "body": "يشرح ساغان أن الكون في بدايته كان كله تقريبًا هيدروجين وهيليوم. أما الذرات الأثقل، مثل الكربون في خلايانا والأكسجين الذي نتنفسه والحديد في دمنا، فقد صُنعت داخل النجوم وتناثرت حين انفجرت النجوم الكبيرة. وسديم السرطان، بقايا نجم رُصد انفجاره سنة 1054، سحابة من هذا النوع. جرّب: في وجبتك القادمة فكّر أين صُنع أول مرة الحديد الذي فيها.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "مصنوعين من مادة النجوم",
+          "body": "ساغان كيشرح بلي الكون فالبداية كان تقريبًا غير هيدروجين وهيليوم. والذرات التقال، بحال الكاربون اللي فالخلايا ديالنا، والأوكسجين اللي كنتنفسو، والحديد اللي فالدم، تصنعو وسط النجوم وتفرقو ملي النجوم الكبار تفرقعو. وسديم السرطان، اللي بقا من نجمة تشافت كتفرقع عام 1054، سحابة من هاد النوع. جرّب: فالماكلة الجاية، فكّر فين تصنع الحديد اللي فيها أول مرة."
+        }
+      }
+    },
+    {
+      "id": "sagan-alexandria-library",
+      "category": "science",
+      "lang": "en",
+      "title": "The library that was allowed to die",
+      "body": "In the last chapter Sagan returns to the Library of Alexandria, where scholars like Eratosthenes worked and books from ships were copied. It did not vanish in one night: support faded, and it was damaged and destroyed over centuries. Its last famous scholar, Hypatia, was killed by a mob in 415. Sagan's warning is that knowledge survives only if a society values it. Try: back up the notes and photos you would hate to lose this week.",
+      "book": "Cosmos",
+      "author": "Carl Sagan",
+      "year": "1980",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ancientlibraryalex.jpg",
+      "imageCredit": "The Library of Alexandria, 19th-century artist's impression by O. Von Corven, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "مكتبة تُركت حتى ماتت",
+          "body": "في الفصل الأخير يعود ساغان إلى مكتبة الإسكندرية، حيث عمل علماء مثل إراتوستينس، وحيث كانت كتب السفن تُنسخ لتضاف إلى المجموعة. ولم تختفِ في ليلة واحدة: فقد ضعف الاهتمام بها، وأصابها الضرر والدمار عبر قرون. وقُتلت آخر علمائها المشهورين، هيباتيا، على يد غوغاء سنة 415. وتحذير ساغان أن المعرفة لا تبقى إلا إذا قدّرها المجتمع. جرّب: احفظ نسخة احتياطية هذا الأسبوع من الملاحظات والصور التي تخشى ضياعها.",
+          "book": "الكون",
+          "author": "كارل ساغان"
+        },
+        "dr": {
+          "title": "مكتبة خلاوها حتى ماتت",
+          "body": "فالفصل الأخير، ساغان كيرجع لمكتبة الإسكندرية، فين خدمو علماء بحال إراتوستينس، وفين كانو كينسخو الكتب اللي جايبين البابورات. وما ختافتش فليلة وحدة: الاهتمام بيها نقص، وتخسرات وتهدمات على قرون. وآخر عالمة مشهورة فيها، هيباتيا، قتلاتها شي جماعة ديال الناس عام 415. والتحذير ديال ساغان: المعرفة ما كتبقاش غير إلا المجتمع عطاها قيمتها. جرّب: دير هاد السيمانة نسخة احتياطية للنوطات والتصاور اللي ما بغيتيش تضيّعهم."
+        }
+      }
+    },
+    {
+      "id": "sacks-wife-hat",
+      "category": "science",
+      "lang": "en",
+      "title": "Seeing parts, missing the whole",
+      "body": "Sacks's title case is a music teacher, Dr P., whose eyes worked but whose brain could no longer recognise faces or objects. Shown a glove, he described 'a continuous surface, infolded' but could not say what it was, and once reached for his wife's head as if it were his hat. Music still held his day together: he dressed and ate while singing. Try: when a task overwhelms you, give it a rhythm or a tune, as he did.",
+      "book": "The Man Who Mistook His Wife for a Hat",
+      "author": "Oliver Sacks",
+      "year": "1985",
+      "translations": {
+        "ar": {
+          "title": "يرى الأجزاء ويفوته الكل",
+          "body": "الحالة التي سُمّي بها كتاب ساكس هي معلّم موسيقى، الدكتور ب.، كانت عيناه سليمتين، لكن دماغه لم يعد يتعرّف على الوجوه والأشياء. عُرض عليه قفاز فوصفه سطحًا متصلًا مطويًّا على نفسه دون أن يعرف ما هو، ومدّ يده مرة إلى رأس زوجته كأنه قبعته. وبقيت الموسيقى تنظّم يومه: كان يلبس ويأكل وهو يغني. جرّب: حين تثقل عليك مهمة، أعطها إيقاعًا أو لحنًا كما فعل.",
+          "book": "الرجل الذي حسب زوجته قبعة",
+          "author": "أوليفر ساكس"
+        },
+        "dr": {
+          "title": "كيشوف الطراف وكيفوتو الكل",
+          "body": "الحالة اللي سمّى بيها ساكس الكتاب هي أستاذ موسيقى، الدكتور ب.، عينيه كانو مزيانين ولكن المخ ديالو ما بقاش كيعرف الوجوه والحوايج. وريوه ليكة ديال اليد، وصفها بحال شي سطح متصل مطوي على راسو، وما عرفش شنو هي. ومرة مدّ يدو لراس مراتو حساب ليه الطربوش ديالو. والموسيقى بقات هي اللي منظّمة نهارو: كان كيلبس وكياكل وهو كيغنّي. جرّب: ملي شي خدمة تقل عليك، عطيها إيقاع ولا لحن بحالو."
+        }
+      }
+    },
+    {
+      "id": "sacks-lost-mariner",
+      "category": "science",
+      "lang": "en",
+      "title": "A man stuck in 1945",
+      "body": "Jimmie, a former sailor, had a memory disorder caused by alcohol: he remembered his life up to 1945 but forgot new things within minutes. He was shocked by his own aged face in a mirror, then forgot the shock. Yet he grew calm and whole when absorbed in music, art or gardening. A self, Sacks suggests, is held together by attention and meaning, not memory alone. Try: give your full attention to one task today and notice how settled you feel.",
+      "book": "The Man Who Mistook His Wife for a Hat",
+      "author": "Oliver Sacks",
+      "year": "1985",
+      "translations": {
+        "ar": {
+          "title": "رجل توقّف عند سنة 1945",
+          "body": "كان جيمي، البحّار السابق، مصابًا باضطراب في الذاكرة سببه الكحول: يتذكر حياته حتى سنة 1945، وينسى الجديد بعد دقائق. فُجع بوجهه العجوز في المرآة، ثم نسي الفجيعة. لكن ساكس رآه يهدأ ويكتمل حين يستغرق في الموسيقى أو الرسم أو البستنة. فالذات، كما يقترح ساكس، يجمعها الانتباه والمعنى لا الذاكرة وحدها. جرّب: أعطِ انتباهك كله لعمل واحد اليوم ولاحظ كم تهدأ.",
+          "book": "الرجل الذي حسب زوجته قبعة",
+          "author": "أوليفر ساكس"
+        },
+        "dr": {
+          "title": "راجل حبس عند عام 1945",
+          "body": "جيمي، بحّار قديم، كان عندو مشكل فالذاكرة بسباب الشراب: كيتفكّر حياتو حتى لعام 1945، وكينسى أي حاجة جديدة من بعد دقايق. تخلع ملي شاف وجهو شارف فالمراية، ومن بعد نسى الخلعة. ولكن ساكس شافو كيتهدّن وكيرجع كامل ملي كيدخل فالموسيقى ولا الرسم ولا الجردة. يعني الإنسان، كيف كيقول ساكس، كيجمعو التركيز والمعنى، ماشي غير الذاكرة. جرّب: عطي التركيز ديالك كامل لخدمة وحدة اليوم وشوف كيفاش كتهدّن."
+        }
+      }
+    },
+    {
+      "id": "sacks-disembodied-lady",
+      "category": "science",
+      "lang": "en",
+      "title": "The sixth sense you never notice",
+      "body": "Christina, a young woman, suddenly lost proprioception, the hidden sense that tells the brain where each part of the body is. She collapsed like a rag doll and felt 'disembodied'. Slowly she learned to stand, walk and hold things by watching her limbs, though the old ease never returned. Sacks shows how much we rely on senses we never think about. Try: stand on one foot with your eyes closed for 20 seconds and feel this sense at work.",
+      "book": "The Man Who Mistook His Wife for a Hat",
+      "author": "Oliver Sacks",
+      "year": "1985",
+      "translations": {
+        "ar": {
+          "title": "الحاسة السادسة التي لا تنتبه لها",
+          "body": "فقدت كريستينا، وهي امرأة شابة، فجأة حسّ الموضع، وهو الحاسة الخفية التي تخبر الدماغ بمكان كل جزء من الجسد. فانهارت كدمية من قماش وشعرت أنها بلا جسد. وتعلّمت ببطء أن تقف وتمشي وتمسك الأشياء بمراقبة أطرافها بعينيها، لكنها لم تستعد السهولة القديمة. ويبيّن ساكس كم نعتمد على حواس لا نفكر فيها أبدًا. جرّب: قف على قدم واحدة مغمض العينين عشرين ثانية، واشعر بهذه الحاسة وهي تعمل.",
+          "book": "الرجل الذي حسب زوجته قبعة",
+          "author": "أوليفر ساكس"
+        },
+        "dr": {
+          "title": "الحاسة السادسة اللي ما كتردّش ليها البال",
+          "body": "كريستينا، مرا شابة، تلفات ليها فجأة الحاسة اللي كتقول للمخ فين كاين كل طرف من الجسم. طاحت بحال شي قرقوزة ديال الثوب، وحسّات بلي ما بقاش عندها جسم. وبشوية بشوية تعلّمات توقف وتمشي وتشد الحوايج وهي كتشوف رجليها ويديها بعينيها، ولكن عمرها ما رجعات ليها الساهلة ديال قبل. وساكس كيبيّن شحال كنعتامدو على حواس عمرنا ما فكرنا فيهم. جرّب: وقف على رجل وحدة وعينيك مسدودين عشرين ثانية، وحس بهاد الحاسة كتخدم."
+        }
+      }
+    },
+    {
+      "id": "sacks-presidents-speech",
+      "category": "science",
+      "lang": "en",
+      "title": "They heard the tone, not the words",
+      "body": "On a ward of patients who had lost the ability to understand words, Sacks heard them laughing during a famous president's speech on television. Unable to follow the words, they read tone, face and gesture, and those gave away what the polished sentences hid. A patient with the opposite problem, who heard only the words, found the speech badly reasoned. Try: in your next call with your team, listen to how things are said as well as what is said.",
+      "book": "The Man Who Mistook His Wife for a Hat",
+      "author": "Oliver Sacks",
+      "year": "1985",
+      "translations": {
+        "ar": {
+          "title": "سمعوا النبرة لا الكلمات",
+          "body": "في جناح لمرضى فقدوا القدرة على فهم الكلمات، سمعهم ساكس يضحكون أثناء خطاب رئيس شهير على التلفاز. فلأنهم عجزوا عن متابعة الألفاظ، قرؤوا النبرة والوجه والإشارة، فكشفت هذه ما أخفته الجمل المصقولة. أما مريضة مصابة بالعكس، لا تسمع إلا الكلمات، فوجدت الخطاب ضعيف الحجة. جرّب: في مكالمتك القادمة مع فريقك، أنصت إلى طريقة الكلام لا إلى مضمونه فقط.",
+          "book": "الرجل الذي حسب زوجته قبعة",
+          "author": "أوليفر ساكس"
+        },
+        "dr": {
+          "title": "سمعو النبرة ماشي الكلمات",
+          "body": "فجناح فيه مرضى تلفات ليهم القدرة يفهمو الكلمات، ساكس سمعهم كيضحكو وهوما كيتفرجو فخطبة ديال رئيس مشهور فالتلفزة. حيت ما قدروش يتبعو الكلمات، قراو النبرة والوجه والحركات، وهادو بيّنو داكشي اللي خبّاتو الجمل المزوقة. ومريضة عندها العكس، كتسمع غير الكلمات، لقات الخطبة ضعيفة فالمنطق. جرّب: فالمكالمة الجاية مع الفريق ديالك، سمع كيفاش كيتقال الكلام، ماشي غير شنو كيتقال."
+        }
+      }
+    },
+    {
+      "id": "ibnbattuta-burhan-prophecy",
+      "category": "history",
+      "lang": "ar",
+      "title": "كلمة شيخ رسمت الطريق",
+      "body": "في الإسكندرية زار ابن بطوطة الشيخ الزاهد برهان الدين الأعرج، فقال له إنه يحب السياحة في البلاد، وأوصاه أن يبلّغ سلامه إخوانه في الهند والسند والصين. ولم يكن الشاب ينوي الذهاب بعيدًا، لكنه بقي يرتحل حتى لقي الثلاثة وأبلغهم السلام. كلمة صغيرة في وقتها قد تفتح عمرًا كاملًا من الأسفار. جرّب: قل لمن تعلّمه أو تربّيه كلمة تشجيع على حلم بعيد.",
+      "book": "رحلة ابن بطوطة",
+      "author": "ابن بطوطة",
+      "translations": {
+        "en": {
+          "title": "An old man's words set the route",
+          "body": "In Alexandria the young Ibn Battuta visited the ascetic Burhan al-Din al-A'raj, who told him he clearly loved travel and asked him to greet his brothers in India, Sind and China. Ibn Battuta had no plan to go that far, yet he kept travelling until he met all three and passed on the greeting. A small word at the right time can open a lifetime of journeys. Try: tell someone you teach or raise one encouraging word about a distant dream.",
+          "book": "Al-Rihla",
+          "author": "Ibn Battuta"
+        },
+        "dr": {
+          "title": "كلمة ديال شيخ رسمات الطريق",
+          "body": "فالإسكندرية، ابن بطوطة زار الشيخ الزاهد برهان الدين الأعرج، وقال ليه بلي باين كيبغي السفر، ووصّاه يسلّم على خوتو فالهند والسند والصين. الشاب ما كانش ناوي يمشي لبعيد، ولكن بقا كيسافر حتى تلاقى بالثلاثة وبلّغ ليهم السلام. كلمة صغيرة فوقتها تقدر تحل عمر كامل ديال السفر. جرّب: قول لشي حد كتعلمو ولا كتربيه كلمة تشجعو على شي حلم بعيد."
+        }
+      }
+    },
+    {
+      "id": "ibnbattuta-delhi-qadi",
+      "category": "history",
+      "lang": "ar",
+      "title": "القرب من السلطان له ثمن",
+      "body": "في دلهي ولّى السلطان محمد بن تغلق ابنَ بطوطة القضاءَ وأغدق عليه العطايا، ويصفه الرحالة بأنه أحب الناس في إهداء العطايا وفي سفك الدماء معًا. فركبته الديون بسبب سخائه، ثم خشي على نفسه حين غضب السلطان على شيخ كان يزوره، فاعتزل مدة في الزهد حتى أرسله السلطان سفيرًا إلى الصين. جرّب: قبل أن تقبل منصبًا أو عرضًا مغريًا، اسأل: ما الثمن الذي قد أدفعه مقابله؟",
+      "book": "رحلة ابن بطوطة",
+      "author": "ابن بطوطة",
+      "translations": {
+        "en": {
+          "title": "Closeness to power has a price",
+          "body": "In Delhi, Sultan Muhammad ibn Tughluq made Ibn Battuta a judge and showered him with gifts; he calls him the most eager of men both to give and to shed blood. Ibn Battuta fell into debt, then feared for his life when the sultan turned on a shaykh he had visited. He withdrew into devotion until the sultan sent him as envoy to China. Try: before accepting a tempting role or offer, ask what it might cost you.",
+          "book": "Al-Rihla",
+          "author": "Ibn Battuta"
+        },
+        "dr": {
+          "title": "القرب من السلطان عندو الثمن ديالو",
+          "body": "فدلهي، السلطان محمد بن تغلق خلّى ابن بطوطة قاضي وعمّرو بالعطايا، والرحالة كيوصفو بلي كان أكثر واحد كيحب يعطي وكيحب يهرق الدم بجوج. ابن بطوطة تزاد عليه الكريدي بسباب الكرم ديالو، ومن بعد خاف على راسو ملي السلطان تقلق على شيخ كان كيزورو، فاعتزل مدة فالعبادة حتى صيفطو السلطان سفير للصين. جرّب: قبل ما تقبل شي منصب ولا عرض زوين، سوّل راسك: شنو الثمن اللي يقدر نخلص عليه؟"
+        }
+      }
+    },
+    {
+      "id": "ibnbattuta-maldives",
+      "category": "history",
+      "lang": "ar",
+      "title": "قاضٍ في جزر ذيبة المهل",
+      "body": "في جزر المالديف، ويسميها ذيبة المهل، صار ابن بطوطة قاضيًا وتزوّج من أهلها. وجد شعبًا مسلمًا متدينًا لطيفًا، لكنه أراد أن يغيّر بعض عاداتهم بالشدة، كإلزام الناس بصلاة الجمعة بالعقوبة، فاصطدم مع الوزير ولم يطل مقامه. ويصف جزرًا تجارتها القواقع الصغيرة وحبال جوز الهند. جرّب: إذا أردت تغيير عادة في بيتك أو فريقك، ابدأ بالرفق والقدوة قبل الإلزام.",
+      "book": "رحلة ابن بطوطة",
+      "author": "ابن بطوطة",
+      "translations": {
+        "en": {
+          "title": "A judge in the Maldives",
+          "body": "In the Maldives, Ibn Battuta became a judge and married locally. He found a gentle, devout Muslim people, but tried to change some customs by force, such as punishing those who missed Friday prayer, and soon clashed with the vizier and left. He also describes islands that traded in cowrie shells and coconut-fibre rope. Try: to change a habit at home or at work, start with gentleness and example before rules.",
+          "book": "Al-Rihla",
+          "author": "Ibn Battuta"
+        },
+        "dr": {
+          "title": "قاضي فجزر المالديف",
+          "body": "فجزر المالديف، اللي كيسميها ذيبة المهل، ابن بطوطة ولّى قاضي وتزوّج من ناس البلاد. لقا شعب مسلم متدين وظريف، ولكن بغا يبدّل شي عادات ديالهم بالزّز، بحال يعاقب اللي ما كيصليش الجمعة، فتعارض مع الوزير وما طوّلش. وكيوصف جزر كيتاجرو فالودع الصغير وفالحبال ديال جوز الهند. جرّب: إلا بغيتي تبدّل شي عادة فدارك ولا فالخدمة، بدا بالرفق والقدوة قبل الإلزام."
+        }
+      }
+    },
+    {
+      "id": "ibnbattuta-china-safety",
+      "category": "history",
+      "lang": "ar",
+      "title": "الصين أأمن البلاد للمسافر",
+      "body": "يقول ابن بطوطة إن الصين أأمن البلاد وأحسنها حالًا للمسافر، فيسافر الرجل وحده بماله الكثير ولا يخاف. ويصف كيف كانت السلطات تسجّل الغرباء وترسم صورهم لتعرفهم إن هربوا أو أخطؤوا، وكيف يتعامل الناس بأوراق نقدية بدل الذهب والفضة، ويُعجب بخزفهم. لكنه ضاق بغربة الدين هناك، فكان يأنس بأحياء المسلمين في مدنها. جرّب: ابحث الليلة عن تاريخ أول نقود ورقية واشرحه لطفلك.",
+      "book": "رحلة ابن بطوطة",
+      "author": "ابن بطوطة",
+      "translations": {
+        "en": {
+          "title": "China, the safest land for a traveller",
+          "body": "Ibn Battuta calls China the safest land for travellers: a man could travel alone with great wealth and fear nothing. Officials registered foreigners and painted their portraits to identify them, people paid with paper money, and he admired the porcelain. Yet he felt a stranger in faith there, and found comfort in the Muslim quarters. Try: look up the first paper money tonight and explain it to your child.",
+          "book": "Al-Rihla",
+          "author": "Ibn Battuta"
+        },
+        "dr": {
+          "title": "الصين أأمن بلاد للمسافر",
+          "body": "ابن بطوطة كيقول بلي الصين أأمن بلاد ومنظمة مزيان للمسافر: الراجل يقدر يسافر بوحدو بفلوس بزاف وما يخافش. وكيوصف كيفاش المسؤولين كانو كيسجّلو البرّانيين وكيرسمو التصاور ديالهم باش يعرفوهم إلا هربو ولا دارو شي حاجة، وكيفاش الناس كيخلصو بالورق بلاصة الذهب والفضة، وعجبو الفخار ديالهم. ولكن حس بالغربة فالدين، وكان كيرتاح فالحومات ديال المسلمين. جرّب: قلّب الليلة على تاريخ أول فلوس ديال الورق وشرحو لولدك."
+        }
+      }
+    },
+    {
+      "id": "mawardi-mashwara",
+      "category": "islam",
+      "lang": "ar",
+      "title": "من تستشير؟",
+      "body": "في أدب النفس يجعل الماوردي المشورة من الحزم، لكنه يشترط في المستشار صفات: عقلًا كاملًا مع تجربة، ودينًا وتقوى، ونصحًا ومودة، وفكرًا سليمًا لا يشغله همّ، وألا يكون له في الأمر غرض أو هوى. فمن فقد واحدة منها قد يضرّك برأيه وهو لا يقصد. جرّب: قبل قرارك القادم، اختر مستشارًا واحدًا تجتمع فيه هذه الصفات لا أقرب الناس إليك فقط.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "translations": {
+        "en": {
+          "title": "Whom should you consult?",
+          "body": "Al-Mawardi counts consultation as part of good judgment, but sets conditions for the adviser: a sound mind with experience, faith and piety, sincere goodwill, a head clear of worry, and no personal interest or desire in the matter. Someone missing one of these may harm you with advice without meaning to. Try: before your next decision, pick one adviser who meets these conditions, not just the person closest to you.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "شكون تشاور؟",
+          "body": "فباب أدب النفس، الماوردي كيعتابر المشورة من الحزم، ولكن كيشرط فالمستشار صفات: عقل كامل مع التجربة، الدين والتقوى، النية الصافية والمحبة، راس صافي ما شاغلوش الهم، وما يكون عندو حتى مصلحة ولا هوى فداك الشي. اللي ناقصاه وحدة منهم يقدر يضرك بالرأي ديالو بلا ما يقصد. جرّب: قبل القرار الجاي، ختار مستشار واحد فيه هاد الصفات، ماشي غير أقرب واحد ليك."
+        }
+      }
+    },
+    {
+      "id": "mawardi-kitman-sirr",
+      "category": "islam",
+      "lang": "ar",
+      "title": "السرّ أمانة تحفظها",
+      "body": "يعدّ الماوردي كتمان السر من أقوى أسباب النجاح وأدوم لأحوال الصلاح، ويحذّر من إفشائه لأن صاحبه إذا أذاعه لم يعد يملكه. وكلما كثر من يعلم السر قلّ حفظه، فلا يُودَع إلا عند الأمين العاقل. وأسرار الناس عندك أمانة كأسرارك. جرّب: هذا الأسبوع، احفظ خطتك القادمة لنفسك حتى تنجز أول خطوة منها، ولا تنقل كلامًا قيل لك على انفراد.",
+      "book": "أدب الدنيا والدين",
+      "author": "الماوردي",
+      "translations": {
+        "en": {
+          "title": "A secret is a trust you keep",
+          "body": "Al-Mawardi counts keeping secrets among the strongest causes of success, and warns that once you spread a secret, it is no longer yours. The more people know it, the less safe it is, so trust it only to someone reliable and wise. Other people's secrets with you are a trust, just like your own. Try: this week, keep your next plan to yourself until you finish its first step, and don't repeat what was told to you in private.",
+          "book": "The Ethics of This World and the Religion",
+          "author": "Al-Mawardi"
+        },
+        "dr": {
+          "title": "السر أمانة خاصك تحفظها",
+          "body": "الماوردي كيعتابر كتمان السر من أقوى أسباب النجاح ومن اللي كيدوّم الصلاح، وكيحذّر من إفشائو، حيت ملي كتعاودو ما بقاش ديالك. وكل ما كثرو الناس اللي عارفينو، كل ما قل الحفاظ عليه، داكشي علاش ما كيتعطاش غير للأمين العاقل. وأسرار الناس عندك أمانة بحال أسرارك. جرّب: هاد السيمانة، خلّي الخطة الجاية ديالك عندك حتى تكمّل أول خطوة، وما تعاودش كلام تقال ليك بوحدك."
+        }
+      }
+    },
+    {
+      "id": "tuchman-nine-kings",
+      "category": "history",
+      "lang": "en",
+      "title": "Nine kings at one funeral",
+      "body": "Tuchman opens in May 1910, when nine reigning kings rode together behind the coffin of Britain's Edward VII. Many were cousins; it looked like one family ruling Europe. Four years later their countries were at war. Her point: family ties and grand ceremonies don't guarantee peace when interests and fears pull apart. Try: don't assume a relationship is solid because it looks good; check in with someone close this week.",
+      "book": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "تسعة ملوك في جنازة واحدة",
+          "body": "تبدأ توكمان في مايو 1910، حين سار تسعة ملوك متوَّجين معًا خلف نعش إدوارد السابع ملك بريطانيا. كان كثير منهم أبناء عمومة، وبدا المشهد كعائلة واحدة تحكم أوروبا. وبعد أربع سنوات كانت بلدانهم تتقاتل. وفكرتها أن روابط القرابة والمراسم الفخمة لا تضمن السلام حين تتباعد المصالح والمخاوف. جرّب: لا تفترض أن علاقة متينة لأنها تبدو جميلة؛ اطمئن على شخص قريب هذا الأسبوع.",
+          "book": "مدافع أغسطس",
+          "author": "باربرا توكمان"
+        },
+        "dr": {
+          "title": "تسعة ديال الملوك فجنازة وحدة",
+          "body": "توكمان كتبدا فماي 1910، ملي تسعة ديال الملوك مشاو مجموعين مور النعش ديال إدوارد السابع، ملك بريطانيا. بزاف منهم كانو ولاد العم، والمنظر كان باين بحال عائلة وحدة حاكمة أوروبا. ومن بعد ربعة سنين، البلدان ديالهم كانو كيتقاتلو. والفكرة ديالها: القرابة والحفلات الكبار ما كيضمنوش السلام ملي المصالح والخوف كيفرقو. جرّب: ما تحسبش علاقة قوية غير حيت باينة زوينة؛ سوّل على شي حد قريب ليك هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "tuchman-schlieffen-right-wing",
+      "category": "strategy",
+      "lang": "en",
+      "title": "A plan that needed perfect timing",
+      "body": "Germany's Schlieffen plan aimed to beat France in about six weeks by swinging a huge right wing through neutral Belgium, then turn to Russia. Schlieffen reportedly wanted the last man on the right to brush the Channel with his sleeve. Tuchman shows how invading Belgium brought Britain in, and how reality broke the timetables. Try: list what must go right for your current plan, and prepare for the one most likely to fail.",
+      "book": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "خطة تحتاج أن يسير كل شيء كما يجب",
+          "body": "أرادت خطة شليفن الألمانية هزيمة فرنسا في نحو ستة أسابيع بجناح أيمن ضخم يلتف عبر بلجيكا المحايدة، ثم التوجه لمواجهة روسيا. ويُروى أن شليفن أوصى بأن يلامس آخرُ جندي في الطرف الأيمن بحرَ المانش بكمّه. وتبيّن توكمان كيف أدخل غزو بلجيكا بريطانيا الحرب، وكيف قامت الخطة على جداول زمنية حطّمها الواقع. جرّب: اكتب ما يجب أن ينجح في خطتك الحالية، واستعدّ لأكثره احتمالًا للفشل.",
+          "book": "مدافع أغسطس",
+          "author": "باربرا توكمان"
+        },
+        "dr": {
+          "title": "خطة خاصها كلشي يمشي مزيان",
+          "body": "الخطة الألمانية ديال شليفن كانت باغا تغلب فرنسا فشي ستة سيمانات، بجناح يمني كبير كيدور من بلجيكا المحايدة، ومن بعد يدورو لروسيا. وكيقولو بلي شليفن وصّى بلي آخر عسكري فاليمين خاصو يمسح المانش بالكم ديالو. وتوكمان كتبيّن كيفاش الهجوم على بلجيكا دخّل بريطانيا للحرب، وكيفاش الخطة كانت مبنية على مواعيد الواقع هرّسها. جرّب: كتب شنو خاصو ينجح فالخطة ديالك دابا، ووجد راسك للحاجة اللي ممكن تفشل أكثر."
+        }
+      }
+    },
+    {
+      "id": "tuchman-plan-17-offensive",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Courage is not a strategy",
+      "body": "France's generals taught that spirit and all-out attack would beat firepower. Plan 17 sent soldiers, many in bright red trousers, straight at German lines in Lorraine and the Ardennes. Machine guns and artillery cut them down, and France lost huge numbers within weeks. Tuchman shows how a belief everyone repeated blinded leaders to evidence. Try: name one assumption your team never questions, and test it this week.",
+      "book": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "الشجاعة ليست استراتيجية",
+          "body": "آمن جنرالات فرنسا بالهجوم الشامل، وعلّموا أن الحماسة والاندفاع يغلبان قوة النار. فدفعت الخطة 17 الجنود، وكثير منهم ما زالوا بسراويل حمراء زاهية، مباشرة نحو الخطوط الألمانية في اللورين والأردين. فحصدتهم الرشاشات والمدافع، وخسرت فرنسا أعدادًا هائلة في أسابيع قليلة في معركة الحدود. وتبيّن توكمان كيف أعمت فكرةٌ يردّدها الجميع القادةَ عن الأدلة. جرّب: سمِّ فرضية لا يناقشها فريقك أبدًا، واختبرها هذا الأسبوع.",
+          "book": "مدافع أغسطس",
+          "author": "باربرا توكمان"
+        },
+        "dr": {
+          "title": "الشجاعة ماشي استراتيجية",
+          "body": "الجنرالات ديال فرنسا كانو مآمنين بالهجوم الكامل، وكيقولو بلي الحماس والاندفاع كيغلبو قوة النار. الخطة 17 دفعات العساكر، بزاف منهم باقين لابسين سراول حمرين كيبانو، نيشان للخطوط الألمانية فاللورين والأردين. والرشاشات والمدافع حصدوهم، وفرنسا خسرات عدد كبير بزاف فشي سيمانات فمعركة الحدود. وتوكمان كتبيّن كيفاش فكرة كيعاودها الكل عمات القادة على الأدلة. جرّب: سمّي فكرة الفريق ديالك عمرو ناقشها، وجرّبها هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "tuchman-tannenberg-radio",
+      "category": "strategy",
+      "lang": "en",
+      "title": "The battle lost on an open radio",
+      "body": "In East Prussia two Russian armies advanced but could not coordinate. Short of codebooks, they sent orders by radio in plain language, and the Germans simply listened. Knowing where the Russians would go, they encircled General Samsonov's army at Tannenberg in late August 1914. Poor communication can undo even a larger force. Try: before a big task, agree with your team on one clear channel and who tells whom what.",
+      "book": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "معركة خُسرت على لاسلكي مكشوف",
+          "body": "في بروسيا الشرقية تقدّم جيشان روسيان لكنهما عجزا عن التنسيق. ولقلّة كتب الشيفرة والضباط المدرَّبين، كانا يبعثان الأوامر باللاسلكي بلغة واضحة، فكان الضباط الألمان يكتفون بالاستماع. ولأنهم عرفوا وجهة الروس بالضبط، طوّق الألمان جيش الجنرال سامسونوف عند تاننبرغ أواخر أغسطس 1914. وتبيّن توكمان كيف يُسقط سوءُ التواصل حتى القوةَ الأكبر. جرّب: قبل مهمة كبيرة، اتفق مع فريقك على قناة واحدة واضحة ومن يبلّغ من.",
+          "book": "مدافع أغسطس",
+          "author": "باربرا توكمان"
+        },
+        "dr": {
+          "title": "معركة تخسرات فراديو مكشوف",
+          "body": "فبروسيا الشرقية، جوج جيوش روسية تقدمو ولكن ما قدروش ينسّقو. وحيت ما كانش عندهم كفاية ديال كتب الشيفرة والضباط المكوّنين، كانو كيصيفطو الأوامر فالراديو بالكلام الواضح، والضباط الألمان غير كيتسنتو. وحيت عرفو فين غادي يمشيو الروس بالضبط، الألمان حاصرو الجيش ديال الجنرال سامسونوف فتاننبرغ فآخر غشت 1914. وتوكمان كتبيّن كيفاش التواصل الخايب يطيّح حتى القوة الكبيرة. جرّب: قبل شي خدمة كبيرة، تافق مع الفريق ديالك على قناة وحدة واضحة وشكون كيقول لشكون."
+        }
+      }
+    },
+    {
+      "id": "macgregor-olduvai-chopper",
+      "category": "history",
+      "lang": "en",
+      "title": "The first thing we made",
+      "body": "MacGregor's second object is a stone chopping tool from Olduvai Gorge in Tanzania, about two million years old. Someone struck a few flakes off a pebble to make a sharp edge for cutting meat and cracking bones for marrow. For him, it marks the moment our ancestors began to depend on the things they make, a dependence that has only grown. Try: pick up one tool at home and ask your child how people managed before it existed.",
+      "book": "A History of the World in 100 Objects",
+      "author": "Neil MacGregor",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "أول شيء صنعناه",
+          "body": "القطعة الثانية عند ماكغريغور أداة تقطيع حجرية من وادي أولدوفاي في تنزانيا، عمرها نحو مليوني سنة. ضرب أحدهم بضع شظايا من حصاة ليصنع حافة حادة يقطع بها اللحم ويكسر العظام ليصل إلى نخاعها. وهي عنده لحظة بدأ فيها أسلافنا يعتمدون على ما يصنعون، وهو اعتماد لم يزل يكبر. جرّب: خذ أداة من البيت واسأل طفلك كيف كان الناس يتدبّرون قبل وجودها.",
+          "book": "تاريخ العالم في مئة قطعة",
+          "author": "نيل ماكغريغور"
+        },
+        "dr": {
+          "title": "أول حاجة صنعناها",
+          "body": "القطعة الثانية عند ماكغريغور هي أداة ديال الحجر للقطيع، من وادي أولدوفاي فتنزانيا، عندها تقريبًا مليونين عام. شي واحد ضرب شي شظايا من حجرة باش يدير حافة حادة يقطع بيها اللحم ويهرّس العظم باش يوصل للمخ ديالو. وبالنسبة ليه، هادي هي اللحظة اللي بداو فيها جدودنا كيعتامدو على الحوايج اللي كيصنعو، وهاد الشي باقي كيكبر. جرّب: شد شي أداة فالدار وسوّل ولدك كيفاش كانو الناس كيديرو قبل ما تكون."
+        }
+      }
+    },
+    {
+      "id": "macgregor-rosetta-stone",
+      "category": "culture",
+      "lang": "en",
+      "title": "One decree, three scripts",
+      "body": "The Rosetta Stone is a decree of 196 BC for the Egyptian king Ptolemy V, carved three times: in hieroglyphs, in everyday demotic script and in Greek, the language of the ruling elite. Because the Greek could be read, it helped Champollion decipher hieroglyphs in 1822. MacGregor notes it is also about power: rulers addressing each group in its own language. Try: tonight, teach your child to write their name in a second alphabet.",
+      "book": "A History of the World in 100 Objects",
+      "author": "Neil MacGregor",
+      "year": "2010",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/800px-Rosetta_Stone.JPG",
+      "imageCredit": "The Rosetta Stone, British Museum, photo by Hans Hillewaert, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "مرسوم واحد بثلاث كتابات",
+          "body": "حجر رشيد مرسوم صدر سنة 196 قبل الميلاد للملك المصري بطليموس الخامس، ونُقش ثلاث مرات: بالهيروغليفية، وبالخط الديموطيقي الشعبي، وباليونانية لغة النخبة الحاكمة. ولأن العلماء يقرؤون اليونانية، صار الحجر المفتاح الذي فكّ به شامبليون الهيروغليفية سنة 1822. ويلاحظ ماكغريغور أنه حجر عن السلطة أيضًا: حاكم يخاطب كل فئة بلغتها. جرّب: علّم طفلك الليلة كتابة اسمه بأبجدية ثانية.",
+          "book": "تاريخ العالم في مئة قطعة",
+          "author": "نيل ماكغريغور"
+        },
+        "dr": {
+          "title": "مرسوم واحد بثلاثة ديال الكتابات",
+          "body": "حجر رشيد هو مرسوم خرج عام 196 قبل الميلاد للملك المصري بطليموس الخامس، وتنقش ثلاثة ديال المرات: بالهيروغليفية، وبالكتابة الديموطيقية ديال الناس، وباليونانية اللي كانت لغة الحكام. وحيت العلماء كيقراو اليونانية، الحجرة ولات هي الساروت اللي حل بيه شامبليون الهيروغليفية عام 1822. وماكغريغور كيقول بلي حتى هي على السلطة: حاكم كيهضر مع كل فئة بلغتها. جرّب: علّم ولدك الليلة يكتب سميتو بحروف ديال شي لغة أخرى."
+        }
+      }
+    },
+    {
+      "id": "macgregor-kilwa-sherds",
+      "category": "history",
+      "lang": "en",
+      "title": "Broken pots that map an ocean",
+      "body": "On a beach at Kilwa Kisiwani in Tanzania lie shards of pottery from very different places: Chinese porcelain, glazed ware from the Middle East and local African pots. MacGregor reads them as proof that, in the centuries before 1500, the Swahili coast was tied to the Muslim world and China in one Indian Ocean trade network driven by monsoon winds. Try: check where three things in your kitchen were made, and trace their journey on a map.",
+      "book": "A History of the World in 100 Objects",
+      "author": "Neil MacGregor",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "كِسَر فخار ترسم خريطة محيط",
+          "body": "على شاطئ كيلوا كيسيواني في تنزانيا تتناثر كِسَر فخار من أماكن متباعدة: خزف صيني، وأوانٍ مزجّجة من الشرق الأوسط، وفخار إفريقي محلي. ويقرؤها ماكغريغور دليلًا على أن الساحل السواحلي كان مرتبطًا، في القرون التي سبقت سنة 1500، بالعالم الإسلامي الأوسع وبالصين في شبكة تجارة كبرى في المحيط الهندي تحملها رياح الموسم. جرّب: انظر أين صُنعت ثلاثة أشياء في مطبخك وتتبّع رحلتها على الخريطة.",
+          "book": "تاريخ العالم في مئة قطعة",
+          "author": "نيل ماكغريغور"
+        },
+        "dr": {
+          "title": "طرف ديال الفخار كيرسمو خريطة ديال محيط",
+          "body": "فواحد الشط فكيلوا كيسيواني فتنزانيا، كاينين طرف ديال الفخار جايين من بلايص بعاد: فخار صيني، أواني ملوّنة من الشرق الأوسط، وفخار إفريقي من البلاد. وماكغريغور كيشوف فيهم دليل بلي الساحل السواحلي كان مربوط، فالقرون اللي قبل 1500، بالعالم الإسلامي وبالصين فشبكة كبيرة ديال التجارة فالمحيط الهندي، كتحملها رياح الموسم. جرّب: شوف فين تصنعو ثلاثة ديال الحوايج فالكوزينة ديالك وتبّع الطريق ديالهم فالخريطة."
+        }
+      }
+    },
+    {
+      "id": "macgregor-lewis-chessmen",
+      "category": "culture",
+      "lang": "en",
+      "title": "A game that travelled the world",
+      "body": "The Lewis chessmen, carved from walrus ivory in Scandinavia around 1150 to 1200 and found on a Scottish island, are object 61. MacGregor traces chess from India through Persia and the Arab world into Europe, changing on the way: the king's counsellor became a queen and the elephant changed shape. Some of the little warriors bite their shields in rage. Try: play a game of chess or dama with your child and tell them how far the game has travelled.",
+      "book": "A History of the World in 100 Objects",
+      "author": "Neil MacGregor",
+      "year": "2010",
+      "translations": {
+        "ar": {
+          "title": "لعبة جابت العالم",
+          "body": "قطع شطرنج لويس، المنحوتة من عاج الفظ في إسكندنافيا بين 1150 و1200 تقريبًا والتي وُجدت في جزيرة إسكتلندية، هي القطعة 61. ويتتبّع ماكغريغور رحلة الشطرنج من الهند عبر فارس والعالم العربي إلى أوروبا، وكيف تغيّر في الطريق: فصار وزير الملك ملكةً، وتبدّل شكل الفيل. وبعض المحاربين الصغار يعضّون دروعهم غضبًا. جرّب: العب الشطرنج أو الضامة مع طفلك وحدّثه كم سافرت هذه اللعبة.",
+          "book": "تاريخ العالم في مئة قطعة",
+          "author": "نيل ماكغريغور"
+        },
+        "dr": {
+          "title": "لعبة دارت العالم",
+          "body": "قطع الشطرنج ديال لويس، منحوتين من العاج ديال الفظ فإسكندنافيا تقريبًا بين 1150 و1200، ولقاوهم فجزيرة فإسكتلندا، هوما القطعة 61. وماكغريغور كيتبّع الطريق ديال الشطرنج من الهند لفارس وللعالم العربي ومن بعد لأوروبا، وكيفاش تبدّل فالطريق: الوزير ولّى ملكة، والفيل تبدّل الشكل ديالو. وشي محاربين صغار كيعضّو فالدرق ديالهم بالغضب. جرّب: لعب الشطرنج ولا الضامة مع ولدك وعاود ليه شحال سافرات هاد اللعبة."
+        }
+      }
+    },
+    {
+      "id": "macgregor-suleiman-tughra",
+      "category": "culture",
+      "lang": "en",
+      "title": "A signature that was art",
+      "body": "Object 74 is the tughra of Suleiman the Magnificent: the Ottoman sultan's calligraphic monogram, joining his name and his father's, set atop official decrees. Its sweeping gold and blue loops marked each document as his. MacGregor shows how Suleiman, called al-Qanuni, the lawgiver, ruled a vast empire through written law carried by calligraphy. Try: design a simple monogram of your initials and use it on your notebook.",
+      "book": "A History of the World in 100 Objects",
+      "author": "Neil MacGregor",
+      "year": "2010",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tughra_Suleiman.jpg",
+      "imageCredit": "Tughra of Suleiman the Magnificent, Metropolitan Museum of Art, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "توقيع كان تحفة فنية",
+          "body": "القطعة 74 هي طغراء سليمان القانوني: التوقيع الخطي للسلطان العثماني، يجمع اسمه واسم أبيه، ويوضع في رأس المراسيم الرسمية. وكانت حلقاتها الممتدة بالذهب والأزرق تجعل كل وثيقة منسوبة إليه بلا لبس. ويبيّن ماكغريغور كيف حكم سليمان، الملقّب عند العثمانيين بالقانوني، إمبراطورية واسعة بالقانون المكتوب، وكيف حمل الخطُّ تلك السلطة. جرّب: صمّم توقيعًا بسيطًا من الحروف الأولى لاسمك واستعمله على دفترك.",
+          "book": "تاريخ العالم في مئة قطعة",
+          "author": "نيل ماكغريغور"
+        },
+        "dr": {
+          "title": "توقيع كان تحفة ديال الفن",
+          "body": "القطعة 74 هي الطغراء ديال سليمان القانوني: التوقيع بالخط ديال السلطان العثماني، كيجمع سميتو وسمية باه، وكيتحط فوق ديال المراسيم الرسمية. والدورات الطوال ديالها بالذهبي والزرق كانو كيخليو كل وثيقة باينة بلي ديالو. وماكغريغور كيبيّن كيفاش سليمان، اللي العثمانيين كيسميوه القانوني، حكم إمبراطورية كبيرة بالقانون المكتوب، وكيفاش الخط هز داك السلطة. جرّب: صاوب توقيع ساهل بالحروف الأولى ديال سميتك وخدم بيه فالكارني ديالك."
+        }
+      }
     }
   ],
   "paths": [
@@ -6115,7 +6645,12 @@
         "cajal-diseases-of-the-will",
         "walker-two-processes",
         "walker-learning",
-        "outlive-vo2max"
+        "outlive-vo2max",
+        "sagan-cosmic-calendar",
+        "sagan-heike-crab",
+        "sagan-light-is-the-past",
+        "sagan-star-stuff",
+        "sagan-alexandria-library"
       ]
     },
     {
@@ -6149,7 +6684,13 @@
         "jazari-knowledge-and-practice",
         "alkhateeb-mansa-musa",
         "ibnbattuta",
-        "muqaddimah-method"
+        "muqaddimah-method",
+        "ibnbattuta-burhan-prophecy",
+        "ibnbattuta-delhi-qadi",
+        "ibnbattuta-maldives",
+        "ibnbattuta-china-safety",
+        "macgregor-kilwa-sherds",
+        "macgregor-suleiman-tughra"
       ]
     },
     {
@@ -6175,7 +6716,9 @@
         "ghostmap-snow-map",
         "tufte-minard-map",
         "tufte-data-ink",
-        "tufte-small-multiples"
+        "tufte-small-multiples",
+        "macgregor-rosetta-stone",
+        "macgregor-suleiman-tughra"
       ]
     },
     {
@@ -6336,7 +6879,8 @@
         "reilly-glue-work",
         "reilly-good-decisions",
         "rumelt-kernel",
-        "goldratt-bottleneck"
+        "goldratt-bottleneck",
+        "mawardi-mashwara"
       ]
     },
     {
@@ -6370,7 +6914,9 @@
         "ghazali-anger-balance",
         "ibnqayyim-ten-wasted",
         "ibnqayyim-sincerity-praise",
-        "saadi-doing-good"
+        "saadi-doing-good",
+        "mawardi-mashwara",
+        "mawardi-kitman-sirr"
       ]
     },
     {
@@ -6430,7 +6976,9 @@
         "innovators-dilemma",
         "zerotoone-secret",
         "goodtogreat-stockdale",
-        "builttolast-clock-building"
+        "builttolast-clock-building",
+        "tuchman-schlieffen-right-wing",
+        "tuchman-tannenberg-radio"
       ]
     },
     {
@@ -6463,7 +7011,8 @@
         "nvc",
         "crucial-conversations-safety",
         "difficult-conversations-three",
-        "gettingtoyes-interests"
+        "gettingtoyes-interests",
+        "sacks-presidents-speech"
       ]
     },
     {
@@ -6489,6 +7038,70 @@
         "petzold-braille",
         "petzold-relay",
         "petzold-boole"
+      ]
+    },
+    {
+      "id": "brain-and-body",
+      "title": "How your brain and body work",
+      "subtitle": "Strange cases, sleep and a longer healthy life",
+      "translations": {
+        "ar": {
+          "title": "كيف يعمل دماغك وجسدك",
+          "subtitle": "حالات غريبة، والنوم، وعمر صحي أطول"
+        },
+        "dr": {
+          "title": "كيفاش خدام المخ والجسم ديالك",
+          "subtitle": "حالات غريبة، النعاس، وعمر صحي أطول"
+        }
+      },
+      "cards": [
+        "sacks-wife-hat",
+        "sacks-lost-mariner",
+        "sacks-disembodied-lady",
+        "sacks-presidents-speech",
+        "walker-two-processes",
+        "walker-learning",
+        "walker-caffeine",
+        "walker-regularity",
+        "walker-temperature",
+        "outlive-healthspan",
+        "outlive-zone2",
+        "outlive-vo2max",
+        "outlive-strength",
+        "outlive-stability"
+      ]
+    },
+    {
+      "id": "how-the-world-got-here",
+      "title": "How the world got here",
+      "subtitle": "From the first stone tool to the First World War",
+      "translations": {
+        "ar": {
+          "title": "كيف وصل العالم إلى هنا",
+          "subtitle": "من أول أداة حجرية إلى الحرب العالمية الأولى"
+        },
+        "dr": {
+          "title": "كيفاش وصل العالم لهنا",
+          "subtitle": "من أول أداة ديال الحجر حتى للحرب العالمية الأولى"
+        }
+      },
+      "cards": [
+        "macgregor-olduvai-chopper",
+        "ggs-axis",
+        "macgregor-rosetta-stone",
+        "frankopan-silk-roads",
+        "alkhateeb-house-of-wisdom",
+        "macgregor-kilwa-sherds",
+        "macgregor-lewis-chessmen",
+        "alkhateeb-ain-jalut",
+        "macgregor-suleiman-tughra",
+        "kennedy-overstretch",
+        "whynationsfail-institutions",
+        "tuchman-nine-kings",
+        "tuchman-schlieffen-right-wing",
+        "tuchman-plan-17-offensive",
+        "tuchman-tannenberg-radio",
+        "tuchman-guns-of-august"
       ]
     }
   ]
