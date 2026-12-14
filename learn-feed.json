@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-11",
+  "version": 12,
+  "updatedAt": "2026-12-14",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -5555,6 +5555,534 @@
       },
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TabulaRogeriana.jpg/1024px-TabulaRogeriana.jpg",
       "imageCredit": "Al-Idrisi's world map (1929 copy by Konrad Miller), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "nawawi40-nasiha",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الدين النصيحة",
+      "body": "في الحديث السابع من الأربعين النووية، رواه مسلم عن تميم الداري: «الدين النصيحة»، قلنا: لمن؟ قال: «لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم». والنصيحة إرادة الخير للمنصوح له بصدق، لا مجرد كلام يقال. جرّب: قدّم اليوم نصيحة واحدة لزميل، بينك وبينه وبلطف، لا أمام الناس.",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Religion is sincere counsel",
+          "body": "The seventh hadith in al-Nawawi's Forty, reported by Muslim from Tamim al-Dari: \"Religion is sincere counsel.\" They asked: to whom? He said: \"To Allah, His Book, His Messenger, the leaders of the Muslims and their common folk.\" Nasiha means truly wanting good for the other person, not just saying words. Try: give one colleague a piece of advice today, privately and gently, not in front of others.",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "الدين هو النصيحة",
+          "body": "فالحديث السابع من الأربعين النووية، رواه مسلم على تميم الداري: «الدين النصيحة»، قالو: لمن؟ قال: «لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم». والنصيحة هي تبغي الخير بالصح للواحد اللي كتنصحو، ماشي غير هضرة وصافي. جرّب: عطي اليوم نصيحة وحدة لشي زميل، بينك وبينو وبلطافة، ماشي قدام الناس."
+        }
+      }
+    },
+    {
+      "id": "nawawi40-what-concerns-you",
+      "category": "islam",
+      "lang": "ar",
+      "title": "اترك ما لا يعنيك",
+      "body": "الحديث الثاني عشر، حديث حسن رواه الترمذي وغيره: «من حسن إسلام المرء تركه ما لا يعنيه». فمن كمال إسلام المرء أن يترك ما لا يهمّه من كلام وفضول ونظر، ليوفّر وقته وقلبه لما ينفعه في دينه ودنياه. جرّب: قبل أن تفتح خبرًا أو تسأل عن شأن غيرك، اسأل نفسك: هل يعنيني هذا؟",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Leave what doesn't concern you",
+          "body": "The twelfth hadith, a hasan hadith reported by al-Tirmidhi and others: \"Part of the excellence of a person's Islam is leaving what does not concern him.\" Dropping idle talk, prying and needless looking saves your time and heart for what benefits your faith and your life. Try: before opening a story or asking about someone else's affairs, ask yourself: does this concern me?",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "خلّي داكشي اللي ما سوقكش فيه",
+          "body": "الحديث الثاني عشر، حديث حسن رواه الترمذي وغيرو: «من حسن إسلام المرء تركه ما لا يعنيه». يعني من كمال الإسلام تخلي الهضرة الخاوية والتبركيك والشوفان اللي ما كيعنيكش، باش توفّر الوقت والقلب ديالك للحاجة اللي كتنفعك فدينك ودنياك. جرّب: قبل ما تحل شي خبر ولا تسول على شؤون شي واحد، سول راسك: واش هادشي كيعنيني؟"
+        }
+      }
+    },
+    {
+      "id": "nawawi40-ihsan",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الإحسان في كل شيء",
+      "body": "الحديث السابع عشر، رواه مسلم عن شداد بن أوس: «إن الله كتب الإحسان على كل شيء». ومثّل له النبي ﷺ بالذبح: أن يحدّ الذابح شفرته ويريح ذبيحته. فإن كان الإتقان والرفق مطلوبين حتى في هذا، فهما في العمل والبيت أولى. جرّب: أتقن اليوم مهمة صغيرة يمرّ عليها غيرك بسرعة.",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Excellence in everything",
+          "body": "The seventeenth hadith, reported by Muslim from Shaddad ibn Aws: \"Allah has prescribed ihsan (excellence) in all things.\" The Prophet ﷺ gave slaughter as an example: sharpen the blade and spare the animal suffering. If skill and gentleness are required even there, they are required all the more in your work and your home. Try: do one small task today with a care that others would skip.",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "الإتقان فكل حاجة",
+          "body": "الحديث السابع عشر، رواه مسلم على شداد بن أوس: «إن الله كتب الإحسان على كل شيء». والنبي ﷺ عطا المثال بالذبيحة: يمضّي الموس ويريّح الذبيحة. إلا كان الإتقان والرحمة مطلوبين حتى فهادي، راه فالخدمة وفالدار مطلوبين كثر. جرّب: دير اليوم شي خدمة صغيرة بإتقان، من داك النوع اللي الناس كيدوزوه بالزربة."
+        }
+      }
+    },
+    {
+      "id": "nawawi40-stranger",
+      "category": "islam",
+      "lang": "ar",
+      "title": "كن في الدنيا كأنك غريب",
+      "body": "الحديث الأربعون، رواه البخاري عن ابن عمر: «كن في الدنيا كأنك غريب أو عابر سبيل». فالغريب يعيش بين الناس ويعمل، لكنه لا يتخذ الطريق وطنًا. وكان ابن عمر يقول: خذ من صحتك لمرضك، ومن حياتك لموتك. جرّب: اختر الليلة عملًا صالحًا واحدًا تقدّمه وأنت في صحة وفراغ.",
+      "book": "الأربعون النووية",
+      "author": "الإمام النووي",
+      "translations": {
+        "en": {
+          "title": "Live like a stranger in this world",
+          "body": "The fortieth hadith, reported by al-Bukhari from Ibn Umar: \"Be in this world as if you were a stranger or a traveller.\" A stranger lives and works among people but doesn't mistake the road for home. Ibn Umar used to add: take from your health for your sickness, and from your life for your death. Try: choose one good deed tonight to do while you still have health and free time.",
+          "book": "Al-Arba'in al-Nawawiyya (The Forty Hadith)",
+          "author": "Imam al-Nawawi"
+        },
+        "dr": {
+          "title": "كون فالدنيا بحال شي غريب",
+          "body": "الحديث الأربعين، رواه البخاري على ابن عمر: «كن في الدنيا كأنك غريب أو عابر سبيل». الغريب كيعيش وسط الناس وكيخدم، ولكن ما كيردّش الطريق هي الدار ديالو. وكان ابن عمر كيقول: خود من الصحة ديالك لمرضك، ومن حياتك لموتك. جرّب: ختار الليلة عمل صالح واحد تديرو وانت باقي فصحتك وعندك الوقت."
+        }
+      }
+    },
+    {
+      "id": "smith-extent-of-market",
+      "category": "money",
+      "lang": "en",
+      "title": "The market's size limits skill",
+      "body": "In Book I, Smith argues that the division of labour is limited by the extent of the market. In the scattered villages of the Scottish Highlands, a farmer had to be his family's butcher, baker and much else, since no single trade could feed a man there. Cheap water transport widened markets, which is why, he notes, industry first grew along coasts and rivers like the Nile. Try: ask whether your skill has a market big enough to let you specialise.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "حجم السوق يحدّ التخصّص",
+          "body": "في الكتاب الأول يرى سميث أن تقسيم العمل محدود بسعة السوق. ففي القرى المتناثرة في مرتفعات اسكتلندا، كان على الفلاح أن يكون جزار أسرته وخبّازها وصاحب حِرف كثيرة، لأن حرفة واحدة لا تكفي لعيش رجل هناك. والنقل المائي الرخيص وسّع الأسواق، ولذلك نمت الصناعة أولًا، كما يلاحظ، على السواحل وضفاف الأنهار كالنيل. جرّب: اسأل هل لمهارتك سوق يكفي لتتخصّص فيها.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "قدّ السوق كيحدد التخصص",
+          "body": "فالكتاب الأول، سميث كيقول بلي تقسيم الخدمة محدود بقدّ السوق. فالدواور المتفرقة فجبال اسكتلندا، الفلاح كان خاصو يكون هو الكزار والخباز وصاحب بزاف ديال الحرايف لعائلتو، حيت حرفة وحدة ما كتوكّلش تما. والنقل فالما الرخيص وسّع الأسواق، وعلى هادشي، كيلاحظ، الصنعة كبرات الأول فالسواحل وجناب الوديان بحال النيل. جرّب: سول راسك واش المهارة ديالك عندها سوق كبير يخليك تتخصص فيها."
+        }
+      }
+    },
+    {
+      "id": "smith-water-diamonds",
+      "category": "money",
+      "lang": "en",
+      "title": "Water and diamonds",
+      "body": "Smith notes that the word value has two meanings: value in use and value in exchange. Nothing is more useful than water, yet it will buy almost nothing; a diamond has little use, yet it can be traded for a great quantity of goods. So a price tells you what something fetches, not how much it matters to your life. Try: list three cheap things in your home that you could never do without.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "الماء والألماس",
+          "body": "يلاحظ سميث أن لكلمة «القيمة» معنيين: قيمة الاستعمال وقيمة التبادل. فلا شيء أنفع من الماء، ومع ذلك لا يُشترى به شيء تقريبًا، والألماس قليل النفع، ومع ذلك يُبادَل بكمية كبيرة من السلع. فالسعر يخبرك بما يجلبه الشيء في السوق، لا بقدر أهميته في حياتك. جرّب: اكتب ثلاثة أشياء رخيصة في بيتك لا تستغني عنها أبدًا.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "الما والدياموند",
+          "body": "سميث كيلاحظ بلي كلمة «القيمة» عندها جوج معاني: قيمة الاستعمال وقيمة التبادل. ما كاين حتى حاجة أنفع من الما، وما كتشري بيه والو تقريبًا، والدياموند نفعو قليل، وكيتبدّل بسلعة بزاف. يعني الثمن كيقول ليك شحال كتسوى الحاجة فالسوق، ماشي شحال مهمة فحياتك. جرّب: كتب تلاتة ديال الحوايج رخاص فدارك وما تقدرش تستغنى عليهم."
+        }
+      }
+    },
+    {
+      "id": "smith-five-wage-reasons",
+      "category": "money",
+      "lang": "en",
+      "title": "Five reasons wages differ",
+      "body": "In Book I, chapter 10, Smith explains why pay differs from one job to another. He names five causes: how pleasant or unpleasant the work is, how hard and costly it is to learn, how steady the employment is, how much trust is placed in the worker, and how likely success is. Try: rate your own job on these five and see which one you could strengthen.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "خمسة أسباب لاختلاف الأجور",
+          "body": "في الفصل العاشر من الكتاب الأول، يشرح سميث لماذا تختلف الأجور من مهنة إلى أخرى. ويذكر خمسة أسباب: مدى راحة العمل أو مشقّته، وصعوبة تعلّمه وكلفته، وثبات العمل أو انقطاعه، ومقدار الثقة الموضوعة في صاحبه، واحتمال النجاح فيه. جرّب: قيّم عملك بهذه الخمسة وانظر أيّها تستطيع أن تقوّيه.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "خمسة د الأسباب علاش الخلصة كتختالف",
+          "body": "فالفصل العاشر من الكتاب الأول، سميث كيشرح علاش الخلصة كتختالف من خدمة لخدمة. وكيذكر خمسة د الأسباب: واش الخدمة مريحة ولا فيها التمارة، واش التعلّم ديالها صعيب وغالي، واش دايمة ولا كتقطع، شحال د الثقة كيحطّو فصاحبها، وشحال كاين د الاحتمال باش ينجح فيها. جرّب: نقّط الخدمة ديالك بهاد الخمسة وشوف شمن وحدة تقدر تقوّيها."
+        }
+      }
+    },
+    {
+      "id": "smith-tax-maxims",
+      "category": "money",
+      "lang": "en",
+      "title": "Four rules for a fair tax",
+      "body": "In Book V, Smith sets out four maxims of taxation. A tax should match people's ability to pay; be certain, not arbitrary; be collected at the time and in the way most convenient for the payer; and cost little to collect, so not much is lost between people's pockets and the treasury. Try: apply the four rules to a fee or contribution you set for others, at home or at work.",
+      "book": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "year": "1776",
+      "translations": {
+        "ar": {
+          "title": "أربع قواعد للضريبة العادلة",
+          "body": "في الكتاب الخامس يضع سميث أربع قواعد للضرائب: أن تكون بقدر قدرة الناس على الدفع، وأن تكون معلومة محددة لا اعتباطية، وأن تُجبى في الوقت وبالطريقة الأيسر على دافعها، وأن تكون جبايتها قليلة الكلفة فلا يضيع الكثير بين جيوب الناس وخزينة الدولة. جرّب: طبّق القواعد الأربع على أي مساهمة تحددها لغيرك، في البيت أو العمل.",
+          "book": "ثروة الأمم",
+          "author": "آدم سميث"
+        },
+        "dr": {
+          "title": "ربعة د القواعد للضريبة العادلة",
+          "body": "فالكتاب الخامس، سميث كيحط ربعة د القواعد للضرايب: تكون على قدّ القدرة ديال الناس باش يخلصو، تكون واضحة ومعروفة ماشي بالخاطر، تتجمع فالوقت وبالطريقة اللي ساهلة على اللي كيخلّص، والتجميع ديالها ما يكلّفش بزاف باش ما يضيعش الكثير بين الجيب ديال الناس والخزينة. جرّب: طبّق هاد القواعد على شي مساهمة كتحددها لغيرك، فالدار ولا فالخدمة."
+        }
+      }
+    },
+    {
+      "id": "suntzu-long-wars",
+      "category": "strategy",
+      "lang": "en",
+      "title": "No one gains from a long war",
+      "body": "In chapter 2, 'Waging War', Sun Tzu counts the cost of an army in the field: supplies, weapons and a draining treasury. He concludes that no country has ever benefited from prolonged warfare, so the aim is victory, not long campaigns. Speed with some flaws beats cleverness that drags on. Try: pick one project of yours that has dragged on and set a firm date to finish it or stop it.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "لا أحد يربح من حرب طويلة",
+          "body": "في الفصل الثاني، «خوض الحرب»، يحسب سون تزو كلفة جيش في الميدان: مؤونة وسلاح وخزينة تنضب. ويخلص إلى أنه لم يحدث قط أن انتفع بلد من حرب طويلة، فالغاية النصر لا طول الحملات. والسرعة مع شيء من النقص خير من دهاء يطول. جرّب: اختر مشروعًا لك طال أمده وحدّد موعدًا حاسمًا لإنهائه أو إيقافه.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "حتى واحد ما كيربح من حرب طويلة",
+          "body": "فالفصل الثاني، «خوض الحرب»، سون تزو كيحسب شحال كيكلّف جيش فالميدان: الماكلة والسلاح وخزينة كتخوا. وكيوصل بلي عمر شي بلاد ما ستافدات من حرب طويلة، والهدف هو الربح ماشي طول الحملة. والزربة مع شوية د النقص حسن من شطارة كتطوّل. جرّب: ختار شي مشروع ديالك طوّل بزاف وحدد ليه تاريخ واضح تكمّلو فيه ولا توقفو."
+        }
+      }
+    },
+    {
+      "id": "suntzu-win-first",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Win first, then fight",
+      "body": "In chapter 4, Sun Tzu says the skilled fighters of old first made themselves impossible to defeat, then waited for the enemy to become beatable. Avoiding defeat is in your own hands; the chance to win is handed to you by the other side's mistakes. So winners secure victory before the battle, while losers fight first and then look for a way to win. Try: before your next big meeting or launch, list what could sink you and close those gaps first.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "انتصر أولًا ثم قاتل",
+          "body": "في الفصل الرابع يقول سون تزو إن المقاتلين المهرة قديمًا جعلوا أنفسهم أولًا في مأمن من الهزيمة، ثم انتظروا أن يصير العدو قابلًا للهزيمة. فاتّقاء الهزيمة بيدك، أما فرصة النصر فتأتيك من أخطاء الخصم. لذلك يضمن المنتصر النصر قبل المعركة، والمهزوم يقاتل أولًا ثم يبحث عن النصر. جرّب: قبل اجتماعك أو إطلاقك الكبير القادم، اكتب ما قد يُسقطك وسُدّ تلك الثغرات أولًا.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "ربح الأول عاد حارب",
+          "body": "فالفصل الرابع، سون تزو كيقول بلي المحاربين الشاطرين زمان كانو كيضمنو الأول بلي ما يتغلبوش، ومن بعد كيتسناو العدو حتى يولي ممكن يتغلب. باش ما تخسرش هادي فيدك، أما فرصة الربح فكتجيك من الغلطات ديال الخصم. على هادشي اللي كيربح كيضمن الربح قبل المعركة، واللي كيخسر كيدخل يحارب عاد كيقلب على الربح. جرّب: قبل الاجتماع ولا الإطلاق الكبير الجاي، كتب شنو يقدر يطيّحك وسدّ هاد الثغرات الأول."
+        }
+      }
+    },
+    {
+      "id": "suntzu-like-water",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Be like water",
+      "body": "In chapter 6, 'Weak Points and Strong', Sun Tzu compares tactics to water. Water flows away from high ground and rushes downwards; so in war, avoid what is strong and strike what is weak. And just as water has no fixed shape, an army should keep no fixed form but adapt to its enemy. Try: in your next disagreement or competition, stop pushing on the hardest point and look for the open one.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "كن كالماء",
+          "body": "في الفصل السادس، «مواطن الضعف والقوة»، يشبّه سون تزو التكتيك بالماء. فالماء يترك المرتفعات ويندفع إلى المنخفضات، وكذلك في الحرب: تجنّب القوي واضرب الضعيف. وكما أنه لا شكل ثابت للماء، فلا ينبغي أن يكون للجيش شكل ثابت، بل يتكيّف مع عدوّه. جرّب: في خلافك أو منافستك القادمة، توقّف عن الضغط على أصلب نقطة وابحث عن المنفذ المفتوح.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "كون بحال الما",
+          "body": "فالفصل السادس، «نقط الضعف والقوة»، سون تزو كيشبّه التكتيك بالما. الما كيخلي العالي وكيهبط للتحت، وحتى فالحرب: بعّد من القوي وضرب فالضعيف. وبحال الما اللي ما عندو حتى شكل ثابت، الجيش ما خاصوش يبقى على شكل واحد، خاصو يتبدّل على حساب العدو. جرّب: فالخلاف ولا المنافسة الجاية، حبس ما تبقاش تضغط على أقسح نقطة وقلّب على الباب المحلول."
+        }
+      }
+    },
+    {
+      "id": "suntzu-no-war-in-anger",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Never move out of anger",
+      "body": "At the end of chapter 12, Sun Tzu warns that no ruler should send out troops in anger, and no general should fight out of resentment. Anger can turn back into gladness and irritation into content, but a destroyed kingdom never comes back, and the dead never return to life. So move only where there is real advantage. Try: when you are angry, write the reply but wait until tomorrow before you send it.",
+      "book": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "~5th c. BC",
+      "translations": {
+        "ar": {
+          "title": "لا تتحرك وأنت غاضب",
+          "body": "في آخر الفصل الثاني عشر يحذّر سون تزو من أن يُخرج حاكمٌ جيشه بدافع الغضب، أو يخوض قائد معركة بدافع الحنق. فالغضب قد يعود سرورًا والضيق قد يعود رضًا، أما المملكة إذا هُدمت فلا تعود، ولا يرجع الموتى إلى الحياة. فلا تتحرك إلا حيث تكون المصلحة. جرّب: إذا غضبت فاكتب الردّ، لكن لا ترسله قبل الغد.",
+          "book": "فن الحرب",
+          "author": "سون تزو"
+        },
+        "dr": {
+          "title": "ما تتحركش وانت معصّب",
+          "body": "فاللخر ديال الفصل الثاني عشر، سون تزو كيحذّر بلي الحاكم ما خاصوش يخرّج الجيش حيت معصّب، ولا القائد يدخل معركة حيت مقلق. الغضب يقدر يرجع فرحة والقلقة ترجع رضا، ولكن المملكة إلا تهدّمات ما كترجعش، والموتى ما كيرجعوش للحياة. ما تتحركش غير فين كاينة المصلحة. جرّب: إلا تعصّبتي، كتب الجواب ولكن ما تصيفطوش حتى لغدّا."
+        }
+      }
+    },
+    {
+      "id": "wholebrain-use-it",
+      "category": "family",
+      "lang": "en",
+      "title": "Use it or lose it",
+      "body": "The 'upstairs' brain, which handles planning, self-control and empathy, keeps developing through childhood and grows stronger with use. Siegel and Bryson suggest giving children real practice: let them make decisions, talk through dilemmas ('What would you do if...?'), and calm themselves with your help. Try: at dinner tonight, ask your child a small 'what would you do if' question and really listen.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "استعمله أو تفقده",
+          "body": "الدماغ «العلوي» المسؤول عن التخطيط وضبط النفس والتعاطف يواصل نموّه طوال الطفولة، ويقوى بالاستعمال. ويقترح سيغل وبرايسون تدريبًا حقيقيًا: دع الطفل يتخذ قرارات، وناقش معه مواقف محيّرة («ماذا كنت ستفعل لو...؟»)، وساعده على تهدئة نفسه. جرّب: على العشاء الليلة اطرح على طفلك سؤالًا صغيرًا من نوع «ماذا كنت ستفعل لو...» وأصغِ إليه حقًا.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "خدّمو ولا تخسرو",
+          "body": "الدماغ «الفوقاني» اللي كيتحكم فالتخطيط وضبط النفس والإحساس بالآخرين كيبقى يكبر طول الطفولة، وكيقوى ملي كيتخدّم. سيغل وبرايسون كيقترحو تمرين بالصح: خلّي الدري ياخد قرارات، ناقش معاه مواقف محيّرة («شنو غادي دير إلا...؟»)، وعاونو يهدّن راسو. جرّب: فالعشا الليلة، سول ولدك سؤال صغير بحال «شنو غادي دير إلا...» وسمع ليه مزيان."
+        }
+      }
+    },
+    {
+      "id": "wholebrain-move-it",
+      "category": "family",
+      "lang": "en",
+      "title": "Move it or lose it",
+      "body": "When a child is stuck in a big feeling, the body can lead the brain back. Siegel and Bryson suggest getting them moving, with a walk, a few jumps or even shaking out their arms, because changing what the body does can change the emotional state and help them regain balance. Try: next time your child is stuck in frustration, invite them to race you to the door before you talk.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "حرّكه كي لا تفقده",
+          "body": "حين يعلق الطفل في شعور قوي، يستطيع الجسد أن يعيد الدماغ إلى توازنه. ويقترح سيغل وبرايسون تحريك الطفل: بمشي أو قفزات أو حتى نفض الذراعين، لأن تغيير ما يفعله الجسد قد يغيّر الحالة الانفعالية ويعيد إليه التوازن. جرّب: حين يعلق طفلك في الإحباط مرة أخرى، ادعه إلى سباق حتى الباب قبل أن تتكلم.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "حرّكو باش ما يتلفش",
+          "body": "ملي الدري كيبقى حاصل فشي إحساس قوي، الجسد يقدر يرجّع الدماغ للتوازن. سيغل وبرايسون كيقترحو تحرّكو: يتمشى، ينقّز شوية، ولا حتى ينفض يديه، حيت ملي كيتبدل شنو كيدير الجسد، كيتبدل الحال ديالو وكيرجع ليه التوازن. جرّب: المرة الجاية ملي يبقى ولدك مقلق ومحصور، عرض عليه تتسابقو حتى للباب قبل ما تهضرو."
+        }
+      }
+    },
+    {
+      "id": "wholebrain-clouds",
+      "category": "family",
+      "lang": "en",
+      "title": "Feelings pass like clouds",
+      "body": "Siegel and Bryson want children to learn that feelings are passing states, not permanent traits. 'I am sad' can feel like forever; 'I feel sad right now' leaves room for it to pass, like a cloud crossing the sky. A child who knows this is less frightened by a hard moment. Try: when your child says 'I'm bad at drawing', gently reply 'You feel frustrated with this drawing right now'.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "المشاعر غيوم عابرة",
+          "body": "يريد سيغل وبرايسون أن يتعلّم الأطفال أن المشاعر حالات عابرة لا صفات دائمة. فعبارة «أنا حزين» قد تبدو كأنها إلى الأبد، أما «أشعر بالحزن الآن» فتترك له مجالًا ليمرّ، كغيمة تعبر السماء. والطفل الذي يعرف هذا يخاف أقلّ من اللحظة الصعبة. جرّب: إذا قال طفلك «أنا لا أعرف الرسم»، فأجبه بلطف: «أنت منزعج من هذا الرسم الآن».",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "الإحساسات سحاب كيدوز",
+          "body": "سيغل وبرايسون باغيين الدراري يتعلمو بلي الإحساسات حالات كدوز، ماشي صفات دايمة. «أنا حزين» كتبان بحال إلا غادي تبقى ديما، أما «كنحس بالحزن دابا» كتخلي ليها البلاصة باش تدوز، بحال شي سحابة كتقطع السما. والدري اللي عارف هادشي كيخاف قل من اللحظة الصعيبة. جرّب: إلا قال ليك ولدك «أنا ما كنعرفش نرسم»، جاوبو بالشوية: «نتا مقلق من هاد الرسمة دابا»."
+        }
+      }
+    },
+    {
+      "id": "wholebrain-fun-factor",
+      "category": "family",
+      "lang": "en",
+      "title": "Make family time fun",
+      "body": "One of the book's strategies is simply to enjoy each other. Siegel and Bryson argue that playful, happy moments together, from silly games to family jokes, teach children that relationships are rewarding, which makes them want to stay close and connected. Try: start one small family ritual this week, like a silly song before bed.",
+      "book": "The Whole-Brain Child",
+      "author": "Daniel Siegel & Tina Payne Bryson",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "اجعل وقت الأسرة ممتعًا",
+          "body": "من استراتيجيات الكتاب أن يستمتع أفراد الأسرة ببعضهم ببساطة. ويرى سيغل وبرايسون أن لحظات اللعب والضحك المشتركة، من الألعاب السخيفة إلى النكت العائلية، تعلّم الأطفال أن العلاقات مُجزية، فيرغبون في البقاء قريبين ومتصلين. جرّب: ابدأ هذا الأسبوع عادة عائلية صغيرة، كأغنية مضحكة قبل النوم.",
+          "book": "الطفل ذو الدماغ الكامل",
+          "author": "دانيال سيغل وتينا باين برايسون"
+        },
+        "dr": {
+          "title": "خلّي وقت العائلة فيه الضحك",
+          "body": "من الاستراتيجيات ديال الكتاب أن العائلة تتمتع ببعضها وصافي. سيغل وبرايسون كيشوفو بلي لحظات اللعب والضحك مجموعين، من اللعبات الباسلة حتى للنكت ديال العائلة، كتعلّم الدراري بلي العلاقات كتفرّح، وهادشي كيخليهم يبغيو يبقاو قراب ومرتابطين. جرّب: بدا هاد السيمانة شي عادة صغيرة فالعائلة، بحال شي غنية ضاحكة قبل النعاس."
+        }
+      }
+    },
+    {
+      "id": "franklin-spectator-writing",
+      "category": "mind",
+      "lang": "en",
+      "title": "Rebuild an essay to learn writing",
+      "body": "As a teenager, Franklin taught himself to write using essays from The Spectator. He jotted short hints of what each sentence said, set them aside for a few days, rewrote the essay in his own words, then compared it with the original and corrected his faults. He also turned essays into verse and back to grow his vocabulary. Try: take one well-written paragraph today, note its ideas, and rewrite it tomorrow from your notes.",
+      "book": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "year": "1771–1790",
+      "translations": {
+        "ar": {
+          "title": "أعِد بناء المقالة لتتعلّم الكتابة",
+          "body": "علّم فرانكلين نفسه الكتابة في مراهقته بمقالات مجلة «ذا سبكتيتور». كان يدوّن إشارات قصيرة لمعنى كل جملة، ثم يتركها أيامًا، ثم يعيد كتابة المقالة بكلماته، ويقارنها بالأصل ويصحّح أخطاءه. وكان يحوّل المقالات إلى شعر ثم يعيدها نثرًا ليوسّع مفرداته. جرّب: خذ اليوم فقرة جيدة الكتابة، دوّن أفكارها، وأعد كتابتها غدًا من ملاحظاتك.",
+          "book": "السيرة الذاتية لبنجامين فرانكلين",
+          "author": "بنجامين فرانكلين"
+        },
+        "dr": {
+          "title": "عاود بني المقال باش تتعلم الكتابة",
+          "body": "فرانكلين علّم راسو الكتابة وهو مراهق بالمقالات ديال مجلة «ذا سبكتيتور». كان كيكتب إشارات قصيرة على المعنى ديال كل جملة، كيخليها شي أيام، وكيعاود يكتب المقال بالكلمات ديالو، ومن بعد كيقارنو مع الأصل وكيصحّح الغلطات ديالو. وكان كيحوّل المقالات لشعر وكيرجعها نثر باش يكبّر الكلمات اللي عندو. جرّب: خود اليوم فقرة مكتوبة مزيان، كتب الأفكار ديالها، وعاود كتبها غدّا من الملاحظات ديالك."
+        }
+      }
+    },
+    {
+      "id": "franklin-modest-words",
+      "category": "people",
+      "lang": "en",
+      "title": "Drop 'certainly' from your arguments",
+      "body": "Franklin noticed that blunt, positive assertions made people resist him. He trained himself to avoid words like 'certainly' and 'undoubtedly', and to say instead 'I conceive' or 'it appears to me at present'. He found people listened more, he felt less embarrassed when he turned out to be wrong, and he won others over more easily when he was right. Try: in your next review or family debate, swap one 'that's wrong' for 'I think this might...'.",
+      "book": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "year": "1771–1790",
+      "translations": {
+        "ar": {
+          "title": "احذف «بالتأكيد» من نقاشك",
+          "body": "لاحظ فرانكلين أن الجزم الحادّ يجعل الناس يقاومونه. فدرّب نفسه على تجنّب كلمات مثل «بالتأكيد» و«بلا شك»، وصار يقول بدلها «أظن» أو «يبدو لي الآن». فوجد أن الناس صاروا يصغون أكثر، وأنه يحرج أقلّ حين يتبيّن خطؤه، ويقنع غيره أسهل حين يكون مصيبًا. جرّب: في المراجعة أو نقاش العائلة القادم، استبدل «هذا خطأ» بـ«أظن أن هذا قد...».",
+          "book": "السيرة الذاتية لبنجامين فرانكلين",
+          "author": "بنجامين فرانكلين"
+        },
+        "dr": {
+          "title": "حيّد «أكيد» من النقاش ديالك",
+          "body": "فرانكلين لاحظ بلي الهضرة الجازمة والقاسحة كتخلي الناس يعاندوه. ودرّب راسو يبعد من كلمات بحال «أكيد» و«بلا شك»، وولّا كيقول «كنظن» ولا «كيبان ليا دابا». ولقى بلي الناس ولّاو كيسمعو ليه كثر، وكيتحشم قل ملي كيبان بلي غالط، وكيقنع الناس ساهل ملي كيكون معاه الحق. جرّب: فالمراجعة ولا النقاش الجاي فالعائلة، بدّل «هادشي غالط» بـ«كنظن بلي هادشي يمكن...»."
+        }
+      }
+    },
+    {
+      "id": "franklin-virtue-chart",
+      "category": "mind",
+      "lang": "en",
+      "title": "One virtue a week",
+      "body": "Franklin listed thirteen virtues, among them temperance, order, frugality and sincerity, and kept a little book with a page for each. Instead of fixing everything at once, he gave one virtue his full attention each week and marked a dot for every daily fault, like a gardener weeding one bed at a time. Try: pick one habit to watch this week and make a small mark each day you slip.",
+      "book": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "year": "1771–1790",
+      "translations": {
+        "ar": {
+          "title": "فضيلة واحدة كل أسبوع",
+          "body": "كتب فرانكلين ثلاث عشرة فضيلة، منها الاعتدال والنظام والاقتصاد والصدق، وخصّص لها صفحات في دفتر صغير. وبدل أن يصلح كل شيء دفعة واحدة، كان يمنح فضيلة واحدة كامل انتباهه كل أسبوع، ويضع نقطة عند كل تقصير يومي، كالبستاني الذي ينقّي حوضًا واحدًا في كل مرة. جرّب: اختر عادة واحدة تراقبها هذا الأسبوع، وضع علامة صغيرة في كل يوم تتعثّر فيه.",
+          "book": "السيرة الذاتية لبنجامين فرانكلين",
+          "author": "بنجامين فرانكلين"
+        },
+        "dr": {
+          "title": "فضيلة وحدة فكل سيمانة",
+          "body": "فرانكلين كتب تلطاش د الفضيلة، منهم الاعتدال والنظام والتوفير والصدق، وخصّص ليهم صفحات فكارني صغير. وعوض ما يصلّح كلشي مرة وحدة، كان كيعطي لفضيلة وحدة الانتباه ديالو كامل كل سيمانة، وكيدير نقطة على كل تقصير فالنهار، بحال الجنان اللي كينقّي حوض واحد فكل مرة. جرّب: ختار عادة وحدة تراقبها هاد السيمانة، ودير علامة صغيرة فكل نهار طحتي فيها."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/800px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "imageCredit": "Benjamin Franklin, portrait by Joseph Siffred Duplessis (c. 1785), Wikimedia Commons, public domain"
+    },
+    {
+      "id": "franklin-borrowed-book",
+      "category": "people",
+      "lang": "en",
+      "title": "Ask a rival for a favour",
+      "body": "When a new member of the Pennsylvania Assembly spoke against him, Franklin didn't flatter him. He heard the man owned a rare book and wrote asking to borrow it. The man sent it, Franklin returned it with warm thanks, and the two became friends for life. His lesson: someone who has done you one kindness is readier to do you another. Try: ask a small, genuine favour of someone who is cool towards you.",
+      "book": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "year": "1771–1790",
+      "translations": {
+        "ar": {
+          "title": "اطلب معروفًا من خصمك",
+          "body": "حين عارضه عضو جديد في مجلس بنسلفانيا، لم يتملّقه فرانكلين. بل سمع أن لدى الرجل كتابًا نادرًا، فكتب إليه يطلب استعارته. أرسله الرجل، فأعاده فرانكلين مع شكر حارّ، فصارا صديقين مدى الحياة. والدرس عنده: من أسدى إليك معروفًا مرة أقرب إلى أن يسدي إليك آخر. جرّب: اطلب معروفًا صغيرًا صادقًا ممّن يعاملك ببرود.",
+          "book": "السيرة الذاتية لبنجامين فرانكلين",
+          "author": "بنجامين فرانكلين"
+        },
+        "dr": {
+          "title": "طلب خدمة من اللي ضدك",
+          "body": "ملي واحد العضو جديد فمجلس بنسلفانيا هضر ضدو، فرانكلين ما تملّقش ليه. سمع بلي عندو كتاب نادر، وكتب ليه يطلب يسلّفو. الراجل صيفطو، وفرانكلين رجعو ليه مع شكر من القلب، وولّاو صحاب طول حياتهم. والدرس عندو: اللي دار معاك خير مرة، كيكون مستعد يدير معاك خير آخر. جرّب: طلب شي خدمة صغيرة وصادقة من واحد اللي كيعاملك ببرود."
+        }
+      }
+    },
+    {
+      "id": "petzold-morse",
+      "category": "tech",
+      "lang": "en",
+      "title": "Morse code and the power of two",
+      "body": "Petzold begins with Morse code: letters made of dots and dashes, with common letters like E (a single dot) given the shortest codes. Then he counts: one symbol gives 2 codes, two give 4, three give 8, four give 16. Each extra position doubles the possibilities, the same rule behind every bit in your phone. Try: work out how many codes five dots and dashes allow, then check by doubling.",
+      "book": "Code: The Hidden Language of Computer Hardware and Software",
+      "author": "Charles Petzold",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "شيفرة مورس وقوة الاثنين",
+          "body": "يبدأ بتزولد بشيفرة مورس: حروف من نقاط وشُرَط، وأُعطيت الحروف الشائعة، مثل E (نقطة واحدة)، أقصر الرموز. ثم يعدّ: رمز واحد يعطي رمزين، واثنان يعطيان 4، وثلاثة 8، وأربعة 16. فكل موضع إضافي يضاعف الاحتمالات، وهي القاعدة نفسها وراء كل «بِت» في هاتفك. جرّب: احسب كم رمزًا تسمح به خمس نقاط وشُرَط، ثم تحقّق بالمضاعفة.",
+          "book": "الشيفرة: اللغة الخفية لعتاد الحاسوب وبرمجياته",
+          "author": "تشارلز بتزولد"
+        },
+        "dr": {
+          "title": "شيفرة مورس وقوة جوج",
+          "body": "بتزولد كيبدا بشيفرة مورس: حروف مصاوبة من نقط وشرطات، والحروف اللي كتعاود بزاف، بحال E (نقطة وحدة)، خداو أقصر الرموز. ومن بعد كيحسب: رمز واحد كيعطي جوج، جوج كيعطيو 4، تلاتة 8، وربعة 16. كل بلاصة زايدة كتضاعف الاحتمالات، وهي نفس القاعدة اللي ورا كل «بِت» فالتيليفون ديالك. جرّب: حسب شحال من رمز كتعطي خمسة د النقط والشرطات، وتأكد بالمضاعفة."
+        }
+      },
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/International_Morse_Code.svg/800px-International_Morse_Code.svg.png",
+      "imageCredit": "Chart of International Morse Code, Wikimedia Commons, public domain"
+    },
+    {
+      "id": "petzold-braille",
+      "category": "culture",
+      "lang": "en",
+      "title": "Six dots that opened books",
+      "body": "Louis Braille lost his sight as a small child after an accident in his father's workshop. As a teenager at a school for the blind in Paris, he built a reading system from six raised dots in a small cell. Since each dot is either raised or flat, six dots give 64 combinations, enough for letters, numbers and punctuation. Try: close your eyes, run a finger over a coin's edge, and imagine reading a whole book by touch.",
+      "book": "Code: The Hidden Language of Computer Hardware and Software",
+      "author": "Charles Petzold",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "ست نقاط فتحت الكتب",
+          "body": "فقد لويس برايل بصره طفلًا صغيرًا إثر حادث في ورشة أبيه. وحين صار فتى في مدرسة للمكفوفين بباريس، بنى نظامًا للقراءة من ست نقاط بارزة في خلية صغيرة. ولأن كل نقطة إما بارزة أو مسطّحة، تعطي النقاط الست 64 تركيبًا، تكفي للحروف والأرقام وعلامات الترقيم. جرّب: أغمض عينيك ومرّر إصبعك على حافة قطعة نقدية، ثم تخيّل قراءة كتاب كامل باللمس.",
+          "book": "الشيفرة: اللغة الخفية لعتاد الحاسوب وبرمجياته",
+          "author": "تشارلز بتزولد"
+        },
+        "dr": {
+          "title": "ستة د النقط حلّو الكتب",
+          "body": "لويس برايل تعمى وهو دري صغير من بعد حادثة فالورشة ديال باباه. وملي ولّا مراهق فمدرسة ديال المكفوفين فباريس، صاوب طريقة ديال القراية بستة د النقط ناتئين فخانة صغيرة. وحيت كل نقطة يا ناتئة يا مسطّحة، الستة د النقط كيعطيو 64 تركيبة، كافية للحروف والأرقام وعلامات الترقيم. جرّب: غمّض عينيك ودوّز صبعك على الحاشية ديال شي بياسة، وتخيّل تقرا كتاب كامل باللمس."
+        }
+      }
+    },
+    {
+      "id": "petzold-relay",
+      "category": "tech",
+      "lang": "en",
+      "title": "The relay: a switch run by electricity",
+      "body": "Telegraph signals faded over long wires. The fix was the relay: the weak incoming current powers a small electromagnet that pulls a metal switch closed, sending a fresh, strong current down the next wire. Petzold shows it is more than a repeater: it is a switch controlled by electricity, the building block from which he later assembles a computer. Try: next time you flip a light switch, picture a current flipping it instead of your hand.",
+      "book": "Code: The Hidden Language of Computer Hardware and Software",
+      "author": "Charles Petzold",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "المرحّل: مفتاح يحرّكه التيار",
+          "body": "كانت إشارات التلغراف تضعف في الأسلاك الطويلة. فجاء الحل بالمرحّل: التيار الضعيف الواصل يشغّل مغناطيسًا كهربائيًا صغيرًا يجذب مفتاحًا معدنيًا فيغلقه، فيُرسل تيارًا جديدًا قويًا في المقطع التالي من السلك. ويبيّن بتزولد أنه أكثر من مقوٍّ للإشارة: إنه مفتاح تتحكم فيه الكهرباء، وهو اللبنة التي يبني منها لاحقًا حاسوبًا. جرّب: حين تضغط مفتاح الضوء المرة القادمة، تخيّل تيارًا يضغطه بدل يدك.",
+          "book": "الشيفرة: اللغة الخفية لعتاد الحاسوب وبرمجياته",
+          "author": "تشارلز بتزولد"
+        },
+        "dr": {
+          "title": "الريلي: بوطونة كتحركها الكهرباء",
+          "body": "الإشارات ديال التلغراف كانت كتضعاف فالخيوط الطويلة. والحل كان هو الريلي: التيار الضعيف اللي واصل كيشعل مغناطيس كهربائي صغير كيجبد بوطونة ديال الحديد وكيسدها، وكيصيفط تيار جديد وقوي فالطرف الجاي ديال الخيط. وبتزولد كيبيّن بلي ماشي غير مقوّي للإشارة، ولكن بوطونة كتحكم فيها الكهرباء، وهي الحجرة اللي كيبني بيها من بعد حاسوب. جرّب: المرة الجاية فاش تشعل الضو، تخيّل التيار هو اللي كيبركّ على البوطونة ماشي يدك."
+        }
+      }
+    },
+    {
+      "id": "petzold-boole",
+      "category": "tech",
+      "lang": "en",
+      "title": "Boole turned logic into switches",
+      "body": "In 1854 the mathematician George Boole published 'The Laws of Thought', treating logic like algebra, with AND, OR and NOT. Petzold traces the link Claude Shannon spotted in the 1930s: two switches in a row act as AND, since current flows only if both are closed, while two side by side act as OR. Wire enough together and a circuit can carry out logic. Try: write tonight's house rule in Boolean form: 'homework done AND teeth brushed'.",
+      "book": "Code: The Hidden Language of Computer Hardware and Software",
+      "author": "Charles Petzold",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "بول حوّل المنطق إلى مفاتيح",
+          "body": "في عام 1854 نشر عالم الرياضيات جورج بول «قوانين الفكر»، فعامل المنطق معاملة الجبر بعمليات «و» و«أو» و«لا». ويتتبّع بتزولد الصلة التي التقطها كلود شانون في الثلاثينيات: مفتاحان متتاليان يعملان كـ«و»، إذ لا يمر التيار إلا إذا أُغلقا معًا، ومفتاحان متجاوران يعملان كـ«أو». وبوصل عدد كافٍ منها تستطيع الدائرة أن تنفّذ المنطق. جرّب: اكتب قاعدة البيت الليلة جملةً منطقية، مثل «الواجب منجز و الأسنان مغسولة».",
+          "book": "الشيفرة: اللغة الخفية لعتاد الحاسوب وبرمجياته",
+          "author": "تشارلز بتزولد"
+        },
+        "dr": {
+          "title": "بول حوّل المنطق لبوطونات",
+          "body": "فعام 1854، عالم الرياضيات جورج بول نشر «قوانين الفكر»، وتعامل مع المنطق بحال الجبر بـ«و» و«ولا» و«لا». وبتزولد كيتبّع العلاقة اللي شافها كلود شانون فالثلاثينات: جوج بوطونات وحدة مورا لوخرى كيخدمو بحال «و»، حيت التيار ما كيدوزش غير إلا تسدّو بجوج، وجوج بوطونات جنب بعضياتهم كيخدمو بحال «ولا». وإلا ربطتي منهم بزاف، الدارة كتقدر تدير المنطق. جرّب: كتب القاعدة ديال الدار الليلة بجملة منطقية، بحال «الواجب سالا و السنان تغسلو»."
+        }
+      }
     }
   ],
   "paths": [
@@ -5705,7 +6233,8 @@
         "ibnjawzi-twenty-thousand",
         "ibnhazm-virtue-of-knowledge",
         "ghazali-walad",
-        "cajal-patience-sees-more"
+        "cajal-patience-sees-more",
+        "franklin-spectator-writing"
       ]
     },
     {
@@ -5740,7 +6269,11 @@
         "neufeld-peer-orientation",
         "ghazali-teacher",
         "muqaddimah-teaching",
-        "ibnqayyim-children"
+        "ibnqayyim-children",
+        "wholebrain-use-it",
+        "wholebrain-move-it",
+        "wholebrain-clouds",
+        "wholebrain-fun-factor"
       ]
     },
     {
@@ -5804,6 +6337,158 @@
         "reilly-good-decisions",
         "rumelt-kernel",
         "goldratt-bottleneck"
+      ]
+    },
+    {
+      "id": "islam-daily-life",
+      "title": "Faith in everyday life",
+      "subtitle": "Short hadith and classic advice to live by",
+      "translations": {
+        "ar": {
+          "title": "الإيمان في الحياة اليومية",
+          "subtitle": "أحاديث قصيرة ونصائح من كتب التراث"
+        },
+        "dr": {
+          "title": "الإيمان فالحياة ديال كل نهار",
+          "subtitle": "أحاديث قصيرة ونصايح من الكتب ديال التراث"
+        }
+      },
+      "cards": [
+        "nawawi-40",
+        "nawawi-intention",
+        "nawawi40-love-for-brother",
+        "nawawi40-speak-good",
+        "nawawi40-nasiha",
+        "nawawi40-what-concerns-you",
+        "nawawi40-ihsan",
+        "nawawi40-stranger",
+        "mawardi-aql-hawa",
+        "mawardi-qasd-ibada",
+        "mawardi-kalam",
+        "ghazali-change",
+        "ghazali-opposite",
+        "ghazali-anger-balance",
+        "ibnqayyim-ten-wasted",
+        "ibnqayyim-sincerity-praise",
+        "saadi-doing-good"
+      ]
+    },
+    {
+      "id": "how-economies-work",
+      "title": "How economies work",
+      "subtitle": "Trade, prices, wages and the rise of nations",
+      "translations": {
+        "ar": {
+          "title": "كيف يعمل الاقتصاد",
+          "subtitle": "التجارة والأسعار والأجور ونهوض الأمم"
+        },
+        "dr": {
+          "title": "كيفاش كيخدم الاقتصاد",
+          "subtitle": "التجارة، الأثمنة، الخلصة، وكيفاش كتنوض الدول"
+        }
+      },
+      "cards": [
+        "smith-pins",
+        "smith-butcher",
+        "smith-extent-of-market",
+        "smith-water-diamonds",
+        "smith-five-wage-reasons",
+        "smith-tax-maxims",
+        "muqaddimah-taxes",
+        "muqaddimah-injustice",
+        "frankopan-silk-roads",
+        "ggs-axis",
+        "whynationsfail-institutions",
+        "kennedy-overstretch"
+      ]
+    },
+    {
+      "id": "strategy-classics",
+      "title": "Think like a strategist",
+      "subtitle": "Sun Tzu, bottlenecks and real strategy",
+      "translations": {
+        "ar": {
+          "title": "فكّر كاستراتيجي",
+          "subtitle": "سون تزو وعنق الزجاجة والاستراتيجية الحقيقية"
+        },
+        "dr": {
+          "title": "فكّر بحال شي استراتيجي",
+          "subtitle": "سون تزو، عنق الزجاجة، والاستراتيجية بالصح"
+        }
+      },
+      "cards": [
+        "suntzu-know",
+        "suntzu-without-fighting",
+        "suntzu-long-wars",
+        "suntzu-win-first",
+        "suntzu-like-water",
+        "suntzu-no-war-in-anger",
+        "rumelt-kernel",
+        "goldratt-bottleneck",
+        "goldratt-five-steps",
+        "goldratt-local-efficiency",
+        "innovators-dilemma",
+        "zerotoone-secret",
+        "goodtogreat-stockdale",
+        "builttolast-clock-building"
+      ]
+    },
+    {
+      "id": "get-along-with-people",
+      "title": "Get along with people",
+      "subtitle": "Listen, speak well and win people over",
+      "translations": {
+        "ar": {
+          "title": "أحسِن معاملة الناس",
+          "subtitle": "أصغِ، وتكلّم بالحسنى، واكسب القلوب"
+        },
+        "dr": {
+          "title": "كيفاش تتعامل مزيان مع الناس",
+          "subtitle": "سمع، هضر مزيان، وربح القلوب"
+        }
+      },
+      "cards": [
+        "carnegie-criticism",
+        "carnegie-smile",
+        "carnegie-name",
+        "carnegie-listen",
+        "carnegie-interests",
+        "nawawi40-speak-good",
+        "franklin-modest-words",
+        "franklin-borrowed-book",
+        "covey-understand",
+        "voss-labeling",
+        "voss-thats-right",
+        "ibnhazm-opponent-place",
+        "nvc",
+        "crucial-conversations-safety",
+        "difficult-conversations-three",
+        "gettingtoyes-interests"
+      ]
+    },
+    {
+      "id": "machines-and-code",
+      "title": "From algebra to computers",
+      "subtitle": "Algorithms, clever machines and the bits in your phone",
+      "translations": {
+        "ar": {
+          "title": "من الجبر إلى الحاسوب",
+          "subtitle": "الخوارزميات والآلات البارعة والبِتات في هاتفك"
+        },
+        "dr": {
+          "title": "من الجبر حتى للحاسوب",
+          "subtitle": "الخوارزميات، الماكينات الذكية، والبِتات اللي فالتيليفون ديالك"
+        }
+      },
+      "cards": [
+        "khwarizmi",
+        "khalili-al-khwarizmi",
+        "jazari-elephant-clock",
+        "jazari-knowledge-and-practice",
+        "petzold-morse",
+        "petzold-braille",
+        "petzold-relay",
+        "petzold-boole"
       ]
     }
   ]
