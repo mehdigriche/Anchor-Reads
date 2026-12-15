@@ -30,6 +30,7 @@ The app fetches [`learn-feed.json`](learn-feed.json) at most every 12 hours and 
 - `culture`: art, architecture, literature, philosophy, languages, geography and ideas.
 - Older app versions show unknown categories as Mind & Habits, so new ones are safe.
 - `image`: a direct `https://upload.wikimedia.org/...` file URL (or another stable host) for a picture whose licence is public domain or CC BY / CC BY-SA, with `imageCredit` naming the source and licence. Maps, manuscript pages, historical paintings, diagrams, photos of places. Leave both out when unsure.
+- Wikimedia thumbnails must use a standard width: 20, 40, 60, 120, 250, 330, 500, 960, 1280, 1920 or 3840 px (use 960, or 500 for small originals, never wider than the original). Since 2026 Wikimedia refuses other widths (such as 800px or 1024px) for apps, so the picture never loads. Small originals can use the direct file URL with no `/thumb/`.
 
 ### Languages
 
