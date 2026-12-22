@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-15",
+  "version": 15,
+  "updatedAt": "2026-12-22",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -6613,6 +6613,803 @@
           "body": "القطعة 74 هي الطغراء ديال سليمان القانوني: التوقيع بالخط ديال السلطان العثماني، كيجمع سميتو وسمية باه، وكيتحط فوق ديال المراسيم الرسمية. والدورات الطوال ديالها بالذهبي والزرق كانو كيخليو كل وثيقة باينة بلي ديالو. وماكغريغور كيبيّن كيفاش سليمان، اللي العثمانيين كيسميوه القانوني، حكم إمبراطورية كبيرة بالقانون المكتوب، وكيفاش الخط هز داك السلطة. جرّب: صاوب توقيع ساهل بالحروف الأولى ديال سميتك وخدم بيه فالكارني ديالك."
         }
       }
+    },
+    {
+      "id": "polya-help-just-enough",
+      "category": "family",
+      "lang": "en",
+      "title": "Help, but not too much",
+      "body": "Pólya opens with the teacher's hardest job: helping a student without taking over. Too little help and the student gets stuck; too much and nothing is left to do. The best help is a simple question the student could have asked alone, such as 'What is the unknown?', so that one day they ask it themselves. Try: at the next homework, ask your child one question instead of showing the step.",
+      "book": "How to Solve It",
+      "author": "George Pólya",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "ساعد، لكن لا تُفرط",
+          "body": "يبدأ بوليا بأصعب مهام المعلّم: أن يساعد التلميذ دون أن يحلّ محلّه. فإن قلّت المساعدة تعثّر، وإن كثرت لم يبقَ له ما يفعله. وأفضل العون سؤال بسيط كان يمكن أن يخطر له وحده، مثل: ما المجهول؟ حتى يتعلّم أن يسأله بنفسه يومًا ما. جرّب: في الواجب المدرسي القادم اطرح على طفلك سؤالًا واحدًا بدل أن تريه الخطوة.",
+          "book": "كيف تحلها؟",
+          "author": "جورج بوليا"
+        },
+        "dr": {
+          "title": "عاون، ولكن ماشي بزاف",
+          "body": "بوليا كيبدا بأصعب حاجة عند المعلّم: يعاون التلميذ بلا ما ياخد ليه بلاصتو. إلا عاونتيه قليل كيحصل، وإلا عاونتيه بزاف ما كيبقى ليه ما يدير. أحسن معاونة هي سؤال ساهل كان يقدر يجي فبالو بوحدو، بحال: شنو هو المجهول؟ باش نهار يولّي يسولو لراسو. جرّب: فالتمرين الجاي، سوّل ولدك سؤال واحد بلاصة ما توريه الخطوة."
+        }
+      }
+    },
+    {
+      "id": "polya-understand-first",
+      "category": "science",
+      "lang": "en",
+      "title": "Understand before you calculate",
+      "body": "Pólya splits problem solving into four phases, and the first is the one people skip: understanding. What is unknown? What are the data? What condition links them? Draw a figure and name things. He warns that rushing into calculations without this can waste all the work. Try: before your next hard problem, write three lines: what I want, what I have, what connects them.",
+      "book": "How to Solve It",
+      "author": "George Pólya",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "افهم قبل أن تحسب",
+          "body": "يقسم بوليا حلّ المسائل إلى أربع مراحل، وأولاها هي التي يقفز الناس فوقها: الفهم. ما المجهول؟ وما المعطيات؟ وما الشرط الذي يربط بينها؟ ارسم شكلًا وسمِّ الأشياء. وينبّه إلى أن الاندفاع إلى الحساب قبل ذلك قد يضيّع الجهد كله. جرّب: قبل مسألتك الصعبة القادمة اكتب ثلاثة أسطر: ماذا أريد، وماذا عندي، وما الذي يربط بينهما.",
+          "book": "كيف تحلها؟",
+          "author": "جورج بوليا"
+        },
+        "dr": {
+          "title": "فهم قبل ما تحسب",
+          "body": "بوليا كيقسم حلّ المشاكل على أربعة د المراحل، والأولى هي اللي الناس كينقزو عليها: الفهم. شنو المجهول؟ شنو عندنا؟ وشنو الشرط اللي كيربط بيناتهم؟ رسم وسمّي الحوايج. وكينبّه بلي إلا زربتي للحساب قبل ما تفهم، تقدر تضيّع الخدمة كاملة. جرّب: قبل المشكل الصعيب الجاي، كتب تلاتة د السطورة: شنو بغيت، شنو عندي، وشنو كيربطهم."
+        }
+      }
+    },
+    {
+      "id": "polya-easier-problem",
+      "category": "science",
+      "lang": "en",
+      "title": "Stuck? Solve an easier problem",
+      "body": "When a problem won't open, Pólya's advice is to step sideways: find a related one you can solve. Make it smaller, drop a condition, or take a special case. To find the diagonal of a box, first find the diagonal of a flat rectangle, then use the same idea again. The small solution becomes a stepping stone. Try: take something you're stuck on and solve its simplest version first.",
+      "book": "How to Solve It",
+      "author": "George Pólya",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "تعثّرت؟ حُلّ مسألة أسهل",
+          "body": "حين تستعصي المسألة ينصح بوليا بخطوة جانبية: ابحث عن مسألة قريبة تستطيع حلّها. صغّرها، أو احذف شرطًا، أو خذ حالة خاصة. فلإيجاد قُطر صندوق، أوجد أولًا قُطر مستطيل مسطّح، ثم استعمل الفكرة نفسها مرة أخرى. فيصبح الحلّ الصغير درجة تصعد عليها. جرّب: خذ أمرًا تعثّرت فيه وابدأ بحلّ أبسط صورة منه.",
+          "book": "كيف تحلها؟",
+          "author": "جورج بوليا"
+        },
+        "dr": {
+          "title": "حصلتي؟ حلّ مشكل أسهل",
+          "body": "ملي المشكل ما يبغيش يتحل، بوليا كيقول ليك دير خطوة للجنب: قلّب على مشكل قريب ليه وتقدر تحلو. صغّرو، حيّد شي شرط، ولا شد حالة خاصة. باش تلقى القُطر د صندوق، لقى الأول القُطر د مستطيل مسطّح، وعاود نفس الفكرة. الحل الصغير كيولّي درجة كتطلع عليها. جرّب: شد شي حاجة حصلتي فيها، وحلّ أسهل نسخة منها هي الأولى."
+        }
+      }
+    },
+    {
+      "id": "polya-look-back",
+      "category": "science",
+      "lang": "en",
+      "title": "The step after the answer",
+      "body": "Most people close the book once they have the answer. Pólya's fourth phase is to look back: can you check the result? Can you reach it another way? Can you use the method for another problem? He says that skipping this loses an important and instructive part of the work, because it turns one solution into a skill. Try: after you fix something today, spend two minutes asking where else that fix would work.",
+      "book": "How to Solve It",
+      "author": "George Pólya",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "الخطوة التي تلي الجواب",
+          "body": "يغلق أكثر الناس الكتاب متى وجدوا الجواب. أما المرحلة الرابعة عند بوليا فهي النظر إلى الوراء: هل يمكنك التحقق من النتيجة؟ وهل تصل إليها بطريق آخر؟ وهل تنفع الطريقة في مسألة أخرى؟ ومن يتجاوزها يفوته جزء مهم ومفيد من العمل، فهي التي تحوّل الحلّ الواحد إلى مهارة. جرّب: بعد أن تُصلح شيئًا اليوم، اسأل نفسك دقيقتين: أين ينفع هذا الحلّ أيضًا؟",
+          "book": "كيف تحلها؟",
+          "author": "جورج بوليا"
+        },
+        "dr": {
+          "title": "الخطوة اللي من بعد الجواب",
+          "body": "أغلب الناس كيسدّو الكتاب غير يلقاو الجواب. المرحلة الرابعة عند بوليا هي ترجع تشوف اللور: واش تقدر تتأكد من النتيجة؟ واش كاينة طريق أخرى؟ واش هاد الطريقة تنفع فمشكل آخر؟ اللي كينقز عليها كيضيع ليه جزء مهم من الخدمة، حيت هي اللي كترد حلّ واحد مهارة. جرّب: من بعد ما تصلح شي حاجة اليوم، عطي جوج دقايق لهاد السؤال: فين تاني ينفع هاد الحل؟"
+        }
+      }
+    },
+    {
+      "id": "silentspring-town-without-birds",
+      "category": "science",
+      "lang": "en",
+      "title": "A spring with no birdsong",
+      "body": "Carson opens her book with a fable: a lovely American town where one spring the birds are silent, the farm animals sicken and the streams have no fish. No enemy did it; the people did it themselves. She says no single town had suffered all of this, but each piece had really happened somewhere. One short story made readers care about chemistry. Try: listen outside for five minutes tomorrow morning and count the different birds.",
+      "book": "Silent Spring",
+      "author": "Rachel Carson",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "ربيع بلا تغريد",
+          "body": "تفتتح كارسون كتابها بحكاية متخيَّلة: بلدة أمريكية جميلة صمتت طيورها ذات ربيع، ومرضت مواشيها، وخلت جداولها من السمك. لم يفعل ذلك عدوّ، بل فعله أهلها بأنفسهم. وتقول إن بلدة واحدة لم تعرف كل هذا، لكن كل جزء منه وقع فعلًا في مكان ما. قصة قصيرة جعلت القرّاء يهتمون بالكيمياء. جرّب: أنصت خارج البيت خمس دقائق صباح الغد وعُدّ أصوات الطيور المختلفة.",
+          "book": "الربيع الصامت",
+          "author": "راشيل كارسون"
+        },
+        "dr": {
+          "title": "ربيع بلا صوت الطيور",
+          "body": "كارسون كتبدا الكتاب بحكاية من الخيال: مدينة صغيرة زوينة فأمريكا، واحد الربيع سكتو الطيور، مرضات البهايم، والويدان ما بقى فيهم حوت. ماشي شي عدو دارها، الناس براسهم. وكتقول بلي حتى مدينة ما وقع ليها هادشي كامل، ولكن كل طرف منو وقع بصّح فشي بلاصة. قصة قصيرة خلّات الناس يهتمّو بالكيمياء. جرّب: غدا الصباح تصنّت برّا خمسة دقايق وحسب شحال من نوع د الطيور كتسمع."
+        }
+      }
+    },
+    {
+      "id": "silentspring-clear-lake",
+      "category": "science",
+      "lang": "en",
+      "title": "Poison climbs the food chain",
+      "body": "At Clear Lake in California, a chemical called DDD was used against gnats at about 1 part in 50 million of water. It looked harmless, but plankton held about 5 parts per million, the fish that fed on it held more, and the fat of dead grebes held 1,600. Each eater concentrated what it ate. A tiny dose in the water was a deadly one at the top. Try: draw a food chain with your child and ask who ends up with the most.",
+      "book": "Silent Spring",
+      "author": "Rachel Carson",
+      "year": "1962",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Western_Grebe_swimming.jpg/960px-Western_Grebe_swimming.jpg",
+      "imageCredit": "Western grebe, by Dominic Sherony, CC BY-SA 2.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "السمّ يصعد سلسلة الغذاء",
+          "body": "في بحيرة كلير ليك بكاليفورنيا استُعملت مادة DDD ضد الهاموش بنحو جزء واحد في 50 مليون جزء من الماء. بدت غير ضارّة، لكن العوالق حملت نحو 5 أجزاء في المليون، والأسماك التي تأكلها أكثر، ودهن طيور الغطاس النافقة 1600. فكل آكل يركّز ما أكله، والجرعة الضئيلة في الماء صارت قاتلة في الأعلى. جرّب: ارسم مع طفلك سلسلة غذائية واسأله: من يجتمع عنده الأكثر؟",
+          "book": "الربيع الصامت",
+          "author": "راشيل كارسون"
+        },
+        "dr": {
+          "title": "السم كيطلع مع سلسلة الماكلة",
+          "body": "فبحيرة كلير ليك فكاليفورنيا، رشّو مادة سميتها DDD ضد الناموس الصغير، تقريبا جزء واحد ف50 مليون د الماء. كانت كتبان ما فيها ضرر، ولكن العوالق كان فيها شي 5 أجزاء فالمليون، والحوت اللي كياكلها كتر، والشحمة د الطيور اللي ماتو 1600. كل واحد كيجمع اللي كلا. شوية فالماء ولّات قاتلة الفوق. جرّب: رسم مع ولدك سلسلة د الماكلة وسولو: شكون كيتجمع عندو كتر؟"
+        }
+      }
+    },
+    {
+      "id": "silentspring-resistance",
+      "category": "science",
+      "lang": "en",
+      "title": "Spraying breeds tougher insects",
+      "body": "Late in the book Carson describes insects fighting back. A spray kills the weak ones and leaves the few that can survive it, and these produce the next generation. Because insects breed fast, whole populations of flies and mosquitoes became resistant to DDT within years. The answer was often a stronger poison, and the race began again. Try: when a fix needs a bigger dose each time, stop and ask what it is training.",
+      "book": "Silent Spring",
+      "author": "Rachel Carson",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "الرشّ يربّي حشرات أقوى",
+          "body": "تصف كارسون في أواخر الكتاب كيف تقاوم الحشرات. فالمبيد يقتل الضعيف ويترك القلّة القادرة على احتماله، وهذه هي التي تُنجب الجيل التالي. ولأن الحشرات تتكاثر بسرعة، صارت جماعات كاملة من الذباب والبعوض تقاوم مادة DDT خلال سنوات. وكان الردّ غالبًا سمًّا أقوى، فيبدأ السباق من جديد. جرّب: إن احتاج حلٌّ إلى جرعة أكبر كل مرة، فتوقّف واسأل: ما الذي يقوّيه هذا الحلّ؟",
+          "book": "الربيع الصامت",
+          "author": "راشيل كارسون"
+        },
+        "dr": {
+          "title": "الرش كيربّي حشرات قاسحين",
+          "body": "فاللخر د الكتاب، كارسون كتشرح كيفاش الحشرات كيقاومو. الدوا كيقتل الضعيف وكيخلي القلال اللي كيصبرو ليه، وهادو هما اللي كيولدو الجيل الجاي. وحيت الحشرات كيتزادو بالزربة، الدبان والناموس ولّاو كيقاومو DDT فشي سنوات. والرد غالبا كان سم أقوى، والسباق كيعاود يبدا. جرّب: إلا شي حل ولّا خاصو جرعة كبر كل مرة، حبس وسوّل: شنو كيقوّي هاد الحل؟"
+        }
+      }
+    },
+    {
+      "id": "silentspring-other-road",
+      "category": "science",
+      "lang": "en",
+      "title": "Beat the pest with the pest",
+      "body": "Carson doesn't end with 'stop everything'. Her last chapter shows another road: biology. On the island of Curaçao, scientists released screwworm flies made sterile by radiation. Wild females mated with them, their eggs didn't hatch, and within months the pest was gone from the island. Knowing the insect's life did more than soaking the land. Try: before you fight a recurring problem, write down how it reproduces.",
+      "book": "Silent Spring",
+      "author": "Rachel Carson",
+      "year": "1962",
+      "translations": {
+        "ar": {
+          "title": "اهزم الآفة بالآفة",
+          "body": "لا تختم كارسون بقول: أوقفوا كل شيء. ففصلها الأخير يعرض طريقًا آخر هو علم الأحياء. ففي جزيرة كوراساو أطلق العلماء ذباب الدودة الحلزونية بعد تعقيمه بالإشعاع، فتزاوجت معه الإناث البرية ولم يفقس بيضها، واختفت الآفة من الجزيرة خلال أشهر. ففهم حياة الحشرة نفع أكثر من إغراق الأرض بالمبيد. جرّب: قبل أن تحارب مشكلة متكررة، اكتب كيف تتوالد.",
+          "book": "الربيع الصامت",
+          "author": "راشيل كارسون"
+        },
+        "dr": {
+          "title": "غلب الحشرة بالحشرة",
+          "body": "كارسون ما كتساليش بـ«حبسو كلشي». الفصل اللخر كيوري طريق أخرى: البيولوجيا. فجزيرة كوراساو، العلماء طلقو دبان الدودة الحلزونية من بعد ما عقموه بالإشعاع. الإناث د الخلا تزاوجو معاه، البيض ما فقسش، وفشي شهورة الآفة تقطعات من الجزيرة. ملي فهمو حياة الحشرة نفعهم كتر من الرش على الأرض كاملة. جرّب: قبل ما تحارب شي مشكل كيعاود، كتب كيفاش كيتولد."
+        }
+      }
+    },
+    {
+      "id": "norman-doors",
+      "category": "culture",
+      "lang": "en",
+      "title": "If you push a pull door",
+      "body": "Norman begins with doors that confuse everyone. A good door tells you what to do by its shape: a flat plate says push, a handle says pull. He calls such clues signifiers. When a door needs a written sign to be used, the design has probably failed, not the person. Try: find one object at home that everyone uses wrongly, and add one clear clue where the hand goes.",
+      "book": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "year": "1988",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Door_with_both_push_and_pull_signs.jpg/960px-Door_with_both_push_and_pull_signs.jpg",
+      "imageCredit": "Door with both push and pull signs, by Robert S. Donovan, CC BY 2.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "إذا دفعت بابًا يُسحب",
+          "body": "يبدأ نورمان بأبواب تحيّر الجميع. فالباب الجيد يخبرك بشكله بما تفعل: اللوح المسطّح يقول ادفع، والمقبض يقول اسحب. ويسمّي هذه الإشارات «الدوالّ». وإذا احتاج الباب إلى لافتة مكتوبة ليُستعمل، فالأرجح أن التصميم هو الذي أخفق لا الإنسان. جرّب: ابحث في بيتك عن شيء يخطئ الجميع في استعماله، وضع علامة واحدة واضحة حيث توضع اليد.",
+          "book": "تصميم الأشياء اليومية",
+          "author": "دون نورمان"
+        },
+        "dr": {
+          "title": "إلا دفعتي باب كيتجبد",
+          "body": "نورمان كيبدا بالبيبان اللي كيحيّرو كلشي. الباب المزيان كيقول ليك شنو تدير غير بالشكل ديالو: صفيحة مسطّحة يعني دفع، ومقبض يعني جبد. هاد الإشارات كيسميهم «الدوالّ». وإلا الباب خاصو ورقة مكتوبة باش تخدمو، غالبا المشكل فالتصميم، ماشي فيك. جرّب: قلّب فالدار على شي حاجة كلشي كيغلط فيها، ودير علامة وحدة واضحة فين كتحط اليد."
+        }
+      }
+    },
+    {
+      "id": "norman-stove-mapping",
+      "category": "culture",
+      "lang": "en",
+      "title": "Which knob is which burner?",
+      "body": "Four burners in a square, four knobs in a straight line: which knob lights the back left? You need labels, and you still get it wrong. Norman's fix is natural mapping: lay the controls out like the things they control, and no label is needed. The knowledge sits in the world, not in your memory. Try: arrange switches, keys or app buttons in the same order as the things they act on.",
+      "book": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "year": "1988",
+      "translations": {
+        "ar": {
+          "title": "أيّ مقبض لأيّ شعلة؟",
+          "body": "أربع شعلات على شكل مربع، وأربعة مقابض في خط مستقيم: أيّها يُشعل الخلفية اليسرى؟ تحتاج إلى ملصقات، ومع ذلك تخطئ. وحلّ نورمان هو المطابقة الطبيعية: رتّب المقابض كترتيب ما تتحكم فيه، فلا تحتاج إلى أي ملصق. فالمعرفة حينئذ في الشيء نفسه لا في ذاكرتك. جرّب: رتّب المفاتيح أو أزرار التطبيق على ترتيب الأشياء التي تؤثر فيها.",
+          "book": "تصميم الأشياء اليومية",
+          "author": "دون نورمان"
+        },
+        "dr": {
+          "title": "أشمن بوطون لأشمن عافية؟",
+          "body": "أربعة د العوافي مربّعين، وأربعة د البوطونات مصفّفين فخط واحد: أشمن واحد كيشعل اللي اللور على ليسر؟ خاصك تكتب عليهم، وواخا هكاك كتغلط. الحل د نورمان: رتّب البوطونات بحال الترتيب د الحوايج اللي كيتحكمو فيهم، وما تحتاج حتى كتبة. المعرفة كتكون قدامك، ماشي فراسك. جرّب: رتّب السوارت ولا البوطونات د التطبيق بنفس الترتيب د الحوايج اللي كيخدّمو."
+        }
+      }
+    },
+    {
+      "id": "norman-slips-mistakes",
+      "category": "culture",
+      "lang": "en",
+      "title": "Slip or mistake?",
+      "body": "Norman separates two kinds of error. A slip is the right plan done wrongly: you pour salt in the coffee while thinking of work. A mistake is the wrong plan done perfectly: you follow the wrong road with great care. Slips need better layout and undo; mistakes need better information. The same scolding fixes neither. Try: when something goes wrong this week, ask first: slip or mistake?",
+      "book": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "year": "1988",
+      "translations": {
+        "ar": {
+          "title": "زلّة أم خطأ؟",
+          "body": "يفرّق نورمان بين نوعين من الغلط. فالزلّة خطة صحيحة نُفّذت خطأً: تضع الملح في القهوة وأنت تفكّر في العمل. والخطأ خطة غير صحيحة نُفّذت بإتقان: تسير بعناية في الطريق الغلط. الزلّات تحتاج إلى ترتيب أفضل وإمكان التراجع، والأخطاء تحتاج إلى معلومات أفضل، والتوبيخ لا يُصلح أيًّا منهما. جرّب: إذا وقع خلل هذا الأسبوع فاسأل أولًا: زلّة أم خطأ؟",
+          "book": "تصميم الأشياء اليومية",
+          "author": "دون نورمان"
+        },
+        "dr": {
+          "title": "زلقة ولا غلطة؟",
+          "body": "نورمان كيفرّق بين جوج د الأنواع. الزلقة هي خطة صحيحة تدارت غلط: كتدير الملحة فالقهوة وبالك فالخدمة. والغلطة هي خطة غالطة تدارت مزيان: غادي بالعقل فالطريق الغالطة. الزلقات خاصهم ترتيب حسن وإمكانية ترجع اللور، والغلطات خاصهم معلومات حسن. والغوات ما كيصلح لا هادي لا هادي. جرّب: إلا وقع شي مشكل هاد السيمانة، سوّل الأول: زلقة ولا غلطة؟"
+        }
+      }
+    },
+    {
+      "id": "norman-dont-blame-user",
+      "category": "tech",
+      "lang": "en",
+      "title": "'Human error' isn't the end",
+      "body": "When something goes wrong, investigations often stop at 'human error'. Norman says that is where they should start: why was the error so easy to make? If many people make it, the system invites it. Good design expects errors, makes them visible, and lets you undo them or stops them before harm. Try: take the last error in your team and keep asking 'why?' until you reach something you can redesign.",
+      "book": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "year": "1988",
+      "translations": {
+        "ar": {
+          "title": "«خطأ بشري» ليست النهاية",
+          "body": "عند وقوع خلل يتوقف التحقيق كثيرًا عند عبارة «خطأ بشري». ويرى نورمان أن عندها يجب أن يبدأ: لماذا كان الخطأ بهذه السهولة؟ فإن وقع فيه كثيرون فالنظام يدعو إليه. والتصميم الجيد يتوقع الأخطاء ويُظهرها ويتيح التراجع عنها أو يمنعها قبل الضرر. جرّب: خذ آخر خطأ في فريقك وكرّر السؤال «لماذا؟» حتى تصل إلى شيء يمكنك إعادة تصميمه.",
+          "book": "تصميم الأشياء اليومية",
+          "author": "دون نورمان"
+        },
+        "dr": {
+          "title": "«غلط بنادم» ماشي هي اللخر",
+          "body": "ملي كيوقع شي مشكل، التحقيق بزاف د المرات كيوقف فـ«غلط بنادم». نورمان كيقول بلي من تما خاصو يبدا: علاش كان ساهل الواحد يغلط؟ إلا بزاف د الناس كيغلطو فيها، راه السيستيم اللي كيجرّهم ليها. التصميم المزيان كيتوقع الغلط، كيبيّنو، وكيخليك ترجع اللور ولا كيحبسو قبل الضرر. جرّب: شد آخر غلطة فالفرقة ديالك وبقى تسوّل «علاش؟» حتى توصل لشي حاجة تقدر تعاود تصمّمها."
+        }
+      }
+    },
+    {
+      "id": "achebe-proverbs-palm-oil",
+      "category": "culture",
+      "lang": "en",
+      "title": "Proverbs are the oil of speech",
+      "body": "Early in Achebe's novel a neighbour comes to ask for an old debt. He doesn't say so. He shares kola nut, talks about other things, then circles the subject with proverbs. Among the Igbo, the narrator says, proverbs are 'the palm-oil with which words are eaten'. Wrapping a hard message in shared wisdom lets both sides keep their dignity. Try: ask an elder in your family for one proverb and when they use it.",
+      "book": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "year": "1958",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Basden_Igbo_market.jpg/960px-Basden_Igbo_market.jpg",
+      "imageCredit": "Igbo market, photo by George Basden, 1921, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الأمثال زيت الكلام",
+          "body": "في أول رواية أتشيبي يأتي جار ليطالب بدَين قديم، لكنه لا يصرّح بذلك. يتقاسم جوزة الكولا مع صاحبه، ويتحدث في أمور أخرى، ثم يحوم حول الموضوع بالأمثال. فالأمثال عند الإيغبو، كما يقول الراوي، هي زيت النخيل الذي تؤكل به الكلمات. وتغليف الرسالة الصعبة بحكمة مشتركة يحفظ كرامة الطرفين. جرّب: اسأل كبيرًا في عائلتك عن مثل واحد ومتى يستعمله.",
+          "book": "الأشياء تتداعى",
+          "author": "تشينوا أتشيبي"
+        },
+        "dr": {
+          "title": "المثل هو الزيت د الهضرة",
+          "body": "فالبدية د الرواية د أتشيبي، واحد الجار جا يطلب كريدي قديم، ولكن ما قالهاش نيشان. قسم معاه جوزة الكولا، هضر على حوايج أخرى، وبقى يدور على الموضوع بالأمثال. عند الإيغبو، كيقول الراوي، الأمثال هي زيت النخل اللي كتّاكل بيه الهضرة. ملي كتلوي الهضرة الصعيبة فحكمة كيعرفوها بجوج، كل واحد كيبقى بكرامتو. جرّب: سوّل شي كبير فالعائلة على مثل واحد وإمتى كيقولو."
+        }
+      }
+    },
+    {
+      "id": "achebe-fear-of-weakness",
+      "category": "mind",
+      "lang": "en",
+      "title": "Ruled by the fear of looking weak",
+      "body": "Okonkwo is the strongest man in his village, but Achebe shows what drives him: fear of being like his father, who was gentle, idle and in debt. So he comes to hate everything his father loved, even gentleness. He treats kindness as weakness, and his own home fears him. A life built only against someone is still ruled by them. Try: name one thing you do mainly so as not to be like someone, and ask if you still need it.",
+      "book": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "year": "1958",
+      "translations": {
+        "ar": {
+          "title": "حين يحكمك الخوف من الضعف",
+          "body": "أوكونكو أقوى رجال قريته، لكن أتشيبي يكشف ما يحرّكه: الخوف من أن يشبه أباه الذي كان لطيفًا كسولًا غارقًا في الديون. فصار يكره كل ما أحبّه أبوه، حتى اللطف. يعدّ الرفق ضعفًا، فيخافه أهل بيته. ومن بنى حياته على مخالفة شخص بقي محكومًا به. جرّب: سمِّ شيئًا تفعله أساسًا كي لا تشبه أحدًا، واسأل: أما زلت أحتاج إليه؟",
+          "book": "الأشياء تتداعى",
+          "author": "تشينوا أتشيبي"
+        },
+        "dr": {
+          "title": "ملي كيحكمك الخوف من الضعف",
+          "body": "أوكونكو هو أقوى راجل فالدوار، ولكن أتشيبي كيبيّن شنو كيحرّكو: الخوف لا يشبه لباه، اللي كان ظريف ومعكاز وغارق فالكريدي. ولّا كيكره أي حاجة كان كيبغيها باه، حتى الظرافة. كيحسب الحنانة ضعف، وماليه فالدار كيخافو منو. اللي كيبني حياتو غير باش ما يشبهش لشي واحد، مازال داك الواحد حاكم فيه. جرّب: سمّي حاجة كتديرها غير باش ما تشبهش لشي حد، وسوّل: واش مازال محتاجها؟"
+        }
+      }
+    },
+    {
+      "id": "achebe-mother-is-supreme",
+      "category": "family",
+      "lang": "en",
+      "title": "Why 'Mother is supreme'",
+      "body": "Exiled to his mother's village, Okonkwo sinks into despair. His uncle Uchendu asks him: if children belong to the father, why is Nneka, 'Mother is supreme', such a common name? His answer: when life is good, a man lives in his fatherland; when there is sorrow, he finds refuge with his mother's people. Every person needs a place that receives them in defeat. Try: call someone on your mother's side today, for no reason.",
+      "book": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "year": "1958",
+      "translations": {
+        "ar": {
+          "title": "لماذا «الأم هي الأعلى»؟",
+          "body": "نُفي أوكونكو إلى قرية أمه فغرق في اليأس. فسأله خاله أوتشيندو: إن كان الأولاد لآبائهم، فلماذا يشيع بيننا اسم معناه «الأم هي الأعلى»؟ وجوابه: حين تطيب الحياة يعيش الرجل في أرض أبيه، وحين يحلّ الحزن يلجأ إلى أهل أمه. فكل إنسان يحتاج إلى مكان يستقبله منكسرًا. جرّب: اتصل اليوم بأحد من جهة أمك بلا سبب.",
+          "book": "الأشياء تتداعى",
+          "author": "تشينوا أتشيبي"
+        },
+        "dr": {
+          "title": "علاش «الأم هي الفوق»؟",
+          "body": "أوكونكو تنفى لدوار مّو وغرق فاليأس. خالو أوتشيندو سولو: إلا كانو الولاد د باهم، علاش عندنا سمية معروفة بزاف معناها «الأم هي الفوق»؟ والجواب ديالو: ملي الحياة زوينة الراجل كيعيش فأرض باه، وملي كيجي الحزن كيلقى الملجأ عند ماليين مّو. كل واحد محتاج بلاصة تستقبلو وهو مهرّس. جرّب: عيّط اليوم لشي حد من جهة مّك، بلا حتى سبة."
+        }
+      }
+    },
+    {
+      "id": "achebe-one-paragraph",
+      "category": "history",
+      "lang": "en",
+      "title": "A whole life in one paragraph",
+      "body": "After a whole novel inside Okonkwo's world, the last page moves to a colonial officer. He is planning a book on 'pacifying' the tribes, and thinks this man's story might make a chapter, or perhaps a reasonable paragraph. Achebe's point lands in one line: whoever writes the history decides how small you are. Try: read about one event from your country's past as told by someone from there, then by an outsider.",
+      "book": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "year": "1958",
+      "translations": {
+        "ar": {
+          "title": "حياة كاملة في فقرة واحدة",
+          "body": "بعد رواية كاملة داخل عالم أوكونكو، تنتقل الصفحة الأخيرة إلى موظف استعماري يخطط لكتاب عن «تهدئة» القبائل، ويرى أن قصة هذا الرجل قد تملأ فصلًا، أو ربما فقرة معقولة. وهنا تصل فكرة أتشيبي في سطر واحد: من يكتب التاريخ يقرّر كم تبدو صغيرًا. جرّب: اقرأ عن حدث من ماضي بلدك كما يرويه أهله، ثم كما يرويه غريب.",
+          "book": "الأشياء تتداعى",
+          "author": "تشينوا أتشيبي"
+        },
+        "dr": {
+          "title": "حياة كاملة ففقرة وحدة",
+          "body": "من بعد رواية كاملة وسط العالم د أوكونكو، الصفحة اللخرة كتمشي عند واحد الموظف د الاستعمار. باغي يكتب كتاب على «تهدئة» القبائل، وكيبان ليه بلي قصة هاد الراجل تقدر تعمر فصل، ولا غير فقرة معقولة. الفكرة د أتشيبي كتوصل فسطر: اللي كيكتب التاريخ هو اللي كيقرر شحال غتبان صغير. جرّب: قرا على شي حدث من تاريخ بلادك كيفما كيحكيوه ماليه، ومن بعد كيفما كيحكيه البراني."
+        }
+      }
+    },
+    {
+      "id": "wazzan-fez-hospital",
+      "category": "history",
+      "lang": "en",
+      "title": "A student job in the Fez hospital",
+      "body": "Hasan al-Wazzan grew up in Fez, studied there, and later described the city street by street. He knew its hospital from the inside: as a student he worked there for two years as a notary. He lists its staff, with secretaries, nurses, guards and cooks, and says they were well paid to care for the sick. Small jobs gave him the eye of a great observer. Try: describe your own street in ten lines, as if for someone who will never see it.",
+      "book": "The Description of Africa",
+      "author": "Hasan al-Wazzan (Leo Africanus)",
+      "year": "1550",
+      "translations": {
+        "ar": {
+          "title": "عمل طالب في مارستان فاس",
+          "body": "نشأ الحسن الوزان في فاس ودرس بها، ثم وصفها شارعًا شارعًا. وعرف مارستانها من الداخل، إذ عمل فيه كاتبًا عدلًا سنتين وهو طالب. ويذكر العاملين فيه من كتّاب وممرضين وحرّاس وطبّاخين، ويقول إنهم كانوا يتقاضون أجرًا حسنًا للعناية بالمرضى. فالأعمال الصغيرة أكسبته عين الملاحظ الكبير. جرّب: صف شارعك في عشرة أسطر لمن لن يراه أبدًا.",
+          "book": "وصف إفريقيا",
+          "author": "الحسن الوزان (ليون الإفريقي)"
+        },
+        "dr": {
+          "title": "خدمة د طالب فمارستان فاس",
+          "body": "الحسن الوزان كبر ففاس وقرا فيها، ومن بعد وصفها زنقة بزنقة. المارستان ديالها كان كيعرفو من الداخل: خدم فيه عدل عامين وهو طالب. كيذكر الناس اللي خدامين فيه، الكتّاب والممرضين والعساسة والطباخين، وكيقول بلي كانو كيتخلصو مزيان باش يتهلاو فالمرضى. الخدمات الصغار عطاوه عين د واحد كيلاحظ مزيان. جرّب: وصف الزنقة ديالك فعشرة د السطورة، لشي واحد عمرو غيشوفها."
+        }
+      }
+    },
+    {
+      "id": "wazzan-timbuktu-books",
+      "category": "culture",
+      "lang": "en",
+      "title": "Where books beat gold cloth",
+      "body": "Describing Timbuktu, al-Wazzan notes many judges, scholars and imams, all supported by the king. Then comes a merchant's detail: handwritten books brought from the Maghreb sold there for more money than any other goods. He measures a city's love of learning not by its speeches but by what its people pay for. Try: look at last month's spending and see what share went to learning.",
+      "book": "The Description of Africa",
+      "author": "Hasan al-Wazzan (Leo Africanus)",
+      "year": "1550",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Timbuktu-manuscripts-astronomy-tables.jpg/960px-Timbuktu-manuscripts-astronomy-tables.jpg",
+      "imageCredit": "Astronomy tables in a Timbuktu manuscript, Ahmed Baba Institute, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "حيث الكتب أغلى البضائع",
+          "body": "يذكر الوزان في وصف تمبكتو كثرة القضاة والعلماء والأئمة، والملك ينفق عليهم. ثم يضيف ملاحظة تاجر: كانت المخطوطات المجلوبة من بلاد المغرب تُباع هناك بمال أكثر من أي بضاعة أخرى. فهو يقيس حبّ المدينة للعلم لا بكلامها، بل بما يدفع أهلها ثمنًا له. جرّب: راجع مصاريف الشهر الماضي وانظر كم كان نصيب التعلّم منها.",
+          "book": "وصف إفريقيا",
+          "author": "الحسن الوزان (ليون الإفريقي)"
+        },
+        "dr": {
+          "title": "فين الكتب أغلى من أي سلعة",
+          "body": "ملي كيوصف تمبكتو، الوزان كيقول بلي فيها بزاف د القضاة والعلماء والأئمة، والملك هو اللي كيصرف عليهم. ومن بعد كيزيد ملاحظة د تاجر: الكتب المخطوطة اللي كتجي من المغرب الكبير كانت كتّباع تما بفلوس كتر من أي سلعة أخرى. كيقيس حب المدينة للعلم ماشي بالهضرة، ولكن بشنو كيخلصو عليه الناس. جرّب: شوف مصاريف الشهر اللي فات، وشحال مشى منهم للتعلّم."
+        }
+      }
+    },
+    {
+      "id": "wazzan-timbuktu-salt",
+      "category": "money",
+      "lang": "en",
+      "title": "A camel-load of salt, 80 ducats",
+      "body": "In Timbuktu food was plentiful but salt was scarce: it came by land from the mines of Taghaza, about 500 miles away. Al-Wazzan was there when one camel-load sold for 80 ducats. At the mine it was ordinary; across the desert it was treasure. Price measures distance and scarcity, not how noble a thing is. Try: pick one item in your kitchen and trace how far it travelled to reach you.",
+      "book": "The Description of Africa",
+      "author": "Hasan al-Wazzan (Leo Africanus)",
+      "year": "1550",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mopti_sel.jpg/960px-Mopti_sel.jpg",
+      "imageCredit": "Saharan salt slabs at Mopti, Mali, by Taguelmoust, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "حمل جمل من الملح بثمانين دوقية",
+          "body": "كان الطعام في تمبكتو وفيرًا والملح نادرًا، إذ يُجلب برًّا من مناجم تغازى على بُعد نحو 500 ميل. وكان الوزان هناك حين بيع حمل جمل واحد منه بثمانين دوقية. كان عند المنجم شيئًا عاديًا، فصار بعد الصحراء كنزًا. فالثمن يقيس البُعد والندرة لا شرف الشيء. جرّب: اختر شيئًا واحدًا من مطبخك وتتبّع كم قطع من مسافة ليصل إليك.",
+          "book": "وصف إفريقيا",
+          "author": "الحسن الوزان (ليون الإفريقي)"
+        },
+        "dr": {
+          "title": "حمل د الملحة بتمانين دوقية",
+          "body": "فتمبكتو الماكلة كانت كتيرة ولكن الملحة قليلة: كانت كتجي فالبر من المناجم د تغازى، بعيدة بشي 500 ميل. الوزان كان تما ملي تباع حمل د جمل واحد بتمانين دوقية. فالمنجم كانت حاجة عادية، ومن بعد الصحرا ولّات كنز. الثمن كيقيس البعد والقلّة، ماشي شحال الحاجة شريفة. جرّب: شد حاجة وحدة من الكوزينة وتبّع شحال قطعات د الطريق حتى وصلات عندك."
+        }
+      }
+    },
+    {
+      "id": "wazzan-bird-two-homes",
+      "category": "culture",
+      "lang": "en",
+      "title": "The bird that paid no taxes",
+      "body": "Al-Wazzan tells of a bird that could live in the air or under water. When the king of the birds asked for taxes, it went to live with the fish; when the fish king asked, it flew back. He then jokes about himself: born in Granada and raised in Africa, he can answer as either when it suits him. Belonging to two worlds is a freedom, and a temptation. Try: when you say 'where I'm from, we…', ask if it's a reason or an excuse.",
+      "book": "The Description of Africa",
+      "author": "Hasan al-Wazzan (Leo Africanus)",
+      "year": "1550",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Giacomo_Gastaldi%2C_Prima_Tavola_(FL35470134_2497715).jpg/960px-Giacomo_Gastaldi%2C_Prima_Tavola_(FL35470134_2497715).jpg",
+      "imageCredit": "Map of Africa by Giacomo Gastaldi, printed by Ramusio, 1554, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الطائر الذي لم يدفع الضرائب",
+          "body": "يحكي الوزان عن طائر يعيش في الهواء وتحت الماء. فإذا طالبه ملك الطيور بالضريبة سكن مع الأسماك، وإذا طالبه ملك الأسماك عاد إلى الطيران. ثم يمزح عن نفسه: وُلد في غرناطة ونشأ في إفريقيا، فيجيب بهذه أو تلك حسب ما يناسبه. فالانتماء إلى عالمين حرية، وإغراء أيضًا. جرّب: حين تقول «عندنا في بلدنا…»، اسأل: أهو سبب أم عذر؟",
+          "book": "وصف إفريقيا",
+          "author": "الحسن الوزان (ليون الإفريقي)"
+        },
+        "dr": {
+          "title": "الطير اللي ما كيخلصش الضريبة",
+          "body": "الوزان كيحكي على واحد الطير كيقدر يعيش فالهوا وتحت الما. ملي ملك الطيور كيطلب منو الضريبة، كيمشي يسكن مع الحوت، وملي ملك الحوت كيطلبها، كيرجع يطير. ومن بعد كيضحك على راسو: تزاد فغرناطة وكبر فإفريقيا، وكيجاوب بهادي ولا بهادي على حساب شنو كيصلح ليه. تكون من جوج عوالم حرية، وفيها حتى الإغراء. جرّب: ملي تقول «حنا عندنا…»، سوّل: واش سبة بصّح ولا غير عذر؟"
+        }
+      }
+    },
+    {
+      "id": "pooreconomics-tv-before-food",
+      "category": "money",
+      "lang": "en",
+      "title": "More important than food",
+      "body": "In a Moroccan village the authors asked a man what he would do with more money. Buy food, he said, then better food. Yet in his house they saw a television and a DVD player. Why? 'Television is more important than food.' With little work and long, empty days, boredom hurts too. Judging the choice is easy; asking the reason teaches more. Try: next time someone's spending looks foolish, ask what problem it solves for them.",
+      "book": "Poor Economics",
+      "author": "Abhijit V. Banerjee & Esther Duflo",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "أهمّ من الطعام",
+          "body": "في قرية مغربية سأل المؤلفان رجلًا: ماذا تفعل لو زاد مالك؟ قال: أشتري طعامًا، ثم طعامًا أفضل. لكنهما رأيا في بيته تلفازًا ومشغّل أقراص، فسألاه عن السبب، فقال إن التلفاز أهمّ من الطعام. فمع قلّة العمل وطول الأيام الفارغة يصير الملل مؤلمًا أيضًا. الحكم على الاختيار سهل، والسؤال عن سببه أنفع. جرّب: إذا بدا لك إنفاق أحد سفيهًا، فاسأل: أيّ مشكلة يحلّها له؟",
+          "book": "اقتصاد الفقراء",
+          "author": "أبهيجيت بانرجي وإستر دوفلو"
+        },
+        "dr": {
+          "title": "أهم من الماكلة",
+          "body": "فواحد الدوار فالمغرب، الكتّاب سولو راجل: شنو تدير إلا زادو عندك الفلوس؟ قال ليهم نشري الماكلة، ومن بعد ماكلة حسن. ولكن فدارو شافو تلفازة وDVD. علاش؟ قال ليهم التلفازة أهم من الماكلة. ملي الخدمة قليلة والنهار طويل وخاوي، حتى الملل كيضر. ساهل تحكم على الاختيار، ولكن السؤال علاش كيعلّمك كتر. جرّب: إلا بان ليك شي واحد كيخسر فلوسو فالخاوي، سوّل أشمن مشكل كيحل ليه داكشي."
+        }
+      }
+    },
+    {
+      "id": "pooreconomics-free-nets",
+      "category": "money",
+      "lang": "en",
+      "title": "Do people value free things?",
+      "body": "A common belief says that people waste what they get for free. In Kenya, researchers offered bed nets at different prices, chosen at random. Those who got them free used them about as much as those who paid. Even a small price kept many families away. And people given a cheap or free net were later more willing to buy one, because they had seen it work. Try: test one 'everybody knows' belief with a small, fair comparison.",
+      "book": "Poor Economics",
+      "author": "Abhijit V. Banerjee & Esther Duflo",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "هل يقدّر الناس ما هو مجاني؟",
+          "body": "يشيع أن الناس يضيّعون ما يأخذونه مجانًا. وفي كينيا عرض باحثون الناموسيات بأسعار مختلفة اختيرت عشوائيًا، فاستعملها من أخذها مجانًا بقدر ما استعملها من دفع تقريبًا. بل إن ثمنًا صغيرًا أبعد أسرًا كثيرة. ومن حصل على واحدة مجانية أو رخيصة صار لاحقًا أميل إلى شراء أخرى، لأنه رأى نفعها. جرّب: اختبر اعتقادًا «يعرفه الجميع» بمقارنة صغيرة عادلة.",
+          "book": "اقتصاد الفقراء",
+          "author": "أبهيجيت بانرجي وإستر دوفلو"
+        },
+        "dr": {
+          "title": "واش الناس كيقدّرو الفابور؟",
+          "body": "بزاف كيقولو بلي الناس كيضيعو اللي كياخدوه فابور. فكينيا، الباحثين عرضو الناموسيات بأثمنة مختلفة مختارين بالزهر. اللي خداوها فابور استعملوها تقريبا قد اللي خلصو عليها. وحتى ثمن صغير بعّد بزاف د العائلات. واللي خدا وحدة فابور ولا رخيصة ولّا من بعد مستعد كتر يشري وحدة أخرى، حيت شاف بلي كتنفع. جرّب: شد شي حاجة «كلشي كيعرفها» وجربها بمقارنة صغيرة وعادلة."
+        }
+      }
+    },
+    {
+      "id": "pooreconomics-lentils",
+      "category": "family",
+      "lang": "en",
+      "title": "A bag of lentils beats a lecture",
+      "body": "In villages near Udaipur in India, vaccines were free, yet very few children finished the full set. Reliable monthly camps helped. Adding a kilo of lentils per visit, and steel plates at the end, helped far more: full immunisation reached about 38%. Parents weren't against vaccines; they kept putting it off. A small reward today beats a big benefit later. Try: attach a small treat to a health task your family keeps delaying.",
+      "book": "Poor Economics",
+      "author": "Abhijit V. Banerjee & Esther Duflo",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "كيس عدس أنفع من محاضرة",
+          "body": "في قرى قرب أودايبور بالهند كانت اللقاحات مجانية، ومع ذلك أتمّها قليل جدًا من الأطفال. أفادت الحملات الشهرية المنتظمة، لكن إضافة كيلوغرام من العدس عن كل زيارة وصحون معدنية في النهاية أفادت أكثر بكثير، فبلغ التلقيح الكامل نحو 38%. لم يكن الآباء ضد اللقاح، بل كانوا يؤجلون. جرّب: اربط مكافأة صغيرة بموعد صحي تؤجله أسرتك.",
+          "book": "اقتصاد الفقراء",
+          "author": "أبهيجيت بانرجي وإستر دوفلو"
+        },
+        "dr": {
+          "title": "خنشة د العدس حسن من محاضرة",
+          "body": "فالدواور حدا أودايبور فالهند، اللقاح كان فابور، ولكن قلال بزاف د الدراري اللي كمّلوه. الحملات كل شهر عاونو. وملي زادو كيلو د العدس على كل زيارة، وطباسل د الحديد فاللخر، النتيجة طلعات بزاف: تقريبا 38% كمّلو اللقاح. الوالدين ما كانوش ضد اللقاح، كانو غير كيأجّلو. جرّب: دير شي مكافأة صغيرة مع شي حاجة د الصحة العائلة ديالك كتأجلها."
+        }
+      }
+    },
+    {
+      "id": "pooreconomics-brick-by-brick",
+      "category": "money",
+      "lang": "en",
+      "title": "Saving, brick by brick",
+      "body": "In many poor places you see half-built houses with no roof. The authors explain that these are often savings accounts: a family with a little spare cash buys bricks and adds to a wall. Bricks can't be spent on tea or lent to a cousin, so the money stays saved. The poor aren't careless; saving is hard when money sits within reach. Try: turn part of this month's savings into something you can't easily spend.",
+      "book": "Poor Economics",
+      "author": "Abhijit V. Banerjee & Esther Duflo",
+      "year": "2011",
+      "translations": {
+        "ar": {
+          "title": "الادخار لبنةً لبنة",
+          "body": "في أماكن فقيرة كثيرة ترى بيوتًا نصف مبنية بلا سقف. ويوضح المؤلفان أنها كثيرًا ما تكون حسابات ادخار: فالأسرة التي يفضل عندها قليل من المال تشتري به لبنات وتزيد في الجدار. واللبنات لا تُنفق على الشاي ولا تُقرض لقريب، فيبقى المال محفوظًا. ليس الفقراء مهملين، بل يصعب الادخار والمال في متناول اليد. جرّب: حوّل جزءًا من ادخار هذا الشهر إلى شيء يصعب عليك إنفاقه.",
+          "book": "اقتصاد الفقراء",
+          "author": "أبهيجيت بانرجي وإستر دوفلو"
+        },
+        "dr": {
+          "title": "التوفير ياجورة بياجورة",
+          "body": "فبزاف د البلايص الفقيرة كتشوف ديور نص مبنيين بلا سقف. الكتّاب كيشرحو بلي بزاف د المرات هادوك هما التوفير: العائلة اللي شاطو ليها شي دريهمات كتشري الياجور وكتزيد فالحيط. الياجور ما كيتصرفش على أتاي وما كيتسلفش لولد العم، والفلوس كتبقى محفوظة. الفقرا ماشي مهملين، التوفير صعيب ملي الفلوس قريبة لليد. جرّب: رد شي طرف من التوفير د هاد الشهر لحاجة صعيب تصرفها."
+        }
+      }
+    },
+    {
+      "id": "hamming-important-problems",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Are you working on what matters?",
+      "body": "At Bell Labs, Hamming joined the chemists' lunch table and asked what the important problems of their field were. A week or so later: which ones are you working on? Then: if your work isn't important, why are you doing it? He stopped being welcome at the table, but one man said the question stayed with him all summer. Try: write the three most important problems in your work, then mark how many hours each got this week.",
+      "book": "You and Your Research",
+      "author": "Richard Hamming",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "هل تعمل على ما يهم؟",
+          "body": "في مختبرات بيل جلس هامينغ إلى مائدة غداء الكيميائيين وسألهم: ما المشكلات المهمة في مجالكم؟ وبعد نحو أسبوع: على أيّها تعملون؟ ثم: إن لم يكن عملكم مهمًا فلماذا تعملونه؟ لم يعد مرحَّبًا به على المائدة، لكن أحدهم قال إن السؤال لازمه الصيف كله. جرّب: اكتب أهم ثلاث مشكلات في عملك، ثم سجّل كم ساعة نالت كل منها هذا الأسبوع.",
+          "book": "أنت وبحثك",
+          "author": "ريتشارد هامينغ"
+        },
+        "dr": {
+          "title": "واش خدام على اللي مهم؟",
+          "body": "فمختبرات بيل، هامينغ گلس مع الكيميائيين فالغدا وسولهم: شنو المشاكل المهمين فالميدان ديالكم؟ من بعد شي سيمانة: وعلى أشمن واحد خدامين؟ ومن بعد: إلا كانت خدمتكم ماشي مهمة، علاش كتديروها؟ ما بقاوش كيرحبو بيه فالطبلة، ولكن واحد فيهم قال ليه بلي السؤال بقى فراسو الصيف كامل. جرّب: كتب أهم تلاتة د المشاكل فخدمتك، وشوف شحال من ساعة خدات كل وحدة هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "hamming-open-door",
+      "category": "mind",
+      "lang": "en",
+      "title": "The open door",
+      "body": "Hamming noticed something about offices. People who worked with the door closed got more done today and tomorrow. But ten years later, those with the door open had more often done important work. Interruptions cost them time, but also brought hints about what the world needed. He admits he can't prove which causes which. Try: keep focused hours, but leave one 'open door' hour a day for questions and chance talk.",
+      "book": "You and Your Research",
+      "author": "Richard Hamming",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "الباب المفتوح",
+          "body": "لاحظ هامينغ شيئًا في المكاتب: من يعمل وبابه مغلق ينجز أكثر اليوم وغدًا، لكن بعد عشر سنوات كان أصحاب الأبواب المفتوحة أكثر إنجازًا للأعمال المهمة. فالمقاطعات تأخذ من وقتهم، لكنها تحمل إليهم إشارات عمّا يحتاجه العالم. ويعترف بأنه لا يستطيع إثبات أيّهما سبب للآخر. جرّب: احفظ ساعات تركيزك، واترك ساعة «باب مفتوح» كل يوم للأسئلة والأحاديث العابرة.",
+          "book": "أنت وبحثك",
+          "author": "ريتشارد هامينغ"
+        },
+        "dr": {
+          "title": "الباب المحلول",
+          "body": "هامينغ لاحظ واحد الحاجة فالبيروات: اللي كيخدم والباب مسدود كيدير كتر اليوم وغدا. ولكن من بعد عشر سنين، اللي كان بابهم محلول هما اللي غالبا دارو خدمة مهمة. المقاطعات كياخدو ليهم الوقت، ولكن كيجيبو ليهم إشارات على شنو محتاج العالم. وكيعترف بلي ما يقدرش يثبت شكون السبب د شكون. جرّب: خلّي السوايع د التركيز، ودير ساعة «باب محلول» كل نهار للأسئلة والهضرة العابرة."
+        }
+      }
+    },
+    {
+      "id": "hamming-great-thoughts-friday",
+      "category": "mind",
+      "lang": "en",
+      "title": "Friday is for great thoughts",
+      "body": "For years Hamming kept what he called Great Thoughts Time. From lunch on Friday he would only discuss big questions: where is computing going, and how will it change science? About 10% of his week went to direction, not tasks. That, he says, helped him move toward what was important. Hard work in the wrong direction gets you nowhere. Try: block one hour this Friday with a single question: where is my field going?",
+      "book": "You and Your Research",
+      "author": "Richard Hamming",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "الجمعة للأفكار الكبيرة",
+          "body": "حافظ هامينغ سنوات على ما سمّاه «وقت الأفكار العظيمة». فمن غداء الجمعة لا يناقش إلا الأسئلة الكبيرة: إلى أين تتجه الحوسبة، وكيف ستغيّر العلم؟ كان نحو عُشر أسبوعه للاتجاه لا للمهام، ويقول إن ذلك أعانه على السير نحو المهم. فالعمل الشاق في الاتجاه الخطأ لا يوصلك إلى شيء. جرّب: احجز ساعة هذه الجمعة لسؤال واحد: إلى أين يتجه مجالي؟",
+          "book": "أنت وبحثك",
+          "author": "ريتشارد هامينغ"
+        },
+        "dr": {
+          "title": "الجمعة للأفكار الكبار",
+          "body": "هامينغ بقى سنين محافظ على داكشي اللي سماه «وقت الأفكار العظيمة». من الغدا د الجمعة ما كيهضر غير فالأسئلة الكبار: فين غادية الحوسبة، وكيفاش غتبدل العلم؟ تقريبا 10% من السيمانة كانت للاتجاه، ماشي للمهام. وكيقول بلي هادشي عاونو يمشي للحاجة المهمة. الخدمة بزاف فالاتجاه الغالط ما كتوصلك لوالو. جرّب: بلوكي ساعة هاد الجمعة لسؤال واحد: فين غادي الميدان ديالي؟"
+        }
+      }
+    },
+    {
+      "id": "ibnjubayr-alexandria-customs",
+      "category": "history",
+      "lang": "ar",
+      "title": "المدينة تُعرف من بابها",
+      "body": "لما نزل ابن جبير بالإسكندرية في طريقه إلى الحج، فتّش عمّال الديوان الحجاج بقسوة، وقلّبوا أمتعتهم، وطالبوهم بزكاة ما معهم دون سؤال عمّا يجب عليهم. آلمه ذلك، لكنه أنصف: رأى أن صلاح الدين لو علم به لأزاله، وكتب إليه في ذلك شعرًا. جرّب: ادخل مكان عملك أو متجرك كما يدخله غريب، وسجّل كيف تبدو الدقائق الخمس الأولى.",
+      "book": "رحلة ابن جبير",
+      "author": "ابن جبير",
+      "translations": {
+        "en": {
+          "title": "Judge a city at its gate",
+          "body": "When Ibn Jubayr landed in Alexandria on his way to Hajj, customs officers searched the pilgrims harshly, turned over their belongings and demanded zakat on all they carried without asking what was due. He was hurt by it, but was fair: he believed Saladin would end it if he knew, and wrote him a poem about it. Try: enter your workplace or shop as a stranger would, and note what the first five minutes feel like.",
+          "book": "The Travels of Ibn Jubayr",
+          "author": "Ibn Jubayr"
+        },
+        "dr": {
+          "title": "المدينة كتّعرف من بابها",
+          "body": "ملي نزل ابن جبير فالإسكندرية وهو غادي للحج، الناس د الديوانة فتشو الحجاج بقسوحية، قلبو ليهم حوايجهم، وطلبو منهم الزكاة على كاع اللي عندهم بلا ما يسولو شنو واجب عليهم. ضرّو الحال، ولكن كان منصف: قال بلي كون عرف صلاح الدين كون حبسها، وكتب ليه شعر على هادشي. جرّب: دخل لخدمتك ولا لحانوتك بحال شي براني، وقيّد كيفاش كتبان الخمسة دقايق الأولى."
+        }
+      }
+    },
+    {
+      "id": "ibnjubayr-cairo-hospital",
+      "category": "history",
+      "lang": "ar",
+      "title": "قصر صار مستشفى",
+      "body": "زار ابن جبير في القاهرة مارستان صلاح الدين، وهو في قصر بديع. فيه قيّم من أهل المعرفة بيده خزائن الأدوية يعطي منها الأشربة والعلاج، وأسرّة مفروشة، وخدم يتفقدون المرضى صباحًا ومساءً، وموضع منفصل للنساء، وآخر لمرضى العقول. وعدّه من مفاخر السلطان. جرّب: اسأل من يتفقد أضعف شخص حولك صباحًا ومساءً.",
+      "book": "رحلة ابن جبير",
+      "author": "ابن جبير",
+      "translations": {
+        "en": {
+          "title": "A palace turned into a hospital",
+          "body": "In Cairo Ibn Jubayr visited Saladin's hospital, set in a fine palace. A qualified keeper held the medicine stores and gave out drinks and remedies; there were beds with bedding, staff who checked on patients morning and evening, a separate section for women, and another for the mentally ill. He counted it among the sultan's proudest works. Try: ask who checks on the weakest person around you, morning and evening.",
+          "book": "The Travels of Ibn Jubayr",
+          "author": "Ibn Jubayr"
+        },
+        "dr": {
+          "title": "قصر ولّا سبيطار",
+          "body": "فالقاهرة، ابن جبير زار المارستان د صلاح الدين، وكان فواحد القصر زوين. فيه مسؤول عارف شغلو، عندو خزاين الدوا وكيعطي منهم المشروبات والعلاج، ناموسيات مفرّشين، ناس كيطلّو على المرضى الصباح والعشية، بلاصة بوحدها للعيالات، ووحدة أخرى للي مراض فعقلهم. وحسبو من الحوايج اللي كيفتاخر بيهم السلطان. جرّب: سوّل شكون كيطل على أضعف واحد حداك، الصباح والعشية."
+        }
+      }
+    },
+    {
+      "id": "ibnjubayr-damascus-students",
+      "category": "islam",
+      "lang": "ar",
+      "title": "ارحل إلى حيث يسهل العلم",
+      "body": "في دمشق أدهش ابنَ جبير ما يلقاه الغرباء من طلاب العلم من عون: مدارس وأوقاف ومخصّصات ثابتة لأهل القرآن وطلبة العلم. فحثّ شباب المغرب على الرحيل إلى المشرق، لأن الفراغ من همّ المعيشة أكبر عون على الطلب والاجتهاد. جرّب: ارفع همًّا يوميًا واحدًا عمّن يدرس حولك: وجبة، أو توصيلة، أو ساعة هدوء.",
+      "book": "رحلة ابن جبير",
+      "author": "ابن جبير",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Umayyad_Mosque%2C_Damascus_2018-01-20.jpg/960px-Umayyad_Mosque%2C_Damascus_2018-01-20.jpg",
+      "imageCredit": "Courtyard of the Umayyad Mosque, Damascus, by علاء الدين, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "Travel to where learning is easy",
+          "body": "In Damascus Ibn Jubayr was struck by how the city supported strangers who came to learn: schools, endowments (awqaf) and steady stipends for students of the Qur'an and of knowledge. He urged the young of his own Maghreb to go east, because freedom from worrying about a living is the greatest help in study. Try: remove one daily worry from someone who is studying, such as a meal, a ride or an hour of quiet.",
+          "book": "The Travels of Ibn Jubayr",
+          "author": "Ibn Jubayr"
+        },
+        "dr": {
+          "title": "سافر لفين القراية ساهلة",
+          "body": "فدمشق، ابن جبير تعجب من كيفاش المدينة كتعاون البراني اللي جا يقرا: مدارس، أوقاف، ومعاش قار لصحاب القرآن وطلبة العلم. وعلى هادشي شجّع الشباب د المغرب يمشيو للمشرق، حيت ملي ما كتبقاش هاز الهم د المعيشة، هادي هي أكبر معاونة على القراية. جرّب: هز همّ واحد د كل نهار على شي واحد كيقرا حداك: وجبة، توصيلة، ولا ساعة بلا صداع."
+        }
+      }
+    },
+    {
+      "id": "ibnjubayr-trade-in-war",
+      "category": "history",
+      "lang": "ar",
+      "title": "حرب في الجبهة وتجارة في الطريق",
+      "body": "خرج ابن جبير من دمشق إلى عكا وصلاح الدين في حرب مع الصليبيين، فرأى ما أدهشه: التجار المسلمون والنصارى يعبرون بلاد بعضهم، ويؤدّون ما عليهم، ولا يتعرض لهم أحد. ويذكر أن أهل الحرب مشتغلون بحربهم والناس في عافية. فللتجارة قواعد لم تكسرها الجيوش. جرّب: في أي خلاف، سمِّ صلة نافعة واحدة تستحق أن تُحفظ مهما حدث.",
+      "book": "رحلة ابن جبير",
+      "author": "ابن جبير",
+      "translations": {
+        "en": {
+          "title": "War at the front, trade continues",
+          "body": "Ibn Jubayr set out from Damascus to Acre while Saladin was at war with the Crusaders, and found something that amazed him: Muslim and Christian merchants still crossed each other's lands, paid their dues and were left alone. The soldiers were busy with their war, he writes, and the people were safe. Trade kept rules that armies did not break. Try: in a conflict, name one useful link worth protecting, whatever happens.",
+          "book": "The Travels of Ibn Jubayr",
+          "author": "Ibn Jubayr"
+        },
+        "dr": {
+          "title": "الحرب فالجبهة والتجارة فالطريق",
+          "body": "ابن جبير خرج من دمشق لعكا وصلاح الدين فالحرب مع الصليبيين، وشاف حاجة عجباتو: التجار المسلمين والنصارى كيدوزو فبلاد بعضياتهم، كيخلصو اللي عليهم، وحتى واحد ما كيقيسهم. وكيقول بلي صحاب الحرب مشغولين بحربهم والناس فالعافية. التجارة كان عندها قواعد ما هرسوهمش الجيوش. جرّب: فأي خصام، سمّي علاقة وحدة نافعة خاصها تبقى محفوظة، واخا يوقع اللي وقع."
+        }
+      }
+    },
+    {
+      "id": "tuhfa-early-character",
+      "category": "family",
+      "lang": "ar",
+      "title": "الخُلُق يثبت مبكرًا",
+      "body": "يقول ابن القيم إن العناية بخُلق الطفل من أشدّ ما يحتاج إليه، لأنه ينشأ على ما عوّده المربّي في صغره. فالغضب واللجاج والعجلة والجشع إن تُركت حتى تصير عادة صعب تلافيها في الكبر، وصارت صفات راسخة. فأيسر وقت للتقويم أوّله. جرّب: اختر هذا الأسبوع عادة صغيرة واحدة، كانتظار الدور، ودرّب طفلك عليها بهدوء كل يوم.",
+      "book": "تحفة المودود بأحكام المولود",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Character sets early",
+          "body": "Ibn al-Qayyim says that caring for a child's character is one of their greatest needs, because they grow up on what they were used to when small. Anger, stubbornness, haste or greed, if left to become habits, are hard to repair later and become fixed traits. The easy time to correct is the early time. Try: pick one small habit this week, such as waiting for one's turn, and practise it calmly with your child every day.",
+          "book": "Tuhfat al-Mawdud",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "الطبع كيثبت بكري",
+          "body": "ابن القيم كيقول بلي الاعتناء بالأخلاق د الدري من أكثر الحوايج اللي محتاجهم، حيت كيكبر على داكشي اللي ولّفوه عليه وهو صغير. الغضب، القسوحية د الراس، الزربة ولا الطمع، إلا تخلّاو حتى ولّاو عادة، صعيب يتصلحو من بعد وكيوليو طبع. أسهل وقت باش تقوّم هو البدية. جرّب: ختار هاد السيمانة عادة وحدة صغيرة، بحال يتسنى نوبتو، ودرّب عليها ولدك بلا غوات كل نهار."
+        }
+      }
+    },
+    {
+      "id": "tuhfa-giving-hand",
+      "category": "family",
+      "lang": "ar",
+      "title": "ربِّ يدًا تُعطي",
+      "body": "ينصح ابن القيم بإبعاد الطفل كل البعد عن الأخذ من الناس، فإنه إن اعتاده صار طبيعة له، ونشأ على أن يأخذ لا على أن يعطي. وعوضًا عن ذلك يُعوَّد البذل: فإذا أراد وليّه أن يعطي أحدًا شيئًا أعطاه إياه على يد الطفل، ليذوق حلاوة العطاء. جرّب: في صدقتك أو هديتك القادمة، دع طفلك يسلّمها بيده.",
+      "book": "تحفة المودود بأحكام المولود",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Raise a hand that gives",
+          "body": "Ibn al-Qayyim advises keeping a child well away from the habit of taking from others. If they get used to taking, it becomes their nature, and they grow up to take, not to give. Instead, let them be the one who gives: if the parent wants to hand something to someone, let it pass through the child's hand, so they taste the sweetness of giving. Try: next time you give charity or a gift, let your child hand it over.",
+          "book": "Tuhfat al-Mawdud",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "ربّي يد كتعطي",
+          "body": "ابن القيم كينصح تبعّد الدري بالمرة على العادة د ياخد من عند الناس. إلا ولّفها كتولّي طبيعة فيه، وكيكبر باش ياخد ماشي باش يعطي. فبلاصتها ولّفو العطاء: إلا بغيتي تعطي شي حاجة لشي واحد، خلّيها تدوز من يد الدري، باش يدوق الحلاوة د العطاء. جرّب: فالصدقة ولا الكادو الجاي، خلّي ولدك هو اللي يعطيه بيدو."
+        }
+      }
+    },
+    {
+      "id": "tuhfa-childs-aptitude",
+      "category": "family",
+      "lang": "ar",
+      "title": "راقب ما هُيّئ له طفلك",
+      "body": "يوصي ابن القيم الوالدين بتأمّل ما الطفل مستعدّ له. فإن كان حسن الفهم جيد الحفظ فُتح له باب العلم، وإن كان محبًّا للفروسية وأسبابها مُكّن منها، وإن مالت عينه وقلبه إلى صنعة مباحة نافعة عُلّمها. وينبّه إلى أن من حُمل على غير ما هُيّئ له لم يفلح فيه، وفاته ما كان مستعدًّا له. جرّب: دوّن أسبوعًا ما يفعله طفلك دون أن يُطلب منه.",
+      "book": "تحفة المودود بأحكام المولود",
+      "author": "ابن قيم الجوزية",
+      "translations": {
+        "en": {
+          "title": "Watch what your child is made for",
+          "body": "Ibn al-Qayyim tells parents to observe what a child is ready for. If they understand well and remember well, open the way to knowledge. If they love riding and its skills, let them train. If their eye and heart go to a craft that is lawful and useful, teach them that. Push them to something else, he warns, and they won't succeed in it, and what they were ready for is lost. Try: note for a week what your child does unasked.",
+          "book": "Tuhfat al-Mawdud",
+          "author": "Ibn Qayyim al-Jawziyya"
+        },
+        "dr": {
+          "title": "شوف ولدك لاش موجود",
+          "body": "ابن القيم كيوصي الوالدين يراقبو شنو الدري موجود ليه. إلا كان كيفهم وكيحفظ مزيان، حلّو ليه باب العلم. إلا كان كيبغي ركوب الخيل والفروسية، خلّيوه يتدرب. وإلا عينو وقلبو مشاو لشي صنعة حلال ونافعة، علّموها ليه. وكينبّه بلي إلا بززتي عليه حاجة أخرى، ما غينجحش فيها، وغيضيع ليه داكشي اللي كان موجود ليه. جرّب: قيّد سيمانة كاملة شنو كيدير ولدك بلا ما يقولها ليه حد."
+        }
+      }
+    },
+    {
+      "id": "ibnhazm-beyond-the-lion",
+      "category": "islam",
+      "lang": "ar",
+      "title": "الأسد أشجع منك",
+      "body": "يقول ابن حزم إن العاقل لا يفرح بصفة يفوقه فيها سبع أو بهيمة أو جماد. أتُعجبك شجاعتك؟ فالأسد أجرأ. أم قوتك؟ فالفيل أقوى. أم سرعتك؟ فالكلب والأرنب أسرع. وإنما يُفرح بما يميّز الإنسان: حسن التمييز واستعماله في الخير. جرّب: اكتب ثلاثة أشياء تفتخر بها، وضع دائرة حول ما لا يغلبك فيه حيوان.",
+      "book": "الأخلاق والسير في مداواة النفوس",
+      "author": "ابن حزم الأندلسي",
+      "translations": {
+        "en": {
+          "title": "The lion is braver than you",
+          "body": "Ibn Hazm says a sensible person takes no pride in a quality in which a beast or a stone surpasses them. Proud of your courage? The lion is bolder. Of your strength? The elephant is stronger. Of your speed? The dog and the hare run faster. What is worth joy is what sets a human apart: sound judgement used in doing good. Try: list three things you're proud of, and circle those an animal couldn't beat you at.",
+          "book": "Al-Akhlaq wa al-Siyar",
+          "author": "Ibn Hazm al-Andalusi"
+        },
+        "dr": {
+          "title": "السبع أشجع منك",
+          "body": "ابن حزم كيقول بلي العاقل ما كيفرحش بشي صفة كيغلبو فيها سبع ولا بهيمة ولا حجرة. عاجباك الشجاعة ديالك؟ السبع أجرأ منك. القوة؟ الفيل أقوى. السرعة؟ الكلب والأرنب أسرع. اللي كيستاهل الفرحة هو داكشي اللي كيميّز بنادم: العقل المزيان والخدمة بيه فالخير. جرّب: كتب تلاتة د الحوايج اللي كتفتاخر بيهم، ودوّر على اللي ما يقدرش يغلبك فيهم شي حيوان."
+        }
+      }
+    },
+    {
+      "id": "ibnhazm-cure-for-vanity",
+      "category": "islam",
+      "lang": "ar",
+      "title": "دواء العُجب",
+      "body": "علاج ابن حزم للعُجب مباشر: فكّر في عيوبك. فإن لم تجد عيبًا فاعلم أن هذا أكبر العيوب، إذ لا يخفى على المرء عيبه إلا لضعف تمييزه. والعاقل من عرف عيوب نفسه وسعى في مغالبتها، والأحمق من جهلها. جرّب: بعد نجاحك القادم اكتب عيبًا واحدًا قد يخفيه هذا النجاح، وخطوة واحدة لإصلاحه.",
+      "book": "الأخلاق والسير في مداواة النفوس",
+      "author": "ابن حزم الأندلسي",
+      "translations": {
+        "en": {
+          "title": "The cure for vanity",
+          "body": "Ibn Hazm's treatment for self-admiration is direct: think about your faults. If you find none, know that this is the biggest fault of all, since only someone weak in discernment sees no defect in himself. The wise person knows his faults and works to overcome them; the fool doesn't know them. Try: after your next success, write down one fault it might be hiding, and one step to work on it.",
+          "book": "Al-Akhlaq wa al-Siyar",
+          "author": "Ibn Hazm al-Andalusi"
+        },
+        "dr": {
+          "title": "الدوا د العُجب",
+          "body": "الدوا د ابن حزم للي عاجبو راسو نيشان: فكّر فالعيوب ديالك. وإلا ما لقيتي حتى عيب، عرف بلي هادا هو أكبر عيب، حيت غير اللي التمييز ديالو ضعيف ما كيشوفش عيوبو. العاقل كيعرف العيوب د راسو وكيحاول يغلبهم، والأحمق ما عارفهمش. جرّب: من بعد النجاح الجاي، كتب عيب واحد يقدر هاد النجاح يكون مخبيه، وخطوة وحدة باش تصلحو."
+        }
+      }
     }
   ],
   "paths": [
@@ -6650,7 +7447,11 @@
         "sagan-heike-crab",
         "sagan-light-is-the-past",
         "sagan-star-stuff",
-        "sagan-alexandria-library"
+        "sagan-alexandria-library",
+        "silentspring-town-without-birds",
+        "silentspring-clear-lake",
+        "silentspring-resistance",
+        "silentspring-other-road"
       ]
     },
     {
@@ -6718,7 +7519,11 @@
         "tufte-data-ink",
         "tufte-small-multiples",
         "macgregor-rosetta-stone",
-        "macgregor-suleiman-tughra"
+        "macgregor-suleiman-tughra",
+        "norman-doors",
+        "norman-stove-mapping",
+        "norman-slips-mistakes",
+        "norman-dont-blame-user"
       ]
     },
     {
@@ -6777,7 +7582,12 @@
         "ibnhazm-virtue-of-knowledge",
         "ghazali-walad",
         "cajal-patience-sees-more",
-        "franklin-spectator-writing"
+        "franklin-spectator-writing",
+        "polya-understand-first",
+        "polya-easier-problem",
+        "polya-look-back",
+        "hamming-open-door",
+        "hamming-great-thoughts-friday"
       ]
     },
     {
@@ -6816,7 +7626,10 @@
         "wholebrain-use-it",
         "wholebrain-move-it",
         "wholebrain-clouds",
-        "wholebrain-fun-factor"
+        "wholebrain-fun-factor",
+        "tuhfa-early-character",
+        "tuhfa-giving-hand",
+        "tuhfa-childs-aptitude"
       ]
     },
     {
@@ -6916,7 +7729,9 @@
         "ibnqayyim-sincerity-praise",
         "saadi-doing-good",
         "mawardi-mashwara",
-        "mawardi-kitman-sirr"
+        "mawardi-kitman-sirr",
+        "ibnhazm-beyond-the-lion",
+        "ibnhazm-cure-for-vanity"
       ]
     },
     {
@@ -6945,7 +7760,12 @@
         "frankopan-silk-roads",
         "ggs-axis",
         "whynationsfail-institutions",
-        "kennedy-overstretch"
+        "kennedy-overstretch",
+        "pooreconomics-tv-before-food",
+        "pooreconomics-free-nets",
+        "pooreconomics-lentils",
+        "pooreconomics-brick-by-brick",
+        "wazzan-timbuktu-salt"
       ]
     },
     {
@@ -6978,7 +7798,8 @@
         "goodtogreat-stockdale",
         "builttolast-clock-building",
         "tuchman-schlieffen-right-wing",
-        "tuchman-tannenberg-radio"
+        "tuchman-tannenberg-radio",
+        "hamming-important-problems"
       ]
     },
     {
@@ -7012,7 +7833,9 @@
         "crucial-conversations-safety",
         "difficult-conversations-three",
         "gettingtoyes-interests",
-        "sacks-presidents-speech"
+        "sacks-presidents-speech",
+        "achebe-proverbs-palm-oil",
+        "achebe-mother-is-supreme"
       ]
     },
     {
@@ -7101,7 +7924,40 @@
         "tuchman-schlieffen-right-wing",
         "tuchman-plan-17-offensive",
         "tuchman-tannenberg-radio",
-        "tuchman-guns-of-august"
+        "tuchman-guns-of-august",
+        "achebe-one-paragraph"
+      ]
+    },
+    {
+      "id": "great-travellers",
+      "title": "Great travellers",
+      "subtitle": "Maps and journeys from Sicily and Damascus to Timbuktu and China",
+      "translations": {
+        "ar": {
+          "title": "كبار الرحّالة",
+          "subtitle": "خرائط ورحلات من صقلية ودمشق إلى تمبكتو والصين"
+        },
+        "dr": {
+          "title": "الرحّالة الكبار",
+          "subtitle": "خرائط وأسفار من صقلية ودمشق حتى لتمبكتو والصين"
+        }
+      },
+      "cards": [
+        "idrisi-nuzhat",
+        "idrisi-south-up-map",
+        "ibnjubayr-alexandria-customs",
+        "ibnjubayr-cairo-hospital",
+        "ibnjubayr-damascus-students",
+        "ibnjubayr-trade-in-war",
+        "ibnbattuta",
+        "ibnbattuta-burhan-prophecy",
+        "ibnbattuta-delhi-qadi",
+        "ibnbattuta-maldives",
+        "ibnbattuta-china-safety",
+        "wazzan-fez-hospital",
+        "wazzan-timbuktu-books",
+        "wazzan-timbuktu-salt",
+        "wazzan-bird-two-homes"
       ]
     }
   ]
