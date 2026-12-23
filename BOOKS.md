@@ -16,15 +16,18 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Age of Alchemy | Kit Chapman | 2025-26 | book | How early experimenters across cultures shaped chemistry; Royal Society prize winner 2026 | next |
 | How to Change a Memory | Steve Ramirez | 2025 | book | A neuroscientist on how memories form and can be altered; Royal Society shortlist 2026 | next |
 | Every Last Fish | Rose George | 2025 | book | What fish do for us and what fishing does to them; Royal Society shortlist 2026 | next |
-| An Immense World | Ed Yong | 2022 | book | How animals sense worlds we cannot perceive; Royal Society prize winner 2023 | next |
+| An Immense World | Ed Yong | 2022 | book | How animals sense worlds we cannot perceive; Royal Society prize winner 2023 | started (4 cards) |
 | Six Easy Pieces | Richard Feynman | 1994 | lecture | The basics of physics by one of its best teachers | next |
 | The Emperor of All Maladies | Siddhartha Mukherjee | 2010 | book | The history of cancer and of how medicine learns | next |
 | The Double Helix | James D. Watson | 1968 | book | How the structure of DNA was found, rivalry included | next |
-| Longitude | Dava Sobel | 1995 | book | The clockmaker who solved navigation's greatest problem | next |
-| The Chemical History of a Candle | Michael Faraday | 1861 | lecture | A whole science drawn from one candle | next |
+| Longitude | Dava Sobel | 1995 | book | The clockmaker who solved navigation's greatest problem | started (4 cards) |
+| The Chemical History of a Candle | Michael Faraday | 1861 | lecture | A whole science drawn from one candle | started (4 cards) |
 | Molecular Structure of Nucleic Acids | J. D. Watson & F. H. C. Crick | 1953 | paper | One page that changed biology | next |
 | Fermat's Last Theorem | Simon Singh | 1997 | book | A 350-year puzzle and the people who chased it | next |
 | الشكوك على بطلميوس | ابن الهيثم | 11th c. | book | How to question a great authority with respect and proof | next |
+| The Invention of Nature | Andrea Wulf | 2015 | book | Alexander von Humboldt and the idea of nature as one web; Royal Society prize winner 2016 | next |
+| When Trees Testify | Beronda L. Montgomery | 2026 | book | A plant scientist reads history through trees; on Smithsonian's best science books of 2026 | next |
+| كتاب الحيوان | الجاحظ | 9th c. | book | Animals watched with curiosity, wit and doubt | next |
 
 ## culture
 
@@ -33,8 +36,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Things Fall Apart | Chinua Achebe | 1958 | book | The great Nigerian novel of a world changed from outside | started (4 cards) |
 | The Design of Everyday Things | Don Norman | 1988 | book | Why things confuse us and how to fix them | started (4 cards) |
 | لن تتكلم لغتي | عبد الفتاح كيليطو | 2002 | book | A Moroccan critic on Arabic, translation and living between languages | next |
-| Ways of Seeing | John Berger | 1972 | book | How pictures work on us, from oil painting to advertising | next |
-| In Praise of Shadows | Jun'ichirō Tanizaki | 1933 | essay | Japanese beauty found in dim light and old things | next |
+| Ways of Seeing | John Berger | 1972 | book | How pictures work on us, from oil painting to advertising | started (4 cards) |
+| In Praise of Shadows | Jun'ichirō Tanizaki | 1933 | essay | Japanese beauty found in dim light and old things | started (4 cards) |
 | One Hundred Years of Solitude | Gabriel García Márquez | 1967 | book | The Latin American novel about families, memory and forgetting | next |
 | موسم الهجرة إلى الشمال | الطيب صالح | 1966 | book | A Sudanese classic on coming home between two worlds | next |
 | The Labyrinth of Solitude | Octavio Paz | 1950 | essay | A poet explains Mexico, masks and solitude | next |
@@ -43,6 +46,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | معلقة زهير بن أبي سلمى | زهير بن أبي سلمى | 6th c. | poem | Peace and hard-won wisdom in a great Arabic ode | next |
 | Invisible Cities | Italo Calvino | 1972 | book | Imagined cities that teach you to look at real ones | next |
 | The Timeless Way of Building | Christopher Alexander | 1979 | book | Why some places feel alive | next |
+| So Long a Letter | Mariama Bâ | 1979 | book | A Senegalese widow writes to her friend; first Noma Award | next |
+| بين القصرين | نجيب محفوظ | 1956 | book | A Cairo family between home and revolution, first of the Cairo Trilogy | next |
 
 ## islam
 
@@ -54,7 +59,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | مقاصد الشريعة الإسلامية | محمد الطاهر بن عاشور | 1946 | book | A Tunisian master on the purposes of the law | next |
 | الأدب المفرد | الإمام البخاري | 9th c. | book | Manners with parents, neighbours and guests | next |
 | جامع بيان العلم وفضله | ابن عبد البر | 11th c. | book | An Andalusian classic on seeking and carrying knowledge | next |
-| تذكرة السامع والمتكلم | ابن جماعة | 13th c. | book | Manners between teacher and student | next |
+| تذكرة السامع والمتكلم | ابن جماعة | 13th c. | book | Manners between teacher and student | started (4 cards) |
 | حجة الله البالغة | شاه ولي الله الدهلوي | 18th c. | book | The wisdom behind acts of worship and society, from India | next |
 | مدارج السالكين | ابن قيم الجوزية | 14th c. | book | The stations of the heart, one at a time | next |
 | الذريعة إلى مكارم الشريعة | الراغب الأصفهاني | 11th c. | book | How good character is built | next |
@@ -69,13 +74,16 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Golden Rhinoceros | François-Xavier Fauvelle | 2013 | book | Short chapters on the African Middle Ages | next |
 | A Fistful of Shells | Toby Green | 2019 | book | West Africa's kingdoms, money and trade | next |
 | مجمل تاريخ المغرب | عبد الله العروي | 1984 | book | A Moroccan historian rethinks the history of the Maghreb | next |
-| كتاب الاعتبار | أسامة بن منقذ | 12th c. | book | A Syrian knight's memories of the Crusades and of old age | next |
+| كتاب الاعتبار | أسامة بن منقذ | 12th c. | book | A Syrian knight's memories of the Crusades and of old age | started (4 cards) |
 | مروج الذهب ومعادن الجوهر | المسعودي | 10th c. | book | A traveller's history of the known world | next |
 | رحلة ابن فضلان | ابن فضلان | 10th c. | book | From Baghdad to the Volga, seen by an honest eye | next |
 | Alexander: God, King, Man | Edmund Richardson | 2026 | book | Baillie Gifford Prize winner 2026, on Alexander the Great | next |
 | The Travels of Marco Polo | Marco Polo & Rustichello da Pisa | c. 1300 | book | Asia as a merchant saw it | next |
 | 1491 | Charles C. Mann | 2005 | book | The Americas before Columbus | next |
 | Long Walk to Freedom | Nelson Mandela | 1994 | book | Patience and leadership from prison to presidency | next |
+| Open Veins of Latin America | Eduardo Galeano | 1971 | book | Five centuries of a continent's resources, by a Uruguayan writer | next |
+| فتوح البلدان | البلاذري | 9th c. | book | How cities and lands joined the early Islamic state | next |
+| وفيات الأعيان | ابن خلكان | 13th c. | book | Hundreds of short lives of remarkable people | next |
 
 ## money
 
@@ -90,6 +98,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | الأموال | أبو عبيد القاسم بن سلام | 9th c. | book | Public money in early Islam | next |
 | Shoe Dog | Phil Knight | 2016 | book | How close a famous company came to failing; loans need a note | next |
 | The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | next |
+| Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | next |
 
 ## family
 
@@ -102,6 +111,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | سياسة الصبيان وتدبيرهم | ابن الجزار القيرواني | 10th c. | book | Child care by a physician of Kairouan | next |
 | Dreams of Trespass | Fatima Mernissi | 1994 | book | A girlhood in Fez, told by a Moroccan sociologist | next |
 | Brain Rules for Baby | John Medina | 2010 | book | What brain science says about the first years | next |
+| The Anxious Generation | Jonathan Haidt | 2024 | book | From play-based to phone-based childhood, and the way back | next |
 
 ## people
 
@@ -114,6 +124,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | روضة العقلاء ونزهة الفضلاء | ابن حبان البستي | 10th c. | book | Manners and friendship from a hadith scholar | next |
 | الأدب الكبير | ابن المقفع | 8th c. | book | How to be with rulers, friends and rivals | next |
 | The Presentation of Self in Everyday Life | Erving Goffman | 1956 | book | Daily life seen as a stage | next |
+| تهذيب الأخلاق | مسكويه | 11th c. | book | How character is trained, with chapters on friendship and justice | next |
+| The Culture Map | Erin Meyer | 2014 | book | Why teams from different countries misread each other | started (5 cards) |
 
 ## mind
 
@@ -132,7 +144,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 
 | Title | Author | Year | Kind | Why it is worth it | Status |
 |---|---|---|---|---|---|
-| The Checklist Manifesto | Atul Gawande | 2009 | book | How a simple list saves lives in complex work | next |
+| The Checklist Manifesto | Atul Gawande | 2009 | book | How a simple list saves lives in complex work | started (4 cards) |
 | On War | Carl von Clausewitz | 1832 | book | Friction, uncertainty and the aim behind the fight | next |
 | Seeing Like a State | James C. Scott | 1998 | book | Why neat grand plans fail | next |
 | Endurance | Alfred Lansing | 1959 | book | Shackleton's leadership on the ice | next |

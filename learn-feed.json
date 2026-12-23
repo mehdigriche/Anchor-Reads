@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-22",
+  "version": 16,
+  "updatedAt": "2026-12-23",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -7410,6 +7410,810 @@
           "body": "الدوا د ابن حزم للي عاجبو راسو نيشان: فكّر فالعيوب ديالك. وإلا ما لقيتي حتى عيب، عرف بلي هادا هو أكبر عيب، حيت غير اللي التمييز ديالو ضعيف ما كيشوفش عيوبو. العاقل كيعرف العيوب د راسو وكيحاول يغلبهم، والأحمق ما عارفهمش. جرّب: من بعد النجاح الجاي، كتب عيب واحد يقدر هاد النجاح يكون مخبيه، وخطوة وحدة باش تصلحو."
         }
       }
+    },
+    {
+      "id": "sobel-time-is-place",
+      "category": "science",
+      "lang": "en",
+      "title": "At sea, time is place",
+      "body": "The Earth turns 360 degrees in 24 hours, so one hour of difference is 15 degrees of longitude. A sailor who knows the time at home and compares it with local noon knows how far east or west he is. Without a clock that stayed true at sea, crews guessed: in 1707 four English warships hit the Scilly rocks and nearly 2,000 men died. Try: pick a city two hours away and work out its distance from you in degrees.",
+      "book": "Longitude",
+      "author": "Dava Sobel",
+      "year": "1995",
+      "translations": {
+        "ar": {
+          "title": "في البحر، الوقت هو المكان",
+          "body": "تدور الأرض 360 درجة في 24 ساعة، ففرق ساعة واحدة يساوي 15 درجة من خطوط الطول. ومن عرف وقت بلده وقارنه بالظهر حيث هو، عرف كم ابتعد شرقًا أو غربًا. ولم تكن هناك ساعة تبقى دقيقة في البحر، فكان البحارة يخمّنون: في 1707 تحطمت أربع سفن حربية إنجليزية على صخور سيلي ومات نحو ألفي رجل. جرّب: اختر مدينة تبعد ساعتين واحسب بُعدها عنك بالدرجات.",
+          "book": "خط الطول",
+          "author": "دافا سوبل"
+        },
+        "dr": {
+          "title": "فالبحر، الوقت هو البلاصة",
+          "body": "الأرض كتدور 360 درجة ف24 ساعة، يعني ساعة وحدة د الفرق هي 15 درجة د خط الطول. البحّار اللي عارف شحال الساعة فبلادو وكيقارنها مع الظهر فين هو، كيعرف شحال بعد للشرق ولا للغرب. وحيت ما كانتش ساعة كتبقى مضبوطة فالبحر، كانو كيخمّنو: ف1707 ربعة د السفن الإنجليزية ضربو فصخور سيلي وماتو تقريبًا 2000 راجل. جرّب: ختار مدينة بعيدة بساعتين وحسب شحال بيناتكم بالدرجات."
+        }
+      }
+    },
+    {
+      "id": "sobel-wooden-clock",
+      "category": "science",
+      "lang": "en",
+      "title": "The clock that needed no oil",
+      "body": "John Harrison was a village carpenter who taught himself clockmaking. In his day oil thickened or thinned with the weather and made clocks drift. Instead of looking for better oil, he carved the moving parts from lignum vitae, a tropical wood that gives off its own grease, so the clock needed no oil at all. Try: take something you keep repairing and ask how to remove the cause, not how to fix it faster.",
+      "book": "Longitude",
+      "author": "Dava Sobel",
+      "year": "1995",
+      "translations": {
+        "ar": {
+          "title": "الساعة التي لا تحتاج إلى زيت",
+          "body": "كان جون هاريسون نجّارًا قرويًا علّم نفسه صناعة الساعات. وكان الزيت في زمنه يثخن أو يسيل مع الطقس فتختل الساعات. لم يبحث عن زيت أفضل، بل نحت الأجزاء المتحركة من خشب استوائي اسمه «خشب الحياة» يفرز دهنه بنفسه، فلم تعد الساعة تحتاج إلى زيت أصلًا. جرّب: خذ شيئًا تُصلحه مرارًا واسأل كيف تزيل السبب، لا كيف تُسرع الإصلاح.",
+          "book": "خط الطول",
+          "author": "دافا سوبل"
+        },
+        "dr": {
+          "title": "الساعة اللي ما محتاجاش الزيت",
+          "body": "جون هاريسون كان نجّار فواحد القرية وتعلّم صناعة المكانات بوحدو. فداك الوقت الزيت كان كيخثار ولا كيجرى على حساب الجو، والمكانة كتخربق. هو ما قلّبش على زيت حسن، نجر القطع اللي كيتحركو من واحد العود استوائي فيه الدهن ديالو، وما بقاتش المكانة محتاجة الزيت كاع. جرّب: شوف شي حاجة كل مرة كتصلحها، وسول كيفاش تحيّد السبب، ماشي كيفاش تصلحها بالزربة."
+        }
+      }
+    },
+    {
+      "id": "sobel-own-defects",
+      "category": "mind",
+      "lang": "en",
+      "title": "The inventor who listed his own faults",
+      "body": "After a sea trial to Lisbon, Harrison showed his first sea clock to the Board of Longitude in 1737. The members were ready to be impressed, and he could have asked for the full trial that led to the prize. Instead he was the only one in the room to criticise the machine: he named its defects and asked for money and two years to build a better one. Try: before you present your next work, say its weakest point first.",
+      "book": "Longitude",
+      "author": "Dava Sobel",
+      "year": "1995",
+      "translations": {
+        "ar": {
+          "title": "مخترع يعدّد عيوب اختراعه",
+          "body": "بعد تجربة بحرية إلى لشبونة، عرض هاريسون ساعته البحرية الأولى على مجلس خط الطول سنة 1737. كان الأعضاء مستعدين للإعجاب بها، وكان بوسعه أن يطلب التجربة الكاملة المؤدية إلى الجائزة. لكنه كان الوحيد في القاعة الذي انتقدها: ذكر عيوبها وطلب مالًا وسنتين ليصنع أفضل منها. جرّب: قبل أن تعرض عملك القادم، ابدأ بذكر أضعف نقطة فيه.",
+          "book": "خط الطول",
+          "author": "دافا سوبل"
+        },
+        "dr": {
+          "title": "اللي صنعها هو اللي جبد عيوبها",
+          "body": "من بعد تجربة فالبحر حتى للشبونة، هاريسون ورّى الساعة البحرية اللولة ديالو لمجلس خط الطول ف1737. الناس كانو واجدين يعجبهم الحال، وكان يقدر يطلب التجربة الكاملة اللي كتوصل للجائزة. ولكن هو الوحيد فالبيت اللي انتقدها: قال شنو العيوب ديالها وطلب الفلوس وعامين باش يصاوب وحدة حسن. جرّب: قبل ما تقدّم الخدمة الجاية ديالك، بدا بالنقطة الضعيفة فيها."
+        }
+      }
+    },
+    {
+      "id": "sobel-small-watch",
+      "category": "science",
+      "lang": "en",
+      "title": "After big clocks, a watch",
+      "body": "Harrison spent some 19 years on his third sea clock, a heavy machine that never satisfied him. Then he changed the scale: his fourth timekeeper was a watch about 13 cm across. On a voyage of 81 days to Jamaica it lost only about five seconds. Years of work on the big clocks had taught him, but the answer had another shape. Try: if a project has been stuck for months, sketch a version ten times smaller.",
+      "book": "Longitude",
+      "author": "Dava Sobel",
+      "year": "1995",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Harrison_H4_clock_in_The_principles_of_Mr_Harrison%27s_time-keeper_1767.jpg/500px-Harrison_H4_clock_in_The_principles_of_Mr_Harrison%27s_time-keeper_1767.jpg",
+      "imageCredit": "Engraving of Harrison's H4 timekeeper. Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "بعد الساعات الضخمة، ساعة صغيرة",
+          "body": "أمضى هاريسون نحو 19 سنة في ساعته البحرية الثالثة، وهي آلة ثقيلة لم ترضه قط. ثم غيّر الحجم كله: كان جهازه الرابع ساعة محمولة قطرها نحو 13 سنتيمترًا. وفي رحلة من 81 يومًا إلى جامايكا تأخرت نحو خمس ثوانٍ فقط. علّمته سنوات الساعات الكبيرة، لكن الحل جاء بشكل آخر. جرّب: إن تعثّر مشروعك شهورًا، فارسم نسخة أصغر منه عشر مرات.",
+          "book": "خط الطول",
+          "author": "دافا سوبل"
+        },
+        "dr": {
+          "title": "من بعد المكانات الكبار، مكانة د الجيب",
+          "body": "هاريسون دوّز تقريبًا 19 عام فالساعة البحرية الثالثة، ماكينة تقيلة عمرها ما عجباتو. من بعد بدّل القياس كامل: الرابعة كانت مكانة قد 13 سنتيم فالعرض. فواحد السفر د 81 يوم لجامايكا ما تعطلات غير بشي خمسة د الثواني. السنين د المكانات الكبار علّموه، ولكن الحل جا بشكل آخر. جرّب: إلا شي مشروع واقف ليك هادي شهور، رسم نسخة منو صغر بعشرة د المرات."
+        }
+      }
+    },
+    {
+      "id": "faraday-candle-cup",
+      "category": "science",
+      "lang": "en",
+      "title": "A candle builds its own cup",
+      "body": "Faraday opens his lectures for young people with a plain question: how does a solid candle feed its own flame? The hot air rising from the flame pulls cool air up the sides, so the rim stays solid while the middle melts, making a neat cup of fuel. The liquid then climbs the wick by itself, as water climbs a towel. Try: light a candle with your child, watch the cup form, and ask why the rim doesn't melt.",
+      "book": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "year": "1861",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Faraday_Michael_Christmas_lecture.jpg/500px-Faraday_Michael_Christmas_lecture.jpg",
+      "imageCredit": "Faraday giving a Christmas lecture, painting by Alexander Blaikley. Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الشمعة تصنع كأسها بنفسها",
+          "body": "يفتتح فاراداي محاضراته للناشئة بسؤال بسيط: كيف تغذّي شمعة صلبة لهبها؟ الهواء الساخن الصاعد من اللهب يسحب هواءً باردًا على جوانبها، فتبقى الحافة صلبة ويذوب الوسط، فتتكوّن كأس من الوقود. ثم يصعد السائل في الفتيل وحده كما يصعد الماء في المنشفة. جرّب: أشعل شمعة مع طفلك، وراقبا الكأس وهي تتكوّن، واسأله لماذا لا تذوب الحافة.",
+          "book": "التاريخ الكيميائي للشمعة",
+          "author": "مايكل فاراداي"
+        },
+        "dr": {
+          "title": "الشمعة كتصاوب الكاس ديالها براسها",
+          "body": "فاراداي بدا المحاضرات ديالو للصغار بسؤال ساهل: كيفاش شمعة قاصحة كتوكّل العافية ديالها؟ الهوا السخون اللي طالع من الشعلة كيجر الهوا البارد مع الجناب، وهكا الحاشية كتبقى قاصحة والوسط كيدوب، وكيولي كاس عامر بالوقود. ومن بعد السائل كيطلع مع الفتيلة بوحدو بحال الما فالفوطة. جرّب: شعل شمعة مع ولدك ولا بنتك، شوفو الكاس كيتصاوب، وسولو علاش الحاشية ما كتدوبش."
+        }
+      }
+    },
+    {
+      "id": "faraday-relight-smoke",
+      "category": "science",
+      "lang": "en",
+      "title": "Light the smoke, not the wick",
+      "body": "Wax does not burn as a solid or as a liquid. It must first become vapour, and that vapour is what burns. Faraday proves it simply: blow out a candle gently, hold a lit taper a few centimetres away in the trail of smoke, and the fire runs back through the air to the wick. Try: do this with your child, safely and away from draughts, and let them guess first what will happen.",
+      "book": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "year": "1861",
+      "translations": {
+        "ar": {
+          "title": "أشعل الدخان لا الفتيل",
+          "body": "لا يحترق الشمع صلبًا ولا سائلًا، بل يجب أن يصير بخارًا أولًا، وهذا البخار هو الذي يحترق. ويثبت فاراداي ذلك ببساطة: أطفئ الشمعة برفق، ثم قرّب عودًا مشتعلًا من خيط الدخان على بعد سنتيمترات، فتجري النار في الهواء عائدة إلى الفتيل. جرّب: افعلها مع طفلك بحذر وبعيدًا عن تيار الهواء، ودعه يخمّن أولًا ما سيحدث.",
+          "book": "التاريخ الكيميائي للشمعة",
+          "author": "مايكل فاراداي"
+        },
+        "dr": {
+          "title": "شعل الدخان، ماشي الفتيلة",
+          "body": "الشمع ما كيتحرقش وهو قاصح ولا وهو سايل. خاصو اللول يولي بخار، وداك البخار هو اللي كيشعل. فاراداي بيّنها بطريقة ساهلة: طفي الشمعة بالشوية، وقرّب عويد شاعل من خيط الدخان على شي سنتيمات، والعافية كتجري فالهوا وكترجع للفتيلة. جرّب: ديرها مع وليداتك بالحضا وبعيد على مجرى الهوا، وخليهم يخمّنو قبل شنو غادي يوقع."
+        }
+      }
+    },
+    {
+      "id": "faraday-bright-soot",
+      "category": "science",
+      "lang": "en",
+      "title": "A flame shines because of soot",
+      "body": "Hydrogen burns very hot but gives almost no light, while a candle is bright. Faraday shows why: inside the candle flame are tiny solid bits of carbon that glow before they burn away. Hold a cold spoon in the flame and it turns black: that is the light-giving carbon, caught before it burned. The same black we call dirt is what lit people's homes. Try: compare a blue gas flame with a yellow candle flame tonight.",
+      "book": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "year": "1861",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Anatomy_of_a_candle_flame.svg/960px-Anatomy_of_a_candle_flame.svg.png",
+      "imageCredit": "The zones of a candle flame. A loose necktie, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "اللهب يضيء بفضل السخام",
+          "body": "يحترق الهيدروجين بحرارة شديدة ولا يكاد يضيء، أما الشمعة فساطعة. ويبيّن فاراداي السبب: في لهب الشمعة حبيبات كربون صلبة دقيقة تتوهج قبل أن تحترق. ضع ملعقة باردة في اللهب فتسودّ: ذلك هو الكربون المضيء وقد أُمسك قبل احتراقه. فالسواد الذي نسميه وسخًا هو ما أضاء بيوت الناس. جرّب: قارن الليلة لهب الغاز الأزرق بلهب الشمعة الأصفر.",
+          "book": "التاريخ الكيميائي للشمعة",
+          "author": "مايكل فاراداي"
+        },
+        "dr": {
+          "title": "الشعلة كتضوي بسباب الحموم",
+          "body": "الهيدروجين كيتحرق بسخونية قوية ولكن تقريبًا ما كيضويش، والشمعة كتضوي مزيان. فاراداي بيّن علاش: وسط الشعلة د الشمعة كاينين حبيبات صغار د الكربون كيتوهجو قبل ما يتحرقو. دير معلقة باردة فالشعلة وغادي تكحال: هاداك هو الكربون اللي كيضوي، شدّيتيه قبل ما يتحرق. الكحولة اللي كنسميوها وسخ هي اللي ضوّات ديور الناس. جرّب: قارن هاد الليلة عافية الغاز الزرقا مع شعلة الشمعة الصفرا."
+        }
+      }
+    },
+    {
+      "id": "faraday-breath-candle",
+      "category": "science",
+      "lang": "en",
+      "title": "You burn like a candle",
+      "body": "In his last lecture Faraday joins the candle to the listener. A candle takes in oxygen, joins it to carbon, and gives out heat and carbon dioxide. Your body does the same with food, slowly and without a flame. Plants then take up that carbon, so what we breathe out feeds what grows. He ends by wishing the young to shine like candles for those around them. Try: breathe on a cold mirror and explain the mist to a child.",
+      "book": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "year": "1861",
+      "translations": {
+        "ar": {
+          "title": "جسمك يحترق مثل شمعة",
+          "body": "في محاضرته الأخيرة يربط فاراداي الشمعة بالمستمع. تأخذ الشمعة الأكسجين فتجمعه بالكربون وتطلق حرارة وثاني أكسيد الكربون، وجسمك يفعل ذلك بالطعام ببطء ودون لهب. ثم تأخذ النباتات ذلك الكربون، فما نزفره يغذي ما ينمو. ويختم متمنيًا للناشئة أن يضيئوا كالشموع لمن حولهم. جرّب: انفخ على مرآة باردة واشرح لطفل ذلك الضباب.",
+          "book": "التاريخ الكيميائي للشمعة",
+          "author": "مايكل فاراداي"
+        },
+        "dr": {
+          "title": "الجسم ديالك كيتحرق بحال الشمعة",
+          "body": "فالمحاضرة اللخرة فاراداي ربط الشمعة باللي كيسمع ليه. الشمعة كتاخد الأكسجين، كتجمعو مع الكربون، وكتخرّج السخونية وثاني أكسيد الكربون. والجسم ديالك كيدير نفس الشي بالماكلة، بالشوية وبلا شعلة. والنباتات كياخدو داك الكربون، يعني اللي كنخرّجو فالنفس كيوكّل اللي كينبت. وسالا كيتمنى للصغار يضويو بحال الشمع على اللي دايرين بيهم. جرّب: نفخ فمراية باردة وشرح لشي دري داك الضباب."
+        }
+      }
+    },
+    {
+      "id": "yong-umwelt",
+      "category": "science",
+      "lang": "en",
+      "title": "Every animal lives in its own bubble",
+      "body": "Yong builds his book on a word from the biologist Jakob von Uexküll: Umwelt, the slice of the world an animal can sense. An elephant, a bat, a spider and a person in one room would share the space but not the experience. We don't notice our own limits, because our slice feels like the whole. Try: in one room, ask each person at home what they notice first, then guess what a cat or a bee would notice.",
+      "book": "An Immense World",
+      "author": "Ed Yong",
+      "year": "2022",
+      "translations": {
+        "ar": {
+          "title": "لكل حيوان فقاعته الحسية",
+          "body": "يبني يونغ كتابه على كلمة للعالم ياكوب فون أوكسكول: «أومفلت»، أي الشريحة من العالم التي يستطيع الكائن أن يحسّها. لو اجتمع فيل وخفاش وعنكبوت وإنسان في غرفة لتقاسموا المكان لا التجربة. ونحن لا ننتبه إلى حدودنا لأن شريحتنا تبدو لنا العالم كله. جرّب: في غرفة واحدة اسأل أهل بيتك ماذا يلاحظ كل منهم أولًا، ثم خمّنوا ما تلاحظه قطة أو نحلة.",
+          "book": "عالم هائل",
+          "author": "إد يونغ"
+        },
+        "dr": {
+          "title": "كل حيوان عايش فالفقاعة ديالو",
+          "body": "يونغ بنى الكتاب ديالو على كلمة د العالم ياكوب فون أوكسكول: «أومفلت»، يعني الطرف من الدنيا اللي الحيوان يقدر يحس بيه. فيل وطير الليل ورتيلة وبنادم فبيت واحد غادي يتقاسمو البلاصة ماشي التجربة. وحنا ما كنردوش البال للحدود ديالنا، حيت الطرف ديالنا كيبان لينا هو الدنيا كاملة. جرّب: فبيت واحد، سول كل واحد فالدار شنو لاحظ هو اللول، ومن بعد خمّنو شنو تلاحظ مشة ولا نحلة."
+        }
+      }
+    },
+    {
+      "id": "yong-dog-walk",
+      "category": "science",
+      "lang": "en",
+      "title": "Let the dog read its news",
+      "body": "A dog's nose splits the air it takes in, sending part of it to a space kept for smelling, and it breathes out through side slits so that old air doesn't push new scents away. For a dog, a walk is a stream of news: who passed, when, and in what state. Pulling it away from every post is like covering someone's eyes on a tour. Try: next time you walk with a child or an animal, let them choose the pace for ten minutes.",
+      "book": "An Immense World",
+      "author": "Ed Yong",
+      "year": "2022",
+      "translations": {
+        "ar": {
+          "title": "دع الكلب يقرأ أخباره",
+          "body": "يقسم أنف الكلب الهواء الداخل، فيرسل جزءًا منه إلى تجويف مخصص للشم، ويُخرج الزفير من شقوق جانبية كي لا يدفع الروائح الجديدة. فالنزهة عنده سيل من الأخبار: من مرّ، ومتى، وفي أي حال. وجرّه بعيدًا عن كل عمود يشبه تغطية عيني إنسان في جولة سياحية. جرّب: حين تمشي مع طفل أو حيوان، دعه يحدد الإيقاع عشر دقائق.",
+          "book": "عالم هائل",
+          "author": "إد يونغ"
+        },
+        "dr": {
+          "title": "خلي الكلب يقرا خبارو",
+          "body": "نيف الكلب كيقسم الهوا اللي داخل، وكيصيفط شوية منو لبلاصة مخصصة غير للشم، وكيخرّج النفس من شقوق فالجناب باش ما يدفعش الريحة الجديدة. التسارية عند الكلب هي نشرة د الأخبار: شكون داز، وإمتى، وكيفاش كان. إلا بقيتي كتجرّو من كل بوطو، بحال إلا غطيتي عينين شي واحد فجولة. جرّب: المرة الجاية تتمشى مع دري صغير ولا حيوان، خليه هو يختار الإيقاع عشرة د الدقايق."
+        }
+      }
+    },
+    {
+      "id": "yong-star-nose",
+      "category": "science",
+      "lang": "en",
+      "title": "A mole that sees with a star",
+      "body": "The star-nosed mole hunts in dark, wet tunnels with 22 fleshy fingers around its nostrils. It does not smell with them, it touches: it presses the star to the ground many times a second and can find and swallow a tiny prey in about a quarter of a second. Much of its brain's touch area serves that star, as ours serves our hands. Try: close your eyes and identify five objects from a drawer by touch alone.",
+      "book": "An Immense World",
+      "author": "Ed Yong",
+      "year": "2022",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Condylura.jpg",
+      "imageCredit": "Star-nosed mole. US National Park Service, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "خُلد يرى بنجمة",
+          "body": "يصطاد الخُلد نجمي الأنف في أنفاق مظلمة رطبة باثنين وعشرين إصبعًا لحميًّا حول منخريه. لا يشمّ بها بل يلمس: يضغط النجمة على الأرض مرات كثيرة في الثانية، وقد يجد فريسة صغيرة ويبتلعها في نحو ربع ثانية. وجزء كبير من منطقة اللمس في دماغه مخصص لها كما تُخصَّص عندنا لليدين. جرّب: أغمض عينيك وتعرّف باللمس وحده على خمسة أشياء من الدرج.",
+          "book": "عالم هائل",
+          "author": "إد يونغ"
+        },
+        "dr": {
+          "title": "طوبّة كتشوف بنجمة",
+          "body": "الطوبّة اللي نيفها بحال النجمة كتصيّد فنفاق مضلمة وفازگة بـ22 صبع د اللحم دايرين بنيفها. ما كتشمش بيهم، كتقيس بيهم: كتلصق النجمة مع الأرض بزاف د المرات فالثانية، وتقدر تلقى فريسة صغيرة وتبلعها فتقريبًا ربع ثانية. وجزء كبير من بلاصة اللمس فالدماغ ديالها خدّام مع ديك النجمة، بحال اليدين عندنا. جرّب: سد عينيك وعرف خمسة د الحوايج من المجر غير باللمس."
+        }
+      }
+    },
+    {
+      "id": "yong-sensory-pollution",
+      "category": "science",
+      "lang": "en",
+      "title": "Light and noise are pollution too",
+      "body": "Yong ends with what we do to other animals' senses. Each September, two giant beams rise over New York in memory of 11 September, and migrating birds, drawn by the light, circle inside them until they tire. When about a thousand are trapped, the lamps go off for 20 minutes and the birds leave. Unlike plastic, this pollution ends the moment we switch it off. Try: tonight, turn off one outdoor light nobody needs.",
+      "book": "An Immense World",
+      "author": "Ed Yong",
+      "year": "2022",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Tribute_in_Light_(air_force_1).JPG/960px-Tribute_in_Light_(air_force_1).JPG",
+      "imageCredit": "Tribute in Light, New York, 2006. U.S. Air Force photo by Denise Gould, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "الضوء والضجيج تلوّث أيضًا",
+          "body": "يختم يونغ بما نفعله بحواس الحيوانات. في كل سبتمبر يرتفع فوق نيويورك شعاعان هائلان إحياءً لذكرى 11 سبتمبر، فتنجذب الطيور المهاجرة وتدور داخلهما حتى تتعب. وحين يعلق نحو ألف طائر تُطفأ المصابيح 20 دقيقة فترحل. وبخلاف البلاستيك، ينتهي هذا التلوث لحظة إطفائه. جرّب: أطفئ الليلة مصباحًا خارجيًا لا يحتاجه أحد.",
+          "book": "عالم هائل",
+          "author": "إد يونغ"
+        },
+        "dr": {
+          "title": "الضو والصداع حتى هما تلوّث",
+          "body": "يونغ سالا الكتاب بشنو كنديرو للحواس د الحيوانات. كل شتنبر، جوج شعاعات كبار كيطلعو فوق نيويورك على ود ذكرى 11 شتنبر، والطيور المهاجرة كيجرّهم الضو وكيبقاو دايرين وسطو حتى يعياو. ملي كيحصلو شي ألف طير، كيطفيو الضو 20 دقيقة والطيور كيمشيو. هاد التلوث ماشي بحال البلاستيك، كيسالي غير تطفيه. جرّب: هاد الليلة طفي شي بولة برّا ما محتاجها حد."
+        }
+      }
+    },
+    {
+      "id": "tanizaki-own-pen",
+      "category": "culture",
+      "lang": "en",
+      "title": "What if we had invented the pen?",
+      "body": "Tanizaki imagines that a fountain pen had been invented in the East. It would surely have ended in a brush, not a metal nib, with ink and paper to suit it, and even the way people write might have grown differently. His point is that a borrowed tool brings its maker's habits with it. Useful things are never neutral: they quietly shape taste. Try: pick one app you use daily and name one habit it gave you that you didn't choose.",
+      "book": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki",
+      "year": "1933",
+      "translations": {
+        "ar": {
+          "title": "ماذا لو اخترعنا نحن القلم؟",
+          "body": "يتخيّل تانيزاكي أن قلم الحبر اختُرع في الشرق: لكان رأسه فرشاة لا ريشة معدنية، ولكان له حبر وورق يناسبانه، وربما نمت الكتابة نفسها بشكل آخر. ومقصده أن الأداة المستعارة تحمل معها عادات صانعها. فالأشياء النافعة ليست محايدة، بل تشكّل الذوق بهدوء. جرّب: اختر تطبيقًا تستعمله كل يوم، وسمِّ عادة أكسبك إياها ولم تخترها.",
+          "book": "في مديح الظل",
+          "author": "جونيتشيرو تانيزاكي"
+        },
+        "dr": {
+          "title": "وكون حنا اللي اخترعنا الستيلو؟",
+          "body": "تانيزاكي كيتخيل كون الستيلو د المداد تخترع فالشرق: كون كان الراس ديالو شيتة ماشي ريشة د الحديد، ومعاه المداد والكاغط اللي يواتيوه، ويمكن حتى الكتابة كون كبرات بطريقة أخرى. اللي بغا يقول هو أن الأداة اللي كتسلفها كتجيب معاها العادات د اللي صنعها. الحوايج النافعة ماشي محايدة، كيبدلو الذوق ديالنا بالسكات. جرّب: شد تطبيق كتستعملو كل نهار، وقول شنو هي العادة اللي عطاك وما ختاريتيهاش."
+        }
+      }
+    },
+    {
+      "id": "tanizaki-paper",
+      "category": "culture",
+      "lang": "en",
+      "title": "Paper that drinks the light",
+      "body": "Tanizaki compares two kinds of paper. The Western sheet is a tool and seems to throw light back at you. Japanese and Chinese paper seem to take the light in gently, like fresh snow, and stay quiet when folded. He sees the same taste in old silver left to darken instead of being polished: some beauty comes from use and time. Try: find one object at home that age has made more beautiful, and tell its story at dinner.",
+      "book": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki",
+      "year": "1933",
+      "translations": {
+        "ar": {
+          "title": "ورق يشرب الضوء",
+          "body": "يقارن تانيزاكي بين ورقين. فالورق الغربي أداة، ويبدو كأنه يردّ الضوء في وجهك. أما الورق الياباني والصيني فكأنه يمتص الضوء برفق كالثلج الجديد، ولا يُصدر صوتًا حين يُطوى. ويرى الذوق نفسه في الفضة القديمة التي تُترك لتغمقّ بدل تلميعها: فمن الجمال ما يأتي من الاستعمال والزمن. جرّب: ابحث في بيتك عن شيء زاده العمر جمالًا، واحكِ قصته على العشاء.",
+          "book": "في مديح الظل",
+          "author": "جونيتشيرو تانيزاكي"
+        },
+        "dr": {
+          "title": "كاغط كيشرب الضو",
+          "body": "تانيزاكي كيقارن جوج د الكواغط. الكاغط الغربي مجرد أداة، وبحال إلا كيرد ليك الضو فوجهك. والكاغط الياباني والصيني بحال إلا كياخد الضو بالحنانة كي الثلج الجديد، وما كيدير حتى صوت ملي كتطويه. ونفس الذوق كيشوفو فالنقرة القديمة اللي كتخلى تغماق بلا ما تتلمّع: كاين زين كيجي مع الاستعمال والوقت. جرّب: قلّب فالدار على شي حاجة زادها الوقت زين، وعاود قصتها فالعشا."
+        }
+      }
+    },
+    {
+      "id": "tanizaki-soup-bowl",
+      "category": "culture",
+      "lang": "en",
+      "title": "A bowl made for dim light",
+      "body": "Under a bright lamp, old Japanese lacquer with gold can look loud. By candlelight it makes sense: the black sinks back and only a few glints of gold appear. Tanizaki describes lifting the lid of a lacquer soup bowl: you feel its warmth and weight, you can barely tell the dark soup from the dark bowl, and you smell it before you taste it. Try: have one dinner this week in soft light, phones away, and eat the first bites slowly.",
+      "book": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki",
+      "year": "1933",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Gourd-Shaped_Sake_Bottle_with_Aoi_Crests.jpg/960px-Gourd-Shaped_Sake_Bottle_with_Aoi_Crests.jpg",
+      "imageCredit": "Japanese black lacquer with gold, 18th century. Metropolitan Museum of Art, CC0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "وعاء صُنع للضوء الخافت",
+          "body": "تحت مصباح قوي قد يبدو الخشب الياباني المطلي باللك والذهب صارخًا. أما على ضوء شمعة فيصير له معنى: يتراجع السواد ولا يلمع إلا قليل من الذهب. ويصف تانيزاكي رفع غطاء وعاء الحساء: تحس دفأه وثقله، ولا تكاد تميّز الحساء الداكن من الوعاء، وتشمّه قبل أن تذوقه. جرّب: تعشّوا مرة هذا الأسبوع بضوء هادئ ودون هواتف، وكلوا اللقم الأولى ببطء.",
+          "book": "في مديح الظل",
+          "author": "جونيتشيرو تانيزاكي"
+        },
+        "dr": {
+          "title": "زلافة مصنوعة للضو الخافت",
+          "body": "تحت بولة قوية، الماعن اليابانيين المطليين باللك والذهب يقدرو يبانو صداع. ولكن فضو الشمعة كيتفهمو: الكحولة كترجع اللور وكيبان غير شوية د اللمعان د الذهب. تانيزاكي كيوصف كيفاش كتهز الغطا على زلافة د الحسا: كتحس بالسخونية والتقل ديالها، يالاه كتفرق الحسا الغامق من الزلافة، وكتشمو قبل ما تذوقو. جرّب: هاد السيمانة تعشاو مرة بضو هادي وبلا تيليفونات، وكولو اللقمات اللولين بالشوية."
+        }
+      }
+    },
+    {
+      "id": "tanizaki-gold-in-dark",
+      "category": "culture",
+      "lang": "en",
+      "title": "Gold was a way to keep light",
+      "body": "Why did old Japanese houses put gold on screens and doors? Tanizaki's answer is that in deep, dark rooms the gold caught the last faint light from a distant garden and gave it back as a soft glow. What looks like luxury in a bright museum was also a kind of lamp. To judge a thing fairly, picture the place it was made for. Try: look up a traditional room in your country and ask what each detail did about light, heat or noise.",
+      "book": "In Praise of Shadows",
+      "author": "Jun'ichirō Tanizaki",
+      "year": "1933",
+      "translations": {
+        "ar": {
+          "title": "الذهب كان طريقة لحفظ الضوء",
+          "body": "لماذا وضعت البيوت اليابانية القديمة الذهب على الحواجز والأبواب؟ جواب تانيزاكي أن الذهب في الغرف العميقة المظلمة كان يلتقط آخر ضوء خافت من حديقة بعيدة ويعيده وهجًا ناعمًا. فما يبدو ترفًا في متحف مضاء كان أيضًا نوعًا من المصابيح. ولتحكم على شيء بإنصاف، تخيّل المكان الذي صُنع له. جرّب: تأمل غرفة تقليدية من بلدك واسأل ماذا يصنع كل تفصيل بالضوء أو الحر أو الضجيج.",
+          "book": "في مديح الظل",
+          "author": "جونيتشيرو تانيزاكي"
+        },
+        "dr": {
+          "title": "الذهب كان كيخبّي الضو",
+          "body": "علاش الديور اليابانية القديمة كانو كيديرو الذهب فالحواجز والبيبان؟ تانيزاكي كيجاوب: فالبيوت الغارقة فالضلمة، الذهب كان كيشد آخر شوية د الضو اللي جاية من جردة بعيدة وكيرجعها لمعان رطب. اللي كيبان لينا لوكس فمتحف مضوّي، كان حتى هو نوع من البولات. باش تحكم على شي حاجة بالعدل، تخيل البلاصة اللي تصنعات ليها. جرّب: شوف شي بيت تقليدي من بلادك وسول كل تفصيلة شنو كتدير للضو ولا الصهد ولا الصداع."
+        }
+      }
+    },
+    {
+      "id": "berger-painting-travels",
+      "category": "culture",
+      "lang": "en",
+      "title": "The painting now comes to you",
+      "body": "For centuries a painting was in one place, and you had to travel to it. Berger says the camera ended that: now the picture travels to you, onto a screen, a T-shirt or a wall beside your sofa. It is seen by millions, each time next to something else, and its meaning shifts with every setting. What you gain in access you may lose in silence and scale. Try: see one real work of art this month and note what a photo of it leaves out.",
+      "book": "Ways of Seeing",
+      "author": "John Berger",
+      "year": "1972",
+      "translations": {
+        "ar": {
+          "title": "اللوحة صارت تأتي إليك",
+          "body": "ظلت اللوحة قرونًا في مكان واحد وكان عليك أن تسافر إليها. ويقول برجر إن آلة التصوير أنهت ذلك: صارت الصورة تسافر إليك، على شاشة أو قميص أو جدار قرب أريكتك. يراها الملايين، وبجانبها كل مرة شيء مختلف، فيتغير معناها بتغير مكانها. وما تكسبه في القرب قد تخسره في السكون والحجم. جرّب: شاهد هذا الشهر عملًا فنيًا حقيقيًا، ودوّن ما لا تنقله صورته.",
+          "book": "طرق الرؤية",
+          "author": "جون برجر"
+        },
+        "dr": {
+          "title": "اللوحة ولات هي اللي كتجي عندك",
+          "body": "قرون واللوحة كانت فبلاصة وحدة، ونتا اللي خاصك تسافر ليها. برجر كيقول أن الكاميرا سالات هادشي: دابا التصويرة كتسافر عندك، لشاشة ولا تيشورت ولا حيط حدا السداري. كيشوفوها الملاين، وكل مرة حداها حاجة أخرى، والمعنى كيتبدل مع البلاصة. اللي ربحتيه فالقرب تقدر تخسرو فالسكات والقياس. جرّب: هاد الشهر شوف شي عمل فني حقيقي، وقيّد شنو ما كتبيّنش التصويرة ديالو."
+        }
+      }
+    },
+    {
+      "id": "berger-caption-changes",
+      "category": "culture",
+      "lang": "en",
+      "title": "One sentence changes the picture",
+      "body": "Berger shows Van Gogh's wheat field with crows and lets you look. Then you turn the page and find it again, now with a line saying it was the last picture he painted before he killed himself. The paint is the same, but you no longer see the same field: the image now illustrates the sentence. (Historians doubt it was really his last.) Try: before reading a caption or headline, look at the photo for ten seconds and say what you actually see.",
+      "book": "Ways of Seeing",
+      "author": "John Berger",
+      "year": "1972",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg/960px-Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg",
+      "imageCredit": "Vincent van Gogh, Wheatfield with Crows, 1890. Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "جملة واحدة تغيّر الصورة",
+          "body": "يعرض برجر لوحة فان غوخ «حقل قمح مع غربان» ويتركك تنظر. ثم تقلب الصفحة فتجدها ثانية، ومعها سطر يقول إنها آخر ما رسم قبل أن يقتل نفسه. الألوان هي نفسها، لكنك لم تعد ترى الحقل نفسه: صارت الصورة شرحًا للجملة. (ويشك المؤرخون في أنها الأخيرة حقًا.) جرّب: قبل أن تقرأ تعليقًا أو عنوانًا، انظر إلى الصورة عشر ثوانٍ وقل ما تراه فعلًا.",
+          "book": "طرق الرؤية",
+          "author": "جون برجر"
+        },
+        "dr": {
+          "title": "جملة وحدة كتبدل التصويرة",
+          "body": "برجر كيوريك لوحة فان غوخ د حقل القمح والغربان وكيخليك تشوف. كتقلب الورقة وكتلقاها عاوتاني، ومعاها سطر كيقول هادي آخر لوحة رسم قبل ما يقتل راسو. الصباغة هي هي، ولكن نتا ما بقيتيش كتشوف نفس الحقل: التصويرة ولات كتشرح الجملة. (والمؤرخين شاكّين واش بصح هي اللخرة.) جرّب: قبل ما تقرا الكتبة ولا العنوان، شوف فالتصويرة عشرة د الثواني وقول شنو كتشوف بصح."
+        }
+      }
+    },
+    {
+      "id": "berger-oil-owning",
+      "category": "culture",
+      "lang": "en",
+      "title": "Oil paint and the joy of owning",
+      "body": "Why does so much European oil painting show fur, silk, silver and polished wood? Berger's answer is that oil paint could make things look touchable, just when a new class was proud of buying them. In Holbein's The Ambassadors, every surface invites the hand. A picture often displayed what its owner could own. Try: look at one old portrait, or at your own last ten photos, and ask what is being shown off.",
+      "book": "Ways of Seeing",
+      "author": "John Berger",
+      "year": "1972",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/960px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+      "imageCredit": "Hans Holbein the Younger, The Ambassadors, 1533. Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "ألوان الزيت ومتعة التملّك",
+          "body": "لماذا يكثر في الرسم الزيتي الأوروبي الفراء والحرير والفضة والخشب المصقول؟ جواب برجر أن ألوان الزيت جعلت الأشياء تبدو كأنها تُلمس، في زمن كانت فيه طبقة جديدة تفخر بشرائها. وفي لوحة «السفيران» لهولباين يدعو كل سطح يدك إليه. فاللوحة كثيرًا ما كانت تعرض ما يستطيع صاحبها امتلاكه. جرّب: انظر إلى لوحة شخصية قديمة، أو إلى آخر عشر صور لك، واسأل: ما الذي يُستعرض هنا؟",
+          "book": "طرق الرؤية",
+          "author": "جون برجر"
+        },
+        "dr": {
+          "title": "صباغة الزيت ولذة التملّك",
+          "body": "علاش بزاف د اللوحات الأوروبية بالزيت فيهم الفرو والحرير والنقرة والعود اللي كيلمع؟ برجر كيجاوب: صباغة الزيت كانت كتخلي الحوايج يبانو بحال إلا تقدر تقيسهم، فوقت كانت فيه طبقة جديدة فرحانة بالشرا. فلوحة «السفيران» د هولباين، كل حاجة كتعيّط ليدك. اللوحة بزاف د المرات كانت كتوري شنو مولاها يقدر يملك. جرّب: شوف شي بورتري قديم، ولا آخر عشرة د التصاور ديالك، وسول: شنو اللي كيتفوّح بيه هنا؟"
+        }
+      }
+    },
+    {
+      "id": "berger-publicity-envy",
+      "category": "culture",
+      "lang": "en",
+      "title": "Ads sell you a future you",
+      "body": "Berger's last essay is on advertising. An ad rarely talks about the product itself, he says. It shows people who seem changed by it and so are envied, and promises that you will be envied too. For that to work, it must first make you a little unhappy with your life as it is. Glamour, for him, is the state of being envied. Try: with your child, take one ad and finish the sentence \"This says I'm not enough until...\"",
+      "book": "Ways of Seeing",
+      "author": "John Berger",
+      "year": "1972",
+      "translations": {
+        "ar": {
+          "title": "الإعلان يبيعك نسخة منك في المستقبل",
+          "body": "المقالة الأخيرة عند برجر عن الإعلان. يقول إن الإعلان قلّما يتحدث عن المنتج نفسه، بل يعرض أناسًا كأنه غيّرهم فصاروا محسودين، ويعدك بأن تُحسد مثلهم. ولكي ينجح لا بد أن يجعلك أولًا غير راضٍ قليلًا عن حياتك كما هي. فالبريق عنده هو أن تكون محسودًا. جرّب: خذ مع طفلك إعلانًا واحدًا وأكملا الجملة: «هذا يقول إنني ناقص حتى...».",
+          "book": "طرق الرؤية",
+          "author": "جون برجر"
+        },
+        "dr": {
+          "title": "الإشهار كيبيع ليك راسك فالمستقبل",
+          "body": "المقالة اللخرة د برجر على الإشهار. كيقول أن الإشهار قليل فين كيهضر على السلعة براسها. كيوريك ناس بحال إلا بدّلاتهم وولاو محسودين، وكيواعدك تولي محسود بحالهم. وباش تصدق ليه، خاصو قبل يخليك شوية ما راضيش على حياتك كيف ما هي. البريق عندو هو تكون محسود. جرّب: شد إشهار واحد مع ولدك ولا بنتك وكمّلو الجملة: «هادا كيقول ليا راني ناقص حتى...»."
+        }
+      }
+    },
+    {
+      "id": "usama-lost-library",
+      "category": "history",
+      "lang": "ar",
+      "title": "الجرح كان في الكتب",
+      "body": "أرسل أسامة بن منقذ، الفارس الشامي في زمن الحروب الصليبية، أهله بحرًا من مصر. وقرب عكا كسر الإفرنج المركب ونهبوه رغم الأمان. يقول إن سلامة الأولاد هوّنت عليه ذهاب المال، إلا الكتب: أربعة آلاف مجلد من الكتب الفاخرة، ظل ذهابها حزازة في قلبه ما عاش. جرّب: فكّر فيما لا يُشترى مرة ثانية من أوراقك وصورك، واصنع منه نسخة أخرى هذا الأسبوع.",
+      "book": "كتاب الاعتبار",
+      "author": "أسامة بن منقذ",
+      "translations": {
+        "en": {
+          "title": "The wound was the books",
+          "body": "Usama ibn Munqidh, a Syrian knight of the Crusader age, sent his family by sea from Egypt. Near Acre the Franks broke their ship and plundered it despite a promise of safety. He writes that the safety of the children made the lost money easy to bear, but not the books: four thousand precious volumes, a wound in his heart for life. Try: think which of your papers or photos can't be bought again, and make a second copy this week.",
+          "book": "The Book of Contemplation",
+          "author": "Usama ibn Munqidh"
+        },
+        "dr": {
+          "title": "الجرح كان فالكتب",
+          "body": "أسامة بن منقذ، فارس شامي من زمان الحروب الصليبية، صيفط عائلتو فالبحر من مصر. حدا عكا، الإفرنج هرّسو المركب ونهبوه واخا كان عندهم الأمان. كيقول أن سلامة الولاد سهّلات عليه الفلوس اللي مشاو، من غير الكتب: ربعة آلاف مجلد من الكتب الغاليين، بقاو جرح فقلبو طول حياتو. جرّب: شوف شنو من وراقك وتصاورك ما يمكنش يتشرى مرة أخرى، ودير منو نسخة ثانية هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "usama-snake-ladder",
+      "category": "family",
+      "lang": "ar",
+      "title": "أب ينظر ولا يمنع",
+      "body": "كان أسامة مع والده في قاعة الدار، فأخرجت حية كبيرة رأسها من إفريز الرواق، ووقف والده ينظر إليها. فحمل أسامة سلّمًا وصعد إليها وقطع رأسها بسكين صغيرة، ووالده يراه ولا ينهاه. يروي ذلك ليبيّن كيف رُبّي على مواجهة الخطر. جرّب: دع طفلك اليوم يُتمّ مهمة صعبة لكنها آمنة، وابقَ قريبًا منه دون أن تتدخل.",
+      "book": "كتاب الاعتبار",
+      "author": "أسامة بن منقذ",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Shayzar3.jpg/960px-Shayzar3.jpg",
+      "imageCredit": "Shaizar castle in Syria, home of Usama's family. LorisRomito, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "A father who watched and trusted",
+          "body": "Usama was in the courtyard with his father when a large snake put out its head from the ledge of the portico. His father stood looking at it. The boy carried over a ladder, climbed up and cut off the snake's head with a small knife, while his father watched and did not stop him. Usama tells it to show how he was raised to face danger. Try: let your child finish one hard but safe task today, and stay near without stepping in.",
+          "book": "The Book of Contemplation",
+          "author": "Usama ibn Munqidh"
+        },
+        "dr": {
+          "title": "الأب شاف وما منعش",
+          "body": "أسامة كان مع باه فوسط الدار، وواحد الحنش كبير خرّج راسو من حاشية الرواق. باه وقف كيشوف فيه. أسامة جاب سلّوم، طلع وقطع ليه الراس بموس صغير، وباه كيشوفو وما قال ليه حبس. حكاها باش يوري كيفاش تربّى على مواجهة الخطر. جرّب: اليوم خلي ولدك ولا بنتك يكمّل شي حاجة صعيبة ولكن آمنة، وبقى قريب بلا ما تدخّل."
+        }
+      }
+    },
+    {
+      "id": "usama-frankish-medicine",
+      "category": "history",
+      "lang": "ar",
+      "title": "منصف حتى مع خصومه",
+      "body": "يحكي أسامة عن معالج إفرنجي رفض لبخة طبيب عربي، وأمر بقطع ساق فارس بالفأس فمات. لكنه لا يقف عند هذا: يروي أيضًا عن طبيب إفرنجي شفى ساقًا متقيحة بغسلها بخلّ قوي، وعن دواء إفرنجي لقروح الرقبة استعمله هو بنفسه فوجده نافعًا. جرّب: سمِّ شيئًا يحسنه منافسك أكثر منك، وخذه عنه هذا الأسبوع.",
+      "book": "كتاب الاعتبار",
+      "author": "أسامة بن منقذ",
+      "translations": {
+        "en": {
+          "title": "Fair even to his enemies",
+          "body": "Usama tells of a Frankish healer who rejected the poultice of an Arab doctor, had a knight's leg cut off with an axe, and killed him. Yet he does not stop there: he also reports a Frankish doctor who healed an infected leg by washing it with strong vinegar, and a Frankish remedy for neck sores that he used himself and found good. Try: name one thing a rival or competitor does better than you, and copy it this week.",
+          "book": "The Book of Contemplation",
+          "author": "Usama ibn Munqidh"
+        },
+        "dr": {
+          "title": "كينصف حتى عدوّو",
+          "body": "أسامة كيعاود على واحد المعالج إفرنجي ما بغاش اللبخة د طبيب عربي، وأمر يقطعو رجل واحد الفارس بالشاقور ومات. ولكن ما وقفش هنا: حكى حتى على طبيب إفرنجي داوى رجل عامرة بالقيح ملي غسلها بالخل القوي، وعلى دوا إفرنجي د القروح فالعنق استعملو هو براسو ولقاه مزيان. جرّب: قول حاجة وحدة المنافس ديالك كيديرها حسن منك، وتعلّمها منو هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "usama-old-age",
+      "category": "history",
+      "lang": "ar",
+      "title": "اليد التي حطّمت الرماح",
+      "body": "قارب أسامة التسعين فكتب أن خطه صار مضطربًا، وتعجّب من ضعف يده عن حمل القلم بعد أن حطّمت الرماح في صدور الأسود. واعتبر بنجاته من معارك كثيرة: العمر مقدّر، لا يقصّره ركوب الخطر ولا يمدّه الحذر. يقول هذا بعد حياة من التدبير والمهارة لا من التهور. جرّب: اطلب هذا الأسبوع من قريب كبير السن قصة خطر نجا منه، واكتبها.",
+      "book": "كتاب الاعتبار",
+      "author": "أسامة بن منقذ",
+      "translations": {
+        "en": {
+          "title": "The hand that broke spears",
+          "body": "Near ninety, Usama writes that his handwriting has become shaky and marvels: a hand too weak for a pen, after it once broke spears in lions' chests. He draws a lesson from surviving so many battles: a lifetime is fixed, danger does not shorten it and caution does not lengthen it. He says this after a life of care and skill, not of recklessness. Try: ask an older relative this week for one story of danger they survived, and write it down.",
+          "book": "The Book of Contemplation",
+          "author": "Usama ibn Munqidh"
+        },
+        "dr": {
+          "title": "اليد اللي هرّسات الرماح",
+          "body": "أسامة قرّب للتسعين وكتب بلي خطو ولى كيترعد، وتعجّب: يد ضعيفة على القلم، من بعد ما كانت كتهرّس الرماح فصدور السبوعة. وخدا العبرة من بزاف د المعارك اللي نجا منهم: العمر مكتوب، ما كينقصو خطر وما كيزيد فيه حضا. قالها من بعد حياة د التدبير والمهارة، ماشي د التهور. جرّب: هاد السيمانة طلب من شي كبير فالعائلة قصة د شي خطر نجا منو، وكتبها."
+        }
+      }
+    },
+    {
+      "id": "ibnjamaa-learn-from-junior",
+      "category": "islam",
+      "lang": "ar",
+      "title": "تعلّم ممن هو دونك",
+      "body": "في باب آداب العالم في نفسه، يقول ابن جماعة إن العالم لا يستنكف أن يستفيد ما لا يعلمه ممن هو دونه منصبًا أو نسبًا أو سنًّا، بل يحرص على الفائدة حيث كانت. ويذكر أن جماعة من السلف كانوا يستفيدون من طلبتهم ما ليس عندهم. جرّب: اطلب اليوم ممن هو أصغر منك، أو من طفلك، أن يعلّمك شيئًا واحدًا، ودوّنه.",
+      "book": "تذكرة السامع والمتكلم في أدب العالم والمتعلم",
+      "author": "بدر الدين ابن جماعة",
+      "translations": {
+        "en": {
+          "title": "Learn from someone below you",
+          "body": "In his chapter on the scholar's own manners, Ibn Jama'a says a scholar should not be too proud to learn what he doesn't know from someone below him in position, lineage or age. He should want the benefit wherever it is found. He notes that many early scholars learned from their own students things they did not have. Try: today ask someone younger, or your own child, to teach you one thing, and take notes.",
+          "book": "Tadhkirat al-Sami' wa al-Mutakallim",
+          "author": "Badr al-Din Ibn Jama'a"
+        },
+        "dr": {
+          "title": "تعلّم من اللي قل منك",
+          "body": "فالباب د آداب العالم مع راسو، ابن جماعة كيقول أن العالم ما خاصوش يحشم يتعلم اللي ما عارفوش من واحد قل منو فالمنصب ولا النسب ولا السن. خاصو يكون حريص على الفائدة فين ما كانت. وكيذكر أن بزاف من السلف كانو كيستافدو من الطلبة ديالهم حوايج ما كانوش عندهم. جرّب: اليوم طلب من واحد صغر منك، ولا من ولدك ولا بنتك، يعلمك حاجة وحدة، وقيّدها."
+        }
+      }
+    },
+    {
+      "id": "ibnjamaa-i-dont-know",
+      "category": "islam",
+      "lang": "ar",
+      "title": "«لا أدري» ترفع صاحبها",
+      "body": "في آداب الدرس، يقول ابن جماعة إن من سُئل عما لا يعلمه فليقل: لا أدري، فالاعتراف بذلك من العلم. ويظن بعض الناس أن هذه الكلمة تضع من قدر المسؤول، وهو يرى أنها ترفعه، لأنها دليل على دينه وتقواه وطهارة قلبه وتثبّته. وإنما يأنف منها من ضعفت ديانته. جرّب: حين لا تكون متأكدًا قل: «لا أدري، سأتحقق»، ثم تحقق فعلًا.",
+      "book": "تذكرة السامع والمتكلم في أدب العالم والمتعلم",
+      "author": "بدر الدين ابن جماعة",
+      "translations": {
+        "en": {
+          "title": "\"I don't know\" raises you",
+          "body": "Among the manners of teaching, Ibn Jama'a says that whoever is asked about what he doesn't know should say so, because admitting it is part of knowledge. Some think these words lower a person; he answers that they raise him, for they show his piety, his clean heart and how sure he is of the rest. The one who avoids them out of fear is the weak one. Try: next time you're unsure, say \"I don't know, I'll check\", then really check.",
+          "book": "Tadhkirat al-Sami' wa al-Mutakallim",
+          "author": "Badr al-Din Ibn Jama'a"
+        },
+        "dr": {
+          "title": "«ما عرفتش» كتعلّي مولاها",
+          "body": "فآداب الدرس، ابن جماعة كيقول أن اللي تسول على شي حاجة ما عارفهاش خاصو يقولها، حيت الاعتراف بيها من العلم. شي ناس كيحساب ليهم هاد الكلمة كتنقص من القيمة د الواحد، وهو كيقول كتزيد فيه، حيت كتبيّن الدين ديالو والتقوى والقلب النقي والتثبّت. واللي كيهرب منها هو اللي الدين ديالو ضعيف. جرّب: المرة الجاية ما تكونش متأكد، قول «ما عرفتش، غادي نتأكد»، وتأكد بصح."
+        }
+      }
+    },
+    {
+      "id": "ibnjamaa-hours",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لكل ساعة عملها",
+      "body": "يوصي ابن جماعة طالب العلم بأن يقسم أوقات ليله ونهاره ويغتنم ما بقي من عمره، فبقية العمر لا تُقدَّر بثمن. ثم يوزّع الأعمال على الساعات: الأسحار للحفظ، والأبكار للبحث، ووسط النهار للكتابة، والليل للمطالعة والمذاكرة. جرّب: انقل هذا الأسبوع أصعب تفكيرك إلى أنشط ساعاتك، واترك لساعة التعب العمل السهل.",
+      "book": "تذكرة السامع والمتكلم في أدب العالم والمتعلم",
+      "author": "بدر الدين ابن جماعة",
+      "translations": {
+        "en": {
+          "title": "Give each hour its work",
+          "body": "For the student, Ibn Jama'a advises dividing the day and night and using what is left of one's life, because what remains of it is beyond price. He even matches hours to tasks: the time before dawn for memorising, early morning for research, midday for writing, and the night for reading and review. Try: this week, move your hardest thinking to your freshest hour, and give the tired hour to easy work.",
+          "book": "Tadhkirat al-Sami' wa al-Mutakallim",
+          "author": "Badr al-Din Ibn Jama'a"
+        },
+        "dr": {
+          "title": "كل ساعة وخدمتها",
+          "body": "ابن جماعة كينصح الطالب يقسم الليل والنهار ديالو ويغتنم اللي بقى من عمرو، حيت اللي بقى من العمر ما عندو ثمن من كثرة ما غالي. وكيعطي لكل خدمة ساعتها: الوقت قبل الفجر للحفظ، والصباح بكري للبحث، ووسط النهار للكتابة، والليل للقراية والمراجعة. جرّب: هاد السيمانة دير أصعب تفكير عندك فالساعة اللي كتكون فيها فايق مزيان، وخلي الخدمة الساهلة للساعة د العيا."
+        }
+      }
+    },
+    {
+      "id": "ibnjamaa-borrowed-book",
+      "category": "islam",
+      "lang": "ar",
+      "title": "أدب الكتاب المستعار",
+      "body": "يخصّ ابن جماعة الكتب بباب كامل. فإعارتها مستحبة لمن لا ضرر عليه فيها، لما فيها من الإعانة على العلم. وعلى المستعير أن يشكر المعير، ولا يطيل مقام الكتاب عنده بلا حاجة، ويرده إذا طُلب، ولا يكتب في حواشيه بغير إذن، ولا يعيره غيره. فالعارية أمانة. جرّب: ابحث الليلة في بيتك عن شيء لغيرك، وأعده إليه مع الشكر.",
+      "book": "تذكرة السامع والمتكلم في أدب العالم والمتعلم",
+      "author": "بدر الدين ابن جماعة",
+      "translations": {
+        "en": {
+          "title": "How to treat a borrowed book",
+          "body": "Ibn Jama'a gives books their own chapter. Lending them is recommended when it brings no harm, because it helps knowledge. The borrower should thank the owner, not keep the book longer than needed, return it when asked, not write in its margins without permission, and not lend it on to another. A borrowed thing remains a trust. Try: tonight, find one thing at home that belongs to someone else, and return it with thanks.",
+          "book": "Tadhkirat al-Sami' wa al-Mutakallim",
+          "author": "Badr al-Din Ibn Jama'a"
+        },
+        "dr": {
+          "title": "كيفاش تتعامل مع كتاب مسلّف",
+          "body": "ابن جماعة دار للكتب باب بوحدهم. السلف ديالهم مستحب إلا ما كانش فيه ضرر، حيت كيعاون على العلم. واللي تسلّف خاصو يشكر مول الكتاب، وما يخليهش عندو كتر من الحاجة، ويردو إلا طلبو، وما يكتبش فالحاشية بلا إذن، وما يسلفوش لواحد آخر. الحاجة المسلفة أمانة. جرّب: هاد الليلة قلّب فالدار على شي حاجة ديال الناس، وردّها ليهم مع الشكر."
+        }
+      }
+    },
+    {
+      "id": "meyer-negative-feedback",
+      "category": "people",
+      "lang": "en",
+      "title": "Listen for the size of the criticism",
+      "body": "Speaking clearly in general and criticising clearly are two different things, Meyer warns. Americans speak explicitly but wrap criticism in praise. Many French speakers hint in general, yet criticise bluntly. Listen to the small words: \"totally wrong\" makes a criticism bigger, \"maybe a little unclear\" makes it smaller, and it may still be serious. Try: next time feedback sounds mild, ask \"What one thing must I change?\"",
+      "book": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "انتبه إلى حجم النقد",
+          "body": "تنبّه ماير إلى أن وضوح الكلام عمومًا شيء، ووضوح النقد شيء آخر. فالأمريكيون يتكلمون بصراحة لكنهم يغلّفون النقد بالمديح، وكثير من الفرنسيين يلمّحون عمومًا ثم ينتقدون بلا مواربة. فأصغِ إلى الكلمات الصغيرة: «خطأ تمامًا» تكبّر النقد، و«ربما غير واضح قليلًا» تصغّره وقد يكون جادًا. جرّب: إذا بدا لك النقد خفيفًا، فاسأل: «ما الشيء الواحد الذي يجب أن أغيّره؟»",
+          "book": "خريطة الثقافات",
+          "author": "إرين ماير"
+        },
+        "dr": {
+          "title": "سمع مزيان شحال كبير النقد",
+          "body": "ماير كتنبّه: الوضوح فالهضرة شي، والوضوح فالنقد شي آخر. الأمريكيين كيهضرو صريح ولكن كيغلّفو النقد بالشكر. وبزاف د الفرنسيين كيلمّحو فالعادي، ولكن فالنقد كيقولوها نيشان. رد البال للكلمات الصغار: «غالط كاملة» كتكبّر النقد، و«يمكن شوية ما واضحش» كتصغّرو، ويقدر يكون الأمر جدّي. جرّب: ملي يبان ليك النقد خفيف، سول: «شنو هي الحاجة الوحدة اللي خاصني نبدل؟»"
+        }
+      }
+    },
+    {
+      "id": "meyer-why-or-how",
+      "category": "people",
+      "lang": "en",
+      "title": "Start with why, or with how?",
+      "body": "Schools teach us what a convincing argument looks like. In principles-first cultures such as France, people want the theory and reasoning before the conclusion. In applications-first cultures such as the United States, they want the conclusion and an example first, theory only if needed. The same talk can feel shallow to one and endless to the other. Try: before your next talk, prepare two openings and choose by who is in the room.",
+      "book": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "أتبدأ بلماذا أم بكيف؟",
+          "body": "تعلّمنا المدرسة شكل الحجة المقنعة. ففي ثقافات تبدأ بالمبادئ مثل فرنسا، يريد الناس النظرية والاستدلال قبل الخلاصة. وفي ثقافات تبدأ بالتطبيق مثل الولايات المتحدة، يريدون الخلاصة ومثالًا أولًا، والنظرية عند الحاجة فقط. فقد يبدو العرض نفسه سطحيًا لقوم وطويلًا لا ينتهي لآخرين. جرّب: قبل عرضك القادم حضّر افتتاحيتين واختر بحسب الحاضرين.",
+          "book": "خريطة الثقافات",
+          "author": "إرين ماير"
+        },
+        "dr": {
+          "title": "تبدا بعلاش ولا بكيفاش؟",
+          "body": "المدرسة هي اللي كتعلمنا كيفاش كتكون الحجة المقنعة. فالثقافات اللي كتبدا بالمبادئ بحال فرنسا، الناس بغاو النظرية والتفكير قبل الخلاصة. وفاللي كتبدا بالتطبيق بحال أمريكا، بغاو الخلاصة ومثال هو اللول، والنظرية غير إلا حتاجوها. نفس العرض يقدر يبان خفيف لهادو وما كيساليش لهادوك. جرّب: قبل العرض الجاي ديالك، وجّد جوج بدايات وختار على حساب شكون حاضر."
+        }
+      }
+    },
+    {
+      "id": "meyer-two-trusts",
+      "category": "people",
+      "lang": "en",
+      "title": "Trust from the head or the heart",
+      "body": "Meyer separates two kinds of trust. One comes from work: you deliver, you are reliable, so I trust you. The other comes from knowing you as a person, through meals, talk and time. Some cultures keep the two apart in business; in others, such as China or Brazil, the second must come before the deal. A long lunch may be the real meeting. Try: call one colleague or client this week with nothing to ask for.",
+      "book": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "ثقة من العقل وثقة من القلب",
+          "body": "تفرّق ماير بين ثقتين. الأولى تأتي من العمل: تنجز وتفي بوعدك فأثق بك. والثانية تأتي من معرفتك إنسانًا، عبر الطعام والحديث والوقت. بعض الثقافات تفصل بينهما في الأعمال، وفي أخرى مثل الصين أو البرازيل لا بد أن تسبق الثانيةُ الصفقة. فقد يكون الغداء الطويل هو الاجتماع الحقيقي. جرّب: اتصل هذا الأسبوع بزميل أو عميل دون أن تطلب منه شيئًا.",
+          "book": "خريطة الثقافات",
+          "author": "إرين ماير"
+        },
+        "dr": {
+          "title": "ثقة من العقل وثقة من القلب",
+          "body": "ماير كتفرق بين جوج أنواع د الثقة. اللولة كتجي من الخدمة: كتسلّم وكتوفي بالكلمة، إذن كنتيق فيك. والثانية كتجي ملي نعرفك كإنسان، بالماكلة والهضرة والوقت. كاين ثقافات كتفرق بيناتهم فالبيزنس، وفي وحدين بحال الصين ولا البرازيل، الثانية خاصها تسبق الاتفاق. يمكن الغدا الطويل يكون هو الاجتماع الحقيقي. جرّب: هاد السيمانة عيّط لشي زميل ولا كليان بلا ما تطلب منو والو."
+        }
+      }
+    },
+    {
+      "id": "meyer-late-for-whom",
+      "category": "people",
+      "lang": "en",
+      "title": "Late compared with whom?",
+      "body": "Meyer tells of the French team in a global company: German colleagues found them disorganised and always late, while Indian colleagues found them rigid and too attached to the schedule. Both were describing the same people. Her lesson is that a culture's place on a scale means little by itself; what matters is its distance from yours. Try: before calling someone late, rude or cold, ask \"Compared with what I'm used to?\"",
+      "book": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "متأخر مقارنةً بمن؟",
+          "body": "تحكي ماير عن فريق فرنسي في شركة عالمية: رآه الزملاء الألمان فوضويًا ومتأخرًا دائمًا، ورآه الزملاء الهنود صارمًا شديد التعلق بالمواعيد. وكلاهما يصف الناس أنفسهم. ودرسها أن موقع ثقافة ما على المقياس لا يعني الكثير وحده، بل المهم بُعده عن موقعك أنت. جرّب: قبل أن تصف أحدًا بأنه متأخر أو فظ أو بارد، اسأل: «مقارنةً بما اعتدتُه أنا؟»",
+          "book": "خريطة الثقافات",
+          "author": "إرين ماير"
+        },
+        "dr": {
+          "title": "معطّل على حساب من؟",
+          "body": "ماير كتحكي على فرقة فرنسية فشركة عالمية: الألمان كيشوفوهم مخربقين وديما معطلين، والهنود كيشوفوهم قاصحين ولاصقين فالبرنامج بزاف. والجوج كيهضرو على نفس الناس. الدرس ديالها: البلاصة د شي ثقافة فالمقياس بوحدها ما كتعني والو بزاف، المهم شحال بعيدة على ديالك. جرّب: قبل ما تقول على شي واحد معطل ولا قليل الصواب ولا بارد، سول راسك: «على حساب شنو والف أنا؟»"
+        }
+      }
+    },
+    {
+      "id": "gawande-too-much-airplane",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Too much airplane for one man",
+      "body": "In 1935 Boeing's new bomber crashed on a test flight because an expert pilot forgot to release one lock. A newspaper called it too much airplane for one man to fly. The test pilots did not ask for longer training: they wrote a short checklist for take-off, flight and landing. The plane, later the B-17, went on to fly 1.8 million miles without a serious accident. Try: write five lines for the one task where a small slip costs you most.",
+      "book": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "year": "2009",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Boeing_Model_299_crash.jpg/960px-Boeing_Model_299_crash.jpg",
+      "imageCredit": "The Boeing Model 299 after its crash, 1935. U.S. Air Force, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "طائرة أكبر من أن يقودها رجل",
+          "body": "في 1935 تحطمت قاذفة بوينغ الجديدة في رحلة تجريبية لأن طيارًا خبيرًا نسي تحرير قفل واحد. وقالت صحيفة إنها أكبر من أن يقودها رجل واحد. لم يطلب الطيارون تدريبًا أطول، بل كتبوا قائمة قصيرة للإقلاع والطيران والهبوط. وطارت الطائرة، التي صارت B-17، نحو 1.8 مليون ميل دون حادث خطير. جرّب: اكتب خمسة أسطر للمهمة التي يكلّفك فيها السهو الصغير أكثر.",
+          "book": "بيان قائمة المراجعة",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "طيارة كتر من واحد يسوقها",
+          "body": "ف1935 الطيارة الجديدة د بوينغ طاحت فرحلة تجريبية، حيت طيّار خبير نسى يحل قفل واحد. واحد الجريدة قالت هادي طيارة كتر من جهد راجل واحد. الطيارين ما طلبوش تدريب طول: كتبو ليستة قصيرة للإقلاع والطيران والنزول. والطيارة، اللي ولات من بعد B-17، طارت 1.8 مليون ميل بلا كسيدة خطيرة. جرّب: كتب خمسة د السطور للخدمة اللي فيها السهوة الصغيرة كتخسرك بزاف."
+        }
+      }
+    },
+    {
+      "id": "gawande-five-steps",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Five steps everyone already knew",
+      "body": "At Johns Hopkins, the doctor Peter Pronovost wrote down five plain steps for placing a line in a vein, such as washing hands and cleaning the skin. Everyone knew them, yet in over a third of cases one was skipped. Then nurses were given the power to stop a doctor who missed a step. In a year, infections at ten days fell from 11 percent to zero. Try: give someone at work or at home real permission to stop you when you skip a step.",
+      "book": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "year": "2009",
+      "translations": {
+        "ar": {
+          "title": "خمس خطوات يعرفها الجميع",
+          "body": "في مستشفى جونز هوبكنز كتب الطبيب بيتر برونوفوست خمس خطوات بسيطة لتركيب قسطرة في الوريد، كغسل اليدين وتعقيم الجلد. كان الجميع يعرفها، ومع ذلك أُغفلت خطوة في أكثر من ثلث الحالات. ثم أُعطيت الممرضات سلطة إيقاف الطبيب إذا نسي خطوة، فانخفضت عدوى الأيام العشرة خلال سنة من 11% إلى صفر. جرّب: امنح شخصًا في عملك أو بيتك إذنًا حقيقيًا بأن يوقفك إذا تجاوزت خطوة.",
+          "book": "بيان قائمة المراجعة",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "خمسة د الخطوات كلشي عارفهم",
+          "body": "فسبيطار جونز هوبكنز، الطبيب بيتر برونوفوست كتب خمسة د الخطوات ساهلين باش يديرو قسطرة فالعرق، بحال غسل اليدين وتنقية الجلد. كلشي كان عارفهم، ولكن فكتر من الثلث د الحالات كانت شي خطوة كتنسى. من بعد عطاو للممرضات الحق يوقفو الطبيب إلا نسى خطوة. فعام، التعفنات د عشرة أيام هبطو من 11% لصفر. جرّب: عطي لشي واحد فالخدمة ولا الدار الإذن بصح يوقفك ملي تنقّز شي خطوة."
+        }
+      }
+    },
+    {
+      "id": "gawande-say-your-name",
+      "category": "people",
+      "lang": "en",
+      "title": "Say your names before you start",
+      "body": "Gawande noticed that people who operate together often don't know each other's names. So one line of the surgical checklist asks everyone to give their name and role before the first cut. It takes seconds. Staff who have spoken once are more likely to speak up later when they see a problem; researchers call it an activation phenomenon. Try: open your next meeting or family project by having each person say one sentence, the quietest first.",
+      "book": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "year": "2009",
+      "translations": {
+        "ar": {
+          "title": "قولوا أسماءكم قبل البدء",
+          "body": "لاحظ غواندي أن من يُجرون العملية معًا كثيرًا ما يجهل بعضهم أسماء بعض. لذلك يطلب سطر في قائمة الجراحة أن يذكر كل واحد اسمه ودوره قبل أول شق. لا يستغرق ذلك إلا ثواني، ومن تكلم مرة يسهل عليه أن ينبّه لاحقًا إذا رأى مشكلة، ويسميه الباحثون «ظاهرة التنشيط». جرّب: افتتح اجتماعك القادم أو مشروعكم العائلي بجملة من كل واحد، وابدأ بأهدئهم.",
+          "book": "بيان قائمة المراجعة",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "قولو سمياتكم قبل ما تبداو",
+          "body": "غواندي لاحظ أن الناس اللي كيديرو العملية مجموعين بزاف د المرات ما عارفينش سميات بعضياتهم. داكشي علاش كاين سطر فليستة الجراحة كيطلب من كل واحد يقول سميتو ودورو قبل أول شق. كتاخد غير ثواني. واللي هضر مرة كيسهال عليه يهضر من بعد ملي يشوف شي مشكل، والباحثين كيسميوها «ظاهرة التنشيط». جرّب: بدا الاجتماع الجاي ولا شي مشروع عائلي بجملة من كل واحد، وبدا باللي ساكت كتر."
+        }
+      }
+    },
+    {
+      "id": "gawande-good-checklist",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Keep only the killer items",
+      "body": "A bad checklist is long, vague and written at a desk. From the people who write them for pilots, Gawande learned what makes a good one: a clear moment to stop, roughly five to nine items, simple words, and only the steps that are dangerous to skip yet get skipped. You either do the work and then confirm, or read each line and do it. Then test it: the first version always fails. Try: cut your longest to-do list to its five killer items.",
+      "book": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "year": "2009",
+      "translations": {
+        "ar": {
+          "title": "أبقِ البنود القاتلة فقط",
+          "body": "القائمة السيئة طويلة غامضة كُتبت على مكتب. وتعلّم غواندي ممن يكتبونها للطيارين صفات الجيدة: لحظة توقف واضحة، ونحو خمسة إلى تسعة بنود، وكلمات بسيطة، ولا يبقى فيها إلا ما يخطر إغفاله ويُغفل مع ذلك. فإما أن تعمل ثم تتأكد، وإما أن تقرأ كل سطر وتنفذه. ثم جرّبها، فالنسخة الأولى تفشل دائمًا. جرّب: اختصر أطول قائمة مهام لديك إلى بنودها الخمسة القاتلة.",
+          "book": "بيان قائمة المراجعة",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "خلي غير البنود القاتلين",
+          "body": "الليستة الخايبة طويلة ومضبّبة ومكتوبة فالبيرو. غواندي تعلّم من اللي كيكتبوهم للطيارين شنو كيدير وحدة مزيانة: وقت واضح باش توقف، تقريبًا من خمسة لتسعة د البنود، كلمات ساهلين، وغير الخطوات اللي خطير تنساهم وكيتنساو. يا إما كتخدم ومن بعد كتأكد، يا إما كتقرا كل سطر وكتديرو. ومن بعد جرّبها، حيت النسخة اللولة ديما كتفشل. جرّب: قطّع أطول ليستة عندك وخلي غير خمسة د البنود القاتلين."
+        }
+      }
     }
   ],
   "paths": [
@@ -7451,7 +8255,8 @@
         "silentspring-town-without-birds",
         "silentspring-clear-lake",
         "silentspring-resistance",
-        "silentspring-other-road"
+        "silentspring-other-road",
+        "sobel-time-is-place"
       ]
     },
     {
@@ -7491,7 +8296,9 @@
         "ibnbattuta-maldives",
         "ibnbattuta-china-safety",
         "macgregor-kilwa-sherds",
-        "macgregor-suleiman-tughra"
+        "macgregor-suleiman-tughra",
+        "usama-lost-library",
+        "usama-frankish-medicine"
       ]
     },
     {
@@ -7523,7 +8330,14 @@
         "norman-doors",
         "norman-stove-mapping",
         "norman-slips-mistakes",
-        "norman-dont-blame-user"
+        "norman-dont-blame-user",
+        "berger-painting-travels",
+        "berger-caption-changes",
+        "berger-oil-owning",
+        "berger-publicity-envy",
+        "tanizaki-paper",
+        "tanizaki-soup-bowl",
+        "tanizaki-gold-in-dark"
       ]
     },
     {
@@ -7552,7 +8366,11 @@
         "plato-cave",
         "postman-huxley",
         "orwell-newspeak",
-        "shallows"
+        "shallows",
+        "berger-caption-changes",
+        "berger-publicity-envy",
+        "meyer-late-for-whom",
+        "sobel-own-defects"
       ]
     },
     {
@@ -7587,7 +8405,11 @@
         "polya-easier-problem",
         "polya-look-back",
         "hamming-open-door",
-        "hamming-great-thoughts-friday"
+        "hamming-great-thoughts-friday",
+        "ibnjamaa-learn-from-junior",
+        "ibnjamaa-i-dont-know",
+        "ibnjamaa-hours",
+        "ibnjamaa-borrowed-book"
       ]
     },
     {
@@ -7693,7 +8515,12 @@
         "reilly-good-decisions",
         "rumelt-kernel",
         "goldratt-bottleneck",
-        "mawardi-mashwara"
+        "mawardi-mashwara",
+        "meyer-negative-feedback",
+        "meyer-why-or-how",
+        "gawande-five-steps",
+        "gawande-say-your-name",
+        "gawande-good-checklist"
       ]
     },
     {
@@ -7731,7 +8558,11 @@
         "mawardi-mashwara",
         "mawardi-kitman-sirr",
         "ibnhazm-beyond-the-lion",
-        "ibnhazm-cure-for-vanity"
+        "ibnhazm-cure-for-vanity",
+        "ibnjamaa-learn-from-junior",
+        "ibnjamaa-i-dont-know",
+        "ibnjamaa-hours",
+        "ibnjamaa-borrowed-book"
       ]
     },
     {
@@ -7799,7 +8630,8 @@
         "builttolast-clock-building",
         "tuchman-schlieffen-right-wing",
         "tuchman-tannenberg-radio",
-        "hamming-important-problems"
+        "hamming-important-problems",
+        "gawande-too-much-airplane"
       ]
     },
     {
@@ -7835,7 +8667,11 @@
         "gettingtoyes-interests",
         "sacks-presidents-speech",
         "achebe-proverbs-palm-oil",
-        "achebe-mother-is-supreme"
+        "achebe-mother-is-supreme",
+        "meyer-low-high-context",
+        "meyer-negative-feedback",
+        "meyer-two-trusts",
+        "meyer-late-for-whom"
       ]
     },
     {
@@ -7925,7 +8761,8 @@
         "tuchman-plan-17-offensive",
         "tuchman-tannenberg-radio",
         "tuchman-guns-of-august",
-        "achebe-one-paragraph"
+        "achebe-one-paragraph",
+        "usama-frankish-medicine"
       ]
     },
     {
@@ -7957,7 +8794,64 @@
         "wazzan-fez-hospital",
         "wazzan-timbuktu-books",
         "wazzan-timbuktu-salt",
-        "wazzan-bird-two-homes"
+        "wazzan-bird-two-homes",
+        "sobel-time-is-place"
+      ]
+    },
+    {
+      "id": "nature-up-close",
+      "title": "Nature up close",
+      "subtitle": "From a candle on your table to the senses of moles and birds",
+      "translations": {
+        "ar": {
+          "title": "الطبيعة عن قرب",
+          "subtitle": "من شمعة على طاولتك إلى حواس الخُلد والطيور"
+        },
+        "dr": {
+          "title": "الطبيعة من قريب",
+          "subtitle": "من شمعة فوق الطبلة حتى للحواس د الطوبّة والطيور"
+        }
+      },
+      "cards": [
+        "faraday-candle-cup",
+        "faraday-relight-smoke",
+        "faraday-bright-soot",
+        "faraday-breath-candle",
+        "yong-umwelt",
+        "yong-dog-walk",
+        "yong-star-nose",
+        "yong-sensory-pollution",
+        "silentspring-town-without-birds",
+        "silentspring-clear-lake",
+        "silentspring-resistance",
+        "silentspring-other-road"
+      ]
+    },
+    {
+      "id": "inventors-and-makers",
+      "title": "Inventors and makers",
+      "subtitle": "How stubborn people built clocks, tools and alphabets that worked",
+      "translations": {
+        "ar": {
+          "title": "المخترعون والصنّاع",
+          "subtitle": "كيف صنع أناس مثابرون ساعات وأدوات وحروفًا نجحت"
+        },
+        "dr": {
+          "title": "المخترعين والصنايعية",
+          "subtitle": "كيفاش ناس عنادين صاوبو مكانات وأدوات وحروف خدّامين"
+        }
+      },
+      "cards": [
+        "jazari-elephant-clock",
+        "jazari-knowledge-and-practice",
+        "zahrawi-tasrif",
+        "sobel-time-is-place",
+        "sobel-wooden-clock",
+        "sobel-own-defects",
+        "sobel-small-watch",
+        "petzold-braille",
+        "petzold-relay",
+        "gawande-too-much-airplane"
       ]
     }
   ]
