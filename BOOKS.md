@@ -28,6 +28,11 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Invention of Nature | Andrea Wulf | 2015 | book | Alexander von Humboldt and the idea of nature as one web; Royal Society prize winner 2016 | next |
 | When Trees Testify | Beronda L. Montgomery | 2026 | book | A plant scientist reads history through trees; on Smithsonian's best science books of 2026 | next |
 | كتاب الحيوان | الجاحظ | 9th c. | book | Animals watched with curiosity, wit and doubt | next |
+| Our Brains, Our Selves | Masud Husain | 2025 | book | What a neurologist's patients show about the self; Royal Society prize winner 2025 | next |
+| Vanished | Sadiah Qureshi | 2025 | book | How people came to understand extinction; Royal Society shortlist 2025 | next |
+| Ends of the Earth | Neil Shubin | 2025 | book | What the polar regions teach about life and the planet; Royal Society shortlist 2025 | next |
+| The Secret Lives of Numbers | Kate Kitagawa & Timothy Revell | 2023 | book | A world history of mathematics and its forgotten makers; British Academy shortlist 2024 | next |
+| A City on Mars | Kelly & Zach Weinersmith | 2023 | book | The hard questions about living in space; Royal Society prize winner 2024 | next |
 
 ## culture
 
@@ -48,6 +53,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Timeless Way of Building | Christopher Alexander | 1979 | book | Why some places feel alive | next |
 | So Long a Letter | Mariama Bâ | 1979 | book | A Senegalese widow writes to her friend; first Noma Award | next |
 | بين القصرين | نجيب محفوظ | 1956 | book | A Cairo family between home and revolution, first of the Cairo Trilogy | next |
+| Language City | Ross Perlin | 2024 | book | Endangered languages alive in one city; British Academy prize winner 2024 | next |
+| Papyrus | Irene Vallejo | 2019 | book | How books were invented and saved in the ancient world | next |
+| Kingdom of Characters | Jing Tsu | 2022 | book | How Chinese writing was fitted to typewriters, telegraphs and computers | next |
 
 ## islam
 
@@ -55,7 +63,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 |---|---|---|---|---|---|
 | الرد على المنطقيين | ابن تيمية | 14th c. | book | A scholar tests the limits of Greek logic | next |
 | الآثار الباقية عن القرون الخالية | أبو الريحان البيروني | 11th c. | book | Comparing the calendars of nations with a scientist's care | next |
-| بداية المجتهد ونهاية المقتصد | ابن رشد | 12th c. | book | Why great jurists differ, explained fairly | next |
+| بداية المجتهد ونهاية المقتصد | ابن رشد | 12th c. | book | Why great jurists differ, explained fairly | started (4 cards) |
 | مقاصد الشريعة الإسلامية | محمد الطاهر بن عاشور | 1946 | book | A Tunisian master on the purposes of the law | next |
 | الأدب المفرد | الإمام البخاري | 9th c. | book | Manners with parents, neighbours and guests | next |
 | جامع بيان العلم وفضله | ابن عبد البر | 11th c. | book | An Andalusian classic on seeking and carrying knowledge | next |
@@ -84,6 +92,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Open Veins of Latin America | Eduardo Galeano | 1971 | book | Five centuries of a continent's resources, by a Uruguayan writer | next |
 | فتوح البلدان | البلاذري | 9th c. | book | How cities and lands joined the early Islamic state | next |
 | وفيات الأعيان | ابن خلكان | 13th c. | book | Hundreds of short lives of remarkable people | next |
+| The Forbidden Garden of Leningrad | Simon Parkin | 2024 | book | Botanists who guarded a seed bank while the city starved; Royal Society shortlist 2025 | next |
 
 ## money
 
@@ -91,13 +100,13 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 |---|---|---|---|---|---|
 | Poor Economics | Abhijit V. Banerjee & Esther Duflo | 2011 | book | What experiments reveal about how poor families choose | started (4 cards) |
 | Debt: The First 5,000 Years | David Graeber | 2011 | book | Where debt and money come from; interest needs a note | next |
-| Development as Freedom | Amartya Sen | 1999 | book | Wealth as what people are able to do and be | next |
+| Development as Freedom | Amartya Sen | 1999 | book | Wealth as what people are able to do and be | started (4 cards) |
 | Small Is Beautiful | E. F. Schumacher | 1973 | book | Economics at a human scale | next |
 | The Mystery of Capital | Hernando de Soto | 2000 | book | A Peruvian economist on property papers and poverty; loans need a note | next |
 | الخراج | أبو يوسف | 8th c. | book | Fair taxes explained to a caliph | next |
 | الأموال | أبو عبيد القاسم بن سلام | 9th c. | book | Public money in early Islam | next |
 | Shoe Dog | Phil Knight | 2016 | book | How close a famous company came to failing; loans need a note | next |
-| The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | next |
+| The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | started (4 cards) |
 | Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | next |
 
 ## family
@@ -112,6 +121,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Dreams of Trespass | Fatima Mernissi | 1994 | book | A girlhood in Fez, told by a Moroccan sociologist | next |
 | Brain Rules for Baby | John Medina | 2010 | book | What brain science says about the first years | next |
 | The Anxious Generation | Jonathan Haidt | 2024 | book | From play-based to phone-based childhood, and the way back | next |
+| Hunt, Gather, Parent | Michaeleen Doucleff | 2021 | book | What Maya, Inuit and Hadza families can teach about helpful children | next |
 
 ## people
 
@@ -122,10 +132,11 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Give and Take | Adam Grant | 2013 | book | When generosity helps you and when it burns you out | next |
 | Letters from a Stoic | Seneca | 1st c. | letters | Short letters on friendship, time and anger | next |
 | روضة العقلاء ونزهة الفضلاء | ابن حبان البستي | 10th c. | book | Manners and friendship from a hadith scholar | next |
-| الأدب الكبير | ابن المقفع | 8th c. | book | How to be with rulers, friends and rivals | next |
+| الأدب الكبير | ابن المقفع | 8th c. | book | How to be with rulers, friends and rivals | started (4 cards) |
 | The Presentation of Self in Everyday Life | Erving Goffman | 1956 | book | Daily life seen as a stage | next |
 | تهذيب الأخلاق | مسكويه | 11th c. | book | How character is trained, with chapters on friendship and justice | next |
 | The Culture Map | Erin Meyer | 2014 | book | Why teams from different countries misread each other | started (5 cards) |
+| The Art of Gathering | Priya Parker | 2018 | book | How to make meetings and meals matter | next |
 
 ## mind
 
@@ -138,7 +149,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | On the Shortness of Life | Seneca | 1st c. | essay | Life is long if you know how to use it | next |
 | Superforecasting | Philip E. Tetlock & Dan Gardner | 2015 | book | Habits of people who predict well | next |
 | Exercised | Daniel E. Lieberman | 2020 | book | Why we avoid exercise and what to do | next |
-| قيمة الزمن عند العلماء | عبد الفتاح أبو غدة | 1984 | book | How scholars guarded their hours | next |
+| قيمة الزمن عند العلماء | عبد الفتاح أبو غدة | 1984 | book | How scholars guarded their hours | started (4 cards) |
 
 ## strategy
 
@@ -147,19 +158,23 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Checklist Manifesto | Atul Gawande | 2009 | book | How a simple list saves lives in complex work | started (4 cards) |
 | On War | Carl von Clausewitz | 1832 | book | Friction, uncertainty and the aim behind the fight | next |
 | Seeing Like a State | James C. Scott | 1998 | book | Why neat grand plans fail | next |
-| Endurance | Alfred Lansing | 1959 | book | Shackleton's leadership on the ice | next |
+| Endurance | Alfred Lansing | 1959 | book | Shackleton's leadership on the ice | started (5 cards) |
 | Team of Teams | Stanley McChrystal | 2015 | book | Making a big organisation move fast | next |
 | سراج الملوك | أبو بكر الطرطوشي | 12th c. | book | An Andalusian scholar's advice to rulers | next |
-| Thinking in Systems | Donella H. Meadows | 2008 | book | See loops and delays instead of events | next |
+| Thinking in Systems | Donella H. Meadows | 2008 | book | See loops and delays instead of events | started (4 cards) |
+| The Evolution of Cooperation | Robert Axelrod | 1984 | book | When working together beats fighting, tested by a computer tournament | next |
+| The Fifth Discipline | Peter M. Senge | 1990 | book | How an organisation keeps learning | next |
 
 ## tech
 
 | Title | Author | Year | Kind | Why it is worth it | Status |
 |---|---|---|---|---|---|
-| Computing Machinery and Intelligence | Alan Turing | 1950 | paper | The question 'can machines think?' made testable | next |
+| Computing Machinery and Intelligence | Alan Turing | 1950 | paper | The question 'can machines think?' made testable | started (4 cards) |
 | As We May Think | Vannevar Bush | 1945 | essay | The web imagined before computers | next |
 | No Silver Bullet | Fred Brooks | 1986 | paper | Why software has no miracle cure | next |
 | The Soul of a New Machine | Tracy Kidder | 1981 | book | A team building a computer against the clock | next |
 | The Innovators | Walter Isaacson | 2014 | book | The digital age built by teams | next |
 | Chip War | Chris Miller | 2022 | book | How chips became the world's key resource | next |
 | Programming Pearls | Jon Bentley | 1986 | book | Small problems solved with thought first | next |
+| Your Life Is Manufactured | Tim Minshall | 2025 | book | How everyday things are really made; Royal Society shortlist 2025 | next |
+| The Thinking Machine | Stephen Witt | 2025 | book | How a graphics chip maker came to power AI; FT Business Book of the Year 2025 | next |

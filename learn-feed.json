@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-23",
+  "version": 17,
+  "updatedAt": "2026-12-24",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -8214,6 +8214,808 @@
           "body": "الليستة الخايبة طويلة ومضبّبة ومكتوبة فالبيرو. غواندي تعلّم من اللي كيكتبوهم للطيارين شنو كيدير وحدة مزيانة: وقت واضح باش توقف، تقريبًا من خمسة لتسعة د البنود، كلمات ساهلين، وغير الخطوات اللي خطير تنساهم وكيتنساو. يا إما كتخدم ومن بعد كتأكد، يا إما كتقرا كل سطر وكتديرو. ومن بعد جرّبها، حيت النسخة اللولة ديما كتفشل. جرّب: قطّع أطول ليستة عندك وخلي غير خمسة د البنود القاتلين."
         }
       }
+    },
+    {
+      "id": "lansing-crushed-ship",
+      "category": "history",
+      "lang": "en",
+      "title": "Ten months in the ice",
+      "body": "In January 1915 the pack ice closed around Shackleton's ship, one day's sail from Antarctica. It never let go. The crew spent the dark winter aboard, racing dogs, singing and keeping regular hours, until the pressure of the ice crushed the ship in October. They stepped out onto the floe, 28 men with three small boats. Lansing shows that routine, not heroics, carried them that far. Try: when a plan gets stuck, fix three daily habits first.",
+      "book": "Endurance",
+      "author": "Alfred Lansing",
+      "year": "1959",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/StateLibQld_1_242813_Frank_Hurley%27s_photograph_of_the_Endurance_being_crushed_by_the_ice_in_Antarctica%2C_1915.jpg/500px-StateLibQld_1_242813_Frank_Hurley%27s_photograph_of_the_Endurance_being_crushed_by_the_ice_in_Antarctica%2C_1915.jpg",
+      "imageCredit": "The Endurance crushed by the ice, 1915, photo by Frank Hurley, State Library of Queensland, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "عشرة أشهر في الجليد",
+          "body": "في يناير 1915 أطبق الجليد على سفينة شاكلتون وهي على مسيرة يوم من القارة القطبية الجنوبية، ولم يتركها. قضى الطاقم الشتاء المظلم على متنها بين سباق الكلاب والغناء ومواعيد منتظمة، حتى سحقها ضغط الجليد في أكتوبر. فنزلوا إلى الجليد، 28 رجلًا وثلاثة قوارب صغيرة. ويبيّن لانسنغ أن النظام اليومي، لا البطولات، هو ما أوصلهم إلى هناك. جرّب: إذا تعطلت خطتك فثبّت أولًا ثلاث عادات يومية.",
+          "book": "التحمّل",
+          "author": "ألفريد لانسنغ"
+        },
+        "dr": {
+          "title": "عشر شهور وسط الثلج",
+          "body": "فيناير 1915 الثلج سدّ على الباخرة د شاكلتون، وباقي ليها غير نهار باش توصل للقطب الجنوبي. وما طلقهاش. الرجال دوّزو الشتا المظلمة فيها: سباق د الكلاب، غنا، ووقت مضبوط لكل حاجة، حتى هرّسها الثلج فأكتوبر. نزلو فوق الثلج، 28 راجل وثلاثة د الفلايك صغار. لانسنغ كيبيّن بلي النظام د كل نهار، ماشي البطولة، هو اللي وصّلهم. جرّب: إلا حبسات ليك شي خطة، ثبّت هي اللولة ثلاثة د العادات د كل نهار."
+        }
+      }
+    },
+    {
+      "id": "lansing-gold-and-banjo",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Drop the gold, keep the banjo",
+      "body": "With the ship lost, every man had to cut his belongings to about two pounds. Shackleton went first: he dropped his gold watch and a handful of gold coins on the snow. Yet he made Hussey keep his heavy banjo, because the men would need music. What is valuable had changed: gold could not help them, and morale could. Try: ask what in your current project is gold to drop, and what is the banjo to keep.",
+      "book": "Endurance",
+      "author": "Alfred Lansing",
+      "year": "1959",
+      "translations": {
+        "ar": {
+          "title": "ارمِ الذهب واحتفظ بالبانجو",
+          "body": "بعد ضياع السفينة، كان على كل رجل أن يكتفي بنحو كيلوغرام واحد من متاعه. بدأ شاكلتون بنفسه، فألقى على الثلج ساعته الذهبية وحفنة من النقود الذهبية. لكنه ألزم هاسي بالاحتفاظ بآلة البانجو الثقيلة، لأن الرجال سيحتاجون إلى الموسيقى. لقد تغيّر معنى القيمة: الذهب لا ينفعهم، والروح المعنوية تنفعهم. جرّب: اسأل في مشروعك الحالي: ما الذهب الذي يُرمى، وما البانجو الذي يبقى؟",
+          "book": "التحمّل",
+          "author": "ألفريد لانسنغ"
+        },
+        "dr": {
+          "title": "لوح الدهب وخلي البانجو",
+          "body": "ملي مشات الباخرة، كل واحد خاصو يبقى غير بشي كيلو د الحوايج. شاكلتون بدا براسو: لاح فالثلج المكانة د الدهب وحفنة د الفلوس د الدهب. ولكن قال لهاسي خاصك تهز معاك البانجو واخا تقيل، حيت الرجال غادي يحتاجو الموسيقى. القيمة تبدلات: الدهب ما ينفعهم فوالو، والمعنويات كتنفع. جرّب: سوّل راسك فالمشروع اللي خدام فيه، شنو هو الدهب اللي خاصو يتلاح وشنو هو البانجو اللي خاصو يبقى؟"
+        }
+      }
+    },
+    {
+      "id": "lansing-tent-one",
+      "category": "people",
+      "lang": "en",
+      "title": "Keep the difficult ones close",
+      "body": "When the men moved into tents on the ice, Shackleton chose the places carefully. He took Hurley, the proud photographer, into his own tent. It flattered Hurley, and it also kept him from gathering unhappy men around him. Later he put two likely troublemakers in his own boat. He didn't punish or shame them; he gave them attention. Try: this week, spend ten unhurried minutes with the person in your team you'd rather avoid.",
+      "book": "Endurance",
+      "author": "Alfred Lansing",
+      "year": "1959",
+      "translations": {
+        "ar": {
+          "title": "قرّب إليك أصحاب الطباع الصعبة",
+          "body": "لما انتقل الرجال إلى الخيام فوق الجليد، وزّع شاكلتون الأماكن بعناية. ضمّ المصور هيرلي، وكان شديد الاعتداد بنفسه، إلى خيمته. أرضاه ذلك، ومنعه أيضًا من جمع الساخطين حوله. ثم أخذ لاحقًا في قاربه رجلين يُخشى أن يثيرا المتاعب. لم يعاقبهم ولم يُحرجهم، بل أعطاهم اهتمامه. جرّب: اقضِ هذا الأسبوع عشر دقائق هادئة مع من تفضّل تجنبه في فريقك.",
+          "book": "التحمّل",
+          "author": "ألفريد لانسنغ"
+        },
+        "dr": {
+          "title": "قرّب ليك الناس الصعاب",
+          "body": "ملي الرجال سكنو فالخيام فوق الثلج، شاكلتون فرّق البلايص بالحساب. دّا هيرلي، المصور اللي كان شايف راسو، للخيمة ديالو. هاد الشي عجب هيرلي، وفنفس الوقت ما خلاهش يجمع عليه اللي مقلقين. ومن بعد دّا معاه فالفلوكة ديالو جوج اللي يقدرو يديرو المشاكل. ما عاقبهمش وما حشّمهمش، عطاهم الاهتمام. جرّب: هاد السيمانة، گلس عشرة دقايق بلا زربة مع الواحد اللي كتهرب منو فالفريق."
+        }
+      }
+    },
+    {
+      "id": "lansing-james-caird",
+      "category": "history",
+      "lang": "en",
+      "title": "800 miles in an open boat",
+      "body": "From Elephant Island, Shackleton and five men sailed for South Georgia in the James Caird, a boat about seven metres long. The carpenter raised its sides and covered it with scraps of wood and canvas. For some two weeks Worsley steered through the world's roughest sea with only a few glimpses of the sun to measure by. They hit an island that was a speck on the chart. Try: find Elephant Island and South Georgia on a map tonight.",
+      "book": "Endurance",
+      "author": "Alfred Lansing",
+      "year": "1959",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/LaunchingTheJamesCaird2.jpg/960px-LaunchingTheJamesCaird2.jpg",
+      "imageCredit": "Launch of the James Caird from Elephant Island, 24 April 1916, probably by Frank Hurley, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "800 ميل في قارب صغير",
+          "body": "من جزيرة الفيل أبحر شاكلتون وخمسة رجال نحو جورجيا الجنوبية في «جيمس كيرد»، وهو قارب طوله نحو سبعة أمتار. رفع النجار جوانبه وغطّاه ببقايا الخشب والقماش. ونحو أسبوعين قاد وورسلي الطريق في أعنف بحار العالم، ولم ير الشمس ليقيس بها إلا مرات قليلة. ومع ذلك بلغوا جزيرة هي نقطة على الخريطة. جرّب: ابحث الليلة عن جزيرة الفيل وجورجيا الجنوبية على الخريطة.",
+          "book": "التحمّل",
+          "author": "ألفريد لانسنغ"
+        },
+        "dr": {
+          "title": "800 ميل ففلوكة",
+          "body": "من جزيرة الفيل، شاكلتون وخمسة د الرجال خرجو لجورجيا الجنوبية ف«جيمس كيرد»، فلوكة فيها شي سبعة ميترو. النجار علّى ليها الجناب وغطّاها بشي بقايا د العواد والثوب. تقريبًا سيمانتين وورسلي كيوجّه وسط أصعب بحر فالدنيا، والشمس اللي كيقيس بيها ما شافها غير شي مرات قلال. وواخا هكاك وصلو لجزيرة قد النقطة فالخريطة. جرّب: قلّب هاد الليلة على جزيرة الفيل وجورجيا الجنوبية فالخريطة."
+        }
+      }
+    },
+    {
+      "id": "lansing-boss-may-come",
+      "category": "people",
+      "lang": "en",
+      "title": "Pack your bags, he may come today",
+      "body": "Twenty-two men waited on Elephant Island under two upturned boats, with no way to know if help was coming. Frank Wild, left in charge, had them roll up their sleeping bags each morning: the Boss might come today. Three rescue attempts failed because of the ice. On 30 August 1916 the fourth, a small Chilean ship, got through. All 22 were alive. Hope there was a daily task. Try: turn one long wait into a small act you repeat each morning.",
+      "book": "Endurance",
+      "author": "Alfred Lansing",
+      "year": "1959",
+      "translations": {
+        "ar": {
+          "title": "اجمعوا أمتعتكم فقد يأتي اليوم",
+          "body": "انتظر اثنان وعشرون رجلًا في جزيرة الفيل تحت قاربين مقلوبين، ولا يعلمون هل ستأتي النجدة. وكان فرانك وايلد، المسؤول عنهم، يأمرهم كل صباح بطيّ أكياس النوم، فقد يصل القائد اليوم. فشلت ثلاث محاولات إنقاذ بسبب الجليد، ثم وصلت الرابعة، وهي سفينة تشيلية صغيرة، في 30 أغسطس 1916. وكانوا جميعًا أحياء. كان الأمل عندهم عملًا يوميًّا. جرّب: حوّل انتظارًا طويلًا إلى فعل صغير تكرره كل صباح.",
+          "book": "التحمّل",
+          "author": "ألفريد لانسنغ"
+        },
+        "dr": {
+          "title": "جمعو حوايجكم، يقدر يجي اليوم",
+          "body": "22 راجل بقاو كيتسناو فجزيرة الفيل تحت جوج فلايك مقلوبين، وما عارفينش واش شي حد غادي يجي. فرانك وايلد، اللي كان مكلف بيهم، كان كل صباح كيقول ليهم يطويو فراش النعاس، حيت القايد يقدر يجي اليوم. ثلاثة د المحاولات فشلو بسباب الثلج، والرابعة، باخرة صغيرة من الشيلي، وصلات ف30 غشت 1916. كلهم كانو حيين. الأمل كان خدمة د كل نهار. جرّب: إلا كنتي كتسنى شي حاجة طويلة، دير حاجة صغيرة كل صباح على ودها."
+        }
+      }
+    },
+    {
+      "id": "meadows-bathtub",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Your life is a bathtub",
+      "body": "Meadows begins with a bathtub. The water in it is a stock; the tap and the drain are flows. A stock changes slowly even when the flows change at once, so there is always a delay. And you can raise the level in two ways: open the tap or close the drain. We usually think only of the tap. It works for savings, trust, energy or a team's skills. Try: choose one stock you care about and write its tap and its drain.",
+      "book": "Thinking in Systems",
+      "author": "Donella H. Meadows",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "حياتك حوض ماء",
+          "body": "تبدأ ميدوز بحوض الاستحمام. الماء فيه مخزون، والصنبور والمصرف تدفقات. والمخزون يتغير ببطء ولو تغيرت التدفقات فجأة، فهناك دائمًا تأخر. ويمكنك رفع المستوى بطريقتين: أن تفتح الصنبور أو تغلق المصرف، ونحن لا نفكر عادة إلا في الصنبور. وينطبق هذا على المدخرات والثقة والطاقة ومهارات الفريق. جرّب: اختر مخزونًا يهمك واكتب ما يملؤه وما يفرغه.",
+          "book": "التفكير بالأنظمة",
+          "author": "دونيلا ميدوز"
+        },
+        "dr": {
+          "title": "حياتك بحال البانيو",
+          "body": "ميدوز كتبدا بالبانيو. الما اللي فيه هو المخزون، والروبيني والقادوس هما اللي كيدخلو ويخرجو. المخزون كيتبدل بشوية واخا تحل الروبيني دقة وحدة، يعني ديما كاين تعطال. وكاينين جوج طرق باش تعلّي الما: تحل الروبيني ولا تسد القادوس، وحنا غالبًا كنفكرو غير فالروبيني. هكا حتى التوفير والثقة والطاقة ومهارات الفريق. جرّب: ختار مخزون واحد مهم عندك وكتب شنو كيعمرو وشنو كيخويه."
+        }
+      }
+    },
+    {
+      "id": "meadows-car-dealer",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Reacting faster can make it worse",
+      "body": "A car dealer sees sales rise and her stock fall, so she orders more. But cars take time to arrive, and soon she has too many, then too few. To calm the waves she reacts faster, and the swings get much worse. The delay is in the system, so the cure is to correct more gently and wait to see the effect. Try: before your next correction, at work or with your child, ask if the last one has had time to work.",
+      "book": "Thinking in Systems",
+      "author": "Donella H. Meadows",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "ردّ الفعل الأسرع قد يزيد الأمر سوءًا",
+          "body": "ترى صاحبة معرض سيارات أن المبيعات ارتفعت ومخزونها نقص، فتطلب المزيد. لكن السيارات تتأخر، فيصير عندها فائض ثم نقص. ولتهدئة التقلبات تسرّع ردّ فعلها، فتشتد التقلبات كثيرًا. فالتأخر جزء من النظام، والعلاج أن تصحّح برفق وتنتظر حتى ترى الأثر. جرّب: قبل التصحيح القادم، في العمل أو مع طفلك، اسأل: هل أخذ التصحيح السابق وقته ليعمل؟",
+          "book": "التفكير بالأنظمة",
+          "author": "دونيلا ميدوز"
+        },
+        "dr": {
+          "title": "ملي كتزرب تقدر تزيد تخسّرها",
+          "body": "وحدة كتبيع الطوموبيلات شافت البيع طلع والسطوك نقص، وطلبات كثر. ولكن الطوموبيلات كيتعطلو، وفالآخر كيولي عندها بزاف، ومن بعد قليل. باش تهدّن هاد الطلوع والهبوط ولات كتجاوب دغيا، والحالة خسارت كثر. التعطال جاي من النظام براسو، والحل هو تصحّح بشوية وتسنى تشوف النتيجة. جرّب: قبل ما تصحّح شي حاجة، فالخدمة ولا مع ولدك، سوّل: واش التصحيح اللي فات خدا وقتو؟"
+        }
+      }
+    },
+    {
+      "id": "meadows-drift-low-performance",
+      "category": "mind",
+      "lang": "en",
+      "title": "When your standard slowly sinks",
+      "body": "Some systems get worse without anyone deciding it. Meadows calls the trap drift to low performance. Results slip a little, so we lower what we expect; then we work less hard, and results slip again. It is so gradual that nobody is alarmed. Her way out: keep the standard fixed whatever happened last month, or tie it to your best result, not your worst. Try: pick one thing that has slipped and write down its original standard.",
+      "book": "Thinking in Systems",
+      "author": "Donella H. Meadows",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "حين ينخفض معيارك ببطء",
+          "body": "بعض الأنظمة تسوء دون أن يقرر أحد ذلك. تسمي ميدوز هذا الفخ الانزلاق إلى الأداء المنخفض. تتراجع النتائج قليلًا فنخفض توقعاتنا، فنجتهد أقل، فتتراجع النتائج مرة أخرى. ولأنه تدريجي جدًّا لا ينزعج أحد. والمخرج عندها: ثبّت المعيار مهما حدث في الشهر الماضي، أو اربطه بأفضل نتيجة لك لا بأسوئها. جرّب: اختر أمرًا تراجع واكتب معياره الأصلي.",
+          "book": "التفكير بالأنظمة",
+          "author": "دونيلا ميدوز"
+        },
+        "dr": {
+          "title": "ملي المستوى كيهبط بشوية",
+          "body": "كاينين حوايج كيخسارو بلا ما شي حد يقرر. ميدوز كتسمي هاد الفخ الهبوط للمستوى الناقص. النتيجة كتنقص شوية، كنقصو من اللي كنتسناو، كنجتهدو قل، والنتيجة كتزيد تنقص. وحيت كتوقع بشوية بشوية حتى واحد ما كيتخلع. الحل ديالها: خلي المستوى ثابت كيفما كان الشهر اللي فات، ولا ربطو بأحسن نتيجة ديالك ماشي بأخيبها. جرّب: ختار حاجة تراجعات وكتب المستوى اللي كانت فيه فاللول."
+        }
+      }
+    },
+    {
+      "id": "meadows-meter-front-hall",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Put the meter in the front hall",
+      "body": "Meadows tells of identical houses near Amsterdam. In some, the electric meter was in the basement; in others it was in the front hall, where people saw it every day. The houses with the visible meter used about a third less electricity, with no new price and no new rule. A missing piece of information, put where it is seen, can change behaviour. Try: take one number you want to change and put it where you'll see it daily.",
+      "book": "Thinking in Systems",
+      "author": "Donella H. Meadows",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "ضع العدّاد في مدخل البيت",
+          "body": "تحكي ميدوز عن بيوت متطابقة قرب أمستردام. كان عداد الكهرباء في بعضها في القبو، وفي بعضها الآخر في المدخل حيث يراه أهل البيت كل يوم. فاستهلكت بيوت العداد الظاهر نحو ثلث أقل من الكهرباء، دون سعر جديد ولا قانون جديد. فمعلومة غائبة توضع حيث تُرى قد تغيّر السلوك. جرّب: خذ رقمًا تريد تغييره وضعه حيث تراه كل يوم.",
+          "book": "التفكير بالأنظمة",
+          "author": "دونيلا ميدوز"
+        },
+        "dr": {
+          "title": "دير الكونتور فالدخلة د الدار",
+          "body": "ميدوز كتحكي على ديور بحال بحال حدا أمستردام. فشي وحدين الكونتور د الضو كان فالكاڤ، وفوحدين أخرين كان فالدخلة، كيشوفوه كل نهار. الديور اللي الكونتور فيهم باين صرفو تقريبًا الثلث قل د الضو، بلا ثمن جديد وبلا قانون جديد. معلومة ناقصة، ملي كتديرها فين كتبان، تقدر تبدل التصرفات. جرّب: خود رقم بغيتي تبدلو وديرو فبلاصة كتشوفها كل نهار."
+        }
+      }
+    },
+    {
+      "id": "turing-imitation-game",
+      "category": "tech",
+      "lang": "en",
+      "title": "Swap a vague question for a test",
+      "body": "'Can machines think?' Turing found the question too vague to argue about, because nobody agrees on the words. So he replaced it with a game. A judge exchanges typed messages with a person and a machine, both hidden, and must say which is which. Now there is something to try, not just an opinion to defend. Typing keeps looks and voice out of it. Try: take an argument that goes in circles and ask what test would settle it.",
+      "book": "Computing Machinery and Intelligence",
+      "author": "Alan Turing",
+      "year": "1950",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Turing_test_diagram.png/500px-Turing_test_diagram.png",
+      "imageCredit": "Diagram of the Turing test. Juan Alberto Sánchez Margallo, CC BY 2.5, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "بدّل السؤال الغامض باختبار",
+          "body": "«هل تستطيع الآلات أن تفكر؟» رأى تورينغ أن السؤال غامض لا يصلح للنقاش، لأن الناس لا يتفقون على معاني كلماته. فاستبدل به لعبة: حَكَم يتبادل رسائل مكتوبة مع إنسان وآلة، وكلاهما محجوب عنه، وعليه أن يميّز بينهما. فصار لدينا شيء نجرّبه لا رأي ندافع عنه. والكتابة تُبعد أثر الشكل والصوت. جرّب: خذ جدالًا يدور في حلقة واسأل: أي اختبار يحسمه؟",
+          "book": "الآلات الحاسبة والذكاء",
+          "author": "آلان تورينغ"
+        },
+        "dr": {
+          "title": "بدّل السؤال المضبّب بتجربة",
+          "body": "«واش الماكينة تقدر تفكر؟» تورينغ شاف بلي السؤال مضبّب، حيت حتى واحد ما متافق على معنى الكلمات. وبدلو بلعبة: واحد الحَكَم كيتراسل بالكتابة مع بنادم ومع ماكينة، بجوج مخبيين عليه، وخاصو يعرف شكون هو شكون. دابا ولات عندنا حاجة نجربوها، ماشي غير رأي ندافعو عليه. والكتابة كتحيّد الشكل والصوت. جرّب: خود شي نقاش كيدور فبلاصتو وسوّل: أشمن تجربة تقدر تفرقو؟"
+        }
+      }
+    },
+    {
+      "id": "turing-lovelace-surprise",
+      "category": "tech",
+      "lang": "en",
+      "title": "Can a machine surprise you?",
+      "body": "A century before, Ada Lovelace wrote that Babbage's engine could originate nothing: it only does what we know how to order. Turing takes her seriously, then answers from experience: machines surprise him often. We may know every rule and still not see all that follows from them. It is a mistake, he says, to think a fact shows all its consequences at once. Try: write three simple rules for a game with your child and see what surprises you.",
+      "book": "Computing Machinery and Intelligence",
+      "author": "Alan Turing",
+      "year": "1950",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/960px-Ada_Lovelace.jpg",
+      "imageCredit": "Ada Lovelace, painted by Margaret Sarah Carpenter, 1836, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "هل يمكن لآلة أن تفاجئك؟",
+          "body": "قبل ذلك بقرن كتبت آدا لوفليس أن آلة بابج لا تبتكر شيئًا، وإنما تفعل ما نعرف كيف نأمرها به. يأخذ تورينغ كلامها بجد، ثم يجيب من تجربته: الآلات تفاجئه كثيرًا. فقد نعرف كل القواعد ولا نرى كل ما ينتج عنها. والظن أن الحقيقة تكشف نتائجها كلها فورًا خطأ شائع في رأيه. جرّب: ضع مع طفلك ثلاث قواعد بسيطة للعبة وانظر ماذا يفاجئكما.",
+          "book": "الآلات الحاسبة والذكاء",
+          "author": "آلان تورينغ"
+        },
+        "dr": {
+          "title": "واش الماكينة تقدر تفاجئك؟",
+          "body": "قرن قبل، آدا لوفليس كتبات بلي الماكينة د بابج ما كتخترع والو، كتدير غير اللي كنعرفو نأمروها بيه. تورينغ خدا كلامها بالجد، ومن بعد جاوب من التجربة ديالو: الماكينات كيفاجئوه بزاف. نقدرو نعرفو القواعد كاملين وما نشوفوش كل شي اللي كيخرج منهم. واللي كيحساب ليه الحقيقة كتبيّن كل النتائج ديالها فالبلاصة، راه غالط. جرّب: دير مع ولدك ثلاثة د القواعد ساهلين للعبة وشوف شنو غادي يفاجئكم."
+        }
+      }
+    },
+    {
+      "id": "turing-child-machine",
+      "category": "tech",
+      "lang": "en",
+      "title": "Don't build an adult, teach a child",
+      "body": "How would you make a machine that passes his game? Writing an adult mind by hand looked far too long. Turing proposed another road: build something simple, like a child's mind, then educate it, with lessons, rewards and corrections. The teacher, he adds, will often not know exactly what is going on inside the pupil. In 1950 this was close to what we now call machine learning. Try: list one skill you were told and one you were trained into.",
+      "book": "Computing Machinery and Intelligence",
+      "author": "Alan Turing",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "لا تبنِ راشدًا، بل علّم طفلًا",
+          "body": "كيف تصنع آلة تنجح في لعبته؟ كتابة عقل راشد باليد بدت طويلة جدًّا. فاقترح تورينغ طريقًا آخر: ابنِ شيئًا بسيطًا يشبه عقل الطفل، ثم علّمه بالدروس والمكافأة والتصحيح. ويضيف أن المعلم لن يعرف في الغالب ما يجري بالضبط داخل تلميذه. كان هذا سنة 1950 قريبًا مما نسميه اليوم تعلّم الآلة. جرّب: اذكر مهارة شُرحت لك وأخرى اكتسبتها بالتدريب.",
+          "book": "الآلات الحاسبة والذكاء",
+          "author": "آلان تورينغ"
+        },
+        "dr": {
+          "title": "ما تصاوبش واحد كبير، قرّي واحد صغير",
+          "body": "كيفاش تصاوب ماكينة تربح فاللعبة ديالو؟ تكتب عقل د واحد كبير باليد، هادي خدمة طويلة بزاف. تورينغ قترح طريق أخرى: صاوب حاجة بسيطة بحال عقل د الدري الصغير، ومن بعد قرّيها، بالدروس والمكافأة والتصحيح. وزاد قال بلي المعلم غالبًا ما غاديش يعرف بالضبط شنو واقع وسط التلميذ. هاد الشي ف1950، وقريب للي كنسميوه اليوم تعلّم الآلة. جرّب: ذكر حاجة شرحوها ليك وحاجة تعلمتيها بالتدريب."
+        }
+      }
+    },
+    {
+      "id": "turing-useful-guesses",
+      "category": "science",
+      "lang": "en",
+      "title": "A labelled guess is good science",
+      "body": "Turing gives a forecast: in about fifty years, a machine would fool an average judge about 30% of the time after five minutes. Then he admits he has no convincing proof. He rejects the idea that scientists move only from fact to proven fact. A guess does no harm if it is clearly marked as a guess, and it can point to research worth doing. Try: write one prediction for next year, with a date and a percentage.",
+      "book": "Computing Machinery and Intelligence",
+      "author": "Alan Turing",
+      "year": "1950",
+      "translations": {
+        "ar": {
+          "title": "التخمين المُعلَن علمٌ جيد",
+          "body": "يقدّم تورينغ توقعًا: بعد نحو خمسين عامًا ستخدع آلةٌ حَكَمًا عاديًّا في نحو 30% من الحالات بعد خمس دقائق. ثم يعترف بأنه لا يملك دليلًا مقنعًا. ويرفض القول إن العلماء لا ينتقلون إلا من حقيقة إلى حقيقة مثبتة. فالتخمين لا يضر إذا أُعلن بوضوح أنه تخمين، وقد يدل على بحث يستحق الجهد. جرّب: اكتب توقعًا واحدًا للعام القادم بتاريخ ونسبة مئوية.",
+          "book": "الآلات الحاسبة والذكاء",
+          "author": "آلان تورينغ"
+        },
+        "dr": {
+          "title": "التخمين إلا قلتيها راه علم",
+          "body": "تورينغ عطا توقّع: من هنا شي خمسين عام، الماكينة غادي تغلّط حَكَم عادي تقريبًا ف30% د المرات من بعد خمسة دقايق. ومن بعد عترف بلي ما عندوش دليل كيقنع. وما كيقبلش الفكرة بلي العلماء كيمشيو غير من حقيقة لحقيقة مثبتة. التخمين ما فيه ضرر إلا قلتي بوضوح بلي راه تخمين، ويقدر يورّيك فين تبحث. جرّب: كتب توقّع واحد للعام الجاي، بالتاريخ وبالنسبة."
+        }
+      }
+    },
+    {
+      "id": "sen-kader-mia",
+      "category": "money",
+      "lang": "en",
+      "title": "The price of having no choice",
+      "body": "As a boy in Dhaka, Sen saw a man stagger through the gate, stabbed. Kader Mia, a Muslim day labourer, had gone to work in a hostile area during the riots. His wife had begged him not to, but there was no food at home. He died of it. For Sen, this is what poverty is: not only low income, but the loss of the freedom to refuse danger. Try: ask which choice your savings give you that you'd lose without them.",
+      "book": "Development as Freedom",
+      "author": "Amartya Sen",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "ثمن ألا يكون لك خيار",
+          "body": "رأى سِن وهو صبي في دكا رجلًا مطعونًا يترنح داخلًا من الباب. كان قادر ميا عاملًا مسلمًا يعمل باليوم، وقد ذهب إلى العمل في منطقة خطرة أيام الاضطرابات. رجته زوجته ألا يذهب، لكن البيت كان بلا طعام. ومات من ذلك. وهذا هو الفقر عند سِن: ليس قلة الدخل وحدها، بل فقدان الحرية في رفض الخطر. جرّب: اسأل: أي خيار تمنحك إياه مدخراتك وتفقده بدونها؟",
+          "book": "التنمية حرية",
+          "author": "أمارتيا سن"
+        },
+        "dr": {
+          "title": "الثمن ديال ما يكونش عندك الاختيار",
+          "body": "ملي كان سِن دري فدكا، شاف راجل مضروب بالموس داخل كيتمايل من الباب. قادر ميا، خدام مسلم كيخدم بالنهار، مشى يخدم فحومة خطيرة فوقت الفوضى. مراتو رغباتو ما يمشيش، ولكن الدار ما فيها ما يتكال. ومات بسباب هاد الشي. هادا هو الفقر عند سِن: ماشي غير الدخل القليل، حتى الحرية باش تقول لا للخطر كتمشي ليك. جرّب: سوّل راسك، أشمن اختيار كيعطيك التوفير ديالك وبلا بيه ما يبقاش؟"
+        }
+      }
+    },
+    {
+      "id": "sen-richer-shorter-lives",
+      "category": "money",
+      "lang": "en",
+      "title": "Richer on paper, shorter lives",
+      "body": "Sen compares two groups. Black Americans had incomes many times higher than people in Kerala, a poor Indian state, even after adjusting for prices. Yet they had a lower chance of reaching an old age. Health care, schooling and how a society treats people count, not income alone. So measure wealth by what people can actually do and be. Try: judge this year by three things your family became able to do, not by income.",
+      "book": "Development as Freedom",
+      "author": "Amartya Sen",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "أغنى على الورق وأقصر عمرًا",
+          "body": "يقارن سِن بين مجموعتين. كان دخل السود في أمريكا أعلى بمرات كثيرة من دخل أهل كيرالا، وهي ولاية هندية فقيرة، حتى بعد مراعاة فرق الأسعار. ومع ذلك كانت فرصتهم في بلوغ سن متقدمة أقل. فالرعاية الصحية والتعليم ومعاملة المجتمع للناس لها وزنها، لا الدخل وحده. فقِس الغنى بما يستطيع الناس فعله. جرّب: قيّم هذه السنة بثلاثة أمور صارت أسرتك قادرة عليها، لا بالدخل.",
+          "book": "التنمية حرية",
+          "author": "أمارتيا سن"
+        },
+        "dr": {
+          "title": "لاباس عليهم فالورق، والعمر قصير",
+          "body": "سِن قارن بين جوج د الجماعات. الأمريكيين السود كان الدخل ديالهم كثر بمرات من الناس د كيرالا، ولاية فقيرة فالهند، حتى ملي كتحسب فرق الأثمنة. وواخا هكاك، الفرصة باش يوصلو لعمر كبير كانت قل. الصحة والقراية وكيفاش المجتمع كيتعامل مع الناس عندهم وزن، ماشي غير الفلوس. قيس الغنى باللي الناس يقدرو يديروه. جرّب: حسب هاد العام بثلاثة د الحوايج اللي ولات الأسرة ديالك قادرة عليهم، ماشي بالدخل."
+        }
+      }
+    },
+    {
+      "id": "sen-famine-democracy",
+      "category": "history",
+      "lang": "en",
+      "title": "Famines need silence",
+      "body": "Some three million people died in the Bengal famine of 1943, yet Sen found that food supply was not unusually low. Many workers simply could no longer afford it. He then noticed a pattern: no major famine has struck a working democracy with a free press. Where news travels and rulers can lose their seats, they act in time. Bad news is protection. Try: make it easy for someone at home or work to bring you bad news early.",
+      "book": "Development as Freedom",
+      "author": "Amartya Sen",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "المجاعات تحتاج إلى الصمت",
+          "body": "مات نحو ثلاثة ملايين إنسان في مجاعة البنغال سنة 1943، ومع ذلك وجد سِن أن كمية الغذاء لم تكن منخفضة على نحو غير عادي، وإنما عجز كثير من العمال عن شرائه. ثم لاحظ أمرًا متكررًا: لم تقع مجاعة كبرى في ديمقراطية فاعلة ذات صحافة حرة. فحيث تنتشر الأخبار ويمكن أن يخسر الحكام مناصبهم، يتحركون في الوقت المناسب. جرّب: سهّل على من حولك أن يخبروك بالأمر السيئ مبكرًا.",
+          "book": "التنمية حرية",
+          "author": "أمارتيا سن"
+        },
+        "dr": {
+          "title": "المجاعة كتبغي السكات",
+          "body": "تقريبًا ثلاثة د الملاين ماتو فالمجاعة د البنغال ف1943، ولكن سِن لقى بلي الماكلة ما كانتش ناقصة بزاف على العادة. بزاف د الخدامة غير ما بقاوش قادين يشريوها. ومن بعد لاحظ حاجة: حتى مجاعة كبيرة ما وقعات فديمقراطية خدامة وفيها صحافة حرة. فين الخبار كيدور والمسؤول يقدر يخسر بلاصتو، كيتحركو فالوقت. جرّب: خلي اللي معاك فالدار ولا فالخدمة يقدرو يقولو ليك الخبار الخايب بكري."
+        }
+      }
+    },
+    {
+      "id": "sen-mothers-reading",
+      "category": "family",
+      "lang": "en",
+      "title": "A mother who reads saves children",
+      "body": "Why do fewer young children die in some districts of India than in others? Sen reports a study comparing them. Women's literacy made a large difference to child survival; men's literacy and lower poverty did far less. A mother who can read can use health advice, and her voice counts more at home. He sees women as agents who change society, not only as people to be helped. Try: ask the women in your family who taught them to read.",
+      "book": "Development as Freedom",
+      "author": "Amartya Sen",
+      "year": "1999",
+      "translations": {
+        "ar": {
+          "title": "أمٌّ تقرأ تنقذ أطفالًا",
+          "body": "لماذا يموت عدد أقل من صغار الأطفال في بعض مناطق الهند مقارنة بغيرها؟ ينقل سِن دراسة قارنت بينها. كان لتعلّم النساء القراءة أثر كبير في بقاء الأطفال، وكان أثر تعلّم الرجال وتراجع الفقر أقل بكثير. فالأم القارئة تستفيد من النصح الصحي، ويُسمع رأيها أكثر في البيت. وهو يرى النساء فاعلات يغيّرن المجتمع، لا متلقيات للعون فقط. جرّب: اسأل نساء عائلتك: من علّمهن القراءة؟",
+          "book": "التنمية حرية",
+          "author": "أمارتيا سن"
+        },
+        "dr": {
+          "title": "الأم اللي كتقرا كتعتق الدراري",
+          "body": "علاش فشي جهات فالهند كيموتو قل د الدراري الصغار من جهات أخرى؟ سِن جاب دراسة قارنات بيناتهم. القراية د العيالات دارت فرق كبير فحياة الدراري، والقراية د الرجال ونقصان الفقر دارو قل بزاف. الأم اللي كتقرا كتستافد من نصايح الصحة، وكلمتها كتولي مسموعة كثر فالدار. وعندو العيالات هما اللي كيبدلو المجتمع، ماشي غير ناس خاصهم المعاونة. جرّب: سوّل العيالات د العائلة شكون علّمهم يقراو."
+        }
+      }
+    },
+    {
+      "id": "hayek-scattered-knowledge",
+      "category": "money",
+      "lang": "en",
+      "title": "Nobody holds the whole picture",
+      "body": "If one mind knew every need, skill and resource, running an economy would be a calculation. Hayek's point is that this never happens. The knowledge exists only in scattered pieces, incomplete and often contradictory, in the heads of millions of people. So the real problem isn't the calculation. It is how to use knowledge that no one has in full. Try: before a big decision, list three people who each hold a piece you don't.",
+      "book": "The Use of Knowledge in Society",
+      "author": "Friedrich Hayek",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "لا أحد يملك الصورة كاملة",
+          "body": "لو عرف عقل واحد كل الحاجات والمهارات والموارد، لكانت إدارة الاقتصاد مسألة حساب. لكن هايك ينبّه إلى أن هذا لا يحدث أبدًا. فالمعرفة لا توجد إلا قطعًا متفرقة، ناقصة ومتعارضة أحيانًا، في عقول ملايين الناس. فالمشكلة الحقيقية ليست الحساب، بل كيف ننتفع بمعرفة لا يملكها أحد كاملة. جرّب: قبل قرار كبير، اكتب أسماء ثلاثة يملك كل منهم قطعة تنقصك.",
+          "book": "استعمال المعرفة في المجتمع",
+          "author": "فريدريش هايك"
+        },
+        "dr": {
+          "title": "حتى واحد ما عندو الصورة كاملة",
+          "body": "كون شي عقل واحد عارف كاع الحاجيات والحرف والموارد، كون الاقتصاد ولا غير حساب. هايك كيقول بلي هاد الشي عمرو ما كيوقع. المعرفة كاينة غير مشتتة، طراف طراف، ناقصة ومرات متناقضة، فريوس د ملاين د الناس. المشكل الحقيقي ماشي الحساب، هو كيفاش نستافدو من معرفة حتى واحد ما عندو كاملة. جرّب: قبل شي قرار كبير، كتب ثلاثة د الناس كل واحد عندو طرف ناقصك."
+        }
+      }
+    },
+    {
+      "id": "hayek-man-on-the-spot",
+      "category": "money",
+      "lang": "en",
+      "title": "Respect the knowledge of the spot",
+      "body": "We admire scientific knowledge. Hayek defends another kind: knowing this place, at this moment. The shipper who fills ships that would sail half empty, or the agent who knows which house will soon be free, does useful work with facts no expert has. Turned into statistics, such facts lose what made them useful. So decisions should sit close to those who know the spot. Try: ask the person who does the job daily what the report misses.",
+      "book": "The Use of Knowledge in Society",
+      "author": "Friedrich Hayek",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "احترم معرفة من هو في المكان",
+          "body": "نحن نُعجب بالمعرفة العلمية، ويدافع هايك عن نوع آخر: معرفة هذا المكان في هذه اللحظة. فمن يملأ سفنًا كانت ستبحر نصف فارغة، ومن يعرف أي بيت سيخلو قريبًا، ينفع الناس بحقائق لا يملكها خبير. وإذا حُوّلت إلى إحصاءات فقدت ما يجعلها مفيدة. لذلك ينبغي أن يكون القرار قريبًا ممن يعرف المكان. جرّب: اسأل من يؤدي العمل كل يوم: ما الذي يغفله التقرير؟",
+          "book": "استعمال المعرفة في المجتمع",
+          "author": "فريدريش هايك"
+        },
+        "dr": {
+          "title": "حترم المعرفة د اللي فالبلاصة",
+          "body": "كنعجبو بالمعرفة العلمية، وهايك كيدافع على نوع آخر: تعرف هاد البلاصة، فهاد الوقت. اللي كيعمر البواخر اللي كانو غادي يمشيو نص خاويين، والسمسار اللي عارف أشمن دار غادي تخوا، كينفعو بمعلومات ما عند حتى خبير. وإلا رديتيهم إحصائيات كيضيع منهم اللي كينفع. على هادشي القرار خاصو يكون قريب للي عارف البلاصة. جرّب: سوّل اللي كيدير الخدمة كل نهار، شنو اللي ما كيبانش فالتقرير؟"
+        }
+      }
+    },
+    {
+      "id": "hayek-tin-price",
+      "category": "money",
+      "lang": "en",
+      "title": "A price is a message",
+      "body": "Imagine tin becomes scarce. Most users never learn why: a new use, or a mine that closed? They don't need to. The price rises, so they use less of it, or switch to something else, and makers of substitutes adjust too. With hardly anyone knowing the cause, tens of thousands move in the right direction. Hayek calls this a marvel: a price carries just the news you need. Try: pick a price that jumped this year and find out why.",
+      "book": "The Use of Knowledge in Society",
+      "author": "Friedrich Hayek",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "السعر رسالة",
+          "body": "تخيّل أن القصدير صار نادرًا. أغلب من يستعملونه لا يعرفون السبب: استعمال جديد أم منجم أُغلق؟ ولا يحتاجون إلى معرفته. يرتفع السعر فيقتصدون فيه أو يستعملون غيره، ويتكيّف صانعو البدائل أيضًا. فيتحرك عشرات الآلاف في الاتجاه الصحيح، ولا يكاد أحد يعرف السبب. ويعدّ هايك هذا أمرًا عجيبًا: فالسعر يحمل الخبر الذي تحتاجه فقط. جرّب: اختر سعرًا قفز هذا العام وابحث عمّا كان يخبرك به.",
+          "book": "استعمال المعرفة في المجتمع",
+          "author": "فريدريش هايك"
+        },
+        "dr": {
+          "title": "الثمن راه ميساج",
+          "body": "تخايل القصدير ولا قليل. أغلب اللي كيستعملوه ما كيعرفوش علاش: واش استعمال جديد ولا مينة تسدات؟ وما محتاجينش يعرفو. الثمن كيطلع، وهما كيقتصدو فيه ولا كيستعملو حاجة أخرى، وحتى اللي كيصاوبو البديل كيتأقلمو. عشرات الآلاف كيتحركو فالطريق الصحيح، وتقريبًا حتى واحد ما عارف السبب. هايك كيشوفها عجب: الثمن كيجيب ليك غير الخبار اللي محتاج. جرّب: ختار شي ثمن طلع هاد العام وقلّب شنو كان كيقول ليك."
+        }
+      }
+    },
+    {
+      "id": "hayek-without-thinking",
+      "category": "mind",
+      "lang": "en",
+      "title": "Progress means thinking about less",
+      "body": "We are told to think about everything we do. Hayek borrows a reply from the philosopher Whitehead: civilisation advances by increasing the number of important things we can do without thinking about them. We use words, rules and prices we could never fully explain, and that leaves the mind free for what is new. Good habits and tools store other people's knowledge. Try: turn one small decision you repeat every day into a fixed rule.",
+      "book": "The Use of Knowledge in Society",
+      "author": "Friedrich Hayek",
+      "year": "1945",
+      "translations": {
+        "ar": {
+          "title": "التقدّم أن تفكر في أشياء أقل",
+          "body": "يُقال لنا: فكّر في كل ما تفعل. ويستعير هايك ردًّا من الفيلسوف وايتهيد: تتقدم الحضارة كلما زاد عدد الأمور المهمة التي نؤديها دون تفكير. فنحن نستعمل كلمات وقواعد وأسعارًا لا نستطيع شرحها تمامًا، فيبقى الذهن حرًّا لما هو جديد. والعادات والأدوات الجيدة تختزن معرفة غيرنا. جرّب: حوّل قرارًا صغيرًا تكرره كل يوم إلى قاعدة ثابتة.",
+          "book": "استعمال المعرفة في المجتمع",
+          "author": "فريدريش هايك"
+        },
+        "dr": {
+          "title": "التقدم هو تفكر فحوايج قل",
+          "body": "ديما كيقولو لينا: فكّر فكل حاجة كتديرها. هايك خدا جواب من الفيلسوف وايتهيد: الحضارة كتزيد لقدام ملي كيكثرو الحوايج المهمين اللي كنديروهم بلا ما نفكرو. كنستعملو كلمات وقواعد وأثمنة ما نقدروش نشرحوهم كاملين، والعقل كيبقى خاوي للجديد. العادات والأدوات المزيانين مخزونة فيهم المعرفة د ناس أخرين. جرّب: خود قرار صغير كتعاودو كل نهار وردّو قاعدة ثابتة."
+        }
+      }
+    },
+    {
+      "id": "ibnmuqaffa-circles",
+      "category": "people",
+      "lang": "ar",
+      "title": "لكلٍّ نصيبه منك",
+      "body": "يرسم ابن المقفع خريطة واضحة للعلاقات: لصديقك دمك ومالك، ولمعارفك عونك وحضورك، ولعامة الناس بِشرك ولطفك، ولعدوك عدلك وإنصافك. فالناس لا يأخذون منك نصيبًا واحدًا، لكن لا أحد يخرج بلا شيء، حتى الخصم. جرّب: اكتب اسمًا في كل دائرة، وأعطِ كل واحد نصيبه هذا الأسبوع.",
+      "book": "الأدب الكبير",
+      "author": "ابن المقفع",
+      "year": "~750",
+      "translations": {
+        "en": {
+          "title": "To each person their share",
+          "body": "Ibn al-Muqaffa' gives a clear map of relationships. For your true friend, your life and your wealth. For your acquaintances, your help and your presence. For people in general, a cheerful face and kindness. For your enemy, justice and fairness. Not everyone gets the same share, but nobody is left with nothing, not even an opponent. Try: write one name in each circle and give each their share this week.",
+          "book": "The Great Book of Manners (al-Adab al-Kabir)",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "كل واحد والحق ديالو",
+          "body": "ابن المقفع كيعطي خريطة واضحة د العلاقات: لصاحبك د بصح، دمك ومالك. للناس اللي كتعرف، المعاونة والحضور ديالك. لعامة الناس، الوجه الضاحك والحنانة. ولعدوك، العدل والإنصاف. ماشي كلشي كياخد بحال بحال، ولكن حتى واحد ما كيخرج خاوي، حتى الخصم. جرّب: كتب سمية فكل دائرة، وعطي لكل واحد حقو هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "ibnmuqaffa-listening",
+      "category": "people",
+      "lang": "ar",
+      "title": "تعلّم الاستماع كما تتعلّم الكلام",
+      "body": "الاستماع عند ابن المقفع مهارة تُتعلّم كما يُتعلّم حسن الكلام. ويعدّد أجزاءها: أن تمهل المتكلم حتى ينهي حديثه، وألا تنشغل بالجواب، وأن تُقبل عليه بوجهك ونظرك، وأن تعي ما يقول. وأكثرنا لا يتدرب إلا على النصف الآخر، أي الكلام. جرّب: في حديثك القادم، انتظر ثانيتين بعد أن يسكت محدّثك قبل أن تجيب.",
+      "book": "الأدب الكبير",
+      "author": "ابن المقفع",
+      "year": "~750",
+      "translations": {
+        "en": {
+          "title": "Learn to listen as you learn to speak",
+          "body": "Listening is a skill to study, says Ibn al-Muqaffa', just like speaking well. He names its parts: give the speaker time to finish, don't keep turning toward your reply, face the person and look at them, and take in what they say. Most of us practise only the other half, the talking. Try: in your next conversation, wait two seconds after the other person stops before you answer.",
+          "book": "The Great Book of Manners (al-Adab al-Kabir)",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "تعلّم تسمع كيما كتعلم تهضر",
+          "body": "السمع عند ابن المقفع صنعة كتتعلم، بحالها بحال الهضرة الزوينة. وكيعدّ ليك شنو فيها: خلي اللي كيهضر حتى يسالي، ما تبقاش كتوجد فالجواب، قابلو بوجهك وعينيك، وفهم مزيان شنو كيقول. حنا أغلبنا كنتدربو غير على النص الآخر، اللي هو الهضرة. جرّب: فالهضرة الجاية، تسنى جوج ثواني من بعد ما يسكت الآخر عاد جاوب."
+        }
+      }
+    },
+    {
+      "id": "ibnmuqaffa-piled-work",
+      "category": "mind",
+      "lang": "ar",
+      "title": "إذا تراكمت الأعمال فابدأ",
+      "body": "يقول ابن المقفع: إذا تراكمت عليك الأعمال فلا تطلب الراحة بتأجيلها يومًا بعد يوم، فلا راحة منها إلا بإنجازها. والصبر عليها يخففها، والضجر منها يزيدها تراكمًا. لقد وصف قديمًا ما نسميه اليوم التسويف: فالثقل يأتي من حمل المهمة لا من أدائها وحده. جرّب: خذ أقدم مهمة أجّلتها وأعطها عشرين دقيقة اليوم.",
+      "book": "الأدب الكبير",
+      "author": "ابن المقفع",
+      "year": "~750",
+      "translations": {
+        "en": {
+          "title": "When work piles up, start",
+          "body": "When tasks pile up, says Ibn al-Muqaffa', don't look for rest by pushing them from day to day. The only relief is in finishing them. Patience makes them lighter, while annoyance makes the pile grow. He noticed long ago what we call procrastination: the weight comes from carrying the task, not only from doing it. Try: take the task you have postponed the longest and give it twenty minutes today.",
+          "book": "The Great Book of Manners (al-Adab al-Kabir)",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "إلا تجمعات الخدمة، بدا",
+          "body": "ابن المقفع كيقول: إلا تجمعات عليك الخدمة، ما تقلبش على الراحة بأنك تأجلها من نهار لنهار. الراحة كاينة غير فأنك تساليها. الصبر كيخففها، والتقلاق كيزيد يكثرها. من زمان وصف داك الشي اللي كنسميوه التسويف: الثقل جاي من أنك هاز الخدمة فراسك، ماشي غير من أنك كتديرها. جرّب: خود أقدم حاجة أجّلتيها وعطيها عشرين دقيقة اليوم."
+        }
+      }
+    },
+    {
+      "id": "ibnmuqaffa-great-friend",
+      "category": "people",
+      "lang": "ar",
+      "title": "ما الذي جعل صديقًا عظيمًا؟",
+      "body": "في أواخر الكتاب يصف ابن المقفع صاحبًا كان من أعظم الناس في عينه، وأول أسباب ذلك أن الدنيا كانت صغيرة في عين صاحبه. فلم يكن يشتهي ما لا يجد، وكان صامتًا أكثر وقته، فإذا تكلم أحسن. ثم يختم برفق: إن لم تستطع هذه الأخلاق كلها، فأخذ القليل خير من ترك الجميع. جرّب: اختر خُلقًا واحدًا من شخص تُعجب به ومارسه اليوم.",
+      "book": "الأدب الكبير",
+      "author": "ابن المقفع",
+      "year": "~750",
+      "translations": {
+        "en": {
+          "title": "What made one friend great",
+          "body": "Near the end of the book Ibn al-Muqaffa' describes a friend who was among the greatest people in his eyes. The main reason: the world was small in that friend's eyes. He didn't crave what he didn't have, was silent most of the time, and spoke well when he spoke. Then comes a kind ending: if you can't have all these qualities, taking a few is better than leaving them all. Try: choose one quality of a person you admire and practise it today.",
+          "book": "The Great Book of Manners (al-Adab al-Kabir)",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "شنو خلا واحد الصاحب كبير",
+          "body": "قريب للآخر د الكتاب، ابن المقفع كيوصف واحد صاحبو كان من أكبر الناس فعينيه. السبب اللول: الدنيا كانت صغيرة فعينين صاحبو. ما كيشتهيش اللي ما عندوش، ساكت أغلب الوقت، وملي كيهضر كيقول المزيان. ومن بعد كيسالي بحنانة: إلا ما قدرتيش على هاد الخصال كاملين، خود شوية حسن ما تخلي كلشي. جرّب: ختار خصلة وحدة من شي واحد كيعجبك وديرها اليوم."
+        }
+      }
+    },
+    {
+      "id": "abughudda-hold-the-sun",
+      "category": "mind",
+      "lang": "ar",
+      "title": "أمسك الشمس إذن",
+      "body": "يبدأ أبو غدة معرضه لأخبار العلماء بالسلف الأوائل. طلب رجل من العابد عامر بن عبد قيس أن يقف ليحدّثه، فكان جوابه: أمسك الشمس! يريد أن الزمن ماضٍ ولا شيء يعيده، فللحديث ثمن. لم يكن ذلك جفاءً، بل بيانًا لقيمة الساعة. جرّب: قبل أن توافق على أمر هذا الأسبوع، اسأل: بأي ساعة من وقتي سأدفع؟",
+      "book": "قيمة الزمن عند العلماء",
+      "author": "عبد الفتاح أبو غدة",
+      "year": "1984",
+      "translations": {
+        "en": {
+          "title": "Hold back the sun, then",
+          "body": "Abu Ghudda opens his gallery of scholars with the early Muslims. A man once asked the worshipper Amir ibn Abd Qays to stop and chat. His answer was: hold the sun! He meant that time keeps moving and nothing brings it back, so talk has a cost. It wasn't rudeness but a way to say what an hour is worth. Try: before you say yes to something this week, ask what hour you are paying with.",
+          "book": "The Value of Time to the Scholars",
+          "author": "Abd al-Fattah Abu Ghudda"
+        },
+        "dr": {
+          "title": "إوا شدّ الشمس",
+          "body": "أبو غدة كيبدا الأخبار د العلماء بالسلف اللولين. واحد الراجل قال للعابد عامر بن عبد قيس: وقف نهضرو. جاوبو: شدّ الشمس! يعني الوقت غادي وحتى حاجة ما كترجعو، والهضرة عندها ثمن. ماشي قلة الصواب، غير طريقة باش يبيّن شحال كتسوى الساعة. جرّب: قبل ما تقول آه لشي حاجة هاد السيمانة، سوّل راسك: بأشمن ساعة غادي نخلص؟"
+        }
+      }
+    },
+    {
+      "id": "abughudda-ibnaqil-kaak",
+      "category": "mind",
+      "lang": "ar",
+      "title": "وجبة ابن عقيل القصيرة",
+      "body": "ألّف ابن عقيل البغدادي كتبًا ضخمة، أحدها في مئات المجلدات. وينقل الكتاب طريقته: كان يختار الكعك المبلول بالماء على الخبز لأن مضغه أقصر، ويصرف الدقائق التي يربحها في مطالعة أو تدوين فائدة. وحتى حين يستلقي ليستريح يواصل التفكير، فينهض وعنده ما يكتبه. والعبرة ليست في الطعام، بل في الانتباه إلى التسربات الصغيرة. جرّب: ابحث عن عشر دقائق ضائعة في يومك واجعلها لكتاب.",
+      "book": "قيمة الزمن عند العلماء",
+      "author": "عبد الفتاح أبو غدة",
+      "year": "1984",
+      "translations": {
+        "en": {
+          "title": "Ibn Aqil's shorter meal",
+          "body": "Ibn Aqil of Baghdad wrote enormous works, one of them in hundreds of volumes. The book quotes his method: he chose dry biscuit softened with water over bread, because it took less chewing, and used the minutes he gained to read or note an idea. Even lying down to rest he went on thinking, and rose with something to write. The lesson isn't the menu but the small leaks. Try: find one ten-minute leak in your day and give it a book.",
+          "book": "The Value of Time to the Scholars",
+          "author": "Abd al-Fattah Abu Ghudda"
+        },
+        "dr": {
+          "title": "الماكلة القصيرة د ابن عقيل",
+          "body": "ابن عقيل د بغداد كتب كتوبة كبار بزاف، واحد فيهم فيه مئات د المجلدات. الكتاب كيحكي الطريقة ديالو: كان كيختار الكعك مبلول بالما على الخبز، حيت المضغ ديالو قصير، والدقايق اللي كيربح كيقرا فيهم ولا كيقيد شي فكرة. حتى ملي كيتكى يرتاح كيبقى يفكر، وكينوض عندو ما يكتب. العبرة ماشي فالماكلة، العبرة ترد البال فين كيتسرب الوقت. جرّب: قلّب على عشرة دقايق ضايعين فنهارك وعطيهم لكتاب."
+        }
+      }
+    },
+    {
+      "id": "abughudda-biruni-last-question",
+      "category": "islam",
+      "lang": "ar",
+      "title": "سؤال أخير قبل الرحيل",
+      "body": "كان البيروني يحتضر حين زاره أحد الفقهاء. فسأله أن يشرح له مسألة صعبة في الميراث كانا قد تحدثا فيها. فقال الزائر مشفقًا: أفي هذه الحالة؟ فأجابه البيروني بأن خروجه من الدنيا وهو يعرفها خير من خروجه وهو يجهلها. فشرحها له وخرج، ولم يبتعد حتى سمع البكاء عليه. جرّب: تعلّم اليوم شيئًا لا ربح فيه إلا معرفته.",
+      "book": "قيمة الزمن عند العلماء",
+      "author": "عبد الفتاح أبو غدة",
+      "year": "1984",
+      "translations": {
+        "en": {
+          "title": "One more question before leaving",
+          "body": "Al-Biruni was dying when a jurist came to visit. He asked his visitor to explain a hard point of inheritance they had once discussed. In this state? the man said, out of pity. Al-Biruni replied that leaving the world knowing the answer was better than leaving it ignorant. The jurist explained, went out, and heard the weeping before he was far. Try: learn one thing today that brings no profit except knowing it.",
+          "book": "The Value of Time to the Scholars",
+          "author": "Abd al-Fattah Abu Ghudda"
+        },
+        "dr": {
+          "title": "سؤال أخير قبل ما يمشي",
+          "body": "البيروني كان كيموت ملي جا عندو واحد الفقيه يشوفو. طلب منو يشرح ليه مسألة صعيبة فالورث كانو هضرو عليها شحال هادي. قال ليه الفقيه وهو شافق عليه: فهاد الحالة؟ جاوبو البيروني بلي يخرج من الدنيا وهو عارفها حسن ما يخرج وهو جاهلها. شرحها ليه وخرج، وما بعّدش حتى سمع البكا عليه. جرّب: تعلّم اليوم حاجة ما فيها ربح غير أنك تعرفها."
+        }
+      }
+    },
+    {
+      "id": "abughudda-sulaym-pen",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لا دقيقة فارغة بين عملين",
+      "body": "كان الفقيه الشافعي سُليم الرازي لا يدع لحظة تمضي فارغة: فهو ينسخ أو يدرّس أو يقرأ. ورآه أحدهم وقد حفي قلمه، فكان وهو يبريه يحرّك شفتيه بالقراءة حتى لا تخلو الوقفة نفسها من شيء. ويجمع أبو غدة مثل هذه الأخبار ليبيّن أن الأعمال الكبيرة بُنيت من قصاصات الوقت. جرّب: اختر ذكرًا أو كلمة تتعلمها لأوقات الانتظار في الطوابير.",
+      "book": "قيمة الزمن عند العلماء",
+      "author": "عبد الفتاح أبو غدة",
+      "year": "1984",
+      "translations": {
+        "en": {
+          "title": "No empty minute between two tasks",
+          "body": "Sulaym al-Razi, a Shafi'i jurist, let no moment go empty: he was copying, teaching or reading. Someone watched him when his pen went blunt. While he trimmed it his lips kept moving, reciting, so that even the pause had something in it. Abu Ghudda collects such stories to show that great works were built from scraps of time. Try: choose one dhikr or one word to learn for the time you spend waiting in queues.",
+          "book": "The Value of Time to the Scholars",
+          "author": "Abd al-Fattah Abu Ghudda"
+        },
+        "dr": {
+          "title": "حتى دقيقة خاوية بين جوج خدمات",
+          "body": "سُليم الرازي، فقيه شافعي، ما كان كيخلي حتى لحظة تمشي خاوية: يا كينسخ، يا كيقرّي، يا كيقرا. واحد شافو ملي حفى ليه القلم، وهو كينجرو كان كيحرك شفايفو بالقراية، باش حتى داك التوقيف يكون فيه شي حاجة. أبو غدة جمع هاد الأخبار باش يبيّن بلي الخدمات الكبار تبناو من طراف د الوقت. جرّب: ختار ذكر ولا كلمة تتعلمها للوقت اللي كتسنى فيه فالصف."
+        }
+      }
+    },
+    {
+      "id": "ibnrushd-why-they-differ",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لماذا يختلف كبار العلماء؟",
+      "body": "قبل أن يعرض ابن رشد الأحكام، يشرح من أين يأتي الخلاف، ويعدّ أسبابه: لفظ يتردد بين العموم والخصوص، أو يحتمل أكثر من معنى، وإعراب يحتمل وجهين، وعبارة تتردد بين الحقيقة والمجاز، ونصّان يبدو بينهما تعارض. فاختلاف الفقهاء كان في فهم الدليل واللغة، بمنهج لا بهوى. جرّب: إذا سمعت فتويين، فاسأل عن دليل كل منهما قبل أن تسأل من المصيب.",
+      "book": "بداية المجتهد ونهاية المقتصد",
+      "author": "ابن رشد",
+      "year": "~1168",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Estatua_de_Averroes.JPG/960px-Estatua_de_Averroes.JPG",
+      "imageCredit": "Statue of Ibn Rushd in Córdoba. Américo Toledano, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "Why great scholars differ",
+          "body": "Before listing any ruling, Ibn Rushd explains where disagreement comes from. He counts the causes: a word may be general or particular, or have several meanings; grammar may allow two readings; a phrase may be literal or figurative; two texts may seem to conflict. So the jurists differed over evidence and language, by method, not by whim. Try: next time you hear two fatwas, ask what evidence each one read, before asking who is right.",
+          "book": "Bidayat al-Mujtahid (The Distinguished Jurist's Primer)",
+          "author": "Ibn Rushd (Averroes)"
+        },
+        "dr": {
+          "title": "علاش العلماء الكبار كيختلفو",
+          "body": "قبل ما يجيب الأحكام، ابن رشد كيشرح منين كيجي الخلاف. وكيعدّ الأسباب: كلمة تقدر تكون عامة ولا خاصة، ولا عندها كثر من معنى، إعراب كيقبل جوج قرايات، عبارة تقدر تكون حقيقة ولا مجاز، وجوج نصوص كيبانو متعارضين. يعني الفقهاء ختالفو على الدليل واللغة، بالمنهج ماشي بالهوى. جرّب: ملي تسمع جوج فتاوي، سوّل على الدليل د كل وحدة قبل ما تسوّل شكون عندو الحق."
+        }
+      }
+    },
+    {
+      "id": "ibnrushd-one-word-quru",
+      "category": "culture",
+      "lang": "ar",
+      "title": "كلمة واحدة وحسابان",
+      "body": "أمر القرآن المطلقات بأن يتربصن ﴿ثلاثة قروء﴾. والقُرء في كلام العرب يقع على الحيض وعلى الطهر بين الحيضتين. فحمله مالك والشافعي على الأطهار، وحمله أبو حنيفة على الحيض، فتغيّر حساب العدّة. وبمثل هذا يبيّن ابن رشد كيف تقود خاصية حقيقية في اللغة علماء منصفين إلى جوابين. جرّب: ابحث في لهجتك عن كلمة لها معنيان متضادان أو متباعدان.",
+      "book": "بداية المجتهد ونهاية المقتصد",
+      "author": "ابن رشد",
+      "year": "~1168",
+      "translations": {
+        "en": {
+          "title": "One word, two calendars",
+          "body": "The Qur'an tells divorced women to wait three quru'. In Arabic the word can mean the days of menstruation or the days of purity between them. Malik and al-Shafi'i took it as purity, Abu Hanifa as menstruation, so the length of the waiting period changes. Ibn Rushd uses cases like this to show how a real feature of the language leads honest scholars to two answers. Try: find a word in your own language with two opposite or distant meanings.",
+          "book": "Bidayat al-Mujtahid (The Distinguished Jurist's Primer)",
+          "author": "Ibn Rushd (Averroes)"
+        },
+        "dr": {
+          "title": "كلمة وحدة وجوج حسابات",
+          "body": "القرآن أمر المطلقات يتسناو ثلاثة د القروء. وهاد الكلمة فالعربية تقدر تعني أيام الحيض ولا أيام الطهر اللي بيناتهم. مالك والشافعي فهموها طهر، وأبو حنيفة فهمها حيض، وهكا كيتبدل الحساب د العدّة. ابن رشد كيستعمل أمثلة بحال هادي باش يبيّن كيفاش خاصية فاللغة كتوصل علماء منصفين لجوج جوابات. جرّب: قلّب فالدارجة على كلمة عندها جوج معاني بعاد على بعضياتهم."
+        }
+      }
+    },
+    {
+      "id": "ibnrushd-letter-ba",
+      "category": "islam",
+      "lang": "ar",
+      "title": "حرف واحد في آية الوضوء",
+      "body": "كم يُمسح من الرأس في الوضوء؟ يردّ ابن رشد الخلاف إلى حرف واحد، هو الباء في قوله تعالى: ﴿وامسحوا برءوسكم﴾. فالباء في كلام العرب تأتي زائدة للتوكيد، وتأتي للتبعيض. فمن رآها للتوكيد أوجب مسح الرأس كله، وهو مذهب مالك، ومن رآها للتبعيض اكتفى ببعضه، كالشافعي. فالحكم قد يقوم على قراءة دقيقة. جرّب: اسأل من يعلم: لماذا يؤدي مذهبك عملًا من أعمال الصلاة على صفته؟",
+      "book": "بداية المجتهد ونهاية المقتصد",
+      "author": "ابن رشد",
+      "year": "~1168",
+      "translations": {
+        "en": {
+          "title": "One letter in the ablution verse",
+          "body": "How much of the head do you wipe in wudu? Ibn Rushd traces the debate to one letter, the ba in 'wipe your heads'. In Arabic it can simply strengthen the phrase, or it can mean 'some of'. Those who saw emphasis, like Malik, required the whole head. Those who saw 'some of', like al-Shafi'i, accepted a part. A school's rule often rests on careful reading. Try: ask someone who knows why your school does one act of prayer its own way.",
+          "book": "Bidayat al-Mujtahid (The Distinguished Jurist's Primer)",
+          "author": "Ibn Rushd (Averroes)"
+        },
+        "dr": {
+          "title": "حرف واحد فالآية د الوضو",
+          "body": "شحال كتمسح من راسك فالوضو؟ ابن رشد كيرجّع الخلاف لحرف واحد، الباء اللي فالآية د الوضو قبل كلمة الريوس. فالعربية تقدر تكون غير للتوكيد، وتقدر تعني «شي طرف من». اللي شافها توكيد، بحال مالك، قال خاص الراس كامل. واللي شافها «شي طرف»، بحال الشافعي، قبل غير البعض. الحكم مرات كيتبنى على قراية دقيقة. جرّب: سوّل شي واحد عارف علاش المذهب ديالك كيدير شي حاجة فالصلاة بهاد الطريقة."
+        }
+      }
+    },
+    {
+      "id": "ibnrushd-shoe-seller",
+      "category": "islam",
+      "lang": "ar",
+      "title": "بائع أحذية أم صانعها؟",
+      "body": "يظن كثيرون أن أفقه الناس من حفظ مسائل أكثر. ويشبّههم ابن رشد بمن ظن أن الخفّاف هو من عنده خفاف كثيرة، لا من يقدر على صنعها. وسيأتيه يومًا من لا يجد عنده خفًّا يناسب قدمه، فيلجأ إلى الصانع الذي يصنع لكل قدم ما يوافقها. فالعلم قدرة على الصنع لا كثرة مخزون، ولهذا يعلّم ابن رشد الأصول. جرّب: سمِّ شيئًا في مجالك تحفظه ولا تستطيع بناءه من جديد.",
+      "book": "بداية المجتهد ونهاية المقتصد",
+      "author": "ابن رشد",
+      "year": "~1168",
+      "translations": {
+        "en": {
+          "title": "Shoe seller or shoemaker?",
+          "body": "Many think the best jurist is the one who has memorised the most cases. Ibn Rushd compares them to people who think a shoemaker is someone who owns many shoes. One day a customer comes whose foot fits none of them, and he must go to the one who can make a shoe for any foot. Knowledge is the skill of making, not the size of the stock. That is why he teaches principles. Try: in your field, name one thing you know by heart but couldn't rebuild.",
+          "book": "Bidayat al-Mujtahid (The Distinguished Jurist's Primer)",
+          "author": "Ibn Rushd (Averroes)"
+        },
+        "dr": {
+          "title": "مول الصبابط ولا الخراز؟",
+          "body": "بزاف كيحساب ليهم أحسن فقيه هو اللي حافظ كثر د المسائل. ابن رشد كيشبّههم باللي كيحساب ليه الخراز هو اللي عندو صبابط بزاف. واحد النهار كيجي كليان رجلو ما جا عليها حتى واحد، وخاصو يمشي عند اللي يقدر يصاوب صباط لأي رجل. العلم هو تعرف تصاوب، ماشي شحال عندك فالسطوك. على هادشي كيعلّم الأصول. جرّب: قول حاجة فالمجال ديالك حافظها وما تقدرش تعاود تبنيها."
+        }
+      }
+    },
+    {
+      "id": "ghazali-shadow-and-star",
+      "category": "mind",
+      "lang": "ar",
+      "title": "الظل الذي يبدو ساكنًا",
+      "body": "وثق الغزالي بحواسه أولًا ثم حاكمها. تنظر إلى الظل فتراه واقفًا، ثم تعرف بعد ساعة أنه كان يتحرك شيئًا فشيئًا. وتنظر إلى الكوكب فتراه بقدر دينار، ثم تدل الأدلة الهندسية على أنه أكبر من الأرض. فإذا كان العقل يصحّح البصر، وهو أقوى الحواس، فالرؤية وحدها لا تكفي. جرّب: ضع حجرًا عند طرف ظل، وعُد إليه مع طفلك بعد نصف ساعة.",
+      "book": "المنقذ من الضلال",
+      "author": "أبو حامد الغزالي",
+      "year": "~1108",
+      "translations": {
+        "en": {
+          "title": "The shadow that seems still",
+          "body": "Al-Ghazali first trusted his senses, then put them on trial. You look at a shadow and see it standing still; an hour later you know it was moving all along, little by little. You look at a star and it seems the size of a coin; geometry proves it is larger than the Earth. If the eye, the strongest sense, can be corrected by reason, seeing isn't enough. Try: mark the tip of a shadow with a stone and come back in half an hour with your child.",
+          "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "الظل اللي كيبان واقف",
+          "body": "الغزالي فاللول تاق فالحواس ديالو، ومن بعد حاكمهم. كتشوف الظل كيبان ليك واقف، ومن بعد ساعة كتعرف بلي كان كيتحرك بشوية بشوية. وكتشوف النجمة كتبان ليك قد الدينار، والهندسة كتبيّن بلي كبر من الأرض. إلا كان العقل كيصحّح العين، وهي أقوى حاسة، راه الشوفة بوحدها ما كافياش. جرّب: دير حجرة فالراس د شي ظل، ورجع ليه مع ولدك من بعد نص ساعة."
+        }
+      }
+    },
+    {
+      "id": "ghazali-honey-and-cup",
+      "category": "islam",
+      "lang": "ar",
+      "title": "العسل في غير إنائه",
+      "body": "هل ترفض العسل لأنه في محجمة الحجّام التي صُنعت للدم؟ يقول الغزالي إن المحجمة لا تغيّر ذات العسل. لكن الناس يفعلون ذلك بالأفكار: يقبلون الباطل ممن يحسنون الظن به، ويردّون الحق ممن يسيئون الظن به. فيعرفون الحق بالرجال، والصواب أن يُعرف الرجال بالحق. والعالم يأخذ الصحيح حيث وجده. جرّب: اذكر فكرة حسنة لشخص تخالفه عادة.",
+      "book": "المنقذ من الضلال",
+      "author": "أبو حامد الغزالي",
+      "year": "~1108",
+      "translations": {
+        "en": {
+          "title": "Honey in the wrong cup",
+          "body": "Would you refuse honey because it was in a cupper's glass, made for blood? Al-Ghazali says the glass doesn't change the honey. Yet people do this with ideas: they accept a false one from a name they admire and reject a true one from a name they dislike. They know truth by people, when they should know people by truth. A scholar takes what is sound wherever he finds it. Try: name one good idea from someone you usually disagree with.",
+          "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "العسل فالكاس الغالط",
+          "body": "واش ترفض العسل حيت لقيتيه فالكاس د الحجام اللي مصاوب للدم؟ الغزالي كيقول الكاس ما كيبدلش العسل. ولكن الناس كيديرو هاد الشي مع الأفكار: كيقبلو الغلط من شي سمية كتعجبهم، وكيرفضو الصحيح من شي سمية ما كيبغيوهاش. كيعرفو الحق بالرجال، وخاصهم يعرفو الرجال بالحق. العالم كياخد الصحيح فين ما لقاه. جرّب: قول فكرة مزيانة د شي واحد ديما كتخالف معاه."
+        }
+      }
+    },
+    {
+      "id": "ghazali-why-do-i-teach",
+      "category": "islam",
+      "lang": "ar",
+      "title": "سأل نفسه: لماذا أدرّس؟",
+      "body": "كان الغزالي في أرفع منصب للتدريس ببغداد وحوله مئات الطلاب. ثم فتّش في نيته، فوجد أن ما يحركه هو طلب الجاه وانتشار الصيت، لا وجه الله وحده. وبقي قرابة ستة أشهر يتنازعه الأمران: يعزم يومًا على الرحيل ثم يحلّ عزمه في اليوم التالي. وعظمة هذه الصفحة في صدقها مع عمل صالح. جرّب: خذ عملًا حسنًا تقوم به واسأل: هل كنت سأفعله لو لم يعلم به أحد؟",
+      "book": "المنقذ من الضلال",
+      "author": "أبو حامد الغزالي",
+      "year": "~1108",
+      "translations": {
+        "en": {
+          "title": "He asked why he was teaching",
+          "body": "Al-Ghazali had the best teaching post in Baghdad and hundreds of students. Then he examined his intention, and found that what moved him was the desire for status and a wide reputation, not God alone. For nearly six months he was pulled both ways: one day he resolved to leave, the next he undid it. What makes the page great is its honesty about a good deed. Try: take one good thing you do and ask if you'd still do it if nobody knew.",
+          "book": "Al-Munqidh min al-Dalal (Deliverance from Error)",
+          "author": "Al-Ghazali"
+        },
+        "dr": {
+          "title": "سوّل راسو: علاش كنقرّي؟",
+          "body": "الغزالي كان عندو أحسن منصب د التعليم فبغداد ومئات د الطلبة. ومن بعد قلّب فالنية ديالو، ولقى بلي اللي كيحركو هو الجاه والسمعة، ماشي وجه الله بوحدو. تقريبًا ست شهور وهو بين جوج: نهار كيعزم يمشي، والنهار اللي موراه كيتراجع. اللي كيخلي هاد الصفحة كبيرة هي الصراحة ديالو على عمل مزيان. جرّب: خود حاجة مزيانة كتديرها وسوّل: واش كنت غادي نديرها كون حتى واحد ما عرف؟"
+        }
+      }
     }
   ],
   "paths": [
@@ -8370,7 +9172,11 @@
         "berger-caption-changes",
         "berger-publicity-envy",
         "meyer-late-for-whom",
-        "sobel-own-defects"
+        "sobel-own-defects",
+        "turing-imitation-game",
+        "ghazali-shadow-and-star",
+        "ghazali-honey-and-cup",
+        "ibnrushd-shoe-seller"
       ]
     },
     {
@@ -8520,7 +9326,10 @@
         "meyer-why-or-how",
         "gawande-five-steps",
         "gawande-say-your-name",
-        "gawande-good-checklist"
+        "gawande-good-checklist",
+        "lansing-tent-one",
+        "lansing-boss-may-come",
+        "hayek-man-on-the-spot"
       ]
     },
     {
@@ -8596,7 +9405,14 @@
         "pooreconomics-free-nets",
         "pooreconomics-lentils",
         "pooreconomics-brick-by-brick",
-        "wazzan-timbuktu-salt"
+        "wazzan-timbuktu-salt",
+        "hayek-scattered-knowledge",
+        "hayek-man-on-the-spot",
+        "hayek-tin-price",
+        "sen-kader-mia",
+        "sen-richer-shorter-lives",
+        "sen-famine-democracy",
+        "sen-mothers-reading"
       ]
     },
     {
@@ -8631,7 +9447,11 @@
         "tuchman-schlieffen-right-wing",
         "tuchman-tannenberg-radio",
         "hamming-important-problems",
-        "gawande-too-much-airplane"
+        "gawande-too-much-airplane",
+        "meadows-bathtub",
+        "meadows-car-dealer",
+        "meadows-drift-low-performance",
+        "meadows-meter-front-hall"
       ]
     },
     {
@@ -8671,7 +9491,9 @@
         "meyer-low-high-context",
         "meyer-negative-feedback",
         "meyer-two-trusts",
-        "meyer-late-for-whom"
+        "meyer-late-for-whom",
+        "ibnmuqaffa-circles",
+        "ibnmuqaffa-listening"
       ]
     },
     {
@@ -8696,7 +9518,11 @@
         "petzold-morse",
         "petzold-braille",
         "petzold-relay",
-        "petzold-boole"
+        "petzold-boole",
+        "turing-imitation-game",
+        "turing-lovelace-surprise",
+        "turing-child-machine",
+        "turing-useful-guesses"
       ]
     },
     {
@@ -8795,7 +9621,11 @@
         "wazzan-timbuktu-books",
         "wazzan-timbuktu-salt",
         "wazzan-bird-two-homes",
-        "sobel-time-is-place"
+        "sobel-time-is-place",
+        "lansing-crushed-ship",
+        "lansing-gold-and-banjo",
+        "lansing-james-caird",
+        "lansing-boss-may-come"
       ]
     },
     {
@@ -8852,6 +9682,64 @@
         "petzold-braille",
         "petzold-relay",
         "gawande-too-much-airplane"
+      ]
+    },
+    {
+      "id": "time-well-used",
+      "title": "Time well used",
+      "subtitle": "How scholars and busy people guard their hours",
+      "translations": {
+        "ar": {
+          "title": "وقت يُنتفع به",
+          "subtitle": "كيف يحفظ العلماء وأصحاب الأعمال ساعاتهم"
+        },
+        "dr": {
+          "title": "الوقت اللي كينفع",
+          "subtitle": "كيفاش العلماء والناس المشغولين كيحضيو سوايعهم"
+        }
+      },
+      "cards": [
+        "ibnqayyim-time",
+        "abughudda-hold-the-sun",
+        "drucker-know-your-time",
+        "ibnmuqaffa-piled-work",
+        "ibnjamaa-hours",
+        "newport-time-blocks",
+        "abughudda-ibnaqil-kaak",
+        "ibnjawzi-idle-visits",
+        "abughudda-sulaym-pen",
+        "hamming-great-thoughts-friday",
+        "bennabi-half-hour",
+        "abughudda-biruni-last-question"
+      ]
+    },
+    {
+      "id": "how-muslim-scholars-think",
+      "title": "How Muslim scholars think",
+      "subtitle": "Evidence, honest doubt and fair disagreement",
+      "translations": {
+        "ar": {
+          "title": "كيف يفكر علماء الإسلام",
+          "subtitle": "الدليل والشك الصادق والاختلاف المنصف"
+        },
+        "dr": {
+          "title": "كيفاش كيفكرو علماء الإسلام",
+          "subtitle": "الدليل والشك الصادق والخلاف بالإنصاف"
+        }
+      },
+      "cards": [
+        "ghazali-munqidh",
+        "ghazali-shadow-and-star",
+        "ghazali-honey-and-cup",
+        "ghazali-why-do-i-teach",
+        "shafii-risala",
+        "ibnrushd-why-they-differ",
+        "ibnrushd-one-word-quru",
+        "ibnrushd-letter-ba",
+        "ibnrushd-shoe-seller",
+        "shatibi-maqasid",
+        "ibnhazm-opponent-place",
+        "ibnjamaa-i-dont-know"
       ]
     }
   ]
