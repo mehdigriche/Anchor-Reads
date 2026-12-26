@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-24",
+  "version": 18,
+  "updatedAt": "2026-12-26",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -9016,6 +9016,800 @@
           "body": "الغزالي كان عندو أحسن منصب د التعليم فبغداد ومئات د الطلبة. ومن بعد قلّب فالنية ديالو، ولقى بلي اللي كيحركو هو الجاه والسمعة، ماشي وجه الله بوحدو. تقريبًا ست شهور وهو بين جوج: نهار كيعزم يمشي، والنهار اللي موراه كيتراجع. اللي كيخلي هاد الصفحة كبيرة هي الصراحة ديالو على عمل مزيان. جرّب: خود حاجة مزيانة كتديرها وسوّل: واش كنت غادي نديرها كون حتى واحد ما عرف؟"
         }
       }
+    },
+    {
+      "id": "orwell-language-loop",
+      "category": "culture",
+      "lang": "en",
+      "title": "Muddy words make muddy thoughts",
+      "body": "Orwell says language gets ugly because our thinking is foolish, and that ugly language then makes foolish thinking easier. An effect turns into a cause and the loop tightens. The good news is that it can be reversed: bad habits of writing spread by imitation, and anyone who takes the trouble can drop them. Clearer sentences are a first step to clearer thought. Try: rewrite one foggy work message so a child could follow it.",
+      "book": "Politics and the English Language",
+      "author": "George Orwell",
+      "year": "1946",
+      "translations": {
+        "ar": {
+          "title": "الكلام المشوّش يصنع فكرًا مشوّشًا",
+          "body": "يرى أورويل أن اللغة تقبح لأن تفكيرنا مضطرب، ثم تجعل اللغة القبيحة التفكيرَ المضطرب أسهل. فتصير النتيجة سببًا وتضيق الحلقة. والخبر الجيد أنها قابلة للعكس: فعادات الكتابة السيئة تنتشر بالتقليد، ومن بذل الجهد استطاع تركها. والجملة الأوضح خطوة أولى نحو فكر أوضح. جرّب: أعد كتابة رسالة عمل غامضة بحيث يفهمها طفل.",
+          "book": "السياسة واللغة الإنجليزية",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "الهضرة المخربقة كتخربق التفكير",
+          "body": "أورويل كيقول بلي اللغة كتخياب حيت التفكير ديالنا مخربق، ومن بعد هاد اللغة الخايبة كتسهّل التفكير المخربق. النتيجة كترجع سبب والحلقة كتزيّر. الخبر الزوين هو أنها تقدر تقلب: العادات الخايبة د الكتابة كيتشدّو بالتقليد، واللي عذّب راسو شوية يقدر يحيّدهم. الجملة الواضحة هي أول خطوة للفكر الواضح. جرّب: عاود كتب شي ميساج د الخدمة ما مفهومش، بطريقة يفهمها دري صغير."
+        }
+      }
+    },
+    {
+      "id": "orwell-dying-metaphors",
+      "category": "culture",
+      "lang": "en",
+      "title": "Images nobody sees any more",
+      "body": "A fresh comparison makes the reader see something. But phrases like 'toe the line' or 'Achilles' heel' have been used so often, Orwell says, that they no longer call up any picture. They save us the work of finding our own words, and many repeat them without knowing the meaning. His test is simple: if you can't see the image, you aren't really thinking. Try: replace one worn-out phrase today with something you have seen yourself.",
+      "book": "Politics and the English Language",
+      "author": "George Orwell",
+      "year": "1946",
+      "translations": {
+        "ar": {
+          "title": "صور لم يعد يراها أحد",
+          "body": "التشبيه الجديد يجعل القارئ يرى شيئًا. لكن عبارات مثل «كعب أخيل» استُعملت حتى لم تعد تستحضر أي صورة، كما يقول أورويل. نلجأ إليها لأنها توفّر علينا عناء البحث عن كلماتنا، ويكررها كثيرون وهم لا يعرفون معناها. واختباره بسيط: إن لم تكن ترى الصورة فأنت لا تفكر حقًّا. جرّب: استبدل اليوم بعبارة مستهلكة شيئًا رأيته بعينك.",
+          "book": "السياسة واللغة الإنجليزية",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "تصاور ما بقى كيشوفهم حد",
+          "body": "التشبيه الجديد كيخلّي القارئ يشوف شي حاجة. ولكن عبارات بحال «كعب أخيل» تستعملو حتى ما بقاوش كيجيبو حتى تصويرة للبال، هكا كيقول أورويل. كنهزّوهم حيت كيهنّيونا من التقلاب على كلماتنا، وبزاف كيعاودوهم وما عارفينش المعنى ديالهم. التجربة ديالو ساهلة: إلا ما كتشوفش التصويرة، راك ما كتفكرش بصح. جرّب: بدّل اليوم شي عبارة مستهلكة بحاجة شفتيها بعينيك."
+        }
+      }
+    },
+    {
+      "id": "orwell-soft-words-hard-facts",
+      "category": "culture",
+      "lang": "en",
+      "title": "Soft words that hide hard facts",
+      "body": "Why does official language go vague? Orwell's answer: because some things are too brutal to say plainly. Villages are bombed from the air and their people driven out, and this is called 'pacification'. The soft word lets us name the thing without seeing it. When what we say drifts from what we mean, long words and tired phrases fill the gap. Try: in tonight's news, take one abstract word and ask what a camera would have shown.",
+      "book": "Politics and the English Language",
+      "author": "George Orwell",
+      "year": "1946",
+      "translations": {
+        "ar": {
+          "title": "كلمات ناعمة تخفي وقائع قاسية",
+          "body": "لماذا تصير لغة السياسة غامضة؟ يجيب أورويل: لأن بعض الأمور أقسى من أن تُقال بوضوح. تُقصف القرى من الجو ويُطرد أهلها، ويسمّى ذلك «تهدئة». فالكلمة الناعمة تسمّي الشيء دون أن نراه. وحين يبتعد ما يقوله المرء عمّا يقصده حقًّا، تملأ الكلمات الطويلة والعبارات المستهلكة الفراغ. جرّب: خذ من أخبار الليلة كلمة مجرّدة واسأل: ماذا كانت الكاميرا ستُظهر؟",
+          "book": "السياسة واللغة الإنجليزية",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "كلمات رطبة كتخبّي الحقيقة القاصحة",
+          "body": "علاش الهضرة د السياسة كتولّي مضبّبة؟ أورويل كيجاوب: حيت كاينين حوايج قاصحين بزاف باش يتقالو نيشان. كيقنبلو الدواور من السما وكيجريو على الناس ديالهم، وكيسمّيو هادشي «تهدئة». الكلمة الرطبة كتخلّينا نسمّيو الحاجة بلا ما نشوفوها. وملي كيبعد اللي كيقولو الواحد على اللي قاصد، الكلمات الطوال كيعمّرو الخوا. جرّب: خود كلمة مجرّدة من الأخبار د الليلة وسوّل: شنو كانت الكاميرا غادي تبيّن؟"
+        }
+      }
+    },
+    {
+      "id": "orwell-six-rules",
+      "category": "culture",
+      "lang": "en",
+      "title": "Six rules, and one is freedom",
+      "body": "Orwell ends with advice you can pin to a wall. Avoid figures of speech you are used to seeing in print. Prefer the short word. Cut any word you can cut. Prefer active to passive. Choose everyday English over jargon. Then the sixth rule: break any of these rather than write something ugly. The rules serve the meaning, never the reverse. Try: take your last long email and delete every word whose loss changes nothing.",
+      "book": "Politics and the English Language",
+      "author": "George Orwell",
+      "year": "1946",
+      "translations": {
+        "ar": {
+          "title": "ست قواعد، وإحداها الحرية",
+          "body": "يختم أورويل بنصائح تصلح أن تُعلَّق على الجدار. تجنّب الصور التي اعتدت رؤيتها مطبوعة. فضّل الكلمة القصيرة. احذف كل كلمة يمكن حذفها. قدّم المبني للمعلوم على المبني للمجهول. اختر اللغة اليومية بدل المصطلحات. ثم القاعدة السادسة: اكسر أيًّا منها إن كان البديل عبارة قبيحة. فالقواعد تخدم المعنى لا العكس. جرّب: خذ آخر رسالة طويلة كتبتها واحذف كل كلمة لا يغيّر حذفها شيئًا.",
+          "book": "السياسة واللغة الإنجليزية",
+          "author": "جورج أورويل"
+        },
+        "dr": {
+          "title": "ستة د القواعد، ووحدة فيهم هي الحرية",
+          "body": "أورويل كيسالي بنصائح تقدر تعلّقهم فالحيط. بعّد من التشابيه اللي موالف تشوفهم مكتوبين. ختار الكلمة القصيرة. أي كلمة تقدر تحيّدها، حيّدها. قول شكون دار الفعل، ما تخبّيهش. هضر بلغة كل نهار بلاصة المصطلحات. والقاعدة السادسة: كسّر أي وحدة فيهم حسن ما تكتب شي حاجة خايبة. القواعد كيخدمو المعنى، ماشي العكس. جرّب: خود آخر إيميل طويل كتبتيه وحيّد كل كلمة ما كيتبدّل والو بلا بيها."
+        }
+      }
+    },
+    {
+      "id": "zuhayr-two-peacemakers",
+      "category": "culture",
+      "lang": "ar",
+      "title": "دفعا ثمن حرب لم يشعلاها",
+      "body": "طالت الحرب بين عبس وذبيان سنين. ثم أنهاها سيدان، هرم بن سنان والحارث بن عوف، بأن تحمّلا الديات من مالهما. ويمدحهما زهير بتفصيل لافت: كانت الإبل تُؤدّى أقساطًا على يد من لم يُجرم في تلك الحرب. فالسيادة عنده أن تحمل كلفة لا تلزمك كي يكفّ غيرك عن القتال. جرّب: في خلاف عائلي، قدّم أنت التنازل الأول وإن لم تكن المخطئ.",
+      "book": "معلقة زهير بن أبي سلمى",
+      "author": "زهير بن أبي سلمى",
+      "translations": {
+        "en": {
+          "title": "Paying for a war you didn't start",
+          "body": "Abs and Dhubyan had bled each other for years. Two chiefs, Harim ibn Sinan and al-Harith ibn Awf, ended it by taking on the blood money themselves. Zuhayr praises one detail: the camels were paid in instalments by men who had done no wrong in that war. For him, true nobility is to carry a cost you don't owe so that others can stop fighting. Try: in one family quarrel, offer the first concession even if you aren't at fault.",
+          "book": "The Mu'allaqa of Zuhayr",
+          "author": "Zuhayr ibn Abi Sulma"
+        },
+        "dr": {
+          "title": "خلّصو على حرب ما شعلوهاش",
+          "body": "الحرب بين عبس وذبيان طوّلات سنين. اللي سالاها هوما جوج د الكبار، هرم بن سنان والحارث بن عوف، ملي تكلّفو بالديات من مالهم. زهير كيمدحهم بواحد التفصيل: الجمال كانو كيتعطاو بالتقسيط من عند ناس ما دارو حتى جريمة فديك الحرب. الكبير عندو هو اللي كيهزّ مصروف ما كيتسالوهش باش الناس يحبسو القتال. جرّب: فشي خصام د العائلة، تنازل نتا اللول واخا ما تكونش نتا الغالط."
+        }
+      }
+    },
+    {
+      "id": "zuhayr-war-millstone",
+      "category": "culture",
+      "lang": "ar",
+      "title": "الحرب رحى تطحن أهلها",
+      "body": "يخاطب زهير قومًا جرّبوا الحرب: «وما الحرب إلا ما علمتم وذقتم»، فليست خبرًا يُروى من بعيد. ثم تتوالى الصور: نار تضطرم إذا أُثيرت، ورحى تعرك الناس عركًا. ومن أيقظها لا يختار أين تقف. قصيدة قيلت قبل الإسلام، وما زالت من أوضح التحذيرات من إحياء خصومة قديمة. جرّب: قبل أن تعيد فتح خلاف، اكتب ما كلّفتك جولته السابقة.",
+      "book": "معلقة زهير بن أبي سلمى",
+      "author": "زهير بن أبي سلمى",
+      "translations": {
+        "en": {
+          "title": "War is a millstone",
+          "body": "Zuhayr speaks to people who have already lived through war: it is only what you have known and tasted, he says, not a tale told from afar. Then come the pictures. War is a fire that flares when you stir it. It is a millstone that grinds you. Whoever wakes it does not choose where it stops. The poem is older than Islam and still a clear warning against reviving old fights. Try: before reviving a dispute, write down what the last round cost.",
+          "book": "The Mu'allaqa of Zuhayr",
+          "author": "Zuhayr ibn Abi Sulma"
+        },
+        "dr": {
+          "title": "الحرب رحى كتطحن ماليها",
+          "body": "زهير كيهضر مع ناس جرّبو الحرب: راها غير داكشي اللي عرفتو ودقتو، ماشي خبار جاية من بعيد. ومن بعد كيجيب التصاور: عافية كتشعل ملي كتحرّكها، ورحى كتطحن الناس طحين. واللي فيّقها ما كيختارش فين توقف. قصيدة تقالت قبل الإسلام، وباقا من أوضح التحذيرات من أنك تعاود تشعل شي خصومة قديمة. جرّب: قبل ما تعاود تحلّ شي نزاع، كتب شحال خسّراتك المرة اللي فاتت."
+        }
+      }
+    },
+    {
+      "id": "zuhayr-blind-to-tomorrow",
+      "category": "mind",
+      "lang": "ar",
+      "title": "سئم التكاليف ولا يعلم ما في غد",
+      "body": "يقول زهير إنه سئم تكاليف الحياة، ومن يعش ثمانين حولًا يسأم. وقد تظن أن مثله سيدّعي أنه رأى كل شيء، لكنه يرسم حدًّا: «وأعلمُ ما في اليوم والأمسِ قبله، ولكنني عن علمِ ما في غدٍ عمِ». لقد علّمته التجربة الطويلة حدود التجربة. وهذا التواضع يجعل الحِكم التي تليه في القصيدة جديرة بالسماع. جرّب: بجانب توقعك القادم، اكتب درجة ثقتك به من عشرة.",
+      "book": "معلقة زهير بن أبي سلمى",
+      "author": "زهير بن أبي سلمى",
+      "translations": {
+        "en": {
+          "title": "Tired at eighty, blind to tomorrow",
+          "body": "Zuhayr says he has grown weary of life's burdens, as anyone would who lives eighty years. You expect such a man to claim he has seen everything. Instead he draws a line: I know today and I know yesterday before it, but to what is in tomorrow I am blind. Long experience taught him the limits of experience. That modesty makes the advice that follows worth hearing. Try: next to your next prediction, write how sure you are, out of ten.",
+          "book": "The Mu'allaqa of Zuhayr",
+          "author": "Zuhayr ibn Abi Sulma"
+        },
+        "dr": {
+          "title": "عيا فالثمانين وما عارفش غدا",
+          "body": "زهير كيقول بلي عيا من تقل الحياة، واللي عاش ثمانين عام طبيعي يعيا. تقدر تسحاب واحد بحالو غادي يقول شفت كلشي. ولكن هو كيدير حدّ: عارف اليوم وعارف البارح، أما غدا فأنا عمى عليه. التجربة الطويلة علّماتو الحدود د التجربة. وهاد التواضع هو اللي كيخلّي الحكم اللي جاو من بعد فالقصيدة يستاهلو يتسمعو. جرّب: حدا التوقع الجاي ديالك، كتب شحال نتا متأكد منو على عشرة."
+        }
+      }
+    },
+    {
+      "id": "zuhayr-character-shows",
+      "category": "people",
+      "lang": "ar",
+      "title": "طبعك سيظهر للناس",
+      "body": "في أواخر المعلقة أبيات حكمة، منها بيت يشبه القانون: «ومهما تكن عند امرئٍ من خليقةٍ، وإن خالها تخفى على الناس تُعلمِ». وهو يعمل في الاتجاهين: يتسرّب الكبر المستور كما يظهر المعروف الصامت. فالجهد المبذول في أن تبدو صالحًا أضعف من الجهد المبذول في أن تصير كذلك. جرّب: اختر طبعًا تكره أن يكتشفه الناس فيك، وخذ اليوم خطوة صغيرة ضدّه.",
+      "book": "معلقة زهير بن أبي سلمى",
+      "author": "زهير بن أبي سلمى",
+      "translations": {
+        "en": {
+          "title": "Your character will come out",
+          "body": "Near the end of the ode Zuhayr sets down lines of advice, and one works like a law: whatever trait a person has, even if they imagine it is hidden from people, it will become known. It cuts both ways. Hidden pride leaks out, and so does quiet kindness. So effort spent on appearing good is weaker than effort spent on becoming good. Try: pick one trait you would hate people to discover and take one small step against it today.",
+          "book": "The Mu'allaqa of Zuhayr",
+          "author": "Zuhayr ibn Abi Sulma"
+        },
+        "dr": {
+          "title": "طبعك غادي يبان",
+          "body": "فاللخر د المعلقة كاينين أبيات د الحكمة، وواحد فيهم بحال القانون: أي طبع كاين فبنادم، واخا يسحاب ليه مخبّي على الناس، غادي يتعرف. وهادشي خدّام من الجيهتين: الكبر المخبّي كيخرج، والخير اللي كيدار بالسكات حتى هو كيبان. على هادشي، تعب باش تولّي مزيان حسن من أنك تعب غير باش تبان مزيان. جرّب: ختار شي طبع ما بغيتيش الناس يعيقو بيه، ودير اليوم خطوة صغيرة ضدّو."
+        }
+      }
+    },
+    {
+      "id": "feynman-one-sentence",
+      "category": "science",
+      "lang": "en",
+      "title": "One sentence to save science",
+      "body": "If all scientific knowledge were lost and only one sentence could be passed on, which would you choose? Feynman picks this idea: everything is made of atoms, little particles always moving, which attract each other when a bit apart and push back when squeezed together. With some thinking, much follows: why ice melts, why steam pushes, why blowing on soup cools it. Try: explain to a child why wet clothes dry, using only tiny moving balls.",
+      "book": "Six Easy Pieces",
+      "author": "Richard Feynman",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "جملة واحدة تنقذ العلم",
+          "body": "لو ضاع العلم كله ولم نستطع أن نورّث إلا جملة واحدة، فأيّها تختار؟ يختار فاينمان هذه الفكرة: كل شيء مصنوع من ذرات، جسيمات صغيرة دائمة الحركة، تتجاذب إذا تباعدت قليلًا وتتنافر إذا ضُغطت. ومع شيء من التفكير ينتج عنها الكثير: لماذا يذوب الجليد، ولماذا يدفع البخار، ولماذا يبرد الحساء إذا نفخنا عليه. جرّب: اشرح لطفل كيف تجفّ الثياب مستعملًا كرات صغيرة متحركة فقط.",
+          "book": "ست قطع سهلة",
+          "author": "ريتشارد فاينمان"
+        },
+        "dr": {
+          "title": "جملة وحدة تنقذ العلم",
+          "body": "إلا ضاع العلم كامل وما بقات غير جملة وحدة نخلّيوها للي جايين، أشمن وحدة تختار؟ فاينمان ختار هاد الفكرة: كلشي مصنوع من الذرات، حبيبات صغار ديما كيتحركو، كيتجاذبو ملي كيبعدو شوية وكيتدافعو ملي كتزيّر عليهم. وبشوية د التفكير كيخرج منها بزاف: علاش الثلج كيذوب، علاش البخار كيدفع، وعلاش الحريرة كتبرد ملي كتنفخ عليها. جرّب: شرح لولد صغير كيفاش الحوايج كينشفو، غير بكويرات صغار كيتحركو."
+        }
+      }
+    },
+    {
+      "id": "feynman-chess-watching",
+      "category": "science",
+      "lang": "en",
+      "title": "Learning the rules by watching",
+      "body": "Feynman compares doing physics to watching a great chess game when nobody has told you the rules. Watch long enough and you catch a few: a bishop stays on its colour. Then one day you see a bishop on the other colour, because a pawn was promoted while you weren't looking. The odd case teaches you most. And even with every rule known, you may not see why a player made a move. Try: note one thing this week that breaks a rule you trusted.",
+      "book": "Six Easy Pieces",
+      "author": "Richard Feynman",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "تعلّم القواعد بالمشاهدة",
+          "body": "يشبّه فاينمان الفيزياء بمشاهدة مباراة شطرنج عظيمة لم يخبرك أحد بقواعدها. إن أطلت النظر التقطت بعضها: الفيل يبقى على لونه. ثم ترى يومًا فيلًا على اللون الآخر، لأن بيدقًا رُقّي وأنت غافل. فالحالة الشاذة هي أكثر ما يعلّمك. وحتى لو عرفت كل القواعد فقد لا تفهم لماذا لعب اللاعب نقلته. جرّب: سجّل هذا الأسبوع شيئًا يخالف قاعدة كنت تثق بها.",
+          "book": "ست قطع سهلة",
+          "author": "ريتشارد فاينمان"
+        },
+        "dr": {
+          "title": "تعلّم القواعد غير بالشوفان",
+          "body": "فاينمان كيشبّه الفيزيا بواحد كيتفرّج فماتش كبير د الشطرنج وحتى واحد ما قال ليه القواعد. إلا بقيتي كتشوف، كتشدّ شي وحدين: الفيل ديما كيبقى فاللون ديالو. ومن بعد، واحد النهار، كتلقى فيل فاللون الآخر، حيت بيدق ترقّى ونتا ساهي. الحالة الغريبة هي اللي كتعلّمك كتر. وواخا تعرف القواعد كاملين، تقدر ما تفهمش علاش اللاعب لعب هاكاك. جرّب: قيّد هاد السيمانة شي حاجة كتخالف قاعدة كنتي كتيق فيها."
+        }
+      }
+    },
+    {
+      "id": "feynman-missing-blocks",
+      "category": "science",
+      "lang": "en",
+      "title": "Counting the child's hidden blocks",
+      "body": "A boy has 28 blocks that can't be broken. Each evening his mother counts them. Some days a few are missing, until she weighs his closed toy box, or sees the bathwater has risen, and finds them. The total is always 28. Feynman says energy is like this: it hides as heat, height, motion or light, yet the sum never changes. The difference: with energy there are no blocks to see, only the sums. Try: trace the energy in your breakfast back to the sun.",
+      "book": "Six Easy Pieces",
+      "author": "Richard Feynman",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "مكعبات الطفل المخفية",
+          "body": "لدى طفل 28 مكعبًا لا تنكسر، وأمه تعدّها كل مساء. وأحيانًا ينقص بعضها، حتى تزن صندوقه المغلق أو تلاحظ ارتفاع ماء الحوض، فتعرف أين اختفت. والمجموع دائمًا 28. هكذا الطاقة عند فاينمان: تختبئ حرارةً أو ارتفاعًا أو حركة أو ضوءًا، ومجموعها لا يتغير. والفرق أن الطاقة ليس فيها مكعبات نراها، بل الحساب وحده. جرّب: تتبّع الطاقة في فطورك حتى تصل إلى الشمس.",
+          "book": "ست قطع سهلة",
+          "author": "ريتشارد فاينمان"
+        },
+        "dr": {
+          "title": "المكعبات المخبّيين د الدري",
+          "body": "واحد الدري عندو 28 مكعب ما كيتهرّسوش، ومّو كتحسبهم كل عشية. شي مرات كينقصو، حتى كتوزن الصندوق المسدود ديالو، ولا كتشوف الما د البانيو طلع، وكتعرف فين مشاو. المجموع ديما 28. فاينمان كيقول الطاقة بحال هكا: كتخبّى فالسخونية، فالعلو، فالحركة ولا فالضو، والمجموع ما كيتبدلش. الفرق هو أن الطاقة ما فيهاش مكعبات نشوفوهم، غير الحساب. جرّب: تبّع الطاقة اللي ففطورك حتى توصل للشمس."
+        }
+      }
+    },
+    {
+      "id": "feynman-weighing-the-earth",
+      "category": "science",
+      "lang": "en",
+      "title": "The man who weighed the Earth",
+      "body": "Newton saw that what pulls a falling stone also keeps the Moon in orbit. But how strong is it? Feynman describes Cavendish's answer: hang a rod with two small balls from a very fine fibre, bring big lead balls close, and measure the tiny twist. Knowing that force, you can work out the mass of the Earth, so Cavendish called it weighing the Earth. Try: ask what small thing you could measure at home to learn a big one.",
+      "book": "Six Easy Pieces",
+      "author": "Richard Feynman",
+      "year": "1994",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cavendish_Experiment.png",
+      "imageCredit": "Cavendish's own drawing of his torsion balance, 1798. Henry Cavendish, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الرجل الذي وزن الأرض",
+          "body": "أدرك نيوتن أن ما يجذب الحجر الساقط هو نفسه ما يُبقي القمر في مداره. لكن ما مقدار هذه القوة؟ يصف فاينمان جواب كافندش: علّق قضيبًا في طرفيه كرتان صغيرتان بليف دقيق جدًّا، وقرّب كرتين كبيرتين من الرصاص، ثم قس الالتواء الضئيل. ومن هذه القوة تُحسب كتلة الأرض، لذلك سمّى عمله وزن الأرض. جرّب: ما الشيء الصغير الذي يمكنك قياسه في البيت لتعرف به شيئًا كبيرًا؟",
+          "book": "ست قطع سهلة",
+          "author": "ريتشارد فاينمان"
+        },
+        "dr": {
+          "title": "الراجل اللي وزن الأرض",
+          "body": "نيوتن فهم بلي اللي كيجبد الحجرة ملي كتطيح هو نيت اللي شادّ القمر فالدورة ديالو. ولكن شحال قوية هاد الجذبة؟ فاينمان كيحكي الجواب د كافندش: علّق قضيب فيه جوج كويرات صغار بخيط رقيق بزاف، قرّب ليهم جوج كورات كبار د الرصاص، وقيس اللوية الصغيرة. من هاد القوة كتحسب كتلة الأرض، وعلى هادشي سمّاها وزن الأرض. جرّب: شنو هي الحاجة الصغيرة اللي تقدر تقيسها فالدار باش تعرف حاجة كبيرة؟"
+        }
+      }
+    },
+    {
+      "id": "axelrod-tit-for-tat",
+      "category": "strategy",
+      "lang": "en",
+      "title": "The simplest player won twice",
+      "body": "Axelrod asked experts to send computer programs to play the Prisoner's Dilemma against each other, round after round. Of 14 entries, one of the simplest won: Tit for Tat. Cooperate first, then copy the other's last move. He invited more; 62 programs came, and it won again. It is never first to cheat, it answers a cheat at once, it forgives quickly, and it is easy to read. Try: respond to a colleague's last act, not to last year's.",
+      "book": "The Evolution of Cooperation",
+      "author": "Robert Axelrod",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "أبسط اللاعبين فاز مرتين",
+          "body": "طلب أكسلرود من خبراء برامج حاسوب تتبارى في «معضلة السجينين» جولة بعد جولة. ومن 14 مشاركة فاز واحد من أبسطها: «العين بالعين». تعاوَن أولًا، ثم افعل ما فعله الآخر في المرة السابقة. نشر النتيجة ودعا إلى دورة ثانية، فجاء 62 برنامجًا وفاز مجددًا. فهو لا يبدأ بالغدر، ويردّ عليه فورًا، ويصفح سريعًا، ويسهل فهمه. جرّب: ردّ على آخر تصرف لزميلك، لا على تصرف العام الماضي.",
+          "book": "تطور التعاون",
+          "author": "روبرت أكسلرود"
+        },
+        "dr": {
+          "title": "أبسط لاعب ربح جوج مرات",
+          "body": "أكسلرود طلب من خبراء يصيفطو برامج يلعبو «معضلة السجينين» ضد بعضياتهم، دورة مورا دورة. من 14 برنامج ربح واحد من أبسطهم: «العين بالعين». تعاون فالأول، ومن بعد دير بحال اللي دار الآخر المرة اللي فاتت. نشر النتيجة وعيّط لناس آخرين، جاو 62 برنامج، وعاود ربح. ما كيبداش بالغدر، كيجاوب عليه دغيا، كيسمح بالزربة، وساهل يتفهم. جرّب: جاوب زميلك على آخر حاجة دارها، ماشي على العام اللي فات."
+        }
+      }
+    },
+    {
+      "id": "axelrod-live-and-let-live",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Quiet deals across the trenches",
+      "body": "In the First World War, units facing each other for months often stopped trying to kill, with nothing said. Shells fell at the same hour and spot, so the others knew when to be elsewhere. Axelrod's reason: the same men would meet again tomorrow, and any blow would be returned. Headquarters broke it with raids that couldn't be faked. It took repeated meetings, not friendship. Try: with a rival team, make one small, regular, predictable gesture.",
+      "book": "The Evolution of Cooperation",
+      "author": "Robert Axelrod",
+      "year": "1984",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg/960px-Christmas_Truce_1914_IWM_Q_50719.jpg",
+      "imageCredit": "British and German soldiers meeting in no man's land, Christmas 1914, photo by Harold Burge Robson, Imperial War Museums, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "اتفاقات صامتة بين الخنادق",
+          "body": "في الحرب العالمية الأولى كثيرًا ما كفّت وحدات متقابلة عن القتل شهورًا دون اتفاق معلن. كانت القذائف تسقط في الساعة نفسها والمكان نفسه، فيعرف الطرف الآخر متى يبتعد. ويفسّر أكسلرود ذلك بأن الرجال أنفسهم سيلتقون غدًا، وكل ضربة ستُردّ. وأنهت القيادة ذلك بغارات لا يمكن التظاهر بها. فالتعاون لم يحتج إلى صداقة، بل إلى لقاء متكرر. جرّب: قدّم لفريق منافس لفتة صغيرة منتظمة يمكن توقعها.",
+          "book": "تطور التعاون",
+          "author": "روبرت أكسلرود"
+        },
+        "dr": {
+          "title": "اتفاق بالسكات بين الخنادق",
+          "body": "فالحرب العالمية اللولة، بزاف د الوحدات اللي متقابلين شهورا حبسو القتيل بلا ما يتافقو بالهضرة. القنابل كانو كيطيحو فنفس الساعة ونفس البلاصة، والآخرين عارفين فوقاش يبعدو. أكسلرود كيشرح: نفس الرجال غادي يتلاقاو غدا، وأي ضربة غادي ترجع. القيادة هرّسات هادشي ملي فرضات هجومات ما يمكنش تمثّلها. التعاون ما خاصوش الصحبة، خاصو غير اللقا يتعاود. جرّب: مع شي فرقة منافسة، دير حاجة صغيرة منتظمة ومتوقعة."
+        }
+      }
+    },
+    {
+      "id": "axelrod-dont-be-envious",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Don't measure yourself against your partner",
+      "body": "The surprise in Axelrod's results: Tit for Tat never outscored the player facing it in any game. It can't, since it never cheats first. It won the tournament by helping both sides do well, again and again, while the aggressive programs dragged each other down. Life is rarely chess, where your gain is my loss. So his first advice: don't be envious. Try: judge your next deal against your own goal, not against what the other side got.",
+      "book": "The Evolution of Cooperation",
+      "author": "Robert Axelrod",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "لا تقس نفسك بشريكك",
+          "body": "هذه مفاجأة نتائج أكسلرود: لم يسجّل «العين بالعين» في أي مباراة نقاطًا أكثر من خصمه. ولا يمكنه ذلك لأنه لا يبدأ بالغدر أبدًا. لقد فاز بالبطولة لأنه أعان الطرفين على نتيجة جيدة مرة بعد مرة، بينما أغرقت البرامج العدوانية بعضها بعضًا. فالحياة قلّما تكون شطرنجًا ربحك فيه خسارتي. لذلك نصيحته الأولى: لا تحسد. جرّب: في تفاوضك القادم، قارن الاتفاق بهدفك أنت لا بما ناله الآخر.",
+          "book": "تطور التعاون",
+          "author": "روبرت أكسلرود"
+        },
+        "dr": {
+          "title": "ما تقارنش راسك مع شريكك",
+          "body": "هادي هي المفاجأة فالنتائج د أكسلرود: «العين بالعين» عمرو ما جاب نقاط كتر من اللي لاعب معاه فشي ماتش. ما يمكنش ليه، حيت عمرو كيبدا بالغدر. ربح البطولة حيت كيعاون الجوج يجيبو نتيجة مزيانة، مرة مورا مرة، والبرامج العدوانية غرّقو بعضياتهم. الحياة قليل فين كتكون شطرنج، ربحك هو خسارتي. على هادشي النصيحة اللولة ديالو: ما تحسدش. جرّب: فالمفاوضة الجاية، قارن الاتفاق مع الهدف ديالك، ماشي مع اللي دّا الآخر."
+        }
+      }
+    },
+    {
+      "id": "axelrod-shadow-of-the-future",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Make tomorrow matter more",
+      "body": "People cooperate when they expect to meet again. Axelrod calls this the shadow of the future, and it can be lengthened. Meet more often. Make the relationship last. Break one big exchange into many small steps, so that cheating gains little and costs the next step. Good behaviour then rests less on trust and more on how meetings are arranged. Try: split your next big project with a supplier into small deliveries, each checked before the next.",
+      "book": "The Evolution of Cooperation",
+      "author": "Robert Axelrod",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "اجعل للغد وزنًا أكبر",
+          "body": "يتعاون الناس حين يتوقعون أن يلتقوا مرة أخرى. يسمّي أكسلرود ذلك «ظل المستقبل»، ويقول إن بوسعنا أن نطيله: التقوا أكثر، واجعلوا العلاقة تدوم، وقسّموا الصفقة الكبيرة إلى خطوات صغيرة، فلا يربح الغادر إلا قليلًا ويخسر الخطوة التالية. عندها يعتمد حسن السلوك على ترتيب اللقاءات أكثر من الثقة. جرّب: قسّم مشروعك القادم مع مورّد إلى تسليمات صغيرة تُراجَع كل واحدة قبل التالية.",
+          "book": "تطور التعاون",
+          "author": "روبرت أكسلرود"
+        },
+        "dr": {
+          "title": "خلّي غدا يكون عندو وزن",
+          "body": "الناس كيتعاونو ملي كيكونو عارفين غادي يتلاقاو مرة أخرى. أكسلرود كيسمّيها «الظل د المستقبل»، وكيقول نقدرو نطوّلوه: تلاقاو كتر، خلّيو العلاقة تدوم، وقسمو الصفقة الكبيرة على خطوات صغار، باش اللي غدر ما يربح والو ويخسر الخطوة الجاية. هنا المعقول كيولّي معوّل على كيفاش مرتبين اللقاءات كتر من الثقة. جرّب: قسّم المشروع الجاي مع شي فورنيسور على تسليمات صغار، وكل وحدة تتشاف قبل اللي موراها."
+        }
+      }
+    },
+    {
+      "id": "gopnik-gardener-not-carpenter",
+      "category": "family",
+      "lang": "en",
+      "title": "Raise a garden, not a chair",
+      "body": "A carpenter starts with a plan, controls the wood and is judged by how closely the chair matches it. Many parents work like that. Gopnik prefers the gardener, who prepares rich, safe soil and doesn't decide which flower comes up. Children are varied and surprising, so some can handle a world we can't predict. The job is to give love and safety, not a final shape. Try: this week, drop one plan you hold for your child and watch what they choose.",
+      "book": "The Gardener and the Carpenter",
+      "author": "Alison Gopnik",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "ربِّ حديقة لا كرسيًّا",
+          "body": "يبدأ النجار بمخطط، ويتحكم في الخشب، ويُحكم عليه بمدى مطابقة الكرسي للمخطط. وكثير من الآباء يعملون هكذا. تقترح غوبنيك صورة أخرى: البستاني الذي يهيّئ تربة غنية آمنة ولا يقرر أي زهرة ستنبت. فالأطفال مختلفون ومفاجئون، وبذلك يقدر بعضهم على عالم لا نستطيع توقعه. ومهمتنا أن نمنح الحب والأمان لا شكلًا نهائيًّا. جرّب: تخلَّ هذا الأسبوع عن خطة واحدة وضعتها لطفلك، وراقب ما يختاره.",
+          "book": "البستاني والنجار",
+          "author": "أليسون غوبنيك"
+        },
+        "dr": {
+          "title": "ربّي جردة، ماشي كرسي",
+          "body": "النجار كيبدا بتصميم، كيتحكم فالخشب، وكيتحاسب على واش الكرسي خرج بحال التصميم. بزاف د الوالدين خدّامين هكا. غوبنيك كتقترح تصويرة أخرى: الجرداني، اللي كيوجّد تربة غنية وآمنة وما كيقررش أشمن وردة غادي تطلع. الولاد مختلفين وكيفاجئو، وهكا شي وحدين منهم يقدرو على دنيا ما نقدروش نتوقعوها. الخدمة ديالنا نعطيو الحب والأمان، ماشي الشكل اللخر. جرّب: هاد السيمانة خلّي عليك وحدة من الخطط اللي داير لولدك، وشوف شنو غادي يختار."
+        }
+      }
+    },
+    {
+      "id": "gopnik-toy-too-well-taught",
+      "category": "family",
+      "lang": "en",
+      "title": "The toy that was explained too well",
+      "body": "Researchers gave preschoolers a new toy full of hidden tricks. With some, the adult seemed to make it squeak by accident. With others, she said she would show how it works, and made it squeak. The second group mostly repeated the squeak. The first explored and found more tricks. Children read our teaching closely: if she showed me one thing, that must be all there is. Try: hand your child something new and say 'I wonder what it does', then wait.",
+      "book": "The Gardener and the Carpenter",
+      "author": "Alison Gopnik",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "اللعبة التي شُرحت أكثر مما يلزم",
+          "body": "أعطى باحثون أطفالًا صغارًا لعبة جديدة مليئة بالحيل المخفية. مع بعضهم بدا أن الباحثة جعلتها تصفّر مصادفة، ومع آخرين قالت إنها ستريهم كيف تعمل ثم جعلتها تصفّر. فاكتفى الفريق الثاني غالبًا بتكرار الصفير، وواصل الأول الاستكشاف فوجد حيلًا أكثر. فالأطفال يقرؤون تعليمنا بدقة: إن أرتني شيئًا واحدًا فلا شيء غيره. جرّب: أعطِ طفلك شيئًا جديدًا وقل «تُرى ماذا يفعل؟» ثم انتظر.",
+          "book": "البستاني والنجار",
+          "author": "أليسون غوبنيك"
+        },
+        "dr": {
+          "title": "اللعبة اللي تشرحات كتر من القياس",
+          "body": "باحثين عطاو لولاد صغار لعبة جديدة عامرة حيل مخبية. مع شي وحدين، الباحثة بحال إلا خلّاتها تصفّر بالغلط. ومع وحدين آخرين قالت ليهم غادي نوريكم كيفاش خدّامة، وصفّراتها. هاد التانيين بقاو غير كيعاودو التصفيرة، واللولين كمّلو التقلاب ولقاو حيل كتر. الولاد كيقراو التعليم ديالنا مزيان: إلا وراتني حاجة وحدة، صافي ما كاين غيرها. جرّب: عطي لولدك حاجة جديدة وقول «شنو كتدير هادي؟» وتسنّى."
+        }
+      }
+    },
+    {
+      "id": "gopnik-rough-play",
+      "category": "family",
+      "lang": "en",
+      "title": "What play-fighting is for",
+      "body": "Young animals wrestle, and so do children. Gopnik turns to studies of rats: those kept from play-fighting when young could still do the same social moves as adults, but they were poor at choosing the right one for the moment. Play didn't teach the moves. It taught them to read the other and adjust. So the noisy game on the carpet is practice for dealing with people. Try: give ten minutes to gentle wrestling, and let your child call the stops.",
+      "book": "The Gardener and the Carpenter",
+      "author": "Alison Gopnik",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "ما فائدة المصارعة لعبًا؟",
+          "body": "تتصارع صغار الحيوان لعبًا، وكذلك الأطفال. وتذكر غوبنيك دراسات على الجرذان: التي حُرمت من هذا اللعب وهي صغيرة ظلت قادرة حين كبرت على الحركات الاجتماعية نفسها، لكنها لم تُحسن اختيار المناسب منها للموقف. فاللعب لم يعلّمها الحركات، بل قراءة الآخر والتكيّف معه. إذن فالضجيج على السجادة تدريب على التعامل مع الناس. جرّب: خصّص عشر دقائق لمصارعة لطيفة، ودع طفلك يقرر متى تتوقف.",
+          "book": "البستاني والنجار",
+          "author": "أليسون غوبنيك"
+        },
+        "dr": {
+          "title": "علاش كيصلاح اللعب بالمصارعة؟",
+          "body": "الحيوانات الصغار كيتصارعو باللعب، والولاد حتى هوما. غوبنيك كتجيب دراسات على الطوبات: اللي تحرمو من هاد اللعب فالصغر، ملي كبرو كانو باقيين كيعرفو نفس الحركات مع الآخرين، ولكن ما كيعرفوش يختارو المناسبة للموقف. اللعب ما علّمهمش الحركات، علّمهم يقراو الآخر ويتأقلمو معاه. يعني داك الصداع فوق الزربية راه تدريب على التعامل مع الناس. جرّب: دير عشرة دقايق د المصارعة بالرطوبية، وخلّي ولدك هو اللي يقول حبس."
+        }
+      }
+    },
+    {
+      "id": "gopnik-baseball-science",
+      "category": "family",
+      "lang": "en",
+      "title": "If we taught sport like science",
+      "body": "Imagine teaching baseball the way we often teach science, Gopnik says. Children would read about rules and history for years, later perhaps copy famous plays, and play only at graduate school. School-age children learn best as apprentices: they try, someone skilled corrects one thing, they try again. We do this in music and sport, and could in maths and science. Try: cook or repair something real with your child, correcting one step at a time.",
+      "book": "The Gardener and the Carpenter",
+      "author": "Alison Gopnik",
+      "year": "2016",
+      "translations": {
+        "ar": {
+          "title": "لو علّمنا الرياضة كما نعلّم العلوم",
+          "body": "تخيّل، تقول غوبنيك، أن نعلّم البيسبول كما نعلّم العلوم غالبًا: يقرأ الأطفال سنين عن القواعد والتاريخ، ثم ربما يقلّدون لعبات شهيرة، ولا يلعبون مباراة إلا في الدراسات العليا. والطفل في سن المدرسة يتعلم أفضل بالتلمذة: يحاول، فيصحّح له ماهر شيئًا واحدًا، ثم يعيد. نفعل ذلك في الموسيقى والرياضة، ويمكن فعله في الرياضيات والعلوم. جرّب: اطبخ أو أصلح شيئًا حقيقيًّا مع طفلك، وصحّح خطوة واحدة كل مرة.",
+          "book": "البستاني والنجار",
+          "author": "أليسون غوبنيك"
+        },
+        "dr": {
+          "title": "كون قرّينا الرياضة بحال العلوم",
+          "body": "تخيّل، كتقول غوبنيك، نقرّيو البيسبول بحال ما كنقرّيو العلوم بزاف د المرات: الولاد يقراو سنين على القواعد والتاريخ، من بعد يقدرو يقلّدو شي لعبات مشهورين، وما يلعبو ماتش حتى للدراسات العليا. الولد فسن المدرسة كيتعلم حسن بحال المتعلم عند المعلّم: كيجرّب، واحد حاذق كيصحّح ليه حاجة وحدة، وكيعاود. كنديرو هادشي فالموسيقى والرياضة، ونقدرو نديروه فالحساب والعلوم. جرّب: طيّب ولا صلّح شي حاجة مع ولدك، وصحّح خطوة وحدة فكل مرة."
+        }
+      }
+    },
+    {
+      "id": "mandela-donkey-thorns",
+      "category": "history",
+      "lang": "en",
+      "title": "What the donkey taught him",
+      "body": "As a boy, Mandela took turns with friends riding a donkey. It threw him into a thorn bush, and he got up scratched, with everyone laughing. The shame stayed with him, and he drew a rule from it: to humiliate a person is needless cruelty. Even as a boy he tried to beat opponents without dishonouring them. Later he had to make peace with men who had jailed him. Try: next time you win an argument, leave the other person a dignified way out.",
+      "book": "Long Walk to Freedom",
+      "author": "Nelson Mandela",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "ما علّمه إياه الحمار",
+          "body": "في صباه كان مانديلا يتناوب مع أصحابه على ركوب حمار، فرماه في شجيرة شوك وقام مخدوشًا والجميع يضحك. ويكتب أن الخجل لازمه، واستخرج منه قاعدة: إذلال إنسان تعذيب قاسٍ لا داعي له. ومنذ صغره، كما يقول، حاول أن يغلب خصومه دون أن يهينهم. ثم جاء يوم كان عليه أن يصالح رجالًا سجنوه. جرّب: حين تكسب نقاشًا في المرة القادمة، اترك للآخر مخرجًا يحفظ كرامته.",
+          "book": "رحلتي الطويلة من أجل الحرية",
+          "author": "نيلسون مانديلا"
+        },
+        "dr": {
+          "title": "شنو علّمو الحمار",
+          "body": "ملي كان صغير، مانديلا كان كيتناوب مع صحابو على الركوب فوق واحد الحمار. طيّحو فشي شوك، وناض مخبّش وكلشي كيضحك. كيكتب بلي الحشمة بقات فيه، وخرّج منها قاعدة: ملي كتذل بنادم، راك كتعذّبو بقسوة ما ليها لازمة. ومن صغرو، كيقول، كان كيحاول يغلب بلا ما يهين. ومن بعد جا نهار خاصو يتصالح مع ناس حبسوه. جرّب: المرة الجاية اللي تربح شي نقاش، خلّي للآخر باب يخرج منو بكرامتو."
+        }
+      }
+    },
+    {
+      "id": "mandela-regent-listens-last",
+      "category": "history",
+      "lang": "en",
+      "title": "The chief who spoke last",
+      "body": "Mandela grew up at the court of the regent of the Thembu. At the great meetings anyone could speak, chief or labourer, and some criticised the regent to his face. He listened without defending himself. Only at the end did he speak, to sum up and look for agreement, and if none came they met again. Mandela says he led by that example, like a shepherd who walks behind the flock. Try: in your next meeting, give your opinion last.",
+      "book": "Long Walk to Freedom",
+      "author": "Nelson Mandela",
+      "year": "1994",
+      "translations": {
+        "ar": {
+          "title": "الزعيم الذي يتكلم أخيرًا",
+          "body": "نشأ مانديلا في بلاط الوصيّ على عرش التيمبو. وفي المجالس الكبرى كان لكل أحد أن يتكلم، زعيمًا كان أو عاملًا، وبعضهم ينتقد الوصيّ في وجهه. فكان يستمع ولا يدافع عن نفسه، ولا يتكلم إلا في النهاية ليلخّص ويبحث عن اتفاق، فإن لم يتفقوا اجتمعوا ثانية. ويقول مانديلا إنه اقتدى به، فالقائد كراعٍ يمشي خلف القطيع. جرّب: في اجتماعك القادم، قل رأيك أخيرًا.",
+          "book": "رحلتي الطويلة من أجل الحرية",
+          "author": "نيلسون مانديلا"
+        },
+        "dr": {
+          "title": "الكبير اللي كيهضر اللخر",
+          "body": "مانديلا كبر فدار الوصي على العرش د التيمبو. فالجموع الكبار، أي واحد يقدر يهضر، كبير ولا خدّام، وشي وحدين كينتقدو الوصي فوجهو. كان كيسمع وما كيدافعش على راسو. ما كيهضر حتى للخر، باش يجمع الكلام ويقلّب على اتفاق، وإلا ما تافقوش كيعاودو يتجمعو. مانديلا كيقول بلي تبع هاد المثال: القائد بحال السارح اللي كيتمشّى مورا الغنم. جرّب: فالاجتماع الجاي، قول رأيك هو اللخر."
+        }
+      }
+    },
+    {
+      "id": "mandela-prison-garden",
+      "category": "history",
+      "lang": "en",
+      "title": "A garden in the prison yard",
+      "body": "On Robben Island Mandela asked for years for a small garden, and finally got a narrow strip of dry, rocky earth. In prison, he writes, a garden is one of the few things you control. He grew chillies, tomatoes and onions, and shared the harvest, even with warders. When a tomato plant died despite his care, he washed its roots and buried it. A leader too, he says, must tend his garden. Try: grow one plant from seed and let it teach you patience.",
+      "book": "Long Walk to Freedom",
+      "author": "Nelson Mandela",
+      "year": "1994",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nelson_Mandela%27s_garden_at_Robben_Island_Maximum_Security_Prison.jpg/960px-Nelson_Mandela%27s_garden_at_Robben_Island_Maximum_Security_Prison.jpg",
+      "imageCredit": "Mandela's garden at the Robben Island prison. Daniel Case, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "حديقة في فناء السجن",
+          "body": "في جزيرة روبن ظل مانديلا سنين يطلب حديقة صغيرة، حتى أُعطي شريطًا ضيقًا من أرض جافة صخرية. ويكتب أن الحديقة في السجن من الأشياء القليلة التي تملك أمرها. زرع الفلفل الحار والطماطم والبصل، وقاسم المحصول حتى مع الحراس. وحين ماتت نبتة طماطم جيدة رغم عنايته، اقتلعها وغسل جذورها ودفنها. والقائد أيضًا، كما يقول، عليه أن يرعى حديقته. جرّب: ازرع نبتة واحدة من بذرة ودعها تعلّمك الصبر.",
+          "book": "رحلتي الطويلة من أجل الحرية",
+          "author": "نيلسون مانديلا"
+        },
+        "dr": {
+          "title": "جردة فوسط الحبس",
+          "body": "فجزيرة روبن، مانديلا بقا سنين كيطلب جردة صغيرة، حتى عطاوه واحد الشريط ضيق د الأرض ناشفة وعامرة حجر. كيكتب بلي الجردة فالحبس من الحوايج القلال اللي تقدر تتحكم فيهم. زرع الحرّ، ماطيشة والبصلة، وكان كيفرّق الغلة، حتى مع العساسة. وملي ماتت ليه واحد النبتة د ماطيشة واخا تهلّا فيها، قلعها، غسل ليها العروق ودفنها. حتى القائد، كيقول، خاصو يقابل الجردة ديالو. جرّب: زرع نبتة وحدة من الزريعة وخلّيها تعلّمك الصبر."
+        }
+      }
+    },
+    {
+      "id": "mandela-jailer-is-prisoner",
+      "category": "history",
+      "lang": "en",
+      "title": "The jailer is a prisoner too",
+      "body": "After 27 years in prison, Mandela could have wanted revenge. At the end of his book he explains why he didn't. A man who takes away another's freedom is himself a prisoner of hatred, locked behind prejudice. So his task, he writes, was to free both oppressed and oppressor. And freedom is more than dropping your chains: it is respecting the freedom of others. Try: think of someone who wronged you and name what they too are trapped by.",
+      "book": "Long Walk to Freedom",
+      "author": "Nelson Mandela",
+      "year": "1994",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nelson_Mandela%27s_prison_cell%2C_Robben_Island%2C_South_Africa.jpg/960px-Nelson_Mandela%27s_prison_cell%2C_Robben_Island%2C_South_Africa.jpg",
+      "imageCredit": "Mandela's prison cell on Robben Island. Paul Mannix, CC BY-SA 2.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "السجّان سجين أيضًا",
+          "body": "بعد 27 عامًا في السجن كان يمكن لمانديلا أن يطلب الانتقام. وفي ختام كتابه يشرح لماذا لم يفعل: من يسلب غيره حريته هو نفسه سجين الكراهية، محبوس خلف التعصّب. لذلك يكتب أن مهمته كانت تحرير المظلوم والظالم معًا. والحرية أكثر من كسر قيودك: أن تعيش بطريقة تحترم حرية الآخرين. جرّب: فكّر في شخص ظلمك، وسمِّ ما هو محبوس فيه هو أيضًا.",
+          "book": "رحلتي الطويلة من أجل الحرية",
+          "author": "نيلسون مانديلا"
+        },
+        "dr": {
+          "title": "السجّان حتى هو محبوس",
+          "body": "من بعد 27 عام د الحبس، مانديلا كان يقدر يبغي الانتقام. فاللخر د كتابو كيشرح علاش لا: اللي كيحيّد لواحد آخر الحرية ديالو، راه هو براسو محبوس فالكراهية، ومسدود عليه مورا التعصب. على هادشي كيكتب بلي الخدمة ديالو كانت يحرّر المظلوم والظالم بجوج. والحرية كتر من أنك تحيّد السناسل: هي تعيش بطريقة كتحترم الحرية د الآخرين. جرّب: فكّر فواحد ظلمك، وقول حتى هو فاش محبوس."
+        }
+      }
+    },
+    {
+      "id": "adab-carrying-his-mother",
+      "category": "islam",
+      "lang": "ar",
+      "title": "ولا بزفرة واحدة",
+      "body": "يفتتح البخاري الكتاب بالوالدين. وفيه أن ابن عمر رأى رجلًا يمانيًا يطوف بالبيت وقد حمل أمه على ظهره، ويقول إنه بعيرها المذلَّل. فسأله: أتراني جزيتها؟ قال: لا، ولا بزفرة واحدة، أي من زفرات الولادة. وليس الدرس يأسًا، بل أن البر ليس دَينًا يُغلق يومًا، فلا تعدّ ما قدّمت. جرّب: اتصل اليوم بأحد والديك أو زره بلا سبب إلا خدمته، ومن مات والداه فليدعُ لهما.",
+      "book": "الأدب المفرد",
+      "author": "الإمام البخاري",
+      "translations": {
+        "en": {
+          "title": "Not even for one sigh",
+          "body": "The book opens with parents. Ibn Umar saw a man from Yemen going round the Kaaba with his mother on his back, saying he was her obedient camel. The man asked: have I repaid her? Ibn Umar said no, not even for one sigh, meaning one pang of childbirth. The lesson isn't despair. Kindness to parents isn't a debt that closes one day, so don't count it. Try: call or visit a parent today just to serve them; if they have died, make du'a for them.",
+          "book": "Al-Adab al-Mufrad",
+          "author": "Imam al-Bukhari"
+        },
+        "dr": {
+          "title": "ولا حتى زفرة وحدة",
+          "body": "الكتاب كيبدا بالوالدين. وفيه أن ابن عمر شاف واحد الراجل من اليمن كيطوف بالكعبة وهازّ مّو على ضهرو، وكيقول راه هو الجمل ديالها المطيع. سوّلو: واش خلّصتها؟ قال ليه لا، ولا حتى زفرة وحدة، يعني من وجع الولادة. الدرس ماشي هو تيأس. البرّ ماشي كريدي كيتسدّ شي نهار، على هادشي ما تحسبش شحال درتي. جرّب: عيّط اليوم لواليديك ولا زورهم بلا سبب غير باش تخدمهم، واللي ماتو واليديه يدعي معاهم."
+        }
+      }
+    },
+    {
+      "id": "adab-start-with-neighbour",
+      "category": "islam",
+      "lang": "ar",
+      "title": "هل أهديت لجارنا؟",
+      "body": "ذُبحت شاة في بيت عبد الله بن عمرو، فجعل يسأل غلامه ويكرر: هل أهديت لجارنا اليهودي؟ ثم ذكر السبب، وهو قول النبي ﷺ: «ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورّثه». فالحق في هذا الباب من كتاب البخاري ثابت للجار لأنه جار، مهما كان دينه. جرّب: حين تطبخ شيئًا طيبًا هذا الأسبوع، املأ صحنًا للجار قبل أن تجلس إلى المائدة.",
+      "book": "الأدب المفرد",
+      "author": "الإمام البخاري",
+      "translations": {
+        "en": {
+          "title": "Did you send some to our neighbour?",
+          "body": "A sheep was slaughtered in the home of Abdullah ibn Amr. He kept asking his servant: have you given some to our Jewish neighbour? His reason was the hadith in which the Prophet ﷺ said Jibril kept urging him about the neighbour until he thought he would make him an heir. In this chapter the right is owed for living next door, whatever his faith. Try: when you cook something good this week, fill one plate for the neighbour before you sit down.",
+          "book": "Al-Adab al-Mufrad",
+          "author": "Imam al-Bukhari"
+        },
+        "dr": {
+          "title": "واش عطيتي لجارنا؟",
+          "body": "ذبحو شاة فدار عبد الله بن عمرو، وبقا كيسوّل الغلام ديالو وكيعاود: واش عطيتي لجارنا اليهودي؟ ومن بعد قال السبب: الحديث اللي قال فيه النبي ﷺ بلي جبريل بقا كيوصّيه بالجار حتى سحاب ليه غادي يورّثو. فهاد الباب د البخاري، الحق كاين حيت هو جار، كيفما كان الدين ديالو. جرّب: ملي تطيّب شي حاجة بنينة هاد السيمانة، عمّر طبسيل للجار قبل ما تجلس تاكل."
+        }
+      }
+    },
+    {
+      "id": "adab-abu-umayr-bird",
+      "category": "family",
+      "lang": "ar",
+      "title": "اسأل الطفل عن طائره",
+      "body": "كان لأنس أخ صغير يُكنى أبا عمير، وله طائر صغير يلعب به، فمات. فدخل النبي ﷺ ورآه حزينًا، فسأل عن شأنه فأُخبر، فقال له: «يا أبا عمير، ما فعل النغير؟». رجل يقود أمة ينادي طفلًا بكنيته، ويأخذ حزنه الصغير بجد، ويلاطفه بعبارة مسجوعة. وقد أورده البخاري في باب الكنية للصبي. جرّب: اسأل طفلك اليوم عن الشيء الذي لا يهم أحدًا سواه، واستمع إليه حتى النهاية.",
+      "book": "الأدب المفرد",
+      "author": "الإمام البخاري",
+      "translations": {
+        "en": {
+          "title": "Ask a child about his bird",
+          "body": "Anas's little brother, nicknamed Abu Umayr, had a small pet bird. It died. The Prophet ﷺ came in, saw the boy was sad and asked why. Then he said to him: 'O Abu Umayr, what did the little nughayr do?' In Arabic the two words rhyme. A man with a community to lead used a child's nickname, took his small loss seriously and played with words for him. Try: ask your child about something that matters only to them, and listen to the end.",
+          "book": "Al-Adab al-Mufrad",
+          "author": "Imam al-Bukhari"
+        },
+        "dr": {
+          "title": "سوّل الدري على الطوير ديالو",
+          "body": "أنس كان عندو خوه صغير كيعيّطو ليه أبو عمير، وعندو طوير كيلعب بيه. الطوير مات. دخل النبي ﷺ، شافو حزين وسوّل علاش، وقال ليه: «يا أبا عمير، ما فعل النغير؟». راجل كيقود أمة كاملة، عيّط لدري بالكنية ديالو، دّا الحزن الصغير ديالو بالجد، ولاطفو بكلمات فيهم القافية. جرّب: سوّل ولدك اليوم على داك الشي اللي مهم غير عندو هو، وسمع ليه حتى يسالي."
+        }
+      }
+    },
+    {
+      "id": "adab-love-and-hate-in-measure",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لا كلفًا ولا تلفًا",
+      "body": "قال عمر بن الخطاب لمولاه أسلم: «لا يكن حبك كلفًا، ولا بغضك تلفًا». فسأله أسلم: كيف ذاك؟ فبيّن له أن المرء إذا أحب تعلّق كما يتعلق الصبي، وإذا أبغض تمنّى لصاحبه الهلاك. وقد أورده البخاري في أواخر كتابه في الآداب. فالمشاعر لا تُمنع، لكنها تحتاج إلى حدود، لأن الناس يتغيرون ونحن كذلك. جرّب: قبل أن تكتب عن شخص أغضبك، انتظر ليلة واحدة.",
+      "book": "الأدب المفرد",
+      "author": "الإمام البخاري",
+      "translations": {
+        "en": {
+          "title": "Neither infatuation nor ruin",
+          "body": "Umar ibn al-Khattab told his servant Aslam: let your love not be infatuation, and let your hatred not be ruin. Aslam asked how that could be. Umar explained: when you love, you cling like a child; when you hate, you wish your companion destroyed. Al-Bukhari kept this near the end of his book on manners. Feelings are allowed but need edges, because people change and so do we. Try: before writing about someone who angered you, wait one night.",
+          "book": "Al-Adab al-Mufrad",
+          "author": "Imam al-Bukhari"
+        },
+        "dr": {
+          "title": "لا تعلّق زايد لا كره كيهلّك",
+          "body": "عمر بن الخطاب قال لأسلم، المولى ديالو: ما يكونش الحب ديالك تعلّق زايد، وما يكونش الكره ديالك هلاك. أسلم سوّلو: كيفاش؟ شرح ليه: ملي كتبغي، كتلصق بحال الدري الصغير، وملي كتكره، كتتمنّى لصاحبك الهلاك. البخاري جاب هاد الكلام فاللواخر د كتابو على الآداب. المشاعر ما فيهاش مشكل، ولكن خاصها حدود، حيت الناس كيتبدلو وحتى حنا. جرّب: قبل ما تكتب على شي واحد عصّبك، تسنّى ليلة وحدة."
+        }
+      }
+    },
+    {
+      "id": "ibnfadlan-frozen-beard",
+      "category": "history",
+      "lang": "ar",
+      "title": "لحية صارت قطعة ثلج",
+      "body": "في سنة 309هـ (921م) أرسل الخليفة من بغداد وفدًا إلى ملك بلغار الفولغا، ودوّن ابن فضلان الطريق. حبسهم الشتاء في الجرجانية، حيث تجمّد نهر جيحون حتى عبرته الخيل والعجلات كما تعبر الطرق. وكان يخرج من الحمّام إلى البيت فيجد لحيته قطعة واحدة من الثلج، فيدنيها من النار لتذوب. يرويها بلا تفاخر، ولذلك نحسّ بالبرد. جرّب: صف طقس اليوم بتفصيلين دقيقين دون أي صفة.",
+      "book": "رحلة ابن فضلان",
+      "author": "ابن فضلان",
+      "translations": {
+        "en": {
+          "title": "A beard of solid ice",
+          "body": "In 921 the caliph in Baghdad sent an embassy to the king of the Volga Bulghars, and Ibn Fadlan recorded it. Winter trapped them at Jurjaniyya, where the river Jayhun froze so hard that horses and carts crossed it like a road. Coming home from the bathhouse he would find his beard one lump of ice, and thaw it by the fire. He tells it without boasting, so we feel the cold. Try: describe today's weather in two exact details, with no adjectives.",
+          "book": "The Journey of Ibn Fadlan",
+          "author": "Ibn Fadlan"
+        },
+        "dr": {
+          "title": "لحية ولات طرف د الثلج",
+          "body": "فعام 921 الخليفة د بغداد صيفط وفد لملك البلغار د الفولغا، وابن فضلان كتب الطريق. الشتا حبساتهم فالجرجانية، فين واد جيحون جمد حتى ولاو الخيل والكرارس كيدوزو فوقو بحال الطريق. كان كيخرج من الحمّام، ويوصل للدار ويلقى لحيتو طرف واحد د الثلج، وكيقرّبها للعافية باش تذوب. كيحكيها بلا فوحان، وعلى هادشي كنحسّو بالبرد. جرّب: وصف الجو د اليوم بجوج تفاصيل مضبوطين، بلا حتى صفة."
+        }
+      }
+    },
+    {
+      "id": "ibnfadlan-northern-lights",
+      "category": "history",
+      "lang": "ar",
+      "title": "جيوش في سماء الشمال",
+      "body": "في أول ليلة له في بلاد الملك رأى ابن فضلان الأفق يحمرّ احمرارًا شديدًا وسمع أصواتًا عالية في الجو. وفي غيم كالنار تبيّن أشباه رجال ودواب بالرماح والسيوف، تحمل كتيبة منها على أخرى. ففزع الوفد وأقبل على الدعاء، وأهل البلد يضحكون منهم. ولعله كان يصف الشفق القطبي. كتب ما رأى وما أحسّ وأن غيره يراه معتادًا. جرّب: ابحث لماذا يكون الشفق أحمر أو أخضر، ثم احكِ القصة لأحد.",
+      "book": "رحلة ابن فضلان",
+      "author": "ابن فضلان",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Aurora_Borealis_by_Frederic_Edwin_Church.jpg/960px-Aurora_Borealis_by_Frederic_Edwin_Church.jpg",
+      "imageCredit": "The northern lights, 'Aurora Borealis' by Frederic Edwin Church, 1865, Wikimedia Commons, public domain",
+      "translations": {
+        "en": {
+          "title": "Armies in the northern sky",
+          "body": "On his first night in the king's land, Ibn Fadlan saw the horizon turn deep red and heard loud sounds above. In a fire-coloured cloud he made out shapes like men and horses with spears and swords, one troop charging another. The visitors prayed in fear while the locals laughed. It was probably the northern lights. He wrote what he saw, how he felt, and that others found it normal. Try: look up why auroras are red or green, then tell the story.",
+          "book": "The Journey of Ibn Fadlan",
+          "author": "Ibn Fadlan"
+        },
+        "dr": {
+          "title": "جيوش فسما الشمال",
+          "body": "فأول ليلة ليه فبلاد الملك، ابن فضلان شاف السما حمارت بزاف وسمع أصوات عالية الفوق. فواحد السحابة بحال العافية بانو ليه بحال رجال وخيل بالرماح والسيوف، جماعة كتهجم على جماعة. الوفد خافو وبداو كيدعيو، وناس البلاد كيضحكو عليهم. غالبًا كان كيوصف الشفق القطبي. كتب شنو شاف، شنو حسّ، وبلي الآخرين كيشوفوها عادية. جرّب: قلّب علاش الشفق كيكون حمر ولا خضر، ومن بعد حكي القصة لشي واحد."
+        }
+      }
+    },
+    {
+      "id": "ibnfadlan-short-night",
+      "category": "history",
+      "lang": "ar",
+      "title": "ليل أقصر من أن يتسع للصلاة",
+      "body": "جلس ابن فضلان في قبته يحادث خياطًا من أهل بغداد وهما ينتظران أذان العشاء. فلما سمعا الأذان خرجا فإذا الفجر قد طلع. وأخبره المؤذن أنهم يصلّون العشاء مع المغرب، وأنه منذ شهر لا ينام الليل خوفًا من أن تفوته صلاة الصبح. عادةٌ حملها من بغداد التقت سماءً مختلفة. جرّب: ابحث عن وقت غروب الليلة وفجرها في قازان أو أوسلو وقارنه بوقت مدينتك.",
+      "book": "رحلة ابن فضلان",
+      "author": "ابن فضلان",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Volga_Bulgaria_map.png/960px-Volga_Bulgaria_map.png",
+      "imageCredit": "Map of Volga Bulgaria around the year 1000. Tohra13, CC0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "The night too short to pray",
+          "body": "Ibn Fadlan sat in his tent chatting with a tailor from Baghdad while awaiting the call to night prayer. When it came they stepped out, and dawn was already breaking. The muezzin said that here they prayed isha with maghrib, and that he hadn't slept at night for a month, afraid of missing the dawn prayer. A habit carried from Baghdad met a different sky. Try: look up tonight's sunset and dawn in Kazan or Oslo and compare them with yours.",
+          "book": "The Journey of Ibn Fadlan",
+          "author": "Ibn Fadlan"
+        },
+        "dr": {
+          "title": "ليل قصير حتى على الصلاة",
+          "body": "ابن فضلان كان جالس فالخيمة ديالو كيهضر مع واحد الخياط من بغداد، وكيتسنّاو أذان العشا. ملي سمعوه خرجو، ولقاو الفجر طلع. المؤذن قال ليه بلي هنا كيصلّيو العشا مع المغرب، وبلي هو براسو شهر هادي ما نعسش بالليل، خايف تفوتو صلاة الصبح. العادة اللي جاب معاه من بغداد تلاقات مع سما أخرى. جرّب: قلّب على وقت المغرب والفجر د الليلة فقازان ولا أوسلو، وقارنو مع مدينتك."
+        }
+      }
+    },
+    {
+      "id": "ibnfadlan-rus-fair-eye",
+      "category": "history",
+      "lang": "ar",
+      "title": "إعجاب ونفور في صفحة واحدة",
+      "body": "على نهر الفولغا لقي ابن فضلان تجار الروس. ويكتب أنه لم ير أتمّ أبدانًا منهم، كأنهم النخل. وبعد أسطر يستبشع طريقتهم في الغسل. وسأل عن أحوالهم بواسطة ترجمان، وشهد إحراق سفينة أحد كبارهم في جنازته، ودوّن حتى ما صدمه من عاداتهم. وصفحته من شهادات العيان القليلة عن هؤلاء القوم. لقد حكم عليهم، لكنه دقّق النظر وكتب. جرّب: صف شخصًا تخالفه، وابدأ بما يعجبك فيه.",
+      "book": "رحلة ابن فضلان",
+      "author": "ابن فضلان",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Funeral_of_ruthenian_noble_by_Siemiradzki.jpg/960px-Funeral_of_ruthenian_noble_by_Siemiradzki.jpg",
+      "imageCredit": "A Rus chief's ship funeral as imagined by Henryk Siemiradzki, 19th century, Wikimedia Commons, public domain",
+      "translations": {
+        "en": {
+          "title": "Praise and disgust on one page",
+          "body": "On the Volga Ibn Fadlan met Rus traders. He had never seen more perfect bodies, he writes, tall as palm trees. A few lines later he is appalled at how they wash. He asks questions through an interpreter, watches a chief's ship burned at his funeral, and notes even customs that shock him. Few eyewitnesses described these people. He judged them, but he looked closely too. Try: describe someone you disagree with, starting with what you admire.",
+          "book": "The Journey of Ibn Fadlan",
+          "author": "Ibn Fadlan"
+        },
+        "dr": {
+          "title": "إعجاب ونفور فنفس الصفحة",
+          "body": "فواد الفولغا ابن فضلان تلاقى مع التجار د الروس. كيكتب بلي عمرو ما شاف أبدان كمل منهم، بحال النخل. ومن بعد شي سطورا كيتصدم من الطريقة باش كيغسلو. سوّل على حوالهم بالترجمان، وشاف باخرة د واحد من كبارهم كتتحرق فالجنازة ديالو، وقيّد حتى العادات اللي صدموه. الصفحة ديالو من الشهادات القلال د اللي شاف هاد الناس بعينيه. حكم عليهم، ولكن شاف مزيان وكتب. جرّب: وصف شي واحد ما كتتافقش معاه، وبدا باللي عاجبك فيه."
+        }
+      }
+    },
+    {
+      "id": "kalila-hare-and-lion",
+      "category": "people",
+      "lang": "ar",
+      "title": "الأرنب التي غلبت الأسد",
+      "body": "اتفقت الوحوش مع الأسد أن ترسل إليه كل يوم واحدًا منها ليكفّ عن الصيد. فلما جاء دور الأرنب أبطأت، ثم قالت إن أسدًا آخر اغتصب غداءه. فغضب وقال: أين هو؟ فقادته إلى بئر عميقة صافية، فرأى صورته فظنها خصمه ووثب فيها. لم تقاتل قوته، بل استعملت غضبه. والحكاية من باب الأسد والثور. جرّب: قبل أن تتصرف وأنت غاضب، اسأل: من المستفيد إن قفزت؟",
+      "book": "كليلة ودمنة",
+      "author": "ابن المقفع",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/%22The_Hare%2C_the_Lion%2C_and_the_Well%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_DP300736.jpg/960px-%22The_Hare%2C_the_Lion%2C_and_the_Well%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_DP300736.jpg",
+      "imageCredit": "The hare, the lion and the well, folio from a Kalila wa Dimna manuscript, Metropolitan Museum of Art, CC0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "The hare that beat the lion",
+          "body": "The animals agreed to send the lion one of them a day so he would stop hunting. On the hare's turn, she came late and said another lion had seized his meal. Where is he? He roared. She led him to a deep, clear well. He saw his own reflection, took it for his rival and leapt in. She didn't fight his strength, she used his anger. The tale sits inside the chapter of the Lion and the Ox. Try: before you react in anger, ask who gains if you jump.",
+          "book": "Kalila wa Dimna",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "القنية اللي غلبات السبع",
+          "body": "الوحوش تافقو مع السبع يصيفطو ليه كل نهار واحد منهم باش يحبس الصيادة. ملي وصلات النوبة د القنية، تعطّلات وقالت ليه بلي سبع آخر خطف ليه الغدا. عصّب وقال: فين هو؟ دّاتو لواحد البير غارق وصافي. شاف خيالو، سحاب ليه العدو ديالو، ونقز فيه. ما قاتلاتش القوة ديالو، استعملات العصاب ديالو. الحكاية جات فباب الأسد والثور. جرّب: قبل ما تدير شي حاجة ونتا معصّب، سوّل: شكون غادي يربح إلا نقزت؟"
+        }
+      }
+    },
+    {
+      "id": "kalila-ring-dove",
+      "category": "people",
+      "lang": "ar",
+      "title": "ارفعن الشبكة معًا",
+      "body": "نزلت حمامات على حبّ فوقعت عليهن شبكة، وأخذت كل واحدة تتخبط وحدها. فقالت لهن سيدتهن المطوّقة ألا تكون نفس إحداهن أهم عندها من نفس صاحبتها، بل يتعاونّ. فاقتلعن الشبكة وطرن بها إلى صديقها الجرذ. فلما بدأ بعُقَدها طلبت منه أن يبدأ بالأخريات، خشية أن يتعب قبل أن يصل إليهن. جرّب: حين يتعثر فريقك، اتفقوا على اتجاه واحد قبل أن يشدّ أحد.",
+      "book": "كليلة ودمنة",
+      "author": "ابن المقفع",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Tale_of_the_Four_Friends._Kalila_wa-Dimna%2C_1354%2C_Arabic%2C_The_Bodleian_Libraries%2C_University_of_Oxford%2C_MS_Pococke_400%2C_folio_82b.jpg/960px-Tale_of_the_Four_Friends._Kalila_wa-Dimna%2C_1354%2C_Arabic%2C_The_Bodleian_Libraries%2C_University_of_Oxford%2C_MS_Pococke_400%2C_folio_82b.jpg",
+      "imageCredit": "The four friends, Kalila wa Dimna manuscript dated 1354, Bodleian Libraries MS Pococke 400, Wikimedia Commons, public domain",
+      "translations": {
+        "en": {
+          "title": "Pull the net up together",
+          "body": "A flock of doves flew down to some grain and a net fell on them. Each began to struggle for herself. The ring dove, their leader, told them not to put themselves before their sisters, but to pull as one. They rose, net and all, and flew to her friend the rat. He started on her knots. She asked him to begin with the others, in case he tired before reaching them. Try: when your team is stuck, agree on one direction before anyone pulls.",
+          "book": "Kalila wa Dimna",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "هزّو الشبكة مجموعين",
+          "body": "جماعة د الحمام نزلو على شي حبوب، وطاحت عليهم شبكة. كل وحدة بدات كتخبّط بوحدها. الكبيرة ديالهم، المطوّقة، قالت ليهم ما تحسبش شي وحدة راسها حسن من ختها، وتعاونو. هزّو الشبكة وطارو بيها كاملين، ودّاتهم عند صاحبها الطوبة. ملي بدا بالعقدات ديالها، طلبات منو يبدا بالأخرين، خافت يعيا قبل ما يوصل ليهم. جرّب: ملي توحل الفرقة ديالك، تافقو على اتجاه واحد قبل ما يجبد شي حد."
+        }
+      }
+    },
+    {
+      "id": "kalila-monkey-heart",
+      "category": "people",
+      "lang": "ar",
+      "title": "تركت قلبي على الشجرة",
+      "body": "تصادق قرد وغيلم، ثم قيل للغيلم إن زوجته لا يشفيها إلا قلب قرد. فدعا صديقه وحمله في الماء، وفي منتصف الطريق ظهر همّه وانكشف الأمر. فقال القرد بهدوء: هلّا أخبرتني من قبل؟ لقد تركت قلبي على الشجرة. فرجع به الغيلم، فقفز القرد إلى الشجرة ولم يعد. فالصداقة قد تضيع أسرع مما بُنيت. جرّب: حين يفاجئك خبر سيئ، امنح نفسك دقيقة هادئة قبل أن تجيب.",
+      "book": "كليلة ودمنة",
+      "author": "ابن المقفع",
+      "translations": {
+        "en": {
+          "title": "I left my heart in the tree",
+          "body": "A monkey and a turtle became close friends. Then the turtle heard only a monkey's heart would cure his wife. He carried his friend across the water, but halfway over the truth came out. Calmly he said: why not tell me before? I left my heart in the tree. The turtle swam back, and the monkey leapt into the tree for good. Friendship is quicker to lose than to build. Try: when bad news hits, buy one calm minute before you answer.",
+          "book": "Kalila wa Dimna",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "خلّيت قلبي فالشجرة",
+          "body": "قرد وفكرون ولاو صحاب بزاف. ومن بعد قالو للفكرون بلي مراتو ما يداويها غير قلب د القرد. عرض على صاحبو وهزّو فالما، وفنص الطريق بان عليه الهمّ وخرجات الحقيقة. القرد بقا هادي: وعلاش ما قلتيهاش ليا قبل؟ راه خلّيت قلبي فالشجرة. الفكرون رجع بيه، والقرد نقز للشجرة وعمرو ما رجع. الصحبة تقدر تضيع دغيا كتر من الوقت باش تبنات. جرّب: ملي يجيك خبار خايب، خود دقيقة هادية قبل ما تجاوب."
+        }
+      }
+    },
+    {
+      "id": "kalila-weasel-and-snake",
+      "category": "people",
+      "lang": "ar",
+      "title": "الدم على فم ابن عرس",
+      "body": "ترك رجل ناسك طفله مع ابن عرس أليف ربّاه. فخرجت حية فقتلها ابن عرس. ولما عاد الرجل أسرع إليه ابن عرس يستقبله وفمه ملوّث بالدم، فظن أنه قتل الطفل، فضربه فمات. ثم دخل فوجد الطفل سليمًا وبجانبه الحية مقطّعة. كانت الحقيقة في الغرفة المجاورة، على بعد خطوات. جرّب: حين تُغضبك رسالة، تحقّق من أمر واحد قبل أن تردّ.",
+      "book": "كليلة ودمنة",
+      "author": "ابن المقفع",
+      "translations": {
+        "en": {
+          "title": "The blood on the weasel's mouth",
+          "body": "A pious man left his baby alone with the tame weasel he had raised. A snake came out, and the weasel killed it. When the man returned, the weasel ran to greet him with blood on its mouth. He thought it had killed the child and struck it dead. Then he went in and found the baby safe, with the snake in pieces beside him. The facts were in the next room, a few steps away. Try: when a message makes your blood boil, check one fact before you reply.",
+          "book": "Kalila wa Dimna",
+          "author": "Ibn al-Muqaffa'"
+        },
+        "dr": {
+          "title": "الدم اللي ففم ابن عرس",
+          "body": "واحد الراجل ناسك خلّا ولدو الصغير مع ابن عرس أليف كان مربّيه. خرجات واحد الحنش، وقتلو ابن عرس. ملي رجع الراجل، جرا عندو ابن عرس يستقبلو وفمو عامر دم. سحاب ليه قتل الدري، وضربو حتى مات. ومن بعد دخل ولقى الدري بخير، وحداه الحنش مقطّع. الحقيقة كانت فالبيت اللي حدا، غير بشي خطوات. جرّب: ملي شي ميساج يطلّع ليك الدم، تأكد من حاجة وحدة قبل ما تجاوب."
+        }
+      }
     }
   ],
   "paths": [
@@ -9176,7 +9970,10 @@
         "turing-imitation-game",
         "ghazali-shadow-and-star",
         "ghazali-honey-and-cup",
-        "ibnrushd-shoe-seller"
+        "ibnrushd-shoe-seller",
+        "orwell-language-loop",
+        "orwell-dying-metaphors",
+        "zuhayr-blind-to-tomorrow"
       ]
     },
     {
@@ -9215,7 +10012,8 @@
         "ibnjamaa-learn-from-junior",
         "ibnjamaa-i-dont-know",
         "ibnjamaa-hours",
-        "ibnjamaa-borrowed-book"
+        "ibnjamaa-borrowed-book",
+        "gopnik-baseball-science"
       ]
     },
     {
@@ -9329,7 +10127,9 @@
         "gawande-good-checklist",
         "lansing-tent-one",
         "lansing-boss-may-come",
-        "hayek-man-on-the-spot"
+        "hayek-man-on-the-spot",
+        "mandela-regent-listens-last",
+        "mandela-prison-garden"
       ]
     },
     {
@@ -9451,7 +10251,10 @@
         "meadows-bathtub",
         "meadows-car-dealer",
         "meadows-drift-low-performance",
-        "meadows-meter-front-hall"
+        "meadows-meter-front-hall",
+        "axelrod-tit-for-tat",
+        "axelrod-dont-be-envious",
+        "axelrod-shadow-of-the-future"
       ]
     },
     {
@@ -9588,7 +10391,9 @@
         "tuchman-tannenberg-radio",
         "tuchman-guns-of-august",
         "achebe-one-paragraph",
-        "usama-frankish-medicine"
+        "usama-frankish-medicine",
+        "axelrod-live-and-let-live",
+        "mandela-jailer-is-prisoner"
       ]
     },
     {
@@ -9625,7 +10430,11 @@
         "lansing-crushed-ship",
         "lansing-gold-and-banjo",
         "lansing-james-caird",
-        "lansing-boss-may-come"
+        "lansing-boss-may-come",
+        "ibnfadlan-frozen-beard",
+        "ibnfadlan-northern-lights",
+        "ibnfadlan-short-night",
+        "ibnfadlan-rus-fair-eye"
       ]
     },
     {
@@ -9740,6 +10549,155 @@
         "shatibi-maqasid",
         "ibnhazm-opponent-place",
         "ibnjamaa-i-dont-know"
+      ]
+    },
+    {
+      "id": "words-that-work",
+      "title": "Words that work",
+      "subtitle": "Proverbs, poems and plain sentences",
+      "translations": {
+        "ar": {
+          "title": "كلمات لها أثر",
+          "subtitle": "أمثال وقصائد وجمل واضحة"
+        },
+        "dr": {
+          "title": "كلمات كيخدمو",
+          "subtitle": "أمثال وقصايد وجمل واضحين"
+        }
+      },
+      "cards": [
+        "kalila",
+        "achebe-proverbs-palm-oil",
+        "mawardi-kalam",
+        "zuhayr-two-peacemakers",
+        "zuhayr-war-millstone",
+        "zuhayr-character-shows",
+        "orwell-language-loop",
+        "orwell-dying-metaphors",
+        "orwell-soft-words-hard-facts",
+        "orwell-six-rules",
+        "orwell-newspeak",
+        "franklin-spectator-writing",
+        "franklin-modest-words",
+        "berger-caption-changes"
+      ]
+    },
+    {
+      "id": "manners-and-friendship",
+      "title": "Manners and friendship",
+      "subtitle": "Parents, neighbours, friends and a few wise animals",
+      "translations": {
+        "ar": {
+          "title": "الآداب والصداقة",
+          "subtitle": "الوالدان والجيران والأصدقاء وحيوانات حكيمة"
+        },
+        "dr": {
+          "title": "الآداب والصحبة",
+          "subtitle": "الوالدين، الجيران، الصحاب وشي حيوانات حكيمين"
+        }
+      },
+      "cards": [
+        "adab-carrying-his-mother",
+        "adab-start-with-neighbour",
+        "adab-abu-umayr-bird",
+        "adab-love-and-hate-in-measure",
+        "ibnmuqaffa-circles",
+        "ibnmuqaffa-listening",
+        "ibnmuqaffa-great-friend",
+        "saadi-weigh-the-good",
+        "kalila-hare-and-lion",
+        "kalila-ring-dove",
+        "kalila-monkey-heart",
+        "kalila-weasel-and-snake",
+        "zuhayr-character-shows"
+      ]
+    },
+    {
+      "id": "africa-in-its-own-words",
+      "title": "Africa in its own words",
+      "subtitle": "From Fez and Timbuktu to Robben Island",
+      "translations": {
+        "ar": {
+          "title": "إفريقيا بكلماتها",
+          "subtitle": "من فاس وتمبكتو إلى جزيرة روبن"
+        },
+        "dr": {
+          "title": "إفريقيا بكلماتها",
+          "subtitle": "من فاس وتمبكتو حتى لجزيرة روبن"
+        }
+      },
+      "cards": [
+        "alkhateeb-mansa-musa",
+        "macgregor-kilwa-sherds",
+        "wazzan-fez-hospital",
+        "wazzan-timbuktu-books",
+        "wazzan-timbuktu-salt",
+        "wazzan-bird-two-homes",
+        "achebe-proverbs-palm-oil",
+        "achebe-mother-is-supreme",
+        "achebe-one-paragraph",
+        "mandela-donkey-thorns",
+        "mandela-regent-listens-last",
+        "mandela-prison-garden",
+        "mandela-jailer-is-prisoner"
+      ]
+    },
+    {
+      "id": "how-children-grow",
+      "title": "How children grow",
+      "subtitle": "Play, curiosity and learning by doing",
+      "translations": {
+        "ar": {
+          "title": "كيف ينمو الأطفال",
+          "subtitle": "اللعب والفضول والتعلّم بالممارسة"
+        },
+        "dr": {
+          "title": "كيفاش كيكبرو الولاد",
+          "subtitle": "اللعب، الفضول والتعلّم بالتجريب"
+        }
+      },
+      "cards": [
+        "gopnik-gardener-not-carpenter",
+        "gopnik-toy-too-well-taught",
+        "gopnik-rough-play",
+        "gopnik-baseball-science",
+        "polya-help-just-enough",
+        "tuhfa-early-character",
+        "tuhfa-giving-hand",
+        "tuhfa-childs-aptitude",
+        "muqaddimah-teaching",
+        "payne-simplicity",
+        "dweck-praise",
+        "adab-abu-umayr-bird"
+      ]
+    },
+    {
+      "id": "how-the-universe-works",
+      "title": "How the universe works",
+      "subtitle": "Atoms, energy, gravity and starlight",
+      "translations": {
+        "ar": {
+          "title": "كيف يعمل الكون",
+          "subtitle": "الذرات والطاقة والجاذبية وضوء النجوم"
+        },
+        "dr": {
+          "title": "كيفاش خدّام الكون",
+          "subtitle": "الذرات، الطاقة، الجاذبية وضو النجوم"
+        }
+      },
+      "cards": [
+        "feynman-chess-watching",
+        "feynman-one-sentence",
+        "feynman-missing-blocks",
+        "faraday-candle-cup",
+        "faraday-bright-soot",
+        "faraday-breath-candle",
+        "feynman-weighing-the-earth",
+        "sagan-eratosthenes",
+        "sagan-kepler-eight-minutes",
+        "sagan-light-is-the-past",
+        "sagan-star-stuff",
+        "sagan-cosmic-calendar"
       ]
     }
   ]

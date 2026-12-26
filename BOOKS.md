@@ -17,7 +17,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | How to Change a Memory | Steve Ramirez | 2025 | book | A neuroscientist on how memories form and can be altered; Royal Society shortlist 2026 | next |
 | Every Last Fish | Rose George | 2025 | book | What fish do for us and what fishing does to them; Royal Society shortlist 2026 | next |
 | An Immense World | Ed Yong | 2022 | book | How animals sense worlds we cannot perceive; Royal Society prize winner 2023 | started (4 cards) |
-| Six Easy Pieces | Richard Feynman | 1994 | lecture | The basics of physics by one of its best teachers | next |
+| Six Easy Pieces | Richard Feynman | 1994 | lecture | The basics of physics by one of its best teachers | started (4 cards) |
 | The Emperor of All Maladies | Siddhartha Mukherjee | 2010 | book | The history of cancer and of how medicine learns | next |
 | The Double Helix | James D. Watson | 1968 | book | How the structure of DNA was found, rivalry included | next |
 | Longitude | Dava Sobel | 1995 | book | The clockmaker who solved navigation's greatest problem | started (4 cards) |
@@ -33,6 +33,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Ends of the Earth | Neil Shubin | 2025 | book | What the polar regions teach about life and the planet; Royal Society shortlist 2025 | next |
 | The Secret Lives of Numbers | Kate Kitagawa & Timothy Revell | 2023 | book | A world history of mathematics and its forgotten makers; British Academy shortlist 2024 | next |
 | A City on Mars | Kelly & Zach Weinersmith | 2023 | book | The hard questions about living in space; Royal Society prize winner 2024 | next |
+| Entangled Life | Merlin Sheldrake | 2020 | book | How fungi connect and feed the living world; Royal Society prize winner 2021 | next |
+| The Elegant Universe | Brian Greene | 1999 | book | Space, time and string theory for curious readers; Royal Society prize winner 2000 (then Aventis Prize) | next |
 
 ## culture
 
@@ -46,9 +48,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | One Hundred Years of Solitude | Gabriel García Márquez | 1967 | book | The Latin American novel about families, memory and forgetting | next |
 | موسم الهجرة إلى الشمال | الطيب صالح | 1966 | book | A Sudanese classic on coming home between two worlds | next |
 | The Labyrinth of Solitude | Octavio Paz | 1950 | essay | A poet explains Mexico, masks and solitude | next |
-| Politics and the English Language | George Orwell | 1946 | essay | How vague words hide weak thinking | next |
+| Politics and the English Language | George Orwell | 1946 | essay | How vague words hide weak thinking | started (4 cards) |
 | Taiwan Travelogue | Yáng Shuāng-zǐ | 2020 | book | Food, language and power in 1930s Taiwan; International Booker Prize 2026 | next |
-| معلقة زهير بن أبي سلمى | زهير بن أبي سلمى | 6th c. | poem | Peace and hard-won wisdom in a great Arabic ode | next |
+| معلقة زهير بن أبي سلمى | زهير بن أبي سلمى | 6th c. | poem | Peace and hard-won wisdom in a great Arabic ode | started (4 cards) |
 | Invisible Cities | Italo Calvino | 1972 | book | Imagined cities that teach you to look at real ones | next |
 | The Timeless Way of Building | Christopher Alexander | 1979 | book | Why some places feel alive | next |
 | So Long a Letter | Mariama Bâ | 1979 | book | A Senegalese widow writes to her friend; first Noma Award | next |
@@ -56,6 +58,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Language City | Ross Perlin | 2024 | book | Endangered languages alive in one city; British Academy prize winner 2024 | next |
 | Papyrus | Irene Vallejo | 2019 | book | How books were invented and saved in the ancient world | next |
 | Kingdom of Characters | Jing Tsu | 2022 | book | How Chinese writing was fitted to typewriters, telegraphs and computers | next |
+| Decolonising the Mind | Ngũgĩ wa Thiong'o | 1986 | essay | A Kenyan novelist on language, schooling and memory | next |
+| Ficciones | Jorge Luis Borges | 1944 | book | Argentine short stories about libraries, mazes and memory | next |
+| The Pillow Book | Sei Shōnagon | c. 1002 | book | Lists and sharp small observations from the Japanese court | next |
 
 ## islam
 
@@ -65,12 +70,13 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | الآثار الباقية عن القرون الخالية | أبو الريحان البيروني | 11th c. | book | Comparing the calendars of nations with a scientist's care | next |
 | بداية المجتهد ونهاية المقتصد | ابن رشد | 12th c. | book | Why great jurists differ, explained fairly | started (4 cards) |
 | مقاصد الشريعة الإسلامية | محمد الطاهر بن عاشور | 1946 | book | A Tunisian master on the purposes of the law | next |
-| الأدب المفرد | الإمام البخاري | 9th c. | book | Manners with parents, neighbours and guests | next |
+| الأدب المفرد | الإمام البخاري | 9th c. | book | Manners with parents, neighbours and guests | started (4 cards) |
 | جامع بيان العلم وفضله | ابن عبد البر | 11th c. | book | An Andalusian classic on seeking and carrying knowledge | next |
 | تذكرة السامع والمتكلم | ابن جماعة | 13th c. | book | Manners between teacher and student | started (4 cards) |
 | حجة الله البالغة | شاه ولي الله الدهلوي | 18th c. | book | The wisdom behind acts of worship and society, from India | next |
 | مدارج السالكين | ابن قيم الجوزية | 14th c. | book | The stations of the heart, one at a time | next |
 | الذريعة إلى مكارم الشريعة | الراغب الأصفهاني | 11th c. | book | How good character is built | next |
+| ترتيب المدارك وتقريب المسالك | القاضي عياض | 12th c. | book | Lives of the Maliki scholars, by a judge from Ceuta | next |
 
 ## history
 
@@ -84,15 +90,18 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | مجمل تاريخ المغرب | عبد الله العروي | 1984 | book | A Moroccan historian rethinks the history of the Maghreb | next |
 | كتاب الاعتبار | أسامة بن منقذ | 12th c. | book | A Syrian knight's memories of the Crusades and of old age | started (4 cards) |
 | مروج الذهب ومعادن الجوهر | المسعودي | 10th c. | book | A traveller's history of the known world | next |
-| رحلة ابن فضلان | ابن فضلان | 10th c. | book | From Baghdad to the Volga, seen by an honest eye | next |
+| رحلة ابن فضلان | ابن فضلان | 10th c. | book | From Baghdad to the Volga, seen by an honest eye | started (4 cards) |
 | Alexander: God, King, Man | Edmund Richardson | 2026 | book | Baillie Gifford Prize winner 2026, on Alexander the Great | next |
 | The Travels of Marco Polo | Marco Polo & Rustichello da Pisa | c. 1300 | book | Asia as a merchant saw it | next |
 | 1491 | Charles C. Mann | 2005 | book | The Americas before Columbus | next |
-| Long Walk to Freedom | Nelson Mandela | 1994 | book | Patience and leadership from prison to presidency | next |
+| Long Walk to Freedom | Nelson Mandela | 1994 | book | Patience and leadership from prison to presidency | started (4 cards) |
 | Open Veins of Latin America | Eduardo Galeano | 1971 | book | Five centuries of a continent's resources, by a Uruguayan writer | next |
 | فتوح البلدان | البلاذري | 9th c. | book | How cities and lands joined the early Islamic state | next |
 | وفيات الأعيان | ابن خلكان | 13th c. | book | Hundreds of short lives of remarkable people | next |
 | The Forbidden Garden of Leningrad | Simon Parkin | 2024 | book | Botanists who guarded a seed bank while the city starved; Royal Society shortlist 2025 | next |
+| The Library of Ancient Wisdom | Selena Wisnom | 2025 | book | Mesopotamia seen through King Ashurbanipal's library; Wolfson History Prize shortlist 2026 | next |
+| نفح الطيب من غصن الأندلس الرطيب | المقري التلمساني | 17th c. | book | The great memory of al-Andalus, by a scholar from Tlemcen | next |
+| Amkoullel, the Fula Boy | Amadou Hampâté Bâ | 1991 | book | A childhood in Mali told by a master of oral tradition | next |
 
 ## money
 
@@ -108,12 +117,13 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Shoe Dog | Phil Knight | 2016 | book | How close a famous company came to failing; loans need a note | next |
 | The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | started (4 cards) |
 | Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | next |
+| Nudge | Richard H. Thaler & Cass R. Sunstein | 2008 | book | How the way choices are laid out changes what we choose | next |
 
 ## family
 
 | Title | Author | Year | Kind | Why it is worth it | Status |
 |---|---|---|---|---|---|
-| The Gardener and the Carpenter | Alison Gopnik | 2016 | book | Raise children like a garden, not a chair | next |
+| The Gardener and the Carpenter | Alison Gopnik | 2016 | book | Raise children like a garden, not a chair | started (4 cards) |
 | How Children Learn | John Holt | 1967 | book | Watching how small children really learn | next |
 | The Absorbent Mind | Maria Montessori | 1949 | book | What the first six years build | next |
 | The Read-Aloud Handbook | Jim Trelease | 1982 | book | Why reading aloud works at every age | next |
@@ -162,7 +172,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Team of Teams | Stanley McChrystal | 2015 | book | Making a big organisation move fast | next |
 | سراج الملوك | أبو بكر الطرطوشي | 12th c. | book | An Andalusian scholar's advice to rulers | next |
 | Thinking in Systems | Donella H. Meadows | 2008 | book | See loops and delays instead of events | started (4 cards) |
-| The Evolution of Cooperation | Robert Axelrod | 1984 | book | When working together beats fighting, tested by a computer tournament | next |
+| The Evolution of Cooperation | Robert Axelrod | 1984 | book | When working together beats fighting, tested by a computer tournament | started (4 cards) |
 | The Fifth Discipline | Peter M. Senge | 1990 | book | How an organisation keeps learning | next |
 
 ## tech
@@ -178,3 +188,5 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Programming Pearls | Jon Bentley | 1986 | book | Small problems solved with thought first | next |
 | Your Life Is Manufactured | Tim Minshall | 2025 | book | How everyday things are really made; Royal Society shortlist 2025 | next |
 | The Thinking Machine | Stephen Witt | 2025 | book | How a graphics chip maker came to power AI; FT Business Book of the Year 2025 | next |
+| The Information | James Gleick | 2011 | book | From talking drums to bits; Royal Society prize winner 2012 | next |
+| Stuff Matters | Mark Miodownik | 2013 | book | The science inside steel, paper, glass and concrete; Royal Society prize winner 2014 | next |
