@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-26",
+  "version": 19,
+  "updatedAt": "2026-12-28",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -9810,6 +9810,780 @@
           "body": "واحد الراجل ناسك خلّا ولدو الصغير مع ابن عرس أليف كان مربّيه. خرجات واحد الحنش، وقتلو ابن عرس. ملي رجع الراجل، جرا عندو ابن عرس يستقبلو وفمو عامر دم. سحاب ليه قتل الدري، وضربو حتى مات. ومن بعد دخل ولقى الدري بخير، وحداه الحنش مقطّع. الحقيقة كانت فالبيت اللي حدا، غير بشي خطوات. جرّب: ملي شي ميساج يطلّع ليك الدم، تأكد من حاجة وحدة قبل ما تجاوب."
         }
       }
+    },
+    {
+      "id": "borges-same-words-new-book",
+      "category": "culture",
+      "lang": "en",
+      "title": "Same words, a different book",
+      "body": "In one story a modern Frenchman, Pierre Menard, sets out to write Don Quixote: not to copy it, but to arrive at the same lines himself. The narrator puts identical sentences side by side and reads them differently. From a soldier of Cervantes' time they sound ordinary; from a man of the 20th century they sound strange and bold. The reader and the date are part of the text. Try: reread a page you loved ten years ago and note what changed.",
+      "book": "Ficciones",
+      "author": "Jorge Luis Borges",
+      "translations": {
+        "ar": {
+          "title": "الكلمات نفسها، كتاب آخر",
+          "body": "في إحدى القصص يقرر الفرنسي بيير مينار، وهو رجل معاصر، أن يكتب دون كيخوته: لا أن ينسخه، بل أن يصل بنفسه إلى السطور ذاتها. ويضع الراوي جملًا متطابقة جنبًا إلى جنب فيقرؤها بمعنيين. من جندي في زمن ثربانتس تبدو عادية، ومن رجل في القرن العشرين تبدو غريبة وجريئة. فالقارئ والزمن جزء من النص. جرّب: أعد قراءة صفحة أحببتها قبل عشر سنوات، ولاحظ ما تغيّر.",
+          "book": "تخييلات",
+          "author": "خورخي لويس بورخيس"
+        },
+        "dr": {
+          "title": "نفس الكلام، كتاب آخر",
+          "body": "فواحد القصة، بيير مينار، فرنساوي من هاد العصر، بغا يكتب دون كيشوت: ماشي ينقلو، ولكن يوصل بوحدو لنفس السطور. الراوي كيحط جمل بحال بحال حدا بعضياتهم وكيقراهم بجوج معاني. من عسكري فوقت سيرفانتيس كيبانو عاديين، ومن راجل د القرن العشرين كيبانو غراب وجريئين. القارئ والوقت حتى هما من النص. جرّب: عاود قرا صفحة عجباتك هادي عشر سنين، وشوف شنو تبدّل."
+        }
+      }
+    },
+    {
+      "id": "borges-library-of-babel",
+      "category": "culture",
+      "lang": "en",
+      "title": "The library with every book",
+      "body": "Borges imagines a library holding every possible book: all the ways letters can fill 410 pages. So it contains every truth, but also every false version, and mostly pure nonsense. The librarians are overjoyed at first, then fall into despair, because nobody can find the page they need. Having everything is worth little without a way to choose. Try: before your next search, write the exact question you want answered.",
+      "book": "Ficciones",
+      "author": "Jorge Luis Borges",
+      "translations": {
+        "ar": {
+          "title": "مكتبة فيها كل الكتب",
+          "body": "يتخيل بورخيس مكتبة تضم كل كتاب ممكن: كل ترتيب للحروف يملأ 410 صفحات. ففيها كل حقيقة، وفيها أيضًا كل صورة مزيفة منها، ومعظمها كلام بلا معنى. فرح أمناء المكتبة أول الأمر، ثم أصابهم اليأس، لأن أحدًا لا يجد الصفحة التي يحتاجها. فامتلاك كل شيء قليل النفع بلا طريقة للاختيار. جرّب: قبل بحثك القادم، اكتب السؤال الدقيق الذي تريد جوابه.",
+          "book": "تخييلات",
+          "author": "خورخي لويس بورخيس"
+        },
+        "dr": {
+          "title": "المكتبة اللي فيها كاع الكتوبة",
+          "body": "بورخيس تخيّل مكتبة فيها أي كتاب ممكن: كاع الطرق اللي يقدرو الحروف يعمرو بيها 410 د الصفحات. يعني فيها كل حقيقة، وفيها حتى كل نسخة مزوّرة منها، والأغلبية كلام خاوي. الناس اللي خدامين فيها فرحو فالأول، ومن بعد يأسو، حيت حتى واحد ما كيلقى الصفحة اللي محتاج. يكون عندك كلشي ما كينفعش بزاف بلا طريقة باش تختار. جرّب: قبل ما تقلّب على شي حاجة، كتب السؤال بالضبط."
+        }
+      }
+    },
+    {
+      "id": "borges-forking-paths",
+      "category": "strategy",
+      "lang": "en",
+      "title": "The novel that was a maze",
+      "body": "A Chinese governor, Ts'ui Pên, leaves office to write a novel and build a labyrinth. After his death people find only a confusing manuscript, where a hero dies in one chapter and lives in the next. A scholar solves it: the book is the labyrinth. Usually a story picks one outcome and drops the rest; this one keeps them all, each opening new paths. Try: for a decision you face, draw three branches and one step beyond each.",
+      "book": "Ficciones",
+      "author": "Jorge Luis Borges",
+      "translations": {
+        "ar": {
+          "title": "الرواية التي كانت متاهة",
+          "body": "ترك الحاكم الصيني تسوي بن منصبه ليكتب رواية ويبني متاهة. وبعد موته لم يجد الناس إلا مخطوطًا محيّرًا، يموت البطل في فصل منه ويحيا في الذي يليه. ثم حل باحث اللغز: الكتاب هو المتاهة. فالقصة عادةً تختار نتيجة وتترك الباقي، أما هذه فتبقيها كلها، وكل نتيجة تفتح طرقًا جديدة. جرّب: أمام قرار تواجهه، ارسم ثلاثة فروع وخطوة واحدة بعد كل فرع.",
+          "book": "تخييلات",
+          "author": "خورخي لويس بورخيس"
+        },
+        "dr": {
+          "title": "الرواية اللي كانت متاهة",
+          "body": "حاكم صيني سميتو تسوي بن خلّا المنصب ديالو باش يكتب رواية ويبني متاهة. ملي مات، لقاو غير مخطوط مخربق: البطل كيموت ففصل وكيعيش ففصل اللي موراه. واحد الباحث فكّ اللغز: الكتاب هو المتاهة. القصة ديما كتختار نتيجة وحدة وكتخلي لخرين، وهادي خلّاتهم كاملين، وكل وحدة كتحل طرقان جداد. جرّب: فشي قرار قدامك، رسم تلاتة د الفروع وخطوة وحدة من بعد كل فرع."
+        }
+      }
+    },
+    {
+      "id": "borges-funes-forgets-nothing",
+      "category": "mind",
+      "lang": "en",
+      "title": "The man who forgot nothing",
+      "body": "After a fall from a horse, young Ireneo Funes remembers everything: each leaf of each tree, each time he saw it. It bothers him that a dog seen from the side at 3:14 has the same name as the dog seen from the front at 3:15. The narrator suspects he couldn't really think, because thinking means forgetting differences and seeing what is shared. Try: after a long meeting, keep three lines and let the rest go.",
+      "book": "Ficciones",
+      "author": "Jorge Luis Borges",
+      "translations": {
+        "ar": {
+          "title": "الرجل الذي لا ينسى شيئًا",
+          "body": "سقط الفتى إيرينيو فونيس عن حصان، فصار يتذكر كل شيء: كل ورقة في كل شجرة، وكل مرة رآها فيها. وكان يزعجه أن يحمل الكلب المرئي من جانبه في الثالثة وأربع عشرة دقيقة اسمَ الكلب المرئي من أمامه بعد دقيقة. ويظن الراوي أنه لم يكن قادرًا حقًا على التفكير، لأن التفكير نسيان للفروق ورؤية للمشترك. جرّب: بعد اجتماع طويل، احتفظ بثلاثة أسطر ودع الباقي.",
+          "book": "تخييلات",
+          "author": "خورخي لويس بورخيس"
+        },
+        "dr": {
+          "title": "الراجل اللي ما كينسى والو",
+          "body": "إيرينيو فونيس، دري صغير، طاح من فوق عود، وولّا كيعقل على كلشي: كل ورقة فكل شجرة، وكل مرة شافها. كان كيقلّقو كيفاش الكلب اللي تشاف من الجنب مع 3:14 عندو نفس سمية الكلب اللي تشاف من القدام مع 3:15. الراوي كيشك بلي ما كانش كيقدر يفكر بصح، حيت التفكير هو تنسى الفروقات وتشوف المشترك. جرّب: من بعد شي اجتماع طويل، خلي تلاتة د السطور ونسى الباقي."
+        }
+      }
+    },
+    {
+      "id": "ngugi-language-two-jobs",
+      "category": "culture",
+      "lang": "en",
+      "title": "A language does two jobs",
+      "body": "Ngũgĩ says every language is both a tool for communicating and a carrier of culture. For a Dane who speaks English with foreigners, English does only the first job; Danish still carries home and history. But when a child's schooling happens wholly in another people's language, the two split, and he starts to see himself from outside. Try: tell a family story tonight in the language your grandparents told it in.",
+      "book": "Decolonising the Mind",
+      "author": "Ngũgĩ wa Thiong'o",
+      "translations": {
+        "ar": {
+          "title": "للغة وظيفتان",
+          "body": "يرى نغوغي أن كل لغة أداة للتواصل وحاملة لثقافة في الوقت نفسه. فالدنماركي الذي يكلم الأجانب بالإنجليزية يستعملها للوظيفة الأولى وحدها، وتبقى الدنماركية تحمل بيته وتاريخه. أما الطفل الذي يتعلم كله بلغة قوم آخرين، فتنفصل عنده الوظيفتان، ويبدأ يرى نفسه من الخارج. جرّب: احكِ الليلة قصة عائلية باللغة التي حكاها بها أجدادك.",
+          "book": "تصفية استعمار العقل",
+          "author": "نغوغي وا ثيونغو"
+        },
+        "dr": {
+          "title": "اللغة عندها جوج خدمات",
+          "body": "نغوغي كيقول بلي كل لغة كنتواصلو بيها وكتهز معاها الثقافة. الدنماركي اللي كيهضر بالإنجليزية مع البرانيين كيستعملها غير للخدمة اللولة، والدنماركية باقا هازّة دارو وتاريخو. ولكن الدري اللي قرايتو كاملة بلغة ناس آخرين، هاد الجوج كيتفرقو عندو، وكيبدا يشوف راسو من برّا. جرّب: عاود هاد الليلة شي قصة د العائلة باللغة اللي كانو كيعاودوها بيها جدودك."
+        }
+      }
+    },
+    {
+      "id": "ngugi-button-at-school",
+      "category": "family",
+      "lang": "en",
+      "title": "The button passed round the school",
+      "body": "At home Ngũgĩ heard stories in Gikuyu by the fire. At his colonial school, that language brought a beating. A button was given to one pupil, who passed it to whoever he caught speaking Gikuyu, and so on until evening. Then the chain of names was called out. Children learned to hunt each other, and to tie their own language to shame. Try: when your child mixes languages, answer warmly and never mock.",
+      "book": "Decolonising the Mind",
+      "author": "Ngũgĩ wa Thiong'o",
+      "translations": {
+        "ar": {
+          "title": "الزر الذي يدور في المدرسة",
+          "body": "كان نغوغي يسمع الحكايات في بيته بلغة الكيكويو حول النار. أما في مدرسته الاستعمارية فكانت تلك اللغة تجلب الضرب. كان زر يُعطى لتلميذ، فيمرره إلى من يضبطه يتكلم الكيكويو، وهكذا حتى المساء، ثم تُكشف سلسلة الأسماء. فتعلم الأطفال أن يتصيد بعضهم بعضًا، وأن يربطوا لغتهم بالعار. جرّب: حين يخلط طفلك بين اللغات، أجبه بلطف ولا تسخر منه أبدًا.",
+          "book": "تصفية استعمار العقل",
+          "author": "نغوغي وا ثيونغو"
+        },
+        "dr": {
+          "title": "الصدفة اللي كتدور فالمدرسة",
+          "body": "فالدار، نغوغي كان كيسمع الحكايات بالكيكويو حدا العافية. فالمدرسة د الاستعمار، هاد اللغة كانت كتجيب العصا. كانو كيعطيو صدفة لواحد التلميذ، ويدوّزها للي شدّو كيهضر بالكيكويو، وهكا حتى للعشية، ومن بعد كيتعرفو السميات كاملين. الدراري تعلمو يصيّدو بعضياتهم، ويربطو لغتهم بالحشومة. جرّب: ملي ولدك يخلّط اللغات، جاوبو بالحنان وعمرك تضحك عليه."
+        }
+      }
+    },
+    {
+      "id": "ngugi-open-air-theatre",
+      "category": "culture",
+      "lang": "en",
+      "title": "A stage the village built",
+      "body": "In 1977 peasants and workers of Kamiriithu, Kenya, built their own open-air theatre and staged a play in Gikuyu. Rehearsals were in the open, so anyone could watch, and villagers corrected the writers on language and customs. It became the community's own work. After a short, packed run the authorities withdrew the licence, and Ngũgĩ was jailed. Try: show a draft early to the people it is about, and let them fix it.",
+      "book": "Decolonising the Mind",
+      "author": "Ngũgĩ wa Thiong'o",
+      "translations": {
+        "ar": {
+          "title": "مسرح بناه أهل القرية",
+          "body": "في سنة 1977 بنى فلاحو كاميريثو وعمالها في كينيا مسرحهم المكشوف، وقدموا مسرحية بالكيكويو. كانت التدريبات في الهواء الطلق يشاهدها من شاء، وكان أهل القرية يصححون للكاتبين اللغة والعادات، فصار العمل عمل الجماعة. وبعد عروض قليلة مزدحمة سحبت السلطات الترخيص، وسُجن نغوغي. جرّب: اعرض مسودتك مبكرًا على من تتحدث عنهم، ودعهم يصححونها.",
+          "book": "تصفية استعمار العقل",
+          "author": "نغوغي وا ثيونغو"
+        },
+        "dr": {
+          "title": "مسرح بناوه ناس الدوار",
+          "body": "ف1977، الفلاحة والخدامة د كاميريثو فكينيا بناو مسرح ديالهم فالهوا، ولعبو مسرحية بالكيكويو. التداريب كانو برّا، واللي بغا يتفرج يتفرج، وناس الدوار كانو كيصححو للكتّاب اللغة والعوايد. ولّات خدمة د الجماعة كاملة. من بعد شي عروض قلال وعامرين، السلطة حيدات الرخصة، ونغوغي دخل للحبس. جرّب: ورّي المسودة ديالك بكري للناس اللي كتهضر عليهم، وخليهم يصححوها."
+        }
+      }
+    },
+    {
+      "id": "ngugi-novel-on-toilet-paper",
+      "category": "culture",
+      "lang": "en",
+      "title": "A novel written on toilet paper",
+      "body": "In prison in 1978, Ngũgĩ decided to write his next novel in Gikuyu, and used the cell's toilet paper. How do you write for people who may not read novels? He built Devil on the Cross on forms they knew: proverbs, songs, fables and a journey told by a storyteller. Once published, it was read aloud in groups and discussed, like tales by the fire. Try: explain a hard idea through a story your listener already knows.",
+      "book": "Decolonising the Mind",
+      "author": "Ngũgĩ wa Thiong'o",
+      "translations": {
+        "ar": {
+          "title": "رواية على ورق المرحاض",
+          "body": "في السجن سنة 1978 قرر نغوغي أن يكتب روايته التالية بالكيكويو، فكتبها على ورق المرحاض في زنزانته. كيف تكتب لأناس قد لا يقرؤون الروايات؟ بنى «شيطان على الصليب» على أشكال يعرفونها: الأمثال والأغاني والخرافات ورحلة يرويها حكّاء. ولما نُشرت قُرئت جهرًا في جماعات ونوقشت كحكايات حول النار. جرّب: اشرح فكرة صعبة بقصة يعرفها سامعك.",
+          "book": "تصفية استعمار العقل",
+          "author": "نغوغي وا ثيونغو"
+        },
+        "dr": {
+          "title": "رواية تكتبات فورق المرحاض",
+          "body": "فالحبس ف1978، نغوغي قرر يكتب الرواية الجاية بالكيكويو، وكتبها فورق المرحاض اللي فالزنزانة. كيفاش تكتب لناس يقدر ما يكونوش كيقراو الروايات؟ بناها على حوايج كيعرفوها: الأمثال، الأغاني، الخرافات، ورحلة كيعاودها حكواتي. ملي خرجات، ولّاو كيقراوها بالجهر فالجماعة وكيناقشوها، بحال الحكايات حدا العافية. جرّب: شرح شي فكرة صعيبة بقصة كيعرفها اللي كيسمعك."
+        }
+      }
+    },
+    {
+      "id": "abdulbarr-write-it-down",
+      "category": "islam",
+      "lang": "ar",
+      "title": "حفظهم قوي، ومع ذلك كتبوا",
+      "body": "جمع ابن عبد البر أقوال من كرهوا كتابة العلم، ثم أقوال من أجازوها. وفسّر موقف الأولين بأنهم طُبعوا على الحفظ، حتى إن بعضهم كان يحفظ القصيدة الطويلة من سمعة واحدة. ثم قال إن أحدًا ليس اليوم على هذا، ولولا الكتاب لضاع كثير من العلم. وقد أمر النبي ﷺ بكتابة خطبته لرجل يقال له أبو شاه. جرّب: اكتب قبل نومك فائدة واحدة سمعتها اليوم.",
+      "book": "جامع بيان العلم وفضله",
+      "author": "ابن عبد البر",
+      "translations": {
+        "en": {
+          "title": "Memory was strong, yet they wrote",
+          "body": "Ibn 'Abd al-Barr gathers reports from those who disliked writing knowledge down, then from those who allowed it. He explains the first group: they were gifted with memory, and some kept a long poem after one hearing. Nobody is like that today, he says, and without writing much knowledge would be lost. The Prophet ﷺ himself ordered a sermon written for a man named Abu Shah. Try: write one useful thing you heard today before you sleep.",
+          "book": "Jami' Bayan al-'Ilm wa Fadlihi",
+          "author": "Ibn 'Abd al-Barr"
+        },
+        "dr": {
+          "title": "الحفظ كان قوي، وبالرغم من هادشي كتبو",
+          "body": "ابن عبد البر جمع كلام اللي ما كانوش كيبغيو يكتبو العلم، ومن بعد كلام اللي سمحو بيه. شرح علاش اللولين: كانو موهوبين فالحفظ، وكاين اللي كيحفظ قصيدة طويلة من سمعة وحدة. وقال بلي اليوم حتى واحد ما بقا هكا، وبلا كتابة كان غيضيع بزاف د العلم. والنبي ﷺ براسو أمر يكتبو خطبة لواحد الراجل سميتو أبو شاه. جرّب: كتب قبل ما تنعس حاجة وحدة نافعة سمعتيها اليوم."
+        }
+      }
+    },
+    {
+      "id": "abdulbarr-key-is-asking",
+      "category": "islam",
+      "lang": "ar",
+      "title": "العلم خزانة مفتاحها السؤال",
+      "body": "في الكتاب باب في حمد السؤال وذم ما يمنع منه. قال ابن شهاب: «العلم خزانة مفتاحها المسألة». وأثنت عائشة رضي الله عنها على نساء الأنصار لأن الحياء لم يمنعهن من التفقه في الدين. ولما استحيا علي رضي الله عنه أن يسأل عن أمر بنفسه، أمر غيره فسأل له. فللحياء مخرج، أما السكوت فلا مخرج له. جرّب: اسأل اليوم السؤال الذي ما زلت تؤجله.",
+      "book": "جامع بيان العلم وفضله",
+      "author": "ابن عبد البر",
+      "translations": {
+        "en": {
+          "title": "Knowledge is a locked store",
+          "body": "One chapter praises asking and warns against what stops it. Ibn Shihab said knowledge is a storehouse and its key is the question. 'A'isha praised the women of the Ansar because shyness didn't stop them learning their religion. And when 'Ali felt too shy to ask something himself, he had someone else ask for him. So shyness has a way round; silence doesn't. Try: ask today the question you have been putting off.",
+          "book": "Jami' Bayan al-'Ilm wa Fadlihi",
+          "author": "Ibn 'Abd al-Barr"
+        },
+        "dr": {
+          "title": "العلم خزنة والساروت هو السؤال",
+          "body": "فالكتاب باب كيمدح السؤال وكيحذّر من اللي كيمنعو. ابن شهاب قال بلي العلم خزنة والساروت ديالها هو السؤال. عائشة رضي الله عنها مدحات نسا الأنصار حيت الحيا ما منعهمش يتعلمو دينهم. وملي سيدنا علي رضي الله عنه حشم يسول على واحد الحاجة براسو، وصّى غيرو يسول ليه. الحيا عندو حل، والسكات ما عندوش. جرّب: سوّل اليوم داك السؤال اللي ديما كتأجلو."
+        }
+      }
+    },
+    {
+      "id": "abdulbarr-month-for-one-hadith",
+      "category": "islam",
+      "lang": "ar",
+      "title": "شهر من السفر لحديث واحد",
+      "body": "بلغ جابرَ بن عبد الله أن صحابيًا بالشام عنده حديث لم يسمعه هو من النبي ﷺ. فاشترى بعيرًا وسار شهرًا حتى طرق باب عبد الله بن أنيس، فتعانقا، ثم سأله من فوره عن الحديث، وهو في ردّ المظالم يوم القيامة. وكان يسعه أن يكتفي بما نُقل إليه. جرّب: اختر معلومة تكررها كثيرًا، وابحث عن مصدرها الأول.",
+      "book": "جامع بيان العلم وفضله",
+      "author": "ابن عبد البر",
+      "translations": {
+        "en": {
+          "title": "A month of travel for one hadith",
+          "body": "Jabir ibn 'Abdullah heard that a Companion in Syria knew a hadith he hadn't heard himself. He bought a camel, travelled for a month, and knocked on 'Abdullah ibn Unays's door. They embraced, and Jabir asked at once for the hadith, which is about paying back wrongs on the Day of Judgement. He could have settled for second hand. Try: for one fact you often repeat, go and find the original source.",
+          "book": "Jami' Bayan al-'Ilm wa Fadlihi",
+          "author": "Ibn 'Abd al-Barr"
+        },
+        "dr": {
+          "title": "شهر د الطريق على حديث واحد",
+          "body": "جابر بن عبد الله وصلو بلي واحد الصحابي فالشام عندو حديث هو ما سمعوش من النبي ﷺ. شرا جمل، ومشى شهر د الطريق، ودقّ على باب عبد الله بن أنيس. تعانقو، وديك الساعة سولو على الحديث، اللي هو على ردّ المظالم نهار القيامة. كان يقدر يقنع باللي تنقل ليه. جرّب: خود شي معلومة ديما كتعاودها، وقلّب على المصدر اللول ديالها."
+        }
+      }
+    },
+    {
+      "id": "abdulbarr-six-steps",
+      "category": "islam",
+      "lang": "ar",
+      "title": "ست درجات آخرها النشر",
+      "body": "في باب منازل العلماء يروي ابن عبد البر عن ابن المبارك قوله: «أول العلم النية ثم الاستماع ثم الفهم ثم الحفظ ثم العمل ثم النشر». تأمل الترتيب: تعليم الناس هو الدرجة الأخيرة، والعمل يسبقه مباشرة. وكثير منا يقفز من السماع إلى النشر. جرّب: قبل أن ترسل نصيحة إلى غيرك، اعمل بها أنت يومًا واحدًا.",
+      "book": "جامع بيان العلم وفضله",
+      "author": "ابن عبد البر",
+      "translations": {
+        "en": {
+          "title": "Six steps, and sharing comes last",
+          "body": "In the chapter on the ranks of scholars, Ibn 'Abd al-Barr reports a saying of Ibn al-Mubarak. Knowledge begins with intention, then listening, then understanding, then memorising, then acting on it, then spreading it. Look at the order: teaching others is the final step, and practice comes just before it. Many of us jump from hearing to sharing. Try: before you forward advice, apply it yourself for one day.",
+          "book": "Jami' Bayan al-'Ilm wa Fadlihi",
+          "author": "Ibn 'Abd al-Barr"
+        },
+        "dr": {
+          "title": "ستة د الدرجات، والنشر هو اللخر",
+          "body": "فباب منازل العلماء، ابن عبد البر نقل كلام ابن المبارك: العلم كيبدا بالنية، ومن بعد السمع، ومن بعد الفهم، ومن بعد الحفظ، ومن بعد العمل، ومن بعد النشر. شوف الترتيب: تعلّم الناس هي الدرجة اللخرة، والعمل جا قبل منها نيشان. وبزاف منا كينقزو من السمع للنشر. جرّب: قبل ما تصيفط شي نصيحة، طبّقها نتا نهار واحد."
+        }
+      }
+    },
+    {
+      "id": "mernissi-radio-key",
+      "category": "family",
+      "lang": "en",
+      "title": "Who had the key to the radio?",
+      "body": "In this memoir of a Fez childhood in the 1940s, mixed with fiction, the men keep the big radio locked. When they go out, the women listen anyway. One day the father asks little Fatima what she did, and she says they heard Radio Cairo. So there is a second key! The women are furious: she told the truth and broke a trust. She learns that words have weight. Try: teach your child the difference between a lie, a secret and a surprise.",
+      "book": "Dreams of Trespass",
+      "author": "Fatima Mernissi",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Riad_in_Fez_1.jpg/960px-Riad_in_Fez_1.jpg",
+      "imageCredit": "A traditional house (riad) in Fez, photo by Ekaterina Kvelidze, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "من يملك مفتاح المذياع؟",
+          "body": "في هذه السيرة عن طفولة في فاس في الأربعينيات، وهي ممزوجة بالخيال، يقفل الرجال على المذياع الكبير، فإذا خرجوا استمعت النساء إليه. وذات يوم سأل الأب فاطمة الصغيرة عما فعلت، فقالت إنهم سمعوا إذاعة القاهرة. إذن هناك مفتاح ثانٍ! غضبت النساء: قالت الحق وأفشت سرًا. فتعلمت أن للكلمات وزنًا. جرّب: علّم طفلك الفرق بين الكذب والسر والمفاجأة.",
+          "book": "نساء على أجنحة الحلم",
+          "author": "فاطمة المرنيسي"
+        },
+        "dr": {
+          "title": "شكون عندو ساروت الراديو؟",
+          "body": "فهاد السيرة على الصغر ففاس فالأربعينات، ومخلّطة بالخيال، الرجال كانو كيسدّو على الراديو الكبير بالساروت. ملي كيخرجو، العيالات كيسمعو ليه. واحد النهار الأب سول فاطمة الصغيرة شنو دارت، وقالت ليه سمعنا إذاعة القاهرة. إيوا كاين ساروت آخر! العيالات تقلقو: قالت الصراحة ولكن فضحات السر. تعلمات بلي الكلمة عندها الوزن. جرّب: علّم ولدك الفرق بين الكذوب والسر والمفاجأة."
+        }
+      }
+    },
+    {
+      "id": "mernissi-storyteller-wings",
+      "category": "family",
+      "lang": "en",
+      "title": "Stories that open the walls",
+      "body": "Aunt Habiba, divorced and with no power in the house, holds everyone with her tales. The favourite is about a woman with wings who could fly out of the courtyard when she wished. She tells Fatima that stories can make frontiers vanish, and the girl decides to become a storyteller too. The person with the least authority had the most listeners. Try: tell your child a story tonight without a book or a screen.",
+      "book": "Dreams of Trespass",
+      "author": "Fatima Mernissi",
+      "translations": {
+        "ar": {
+          "title": "حكايات تفتح الجدران",
+          "body": "العمة حبيبة، وهي مطلقة لا سلطة لها في البيت، تأسر الجميع بحكاياتها. وأحبها إليهم حكاية امرأة ذات جناحين تطير خارج الفناء متى شاءت. وتقول لفاطمة إن الحكايات قادرة على محو الحدود، فتقرر الصغيرة أن تصير حكّاءة مثلها. فأقلهم سلطة كانت أكثرهم مستمعين. جرّب: احكِ لطفلك قصة الليلة بلا كتاب ولا شاشة.",
+          "book": "نساء على أجنحة الحلم",
+          "author": "فاطمة المرنيسي"
+        },
+        "dr": {
+          "title": "حكايات كيحلّو الحيوط",
+          "body": "عمتي حبيبة، مطلقة وما عندها حتى سلطة فالدار، كتشدّ كلشي بالحكايات ديالها. أكتر وحدة كيبغيوها هي د المرا اللي عندها الجناوح وكتطير من وسط الدار وقت ما بغات. قالت لفاطمة بلي الحكايات يقدرو يمحيو الحدود، والبنيّة قررات تولّي حتى هي حكّاية. اللي عندها أقل سلطة كانو عندها أكتر الناس كيسمعو. جرّب: عاود لولدك حجاية هاد الليلة بلا كتاب وبلا شاشة."
+        }
+      }
+    },
+    {
+      "id": "mernissi-banana-tree",
+      "category": "people",
+      "lang": "en",
+      "title": "A banana tree for a homesick friend",
+      "body": "On the farm of Fatima's grandmother Yasmina lives Yaya, a co-wife who came from Sudan and suffers from homesickness. Yasmina and her friend Tamou don't tell her to get over it. They look for a banana tree, like those of her childhood, and plant it for her on the farm. A small piece of home did more than comforting words. Try: ask someone far from home which food, song or plant they miss, then bring it.",
+      "book": "Dreams of Trespass",
+      "author": "Fatima Mernissi",
+      "translations": {
+        "ar": {
+          "title": "شجرة موز لصديقة أضناها الحنين",
+          "body": "في ضيعة ياسمينة جدة فاطمة تعيش يايا، وهي ضرّة جاءت من السودان ويؤلمها الحنين إلى أهلها. لم تقل لها ياسمينة وصديقتها تامو أن تنسى، بل بحثتا عن شجرة موز كأشجار طفولتها وغرستاها لها في الضيعة. فقطعة صغيرة من الوطن فعلت أكثر من كلمات المواساة. جرّب: اسأل غريبًا عن وطنه أي طعام أو أغنية أو نبات يشتاق إليه، ثم أحضره له.",
+          "book": "نساء على أجنحة الحلم",
+          "author": "فاطمة المرنيسي"
+        },
+        "dr": {
+          "title": "شجرة د البنان لصاحبة توحّشات بلادها",
+          "body": "ففيرمة ياسمينة، جدّة فاطمة، كانت عايشة يايا، ضرّة جات من السودان ومريضة بالوحش د بلادها. ياسمينة وصاحبتها تامو ما قالوش ليها نساي. قلّبو على شجرة د البنان، بحال اللي كبرات معاهم، وغرسوها ليها فالفيرمة. طرف صغير من البلاد دار كتر من كلام المواساة. جرّب: سوّل شي واحد بعيد على بلادو شنو توحّش، ماكلة ولا غنية ولا نبتة، وجيبها ليه."
+        }
+      }
+    },
+    {
+      "id": "mernissi-haik-djellaba",
+      "category": "culture",
+      "lang": "en",
+      "title": "The argument over a djellaba",
+      "body": "Fatima's mother wants to swap the haik, a long cloth she must hold around her, for a djellaba, then worn by men. It covers her and leaves her hands free. The father objects: if women dress like men, it is the end of the world. Later she wears one anyway. Today a woman's djellaba in Fez looks like pure tradition. Yesterday's shock can become today's heritage. Try: ask an elder which normal thing now was once a scandal.",
+      "book": "Dreams of Trespass",
+      "author": "Fatima Mernissi",
+      "translations": {
+        "ar": {
+          "title": "خصام حول جلابة",
+          "body": "أرادت أم فاطمة أن تستبدل بالحايك، وهو ثوب طويل تمسكه حولها بيديها، جلابةً كان الرجال يلبسونها. فهي تسترها وتترك يديها حرتين. اعترض الأب: إذا لبست النساء لباس الرجال فهي نهاية العالم. ثم لبستها لاحقًا رغم ذلك. واليوم تبدو جلابة المرأة في فاس تقليدًا خالصًا. فصدمة الأمس قد تصير تراث اليوم. جرّب: اسأل كبيرًا في السن عن أمر عادي اليوم كان فضيحة.",
+          "book": "نساء على أجنحة الحلم",
+          "author": "فاطمة المرنيسي"
+        },
+        "dr": {
+          "title": "الصداع على جلابة",
+          "body": "مّ فاطمة بغات تبدّل الحايك، توب طويل خاصها تشدّو بيديها، بجلابة، وكانو كيلبسوها الرجال. كتسترها وكتخلي ليها يديها مسرّحين. الأب ما بغاش: إلا لبسو العيالات بحال الرجال، راه سالات الدنيا. ومن بعد لبساتها وخّا هكاك. اليوم جلابة د المرا ففاس كتبان تقليد أصيل. اللي كان صدمة البارح يقدر يولّي تراث اليوم. جرّب: سوّل شي واحد كبير شنو اللي عادي دابا وكان فضيحة."
+        }
+      }
+    },
+    {
+      "id": "wulf-shrinking-lake",
+      "category": "science",
+      "lang": "en",
+      "title": "Why the lake was shrinking",
+      "body": "In 1800 people at Lake Valencia, Venezuela, asked Humboldt why their lake was falling. Some blamed a hidden outlet. He looked at the hills: forests cut for fields, streams led away to water indigo. Without trees, he reasoned, the ground dried, less moisture stayed in the air, and rain ran off and washed the soil away. Wulf calls it an early warning about humans changing climate. Try: ask what stood on your street 50 years ago.",
+      "book": "The Invention of Nature",
+      "author": "Andrea Wulf",
+      "translations": {
+        "ar": {
+          "title": "لماذا كانت البحيرة تنكمش؟",
+          "body": "في سنة 1800 سأل أهل بحيرة بلنسية في فنزويلا هومبولت: لماذا ينخفض ماؤها؟ ظن بعضهم أن لها مخرجًا خفيًا. أما هو فنظر إلى التلال: غابات قُطعت للزراعة، وجداول حُوّلت لسقي النيلة. واستنتج أن الأرض بلا شجر تجف، وتقل رطوبة الهواء، ويجرف المطر التربة. وترى وولف في ذلك تحذيرًا مبكرًا من تغيير الإنسان للمناخ. جرّب: اسأل عما كان في شارعك قبل خمسين سنة.",
+          "book": "اختراع الطبيعة",
+          "author": "أندريا وولف"
+        },
+        "dr": {
+          "title": "علاش البحيرة كانت كتنقص؟",
+          "body": "ف1800، الناس حدا بحيرة فالنسيا ففنزويلا سولو هومبولت علاش الما كينقص. شي وحدين قالو كاين شي مخرج مخبّي. هو شاف الجبال: الغابات تقطعو باش يديرو الفدادن، والوديان تحوّلو باش يسقيو النيلة. فهم بلي بلا شجر الأرض كتنشف، والرطوبة كتنقص فالهوا، والشتا كتجرف التراب. وولف كتشوفو تحذير بكري بلي بنادم كيبدّل المناخ. جرّب: سوّل شنو كان فزنقتك هادي خمسين عام."
+        }
+      }
+    },
+    {
+      "id": "wulf-mountain-in-one-picture",
+      "category": "science",
+      "lang": "en",
+      "title": "A whole mountain in one picture",
+      "body": "In 1802 Humboldt climbed high on Chimborazo in Ecuador, until a great crevasse stopped him. He then drew the mountain in cross-section, with each plant's name written at the height where it grows. Columns at the sides give temperature, humidity and more. One look shows what pages of lists can't: climate and life change together as you climb. Try: turn one list you use at work into a drawing where position means something.",
+      "book": "The Invention of Nature",
+      "author": "Andrea Wulf",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Ideen_zu_einer_Geographie_der_Pflanzen_nebst_einem_Naturgem%C3%A4lde_der_Tropenl%C3%A4nder_-_000012142.jpg",
+      "imageCredit": "Humboldt's drawing of Chimborazo with plants placed by altitude, Zentralbibliothek Zürich, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "جبل كامل في صورة واحدة",
+          "body": "في سنة 1802 صعد هومبولت عاليًا في جبل تشيمبورازو بالإكوادور، حتى أوقفه شق عظيم. ثم رسم الجبل في مقطع، وكتب اسم كل نبات عند الارتفاع الذي ينمو فيه، وعلى الجانبين أعمدة للحرارة والرطوبة وغيرهما. نظرة واحدة تُظهر ما لا تظهره صفحات من القوائم: المناخ والحياة يتغيران معًا كلما صعدت. جرّب: حوّل قائمة تستعملها في عملك إلى رسم يكون للموضع فيه معنى.",
+          "book": "اختراع الطبيعة",
+          "author": "أندريا وولف"
+        },
+        "dr": {
+          "title": "جبل كامل فتصويرة وحدة",
+          "body": "ف1802، هومبولت طلع بزاف فجبل تشيمبورازو فالإكوادور، حتى حبسو واحد الشق كبير. من بعد رسم الجبل مقطوع من النص، وكتب سمية كل نبتة فالعلو اللي كتنبت فيه، وفالجناب خانات د السخونية والرطوبة وحوايج آخرين. نظرة وحدة كتبيّن اللي ما كتبيّنوش وراق د اللوائح: المناخ والحياة كيتبدلو بجوج ملي كتطلع. جرّب: رد شي لائحة د الخدمة رسم، والبلاصة فيه عندها معنى."
+        }
+      }
+    },
+    {
+      "id": "wulf-isotherms",
+      "category": "science",
+      "lang": "en",
+      "title": "The lines on every weather map",
+      "body": "Tables of temperatures hide patterns. In 1817 Humboldt joined places with the same average temperature by a line, and called these lines isotherms. The lines didn't simply follow latitude: they curved, because seas, winds and mountains matter too. Cities far apart turned out to share a climate. Weather maps still use his idea. Try: find a city on another continent on your latitude and compare its winter with yours.",
+      "book": "The Invention of Nature",
+      "author": "Andrea Wulf",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Woodbridge_isothermal_chart3.jpg/960px-Woodbridge_isothermal_chart3.jpg",
+      "imageCredit": "Isothermal chart drawn from Humboldt's accounts, W. C. Woodbridge, 1823, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الخطوط على كل خريطة طقس",
+          "body": "جداول الحرارة تخفي الأنماط. في سنة 1817 وصل هومبولت بخط بين الأماكن التي لها متوسط الحرارة نفسه، وسمّى هذه الخطوط خطوط التساوي الحراري. ولم تتبع الخطوط دوائر العرض وحدها، بل انحنت، لأن للبحار والرياح والجبال أثرًا. فظهر أن مدنًا متباعدة تشترك في المناخ. وما زالت خرائط الطقس تستعمل فكرته. جرّب: جد مدينة في قارة أخرى على خط عرضك، وقارن شتاءها بشتائك.",
+          "book": "اختراع الطبيعة",
+          "author": "أندريا وولف"
+        },
+        "dr": {
+          "title": "الخطوط اللي فكل خريطة د الطقس",
+          "body": "الجداول د السخونية كيخبيو الصورة. ف1817، هومبولت ربط بخط البلايص اللي عندهم نفس معدل الحرارة، وسمّاهم خطوط التساوي الحراري. الخطوط ما تبعوش غير خط العرض، تعوّجو، حيت البحر والريح والجبال حتى هما كيأثرو. وبان بلي مدن بعاد على بعضياتهم عندهم نفس المناخ. خرائط الطقس باقين كيخدمو بالفكرة ديالو. جرّب: قلّب على مدينة فقارة أخرى فنفس خط العرض ديالك، وقارن الشتا ديالها مع ديالك."
+        }
+      }
+    },
+    {
+      "id": "wulf-darwin-took-humboldt",
+      "category": "science",
+      "lang": "en",
+      "title": "The book Darwin took to sea",
+      "body": "As a student Darwin read Humboldt's account of South America again and again, copied passages and read them aloud to friends. It made him long to travel. When he boarded the Beagle in 1831, Humboldt's books went with him, and he first saw the tropics through those pages. One writer's curiosity set another life moving. Try: name the book that pushed you most, and give a copy to someone younger.",
+      "book": "The Invention of Nature",
+      "author": "Andrea Wulf",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HMS_Beagle_by_Conrad_Martens.jpg/960px-HMS_Beagle_by_Conrad_Martens.jpg",
+      "imageCredit": "HMS Beagle in Tierra del Fuego, painted by Conrad Martens, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الكتاب الذي حمله داروين إلى البحر",
+          "body": "قرأ داروين وهو طالب رحلة هومبولت في أمريكا الجنوبية مرارًا، ونسخ منها مقاطع وقرأها جهرًا على أصدقائه، فاشتاق إلى السفر. ولما ركب سفينة البيغل سنة 1831 كانت كتب هومبولت معه، ورأى المناطق المدارية أول مرة من خلال صفحاتها. ففضول كاتب واحد حرّك حياة إنسان آخر. جرّب: سمِّ الكتاب الذي دفعك أكثر من غيره، وأهدِ نسخة منه إلى من هو أصغر منك.",
+          "book": "اختراع الطبيعة",
+          "author": "أندريا وولف"
+        },
+        "dr": {
+          "title": "الكتاب اللي داه داروين للبحر",
+          "body": "ملي كان طالب، داروين قرا رحلة هومبولت فأمريكا الجنوبية بزاف د المرات، ونقل منها، وكان كيقراها بالجهر لصحابو. خلّاتو يتوحش السفر. وملي ركب فالباخرة بيغل ف1831، الكتوبة د هومبولت كانو معاه، وشاف المناطق الاستوائية اللول مرة من خلالهم. الفضول د كاتب واحد حرّك حياة د واحد آخر. جرّب: شنو هو الكتاب اللي دفعك كتر؟ عطي نسخة منو لشي واحد صغر منك."
+        }
+      }
+    },
+    {
+      "id": "raworth-change-the-goal",
+      "category": "money",
+      "lang": "en",
+      "title": "Aim for the ring, not the line",
+      "body": "For decades countries chased one line going up: GDP. Raworth says to change the goal first, and draws a doughnut. The inner ring is what nobody should fall below: food, water, health, schooling. The outer ring is what the planet can bear. A good economy keeps everyone between the two, whether or not the line rises. Try: write your home's own two rings, the minimum for each person and the limit you won't cross.",
+      "book": "Doughnut Economics",
+      "author": "Kate Raworth",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Doughnut_%28economic_model%29.jpg/960px-Doughnut_%28economic_model%29.jpg",
+      "imageCredit": "The Doughnut diagram, DoughnutEconomics, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "استهدف الحلقة لا الخط الصاعد",
+          "body": "ظلت الدول عقودًا تطارد خطًا واحدًا يصعد: الناتج المحلي. تقول راورث: غيّروا الهدف أولًا، وترسم كعكة دونات. الحلقة الداخلية حدّ لا ينبغي أن ينزل عنه أحد: غذاء وماء وصحة وتعليم. والخارجية ما يحتمله الكوكب. فالاقتصاد الجيد يُبقي الجميع بين الحلقتين، صعد الخط أم لم يصعد. جرّب: اكتب حلقتي بيتك: الحد الأدنى لكل فرد، والحد الذي لن تتجاوزوه.",
+          "book": "اقتصاد الدونات",
+          "author": "كيت راورث"
+        },
+        "dr": {
+          "title": "صوّب على الدورة، ماشي على الخط",
+          "body": "سنين والدول كتجري مورا خط واحد طالع: الناتج الداخلي. راورث كتقول بدّلو الهدف اللول، ورسمات دونات. الدورة اللي لداخل هي اللي ما خاص حتى واحد ينزل عليها: ماكلة، ما، صحة، قراية. واللي برّا هي شحال تقدر الأرض تهز. الاقتصاد المزيان كيخلي كلشي بين الجوج، طلع الخط ولا ما طلعش. جرّب: كتب الجوج دورات د دارك: الحد الأدنى لكل واحد، والحد اللي ما غتفوتوهش."
+        }
+      }
+    },
+    {
+      "id": "raworth-who-cooked-smiths-dinner",
+      "category": "money",
+      "lang": "en",
+      "title": "Who made Adam Smith's dinner?",
+      "body": "Adam Smith wrote that self-interest brings us our dinner from the butcher and the baker. Raworth points at what he left out: his mother, who ran his home while he wrote. Economics long drew only the market and the state. Her picture adds the household and the commons, whose unpaid work keeps the rest standing. Try: list the unpaid work done in your home this week, and thank whoever did most of it.",
+      "book": "Doughnut Economics",
+      "author": "Kate Raworth",
+      "translations": {
+        "ar": {
+          "title": "من أعدّ عشاء آدم سميث؟",
+          "body": "كتب آدم سميث أن المصلحة الذاتية للجزار والخباز هي التي تأتينا بعشائنا. وتشير راورث إلى ما أغفله: أمه التي كانت تدير بيته وهو يكتب. طالما رسم الاقتصاد السوق والدولة وحدهما، أما صورتها فتضيف البيت والموارد المشتركة، وعملهما غير المأجور يسند الباقي. جرّب: اكتب قائمة بالأعمال غير المأجورة في بيتك هذا الأسبوع، واشكر من قام بأكثرها.",
+          "book": "اقتصاد الدونات",
+          "author": "كيت راورث"
+        },
+        "dr": {
+          "title": "شكون وجّد العشا لآدم سميث؟",
+          "body": "آدم سميث كتب بلي المصلحة د الجزار والخباز هي اللي كتجيب لينا العشا. راورث كتورّي شنو نسى: مّو، اللي كانت مقابلة ليه الدار وهو كيكتب. الاقتصاد كان كيرسم غير السوق والدولة. الرسمة ديالها كتزيد الدار والحوايج المشتركة، اللي خدمتهم بلا خلاص هي اللي شادّة الباقي. جرّب: كتب الخدمة اللي تدارت بلا خلاص فدارك هاد السيمانة، وشكر اللي دار كتر."
+        }
+      }
+    },
+    {
+      "id": "raworth-nursery-fine",
+      "category": "money",
+      "lang": "en",
+      "title": "The fine that made parents later",
+      "body": "Ten nurseries in Haifa, Israel, had parents arriving late. Some brought in a small fine, and lateness didn't fall: it roughly doubled. A duty to the teacher had become a service with a price. When the fine was dropped, lateness stayed high. Raworth's lesson: money can push out a sense of obligation, and it may not come back. Try: before paying a child for a chore, ask whether you want a helper or a supplier.",
+      "book": "Doughnut Economics",
+      "author": "Kate Raworth",
+      "translations": {
+        "ar": {
+          "title": "غرامة زادت الآباء تأخرًا",
+          "body": "كان الآباء يتأخرون في عشر حضانات بحيفا. فرض بعضها غرامة صغيرة، فلم يقلّ التأخر بل تضاعف تقريبًا، لأن الواجب نحو المعلمة صار خدمة لها ثمن. ولما أُلغيت الغرامة بقي التأخر مرتفعًا. ودرس راورث أن المال قد يطرد الشعور بالواجب، وقد لا يعود. جرّب: قبل أن تدفع لطفلك مقابل عمل في البيت، اسأل: أتريد معينًا أم مورّدًا؟",
+          "book": "اقتصاد الدونات",
+          "author": "كيت راورث"
+        },
+        "dr": {
+          "title": "الخطية اللي زادت الوالدين تعطال",
+          "body": "فعشرة د الحضانات فحيفا، الوالدين كانو كيتعطلو. شي وحدين دارو خطية صغيرة، والتعطال ما نقصش، تقريبًا تضوبل. الواجب مع المعلمة ولّا خدمة بالثمن. وملي حيدو الخطية، التعطال بقا طالع. الدرس د راورث: الفلوس يقدرو يجريو على الإحساس بالواجب، ويقدر ما يرجعش. جرّب: قبل ما تخلص ولدك على شي شغل فالدار، سوّل راسك: بغيتي معاون ولا مورّد؟"
+        }
+      }
+    },
+    {
+      "id": "raworth-two-rules-one-board",
+      "category": "money",
+      "lang": "en",
+      "title": "One board, two sets of rules",
+      "body": "Before Monopoly there was The Landlord's Game, patented in 1904 by Elizabeth Magie. She wrote two sets of rules. In one, everybody gained when anyone bought land, and all won when the poorest had doubled their money. In the other, one player ruined the rest. Same board, same dice: the rules made the outcome. The version we know kept only the second. Try: change one rule of a family game tonight and see how people behave.",
+      "book": "Doughnut Economics",
+      "author": "Kate Raworth",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/BoardGamePatentMagie.png/960px-BoardGamePatentMagie.png",
+      "imageCredit": "Patent drawing of The Landlord's Game, 1904, U.S. National Archives, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "لوح واحد بقانونين",
+          "body": "قبل المونوبولي كانت هناك «لعبة المالك»، سجلت إليزابيث ماغي براءتها سنة 1904، ووضعت لها قانونين. في الأول يربح الجميع كلما اشترى أحدهم أرضًا، ويفوز الكل حين يضاعف أفقرهم ماله. وفي الثاني يُفلس لاعب واحد الباقين. اللوح نفسه والنرد نفسه، والقواعد هي التي صنعت النتيجة. ولم يبق في النسخة المشهورة إلا الثاني. جرّب: غيّر الليلة قاعدة في لعبة عائلية، ولاحظ السلوك.",
+          "book": "اقتصاد الدونات",
+          "author": "كيت راورث"
+        },
+        "dr": {
+          "title": "لوحة وحدة وجوج قوانين",
+          "body": "قبل المونوبولي كانت «لعبة مول الأرض»، سجلاتها إليزابيث ماغي ف1904، ودارت ليها جوج قوانين. فاللول، كلشي كيربح ملي شي واحد كيشري أرض، وكلشي كيفوز ملي أفقر واحد كيضوبل فلوسو. فالتاني، لاعب واحد كيفلّس لخرين. نفس اللوحة ونفس الزهر، والقوانين هي اللي دارت النتيجة. اللي بقات معروفة هي غير التانية. جرّب: بدّل قاعدة وحدة فشي لعبة عائلية هاد الليلة وشوف الناس كيفاش كيتصرفو."
+        }
+      }
+    },
+    {
+      "id": "scott-tidy-forest",
+      "category": "strategy",
+      "lang": "en",
+      "title": "The tidy forest that got sick",
+      "body": "In the late 1700s German foresters replaced mixed old woods with straight rows of one tree, mostly spruce. It was easy to count, cut and sell, and the first crop was excellent. The second grew worse. The mess they had cleared away, undergrowth, dead wood, insects and birds, had been feeding the soil. What the ledger didn't show was holding it all up. Try: before you tidy a process at work, ask what the messy part is quietly doing.",
+      "book": "Seeing Like a State",
+      "author": "James C. Scott",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Picea_abies_plantation_Denmark.jpg/960px-Picea_abies_plantation_Denmark.jpg",
+      "imageCredit": "A spruce plantation north of Copenhagen, photo by Honymand, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "الغابة المرتبة التي مرضت",
+          "body": "في أواخر القرن الثامن عشر استبدل خبراء الغابات الألمان بالغابات القديمة المختلطة صفوفًا مستقيمة من شجر واحد أغلبه التنوب. سهُل العدّ والقطع والبيع، وكان المحصول الأول ممتازًا، ثم ساء الثاني. فالفوضى التي أزالوها، من شجيرات وخشب ميت وحشرات وطيور، كانت تغذي التربة. وما لم يظهر في الدفتر كان يحمل كل شيء. جرّب: قبل أن ترتّب إجراءً في عملك، اسأل عما يؤديه جزؤه الفوضوي بصمت.",
+          "book": "الرؤية كما ترى الدولة",
+          "author": "جيمس سي. سكوت"
+        },
+        "dr": {
+          "title": "الغابة المرتبة اللي مرضات",
+          "body": "فاللخر د القرن 18، الألمان بدلو الغابات القديمة المخلطة بصفوف مقادّين د شجرة وحدة، غالبًا التنوب. ساهلة فالحساب والقطيع والبيع، والغلة اللولة كانت واعرة. التانية جات ضعيفة. داك الخربيق اللي حيدو، من ربيع وعود ميت وحشرات وطيور، هو اللي كان كيغدّي التراب. اللي ما بانش فالكناش كان هازّ كلشي. جرّب: قبل ما تقاد شي طريقة د الخدمة، سوّل الجزء المخربق شنو كيدير بلا ما يبان."
+        }
+      }
+    },
+    {
+      "id": "scott-surnames-by-the-page",
+      "category": "history",
+      "lang": "en",
+      "title": "Surnames handed out by the page",
+      "body": "In 1849 the Spanish governor of the Philippines ordered families to take permanent surnames from a printed catalogue. Each town was sent some of its pages, so in places nearly everyone's name began with the same letter. The state could now list, tax and find people. Scott's point: many things that look like old custom were made so that officials could read a society. Try: find out when your family name was first written down, and by whom.",
+      "book": "Seeing Like a State",
+      "author": "James C. Scott",
+      "translations": {
+        "ar": {
+          "title": "ألقاب وُزّعت بالصفحات",
+          "body": "في سنة 1849 أمر الحاكم الإسباني للفلبين العائلات باتخاذ ألقاب ثابتة من فهرس مطبوع. وأُرسلت إلى كل بلدة صفحات منه، فصارت أسماء أهل بعض البلدات كلها تقريبًا تبدأ بالحرف نفسه. وأصبح بإمكان الدولة أن تحصي الناس وتجبي منهم وتجدهم. وفكرة سكوت أن كثيرًا مما يبدو عادة قديمة صُنع ليقرأ الموظفون المجتمع. جرّب: ابحث متى كُتب لقب عائلتك أول مرة، ومن كتبه.",
+          "book": "الرؤية كما ترى الدولة",
+          "author": "جيمس سي. سكوت"
+        },
+        "dr": {
+          "title": "الكنيات اللي تفرقو بالصفحة",
+          "body": "ف1849، الحاكم الصبليوني د الفلبين أمر العائلات ياخدو كنية تابتة من واحد الكتالوغ مطبوع. كل بلاد صيفطو ليها شي صفحات منو، وهكا ولّاو تقريبًا كاع الناس فشي بلايص كنيتهم كتبدا بنفس الحرف. الدولة ولّات تقدر تحسب الناس وتاخد الضريبة وتلقاهم. سكوت بغا يقول بلي بزاف د الحوايج اللي كيبانو عادة قديمة تصنعو باش الموظفين يفهمو المجتمع. جرّب: قلّب فوقاش تكتبات كنيتك اللول مرة وشكون كتبها."
+        }
+      }
+    },
+    {
+      "id": "scott-brasilia-no-corners",
+      "category": "culture",
+      "lang": "en",
+      "title": "The city without street corners",
+      "body": "Brasília was drawn from above in the 1950s: a beautiful plan with one zone for each activity. Those who moved in missed the crowded corners where Brazilians meet by chance. Meanwhile the workers who built it had no real place in the plan, so they made settlements around it. By 1980 most of its people lived in areas nobody had planned. Try: walk your own street and note the spot where people really stop to talk.",
+      "book": "Seeing Like a State",
+      "author": "James C. Scott",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Vista_a%C3%A9rea_da_Asa_Sul_em_dire%C3%A7%C3%A3o_ao_Lago_Sul.jpg/960px-Vista_a%C3%A9rea_da_Asa_Sul_em_dire%C3%A7%C3%A3o_ao_Lago_Sul.jpg",
+      "imageCredit": "Brasília's South Wing from the air, photo by victoria.camara, CC BY 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "المدينة التي بلا زوايا شوارع",
+          "body": "رُسمت برازيليا من فوق في الخمسينيات: مخطط جميل، ولكل نشاط منطقة. لكن من سكنوها افتقدوا الزوايا المزدحمة التي يلتقي فيها البرازيليون مصادفة. أما العمال الذين بنوها فلم يكن لهم مكان حقيقي في المخطط، فأقاموا أحياء حولها. وبحلول 1980 كان معظم سكانها في مناطق لم يخطط لها أحد. جرّب: امشِ في شارعك، ولاحظ المكان الذي يقف الناس فيه فعلًا للحديث.",
+          "book": "الرؤية كما ترى الدولة",
+          "author": "جيمس سي. سكوت"
+        },
+        "dr": {
+          "title": "المدينة اللي ما فيهاش القنوت",
+          "body": "برازيليا ترسمات من الفوق فالخمسينات: مخطط زوين، وكل حاجة عندها منطقتها. اللي سكنو فيها توحشو القنوت العامرين فين البرازيليين كيتلاقاو بالصدفة. والخدامة اللي بناوها ما كانش عندهم بلاصة بصح فالمخطط، وبناو أحياء داير بيها. ف1980، أغلبية السكان كانو فبلايص ما خططها حتى واحد. جرّب: تمشّى فزنقتك وشوف فين الناس كيوقفو بصح يهضرو."
+        }
+      }
+    },
+    {
+      "id": "scott-oak-leaf-calendar",
+      "category": "strategy",
+      "lang": "en",
+      "title": "When the oak leaf is squirrel-ear size",
+      "body": "Squanto is said to have told New England settlers to plant maize when oak leaves were the size of a squirrel's ear. An almanac gives a date, but the date is right for one place and an average year. The leaf reads this spring, on this hill. Scott calls such practical skill mētis: exact, local and hard to put in a manual. Try: ask an experienced colleague which small sign tells them something is about to go wrong.",
+      "book": "Seeing Like a State",
+      "author": "James C. Scott",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Squantoteaching.png",
+      "imageCredit": "Squanto teaching Plymouth settlers to plant maize, illustration published in 1911, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "حين تصير ورقة البلوط كأذن السنجاب",
+          "body": "يُروى أن سكوانتو نصح مستوطني نيو إنغلاند بزراعة الذرة حين تبلغ أوراق البلوط حجم أذن السنجاب. التقويم يعطي تاريخًا، لكنه يصح لمكان واحد وسنة متوسطة. أما الورقة فتقرأ هذا الربيع على هذا التل. ويسمي سكوت هذه المهارة «ميتيس»: معرفة دقيقة محلية يصعب وضعها في دليل. جرّب: اسأل زميلًا خبيرًا عن العلامة الصغيرة التي تنبئه بأن خللًا يقترب.",
+          "book": "الرؤية كما ترى الدولة",
+          "author": "جيمس سي. سكوت"
+        },
+        "dr": {
+          "title": "ملي ورقة البلوط تولّي قد ودن السنجاب",
+          "body": "كيتعاود بلي سكوانتو قال للناس اللي جداد فنيو إنغلاند يزرعو الدرة ملي وراق البلوط يوليو قد ودن السنجاب. التقويم كيعطيك نهار، ولكن صالح لبلاصة وحدة وعام عادي. الورقة كتقرا هاد الربيع، فهاد الكدية. سكوت كيسمي هاد الحرفة «ميتيس»: معرفة مدققة، د البلاصة، وصعيب تكتبها فدليل. جرّب: سوّل شي زميل مجرّب شنو هي العلامة الصغيرة اللي كتقول ليه راه شي حاجة غتخسر."
+        }
+      }
+    },
+    {
+      "id": "bush-mendel-lost",
+      "category": "science",
+      "lang": "en",
+      "title": "The discovery nobody could find",
+      "body": "In 1945 Vannevar Bush warned that research was growing faster than anyone could read it. His example was Mendel: his laws of heredity were lost to the world for a generation, because the paper didn't reach the few who could have used it. A record helps only if it is extended, kept and, above all, consulted. Try: pick one old note or file of yours that others need, and move it today to where they would look.",
+      "book": "As We May Think",
+      "author": "Vannevar Bush",
+      "translations": {
+        "ar": {
+          "title": "اكتشاف لم يجده أحد",
+          "body": "في سنة 1945 حذّر فانيفار بوش من أن الأبحاث تنمو أسرع مما يستطيع أحد أن يقرأ. ومثاله مندل: ضاعت قوانينه في الوراثة عن العالم جيلًا كاملًا، لأن بحثه لم يصل إلى القلة القادرة على الانتفاع به. فالسجل لا ينفع إلا إذا زِيد فيه وحُفظ، والأهم أن يُرجع إليه. جرّب: اختر ملاحظة أو ملفًا قديمًا يحتاجه غيرك، وانقله اليوم إلى حيث سيبحثون عنه.",
+          "book": "كما قد نفكّر",
+          "author": "فانيفار بوش"
+        },
+        "dr": {
+          "title": "الاكتشاف اللي حتى واحد ما لقاه",
+          "body": "ف1945، فانيفار بوش نبّه بلي الأبحاث كتكبر دغيا كتر من اللي يقدر شي حد يقرا. المثال ديالو هو مندل: القوانين ديالو فالوراثة ضاعو على العالم جيل كامل، حيت البحث ما وصلش للقلال اللي كانو يقدرو يستافدو منو. اللي مكتوب ما كينفع غير إلا تزاد فيه وتحفظ، وكتر من هادشي إلا رجعو ليه الناس. جرّب: خود شي ملف قديم محتاجينو لخرين، وحطّو اليوم فين غيقلبو عليه."
+        }
+      }
+    },
+    {
+      "id": "bush-too-early-machine",
+      "category": "tech",
+      "lang": "en",
+      "title": "Right idea, wrong century",
+      "body": "Leibniz invented a calculating machine with most of the features of later keyboard models, yet it couldn't come into use. Building it cost more work than it saved. Bush adds that a Pharaoh given full plans for a car would have struggled to make even one. Then cheap, reliable, identical parts arrived, and complex machines became ordinary. Try: take an idea you once dropped and ask which part has become cheap since.",
+      "book": "As We May Think",
+      "author": "Vannevar Bush",
+      "translations": {
+        "ar": {
+          "title": "فكرة صحيحة في القرن الخطأ",
+          "body": "اخترع لايبنتز آلة حاسبة فيها معظم خصائص الآلات اللاحقة ذات المفاتيح، لكنها لم تدخل الاستعمال، لأن صنعها كلّف جهدًا أكثر مما وفّرت. ويضيف بوش أن فرعونًا لو أُعطي مخططات سيارة كاملة لعانى في صنع واحدة. ثم جاءت القطع الرخيصة المتماثلة الموثوقة، فصارت الآلات المعقدة عادية. جرّب: عُد إلى فكرة تركتها يومًا، واسأل: أي جزء منها صار رخيصًا منذ ذلك الحين؟",
+          "book": "كما قد نفكّر",
+          "author": "فانيفار بوش"
+        },
+        "dr": {
+          "title": "فكرة صحيحة فالقرن الغالط",
+          "body": "لايبنتز اخترع مكينة د الحساب فيها أغلبية اللي كاين فالمكينات اللي جاو من بعد، ولكن ما قدراتش تخدم، حيت الصنعة ديالها كانت كتاخد خدمة كتر من اللي كتوفر. بوش زاد قال بلي فرعون، وخّا تعطيه مخطط د طوموبيل كامل، غيتمحن باش يصنع وحدة. من بعد جاو القطع الرخاص والمتشابهين، وولّاو المكينات المعقدة عاديين. جرّب: رجع لشي فكرة خليتيها، وسوّل شنو فيها اللي رخاص من داك الوقت."
+        }
+      }
+    },
+    {
+      "id": "bush-turkish-bow-trail",
+      "category": "tech",
+      "lang": "en",
+      "title": "Save the path, not just the page",
+      "body": "Bush imagined a desk, the memex, holding all your books and letters on microfilm. His example is a reader who wonders why the short Turkish bow beat the English longbow in Crusade skirmishes. He links an article to a history, then to a page on elasticity, adds notes and names the trail. Years later he hands it whole to a friend. This was 1945, long before web links. Try: save your next research as five ordered links with one line each.",
+      "book": "As We May Think",
+      "author": "Vannevar Bush",
+      "translations": {
+        "ar": {
+          "title": "احفظ الطريق لا الصفحة وحدها",
+          "body": "تخيّل بوش مكتبًا سمّاه «ميمكس» يضم كتبك ورسائلك كلها على أفلام مصغّرة. ومثاله قارئ يتساءل: لماذا تفوق القوس التركي القصير على القوس الإنجليزي الطويل في مناوشات الحروب الصليبية؟ يربط مقالًا بكتاب تاريخ ثم بصفحة عن المرونة، ويعلّق ويسمّي المسار، وبعد سنوات يسلّمه كاملًا لصديق. كان ذلك سنة 1945. جرّب: احفظ بحثك القادم خمسة روابط مرتبة، ومع كل رابط سطر.",
+          "book": "كما قد نفكّر",
+          "author": "فانيفار بوش"
+        },
+        "dr": {
+          "title": "خبّي الطريق، ماشي غير الصفحة",
+          "body": "بوش تخيّل بيرو سمّاه «ميمكس»، فيه كتوبتك وبراواتك كاملين مصغرين ففيلم. المثال ديالو قارئ كيسوّل علاش القوس التركي القصير غلب القوس الإنجليزي الطويل فمناوشات الحروب الصليبية. كيربط مقال بكتاب د التاريخ، ومن بعد بصفحة على المرونة، وكيزيد ملاحظات وكيسمي الطريق. من بعد سنين كيعطيها كاملة لصاحبو. هادشي ف1945! جرّب: خبّي البحث الجاي ديالك فخمسة د الروابط مرتبين، وسطر مع كل واحد."
+        }
+      }
+    },
+    {
+      "id": "bush-trail-blazers",
+      "category": "tech",
+      "lang": "en",
+      "title": "A new job: blazing trails",
+      "body": "Libraries file things by letter or number, but the mind doesn't work that way. It jumps from one item to the next by association. Bush expected a new profession to follow: trail blazers, who enjoy finding useful paths through the huge mass of the common record. A master would leave students not only results but the steps behind them. Try: send a new colleague the five things you would read first, in order, with a reason for each.",
+      "book": "As We May Think",
+      "author": "Vannevar Bush",
+      "translations": {
+        "ar": {
+          "title": "مهنة جديدة: شقّ المسالك",
+          "body": "ترتّب المكتبات الأشياء بالحرف أو الرقم، لكن العقل لا يعمل هكذا، بل يقفز من شيء إلى آخر بالترابط. وتوقّع بوش أن تظهر مهنة جديدة: روّاد المسالك الذين يستمتعون بإيجاد طرق نافعة وسط السجل البشري الهائل. فيترك الأستاذ لتلاميذه الخطوات التي أوصلته لا النتائج وحدها. جرّب: أرسل إلى زميل جديد أول خمسة أشياء كنت ستقرؤها، مرتبة، مع سبب لكل منها.",
+          "book": "كما قد نفكّر",
+          "author": "فانيفار بوش"
+        },
+        "dr": {
+          "title": "خدمة جديدة: تحلّ الطرقان",
+          "body": "المكتبات كيرتبو بالحرف ولا بالرقم، ولكن العقل ما خدامش هكا، كينقز من حاجة لحاجة على حساب الرابط اللي بيناتهم. بوش توقع تبان خدمة جديدة: ناس كيعجبهم يلقاو طرقان نافعة وسط هاد الجبل د المعلومات. والأستاذ يخلّي للتلاميذ ديالو الخطوات اللي وصّلوه، ماشي غير النتيجة. جرّب: صيفط لشي زميل جديد خمسة د الحوايج اللي كنتي غتقراهم اللولين، مرتبين، وعلاش كل وحدة."
+        }
+      }
+    },
+    {
+      "id": "jahiz-blindfold-by-the-lamp",
+      "category": "people",
+      "lang": "ar",
+      "title": "معصوب العينين بجوار المصباح",
+      "body": "يحكي الجاحظ عن جماعة من خراسان نزلوا منزلًا واحدًا، فصبروا على الظلمة ما استطاعوا، ثم اشتركوا في ثمن المصباح، وأبى واحد منهم أن يدفع. فكانوا إذا جاء المصباح شدّوا عينيه بمنديل حتى يُطفأ، لئلا ينتفع بنور لم يدفع ثمنه. لم يكن نظره ينقصهم شيئًا، ومع ذلك لم يحتملوه. جرّب: دع غيرك هذا الأسبوع ينتفع بشيء عندك لا يكلفك شيئًا.",
+      "book": "البخلاء",
+      "author": "الجاحظ",
+      "translations": {
+        "en": {
+          "title": "Blindfolded beside the lamp",
+          "body": "Al-Jahiz tells of a group from Khurasan sharing a lodging. They put up with the dark as long as they could, then chipped in for a lamp. One refused to pay. So whenever the lamp was brought, they tied a cloth over his eyes until it was put out, so he wouldn't enjoy light he hadn't paid for. They lost nothing by his seeing, and still couldn't bear it. Try: let someone share a benefit this week that costs you nothing.",
+          "book": "Al-Bukhala' (The Misers)",
+          "author": "Al-Jahiz"
+        },
+        "dr": {
+          "title": "مسدود العينين حدا الضو",
+          "body": "الجاحظ كيحكي على جماعة من خراسان كانو ساكنين مجموعين. صبرو على الظلام شحال ما قدرو، ومن بعد تشاركو فالمصباح، وواحد فيهم ما بغاش يخلص. كل مرة كيجي المصباح، كيربطو ليه عينيه بمنديل حتى يطفاوه، باش ما يستافدش من ضو ما خلصوش. الشوف ديالو ما كان كينقص ليهم والو، وبالرغم من هادشي ما تحملوهش. جرّب: خلي شي واحد هاد السيمانة يستافد من حاجة ما كتخسرك والو."
+        }
+      }
+    },
+    {
+      "id": "jahiz-out-of-your-skin",
+      "category": "people",
+      "lang": "ar",
+      "title": "المضيف الذي نسي صاحبه",
+      "body": "كان رجل من مرو ينزل ضيفًا على عراقي، ويتمنى أمامه لو كافأه في بلده. وبعد دهر قدم العراقي إلى مرو وعانقه، فلم يُبدِ أنه يعرفه. قال في نفسه: لعله القناع، ثم العمامة، ثم القلنسوة، ونزعها واحدة بعد أخرى. فقال له المروزي: «لو خرجت من جلدك لم أعرفك». جرّب: راسل من استضافك يومًا، وادعُه إلى موعد محدد.",
+      "book": "البخلاء",
+      "author": "الجاحظ",
+      "translations": {
+        "en": {
+          "title": "The host who forgot his friend",
+          "body": "A man from Marw was often the guest of an Iraqi, and kept saying he wished he could repay him at home. Years later the Iraqi came to Marw and embraced him. No sign of recognition. Perhaps it's the veil, he thought, then the turban, then the cap, taking them off one by one. The man said: if you came out of your skin, I wouldn't know you. Try: write to someone who once hosted you, and invite them on a real date.",
+          "book": "Al-Bukhala' (The Misers)",
+          "author": "Al-Jahiz"
+        },
+        "dr": {
+          "title": "مول الدار اللي نسى صاحبو",
+          "body": "واحد الراجل من مرو كان ديما كينزل ضيف عند واحد العراقي، وكيقول ليه كون غير نردّ ليك الخير فبلادي. من بعد سنين، العراقي مشى لمرو وعانقو، وهو دار راسو ما عرفوش. قال العراقي مع راسو: يمكن اللثام، ومن بعد العمامة، ومن بعد الطربوش، وحيّدهم وحدة بوحدة. قال ليه الآخر: وخّا تخرج من جلدك ما نعرفكش. جرّب: كتب لشي واحد ضيّفك شي نهار، وعرض عليه بنهار محدد."
+        }
+      }
+    },
+    {
+      "id": "jahiz-handful-of-flour",
+      "category": "money",
+      "lang": "ar",
+      "title": "حفنة دقيق كل يوم",
+      "body": "زوّجت مريم الصنّاع ابنتها، فحلّتها بالذهب والفضة وكستها الحرير. فتعجب زوجها: ما كنا أهل مال، فمن أين هذا؟ قالت إنها منذ ولدتها كانت ترفع من دقيق كل عجنة حفنة، وكانوا يخبزون كل يوم مرة، فإذا اجتمع من ذلك مكوك باعته. كان القدر صغيرًا حتى لم ينتبه له أحد في البيت. جرّب: حدّد مقدارًا صغيرًا جدًا تدّخره كل يوم لهدف بعيد.",
+      "book": "البخلاء",
+      "author": "الجاحظ",
+      "translations": {
+        "en": {
+          "title": "One handful of flour a day",
+          "body": "When Maryam al-Sanna' married off her daughter, she dressed her in gold, silver and silk. Her husband was astonished: we were never rich, so where did this come from? She answered that since the day the girl was born she had lifted one handful of flour from each day's dough, and sold it whenever it filled a measure. It was so small that nobody at home had noticed. Try: pick one tiny amount to set aside daily for a goal years away.",
+          "book": "Al-Bukhala' (The Misers)",
+          "author": "Al-Jahiz"
+        },
+        "dr": {
+          "title": "حفنة د الطحين كل نهار",
+          "body": "ملي مريم الصنّاع زوجات بنتها، لبساتها الدهب والفضة والحرير. راجلها تعجّب: عمرنا ما كنا لاباس علينا، منين جاك هادشي؟ قالت ليه من نهار تزادت وأنا كنهز حفنة د الطحين من كل عجنة، وملي كيتجمع القياس كنبيعو. كانت حاجة صغيرة لدرجة حتى واحد فالدار ما رد البال. جرّب: ختار شي قدر صغير بزاف تخبّيه كل نهار لشي هدف بعيد."
+        }
+      }
+    },
+    {
+      "id": "jahiz-every-part-of-the-sheep",
+      "category": "money",
+      "lang": "ar",
+      "title": "معاذة والشاة كلها",
+      "body": "أُهديت إلى معاذة العنبرية، وهي أرملة، أضحية، فجلست حزينة تخشى أن يضيع بعضها. ثم دبّرت: القرن خطّاف، والعظام دسم ثم وقود، والجلد جراب، وللصوف وجوه لا تُعد. وبعد ستة أشهر سُئلت عن القديد فقالت إن وقته لم يجئ بعد. يُضحكنا الجاحظ، لكن عينها التي ترى نفع كل شيء عين صادقة. جرّب: قبل أن ترمي شيئًا هذا الأسبوع، سمِّ له استعمالًا آخر.",
+      "book": "البخلاء",
+      "author": "الجاحظ",
+      "translations": {
+        "en": {
+          "title": "Mu'adha and the whole sheep",
+          "body": "Mu'adha, a widow, is given a sheep for the feast and sits worrying: what if some part of it goes to waste? Then she plans. The horn becomes a hook, the bones give fat and then fuel, the skin a bag, and the wool has endless uses. Six months on she still hasn't reached the dried meat. Al-Jahiz makes us smile, yet her eye for use is real. Try: before you throw something out this week, name one more use for it.",
+          "book": "Al-Bukhala' (The Misers)",
+          "author": "Al-Jahiz"
+        },
+        "dr": {
+          "title": "معاذة والحولي كامل",
+          "body": "معاذة، مرا هجّالة، عطاوها حولي د العيد، وجلسات مهمومة: وإلا ضاع شي طرف منو؟ من بعد دبّرات راسها: القرن يولّي معلاق، العظام يعطيو الشحمة ومن بعد يوليو حطب، الجلد شكارة، والصوف عندها ما يتحسب د الاستعمالات. من بعد ستة شهور باقا ما وصلاتش للقديد. الجاحظ كيضحّكنا، ولكن العين ديالها اللي كتشوف النفع بصح. جرّب: قبل ما ترمي شي حاجة هاد السيمانة، لقا ليها استعمال آخر."
+        }
+      }
     }
   ],
   "paths": [
@@ -9933,7 +10707,9 @@
         "berger-publicity-envy",
         "tanizaki-paper",
         "tanizaki-soup-bowl",
-        "tanizaki-gold-in-dark"
+        "tanizaki-gold-in-dark",
+        "wulf-mountain-in-one-picture",
+        "wulf-isotherms"
       ]
     },
     {
@@ -9973,7 +10749,9 @@
         "ibnrushd-shoe-seller",
         "orwell-language-loop",
         "orwell-dying-metaphors",
-        "zuhayr-blind-to-tomorrow"
+        "zuhayr-blind-to-tomorrow",
+        "borges-funes-forgets-nothing",
+        "jahiz-blindfold-by-the-lamp"
       ]
     },
     {
@@ -10013,7 +10791,9 @@
         "ibnjamaa-i-dont-know",
         "ibnjamaa-hours",
         "ibnjamaa-borrowed-book",
-        "gopnik-baseball-science"
+        "gopnik-baseball-science",
+        "abdulbarr-write-it-down",
+        "bush-turkish-bow-trail"
       ]
     },
     {
@@ -10087,7 +10867,9 @@
         "emyth",
         "perkins-memory-dividend",
         "perkins-give-early",
-        "muqaddimah-taxes"
+        "muqaddimah-taxes",
+        "jahiz-handful-of-flour",
+        "jahiz-every-part-of-the-sheep"
       ]
     },
     {
@@ -10212,7 +10994,8 @@
         "sen-kader-mia",
         "sen-richer-shorter-lives",
         "sen-famine-democracy",
-        "sen-mothers-reading"
+        "sen-mothers-reading",
+        "raworth-change-the-goal"
       ]
     },
     {
@@ -10325,7 +11108,10 @@
         "turing-imitation-game",
         "turing-lovelace-surprise",
         "turing-child-machine",
-        "turing-useful-guesses"
+        "turing-useful-guesses",
+        "bush-too-early-machine",
+        "bush-turkish-bow-trail",
+        "bush-trail-blazers"
       ]
     },
     {
@@ -10393,7 +11179,9 @@
         "achebe-one-paragraph",
         "usama-frankish-medicine",
         "axelrod-live-and-let-live",
-        "mandela-jailer-is-prisoner"
+        "mandela-jailer-is-prisoner",
+        "wulf-darwin-took-humboldt",
+        "scott-surnames-by-the-page"
       ]
     },
     {
@@ -10463,7 +11251,11 @@
         "silentspring-town-without-birds",
         "silentspring-clear-lake",
         "silentspring-resistance",
-        "silentspring-other-road"
+        "silentspring-other-road",
+        "wulf-shrinking-lake",
+        "wulf-mountain-in-one-picture",
+        "scott-tidy-forest",
+        "scott-oak-leaf-calendar"
       ]
     },
     {
@@ -10490,7 +11282,9 @@
         "sobel-small-watch",
         "petzold-braille",
         "petzold-relay",
-        "gawande-too-much-airplane"
+        "gawande-too-much-airplane",
+        "bush-too-early-machine",
+        "raworth-two-rules-one-board"
       ]
     },
     {
@@ -10548,7 +11342,11 @@
         "ibnrushd-shoe-seller",
         "shatibi-maqasid",
         "ibnhazm-opponent-place",
-        "ibnjamaa-i-dont-know"
+        "ibnjamaa-i-dont-know",
+        "abdulbarr-write-it-down",
+        "abdulbarr-key-is-asking",
+        "abdulbarr-month-for-one-hadith",
+        "abdulbarr-six-steps"
       ]
     },
     {
@@ -10579,7 +11377,9 @@
         "orwell-newspeak",
         "franklin-spectator-writing",
         "franklin-modest-words",
-        "berger-caption-changes"
+        "berger-caption-changes",
+        "ngugi-language-two-jobs",
+        "ngugi-novel-on-toilet-paper"
       ]
     },
     {
@@ -10609,7 +11409,9 @@
         "kalila-ring-dove",
         "kalila-monkey-heart",
         "kalila-weasel-and-snake",
-        "zuhayr-character-shows"
+        "zuhayr-character-shows",
+        "jahiz-out-of-your-skin",
+        "mernissi-banana-tree"
       ]
     },
     {
@@ -10639,7 +11441,15 @@
         "mandela-donkey-thorns",
         "mandela-regent-listens-last",
         "mandela-prison-garden",
-        "mandela-jailer-is-prisoner"
+        "mandela-jailer-is-prisoner",
+        "ngugi-language-two-jobs",
+        "ngugi-button-at-school",
+        "ngugi-open-air-theatre",
+        "ngugi-novel-on-toilet-paper",
+        "mernissi-radio-key",
+        "mernissi-storyteller-wings",
+        "mernissi-banana-tree",
+        "mernissi-haik-djellaba"
       ]
     },
     {
@@ -10668,7 +11478,9 @@
         "muqaddimah-teaching",
         "payne-simplicity",
         "dweck-praise",
-        "adab-abu-umayr-bird"
+        "adab-abu-umayr-bird",
+        "ngugi-button-at-school",
+        "mernissi-radio-key"
       ]
     },
     {
@@ -10698,6 +11510,62 @@
         "sagan-light-is-the-past",
         "sagan-star-stuff",
         "sagan-cosmic-calendar"
+      ]
+    },
+    {
+      "id": "stories-that-stay",
+      "title": "Stories that stay with you",
+      "subtitle": "Fables, misers, mazes and a village on stage",
+      "translations": {
+        "ar": {
+          "title": "حكايات تبقى معك",
+          "subtitle": "خرافات وبخلاء ومتاهات وقرية على المسرح"
+        },
+        "dr": {
+          "title": "حكايات كيبقاو معاك",
+          "subtitle": "خرافات، بخلاء، متاهات ودوار فوق المسرح"
+        }
+      },
+      "cards": [
+        "kalila-hare-and-lion",
+        "kalila-weasel-and-snake",
+        "jahiz-out-of-your-skin",
+        "jahiz-blindfold-by-the-lamp",
+        "mernissi-storyteller-wings",
+        "ngugi-open-air-theatre",
+        "achebe-one-paragraph",
+        "borges-funes-forgets-nothing",
+        "borges-library-of-babel",
+        "borges-same-words-new-book",
+        "borges-forking-paths"
+      ]
+    },
+    {
+      "id": "when-plans-meet-people",
+      "title": "When plans meet real life",
+      "subtitle": "Why tidy plans fail and small local knowledge wins",
+      "translations": {
+        "ar": {
+          "title": "حين تلتقي الخطط بالواقع",
+          "subtitle": "لماذا تفشل الخطط المرتبة وتنجح المعرفة المحلية"
+        },
+        "dr": {
+          "title": "ملي الخطط كيتلاقاو مع الواقع",
+          "subtitle": "علاش الخطط المرتبة كتفشل والمعرفة د البلاصة كتربح"
+        }
+      },
+      "cards": [
+        "scott-tidy-forest",
+        "silentspring-resistance",
+        "raworth-nursery-fine",
+        "raworth-two-rules-one-board",
+        "meadows-car-dealer",
+        "goldratt-local-efficiency",
+        "hayek-man-on-the-spot",
+        "hayek-scattered-knowledge",
+        "scott-surnames-by-the-page",
+        "scott-brasilia-no-corners",
+        "scott-oak-leaf-calendar"
       ]
     }
   ]

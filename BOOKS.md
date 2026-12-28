@@ -25,7 +25,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Molecular Structure of Nucleic Acids | J. D. Watson & F. H. C. Crick | 1953 | paper | One page that changed biology | next |
 | Fermat's Last Theorem | Simon Singh | 1997 | book | A 350-year puzzle and the people who chased it | next |
 | الشكوك على بطلميوس | ابن الهيثم | 11th c. | book | How to question a great authority with respect and proof | next |
-| The Invention of Nature | Andrea Wulf | 2015 | book | Alexander von Humboldt and the idea of nature as one web; Royal Society prize winner 2016 | next |
+| The Invention of Nature | Andrea Wulf | 2015 | book | Alexander von Humboldt and the idea of nature as one web; Royal Society prize winner 2016 | started (4 cards) |
 | When Trees Testify | Beronda L. Montgomery | 2026 | book | A plant scientist reads history through trees; on Smithsonian's best science books of 2026 | next |
 | كتاب الحيوان | الجاحظ | 9th c. | book | Animals watched with curiosity, wit and doubt | next |
 | Our Brains, Our Selves | Masud Husain | 2025 | book | What a neurologist's patients show about the self; Royal Society prize winner 2025 | next |
@@ -35,6 +35,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | A City on Mars | Kelly & Zach Weinersmith | 2023 | book | The hard questions about living in space; Royal Society prize winner 2024 | next |
 | Entangled Life | Merlin Sheldrake | 2020 | book | How fungi connect and feed the living world; Royal Society prize winner 2021 | next |
 | The Elegant Universe | Brian Greene | 1999 | book | Space, time and string theory for curious readers; Royal Society prize winner 2000 (then Aventis Prize) | next |
+| The Man Who Loved Only Numbers | Paul Hoffman | 1998 | book | The wandering life of the mathematician Paul Erdős; Royal Society prize winner 1999 (then Rhône-Poulenc Prize) | next |
+| The Wavewatcher's Companion | Gavin Pretor-Pinney | 2010 | book | Waves in the sea, in sound and in the body; Royal Society prize winner 2011 | next |
 
 ## culture
 
@@ -58,9 +60,13 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Language City | Ross Perlin | 2024 | book | Endangered languages alive in one city; British Academy prize winner 2024 | next |
 | Papyrus | Irene Vallejo | 2019 | book | How books were invented and saved in the ancient world | next |
 | Kingdom of Characters | Jing Tsu | 2022 | book | How Chinese writing was fitted to typewriters, telegraphs and computers | next |
-| Decolonising the Mind | Ngũgĩ wa Thiong'o | 1986 | essay | A Kenyan novelist on language, schooling and memory | next |
-| Ficciones | Jorge Luis Borges | 1944 | book | Argentine short stories about libraries, mazes and memory | next |
+| Decolonising the Mind | Ngũgĩ wa Thiong'o | 1986 | essay | A Kenyan novelist on language, schooling and memory | started (4 cards) |
+| Ficciones | Jorge Luis Borges | 1944 | book | Argentine short stories about libraries, mazes and memory | started (4 cards) |
 | The Pillow Book | Sei Shōnagon | c. 1002 | book | Lists and sharp small observations from the Japanese court | next |
+| Nervous Conditions | Tsitsi Dangarembga | 1988 | book | A Zimbabwean girl fights for her schooling; Commonwealth Writers Prize, one of Africa's 100 best books of the 20th century | next |
+| الإمتاع والمؤانسة | أبو حيان التوحيدي | 10th c. | book | Night conversations with a vizier of Baghdad on language, people and ideas | next |
+| العقد الفريد | ابن عبد ربه الأندلسي | 10th c. | book | An Andalusian encyclopedia of stories, proverbs, speeches and poems | next |
+| 1599: A Year in the Life of William Shakespeare | James Shapiro | 2005 | book | One year that changed a writer; the Baillie Gifford 'Winner of Winners' 2023 | next |
 
 ## islam
 
@@ -71,7 +77,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | بداية المجتهد ونهاية المقتصد | ابن رشد | 12th c. | book | Why great jurists differ, explained fairly | started (4 cards) |
 | مقاصد الشريعة الإسلامية | محمد الطاهر بن عاشور | 1946 | book | A Tunisian master on the purposes of the law | next |
 | الأدب المفرد | الإمام البخاري | 9th c. | book | Manners with parents, neighbours and guests | started (4 cards) |
-| جامع بيان العلم وفضله | ابن عبد البر | 11th c. | book | An Andalusian classic on seeking and carrying knowledge | next |
+| جامع بيان العلم وفضله | ابن عبد البر | 11th c. | book | An Andalusian classic on seeking and carrying knowledge | started (4 cards) |
 | تذكرة السامع والمتكلم | ابن جماعة | 13th c. | book | Manners between teacher and student | started (4 cards) |
 | حجة الله البالغة | شاه ولي الله الدهلوي | 18th c. | book | The wisdom behind acts of worship and society, from India | next |
 | مدارج السالكين | ابن قيم الجوزية | 14th c. | book | The stations of the heart, one at a time | next |
@@ -102,6 +108,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Library of Ancient Wisdom | Selena Wisnom | 2025 | book | Mesopotamia seen through King Ashurbanipal's library; Wolfson History Prize shortlist 2026 | next |
 | نفح الطيب من غصن الأندلس الرطيب | المقري التلمساني | 17th c. | book | The great memory of al-Andalus, by a scholar from Tlemcen | next |
 | Amkoullel, the Fula Boy | Amadou Hampâté Bâ | 1991 | book | A childhood in Mali told by a master of oral tradition | next |
+| Chernobyl: History of a Tragedy | Serhii Plokhy | 2018 | book | How secrecy and haste led to a disaster; Baillie Gifford Prize winner 2018 | next |
 
 ## money
 
@@ -116,7 +123,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | الأموال | أبو عبيد القاسم بن سلام | 9th c. | book | Public money in early Islam | next |
 | Shoe Dog | Phil Knight | 2016 | book | How close a famous company came to failing; loans need a note | next |
 | The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | started (4 cards) |
-| Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | next |
+| Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | started (4 cards) |
 | Nudge | Richard H. Thaler & Cass R. Sunstein | 2008 | book | How the way choices are laid out changes what we choose | next |
 
 ## family
@@ -128,7 +135,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Absorbent Mind | Maria Montessori | 1949 | book | What the first six years build | next |
 | The Read-Aloud Handbook | Jim Trelease | 1982 | book | Why reading aloud works at every age | next |
 | سياسة الصبيان وتدبيرهم | ابن الجزار القيرواني | 10th c. | book | Child care by a physician of Kairouan | next |
-| Dreams of Trespass | Fatima Mernissi | 1994 | book | A girlhood in Fez, told by a Moroccan sociologist | next |
+| Dreams of Trespass | Fatima Mernissi | 1994 | book | A girlhood in Fez, told by a Moroccan sociologist | started (4 cards) |
 | Brain Rules for Baby | John Medina | 2010 | book | What brain science says about the first years | next |
 | The Anxious Generation | Jonathan Haidt | 2024 | book | From play-based to phone-based childhood, and the way back | next |
 | Hunt, Gather, Parent | Michaeleen Doucleff | 2021 | book | What Maya, Inuit and Hadza families can teach about helpful children | next |
@@ -147,6 +154,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | تهذيب الأخلاق | مسكويه | 11th c. | book | How character is trained, with chapters on friendship and justice | next |
 | The Culture Map | Erin Meyer | 2014 | book | Why teams from different countries misread each other | started (5 cards) |
 | The Art of Gathering | Priya Parker | 2018 | book | How to make meetings and meals matter | next |
+| عيون الأخبار | ابن قتيبة | 9th c. | book | Reports on leadership, friendship, speech and need, sorted by theme | next |
 
 ## mind
 
@@ -160,6 +168,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Superforecasting | Philip E. Tetlock & Dan Gardner | 2015 | book | Habits of people who predict well | next |
 | Exercised | Daniel E. Lieberman | 2020 | book | Why we avoid exercise and what to do | next |
 | قيمة الزمن عند العلماء | عبد الفتاح أبو غدة | 1984 | book | How scholars guarded their hours | started (4 cards) |
+| الفرج بعد الشدة | المحسن التنوخي | 10th c. | book | True stories of relief after hardship, told by a judge | next |
 
 ## strategy
 
@@ -167,20 +176,22 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 |---|---|---|---|---|---|
 | The Checklist Manifesto | Atul Gawande | 2009 | book | How a simple list saves lives in complex work | started (4 cards) |
 | On War | Carl von Clausewitz | 1832 | book | Friction, uncertainty and the aim behind the fight | next |
-| Seeing Like a State | James C. Scott | 1998 | book | Why neat grand plans fail | next |
+| Seeing Like a State | James C. Scott | 1998 | book | Why neat grand plans fail | started (4 cards) |
 | Endurance | Alfred Lansing | 1959 | book | Shackleton's leadership on the ice | started (5 cards) |
 | Team of Teams | Stanley McChrystal | 2015 | book | Making a big organisation move fast | next |
 | سراج الملوك | أبو بكر الطرطوشي | 12th c. | book | An Andalusian scholar's advice to rulers | next |
 | Thinking in Systems | Donella H. Meadows | 2008 | book | See loops and delays instead of events | started (4 cards) |
 | The Evolution of Cooperation | Robert Axelrod | 1984 | book | When working together beats fighting, tested by a computer tournament | started (4 cards) |
 | The Fifth Discipline | Peter M. Senge | 1990 | book | How an organisation keeps learning | next |
+| The Strategy of Conflict | Thomas C. Schelling | 1960 | book | Bargaining, promises, threats and how people coordinate without talking | next |
+| Turn the Ship Around! | L. David Marquet | 2012 | book | A submarine captain who stopped giving orders and built leaders | next |
 
 ## tech
 
 | Title | Author | Year | Kind | Why it is worth it | Status |
 |---|---|---|---|---|---|
 | Computing Machinery and Intelligence | Alan Turing | 1950 | paper | The question 'can machines think?' made testable | started (4 cards) |
-| As We May Think | Vannevar Bush | 1945 | essay | The web imagined before computers | next |
+| As We May Think | Vannevar Bush | 1945 | essay | The web imagined before computers | started (4 cards) |
 | No Silver Bullet | Fred Brooks | 1986 | paper | Why software has no miracle cure | next |
 | The Soul of a New Machine | Tracy Kidder | 1981 | book | A team building a computer against the clock | next |
 | The Innovators | Walter Isaacson | 2014 | book | The digital age built by teams | next |
