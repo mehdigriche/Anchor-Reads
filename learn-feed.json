@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-28",
+  "version": 20,
+  "updatedAt": "2026-12-30",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -10584,6 +10584,811 @@
           "body": "معاذة، مرا هجّالة، عطاوها حولي د العيد، وجلسات مهمومة: وإلا ضاع شي طرف منو؟ من بعد دبّرات راسها: القرن يولّي معلاق، العظام يعطيو الشحمة ومن بعد يوليو حطب، الجلد شكارة، والصوف عندها ما يتحسب د الاستعمالات. من بعد ستة شهور باقا ما وصلاتش للقديد. الجاحظ كيضحّكنا، ولكن العين ديالها اللي كتشوف النفع بصح. جرّب: قبل ما ترمي شي حاجة هاد السيمانة، لقا ليها استعمال آخر."
         }
       }
+    },
+    {
+      "id": "calvino-city-of-memory",
+      "category": "culture",
+      "lang": "en",
+      "title": "A city is its memories",
+      "body": "In Zaira, the traveller could count the steps and measure the arches, but he says that would tell us nothing. The city is made of the link between its measurements and what happened there: a lamp post, a railing, a window and the events tied to each. The past isn't told aloud. It is written in corners and scratches, like the lines of a hand. Try: walk one street you know and tell your child what happened at three spots.",
+      "book": "Invisible Cities",
+      "author": "Italo Calvino",
+      "year": "1972",
+      "translations": {
+        "ar": {
+          "title": "المدينة ذاكرتها",
+          "body": "في مدينة زائيرا يستطيع الرحالة أن يعدّ الدرجات ويقيس الأقواس، لكنه يقول إن ذلك لا يخبرنا بشيء. فالمدينة هي الصلة بين مقاييسها وما جرى فيها: عمود إنارة، درابزين، نافذة، والحوادث المرتبطة بكل منها. لا تروي المدينة ماضيها، بل هو مكتوب في الزوايا والخدوش كخطوط اليد. جرّب: امشِ في شارع تعرفه وأخبر طفلك بما حدث في ثلاثة مواضع منه.",
+          "book": "مدن لا مرئية",
+          "author": "إيتالو كالفينو"
+        },
+        "dr": {
+          "title": "المدينة هي الذكريات ديالها",
+          "body": "فمدينة زائيرا، المسافر يقدر يحسب الدروج ويعبر الأقواس، ولكن كيقول هادشي ما غيفهّمنا والو. المدينة هي العلاقة بين العبار ديالها وشنو وقع فيها: بوطو د الضو، درابزي، شرجم، والحوايج اللي مربوطين بيهم. ما كتعاودش الماضي بالفم، راه مكتوب فالقنات والخدوش بحال خطوط اليد. جرّب: تمشّى فشي زنقة كتعرفها وعاود لولدك شنو وقع فتلاتة د البلايص."
+        }
+      }
+    },
+    {
+      "id": "calvino-no-stones-no-arch",
+      "category": "culture",
+      "lang": "en",
+      "title": "No stones, no arch",
+      "body": "Marco Polo describes a bridge to Kublai Khan stone by stone. Which stone holds it up, the emperor asks. No single one, says Polo, but the line of the arch they form. Then why talk about stones? Only the arch matters! Polo answers that without stones there is no arch. The big shape and the small parts need each other. Try: name one quiet person whose work holds up something you're proud of, and thank them.",
+      "book": "Invisible Cities",
+      "author": "Italo Calvino",
+      "year": "1972",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Zhaozhou_Bridge.jpg/960px-Zhaozhou_Bridge.jpg",
+      "imageCredit": "The Zhaozhou Bridge in China, built around 600, photo by Zhao 1974, public domain, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "لا قوس بلا حجارة",
+          "body": "يصف ماركو بولو لقوبلاي خان جسرًا حجرًا حجرًا. فيسأله الإمبراطور: أي حجر يحمل الجسر؟ فيجيب: لا يحمله حجر بعينه، بل خط القوس الذي تصنعه الحجارة. فلماذا تحدثني عن الحجارة إذن؟ القوس وحده يهمني! فيقول بولو: لا قوس بلا حجارة. فالشكل الكبير والأجزاء الصغيرة يحتاج كل منهما إلى الآخر. جرّب: اذكر شخصًا هادئًا يحمل عمله شيئًا تفخر به، واشكره.",
+          "book": "مدن لا مرئية",
+          "author": "إيتالو كالفينو"
+        },
+        "dr": {
+          "title": "بلا حجر ما كاين قوس",
+          "body": "ماركو بولو كيوصف لقوبلاي خان واحد القنطرة حجرة بحجرة. الإمبراطور سولو: شكون هي الحجرة اللي هازّاها؟ قال ليه: ماشي وحدة، راه الخط د القوس اللي كيديروه الحجر مجموعين. إيوا علاش كتهضر ليا على الحجر؟ غير القوس اللي كيهمني! جاوبو: بلا حجر ما كاين قوس. الشكل الكبير والطراف الصغار محتاجين بعضياتهم. جرّب: فكّر فشي واحد ساكت وخدمتو هازّة شي حاجة كتفتخر بيها، وشكرو."
+        }
+      }
+    },
+    {
+      "id": "calvino-always-venice",
+      "category": "culture",
+      "lang": "en",
+      "title": "Every city he described was Venice",
+      "body": "After dozens of cities, Kublai notices that Polo has never spoken of his own, Venice. Polo smiles: every time he describes a city, he is saying something about Venice. To see how other places differ, he needs a first city that stays hidden underneath. He fears that putting Venice into words might make him lose it. Try: in the next new place you visit, ask which detail you are comparing with home.",
+      "book": "Invisible Cities",
+      "author": "Italo Calvino",
+      "year": "1972",
+      "translations": {
+        "ar": {
+          "title": "كل مدينة وصفها كانت البندقية",
+          "body": "بعد عشرات المدن يلاحظ قوبلاي أن بولو لم يحدثه قط عن مدينته البندقية. فيبتسم بولو: كلما وصفتُ مدينة قلتُ شيئًا عن البندقية. فلكي يرى ما يميز الأماكن الأخرى يحتاج إلى مدينة أولى تبقى مختبئة تحتها. وهو يخشى أن يفقد البندقية إن صاغها في كلمات. جرّب: في أول مكان جديد تزوره، اسأل نفسك أي تفصيل تقارنه ببلدتك.",
+          "book": "مدن لا مرئية",
+          "author": "إيتالو كالفينو"
+        },
+        "dr": {
+          "title": "كل مدينة وصفها كانت هي البندقية",
+          "body": "من بعد عشرات المدن، قوبلاي رد البال بلي بولو عمرو ما هضر ليه على مدينتو البندقية. بولو تبسّم: كل مرة كنوصف مدينة، راني كنقول شي حاجة على البندقية. باش يشوف الفرق فالبلايص لخرين، خاصو مدينة لولة مخبية من التحت. وكان خايف إلا حطها فالهضرة تضيع ليه. جرّب: فأول بلاصة جديدة تمشي ليها، سوّل راسك شنو اللي كتقارن مع بلادك."
+        }
+      }
+    },
+    {
+      "id": "calvino-leonia-rubbish",
+      "category": "culture",
+      "lang": "en",
+      "title": "The city that threw everything away",
+      "body": "In Leonia everything is new each morning: sheets, soap, even the fridge. Yesterday's things wait in bags for the dustmen. Nobody asks where they go. Outside, the rubbish has grown into mountains around the city, and the better Leonia gets at making lasting materials, the longer the heaps last. One day they may slide down. Try: look in your bin tonight and pick one thing your home could stop buying.",
+      "book": "Invisible Cities",
+      "author": "Italo Calvino",
+      "year": "1972",
+      "translations": {
+        "ar": {
+          "title": "المدينة التي ترمي كل شيء",
+          "body": "في ليونيا كل شيء جديد كل صباح: الملاءات والصابون وحتى الثلاجة. وأشياء الأمس تنتظر عمال النظافة في أكياس، ولا أحد يسأل أين تذهب. أما خارج المدينة فقد صارت النفايات جبالًا تحيط بها، وكلما أتقنت ليونيا صنع مواد أمتن طال بقاء الأكوام. وقد تنهار عليها ذات يوم. جرّب: انظر الليلة في سلة مهملاتك واختر شيئًا واحدًا يمكن لبيتك أن يتوقف عن شرائه.",
+          "book": "مدن لا مرئية",
+          "author": "إيتالو كالفينو"
+        },
+        "dr": {
+          "title": "المدينة اللي كترمي كلشي",
+          "body": "فليونيا كلشي جديد كل صباح: الليزورات، الصابون، حتى الثلاجة. وحوايج البارح كيتسناو مول الزبل فالميكات، وحتى واحد ما كيسول فين كيمشيو. برّا المدينة، الزبل ولّى جبال دايرين بيها، وكل ما ليونيا تعلمات تصنع حوايج صحاح، الجبال كيبقاو كتر. ويقدر شي نهار يطيحو عليها. جرّب: شوف هاد الليلة فالطارو ديالك، واختار حاجة وحدة تقدر الدار تحبس ما تشريها."
+        }
+      }
+    },
+    {
+      "id": "hayy-hands-before-horns",
+      "category": "culture",
+      "lang": "ar",
+      "title": "يداه خير من القرون",
+      "body": "ينظر حي وهو صبي في الجزيرة إلى الحيوانات بحسرة، فلها الوبر والريش والقرون، وليس له شيء. فيستتر بأوراق الشجر لكنها تذبل، ويتخذ من الأغصان عصيًّا يدافع بها عن نفسه، ثم يلبس ريش نسر ميت. وشيئًا فشيئًا يدرك أن يديه تصنعان ما لا تصنعه أسلحتها كلها. جرّب: اطلب من طفلك أن يحل اليوم مشكلة صغيرة بما في الغرفة فقط.",
+      "book": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "translations": {
+        "en": {
+          "title": "His hands were better than horns",
+          "body": "As a boy on the island, Hayy looks at the animals with envy. They have fur, feathers and horns, and he has nothing. So he covers himself with leaves, but they wither. He strips branches into sticks to defend himself, and later wears the feathers of a dead eagle. Slowly he sees that his hands do more than all their weapons. Try: ask your child to solve one small problem today with only what is in the room.",
+          "book": "Hayy ibn Yaqzan",
+          "author": "Ibn Tufayl"
+        },
+        "dr": {
+          "title": "يدّيه حسن من القرون",
+          "body": "حي وهو باقي دري فالجزيرة كيشوف فالحيوانات وكيتحسّر: عندهم الوبر والريش والقرون، وهو ما عندو والو. تغطّى بوراق الشجر ولكن كييبسو. دار من العروشة عصي باش يدافع على راسو، ومن بعد لبس ريش د نسر ميت. وبشوية بشوية فهم بلي يدّيه كيديرو كتر من السلاح ديالهم كامل. جرّب: قول لولدك يحل اليوم شي مشكل صغير غير باللي كاين فالبيت."
+        }
+      }
+    },
+    {
+      "id": "hayy-gazelle-empty-chamber",
+      "category": "science",
+      "lang": "ar",
+      "title": "التجويف الفارغ في القلب",
+      "body": "تسكن الظبية التي ربّت حيًّا، ولا يرى بها جرحًا. فيبحث عن الآفة الخفية، ويشق صدرها حتى يصل إلى القلب. فإذا فيه تجويف ملأه دم جامد وآخر فارغ. فاستنتج أن ما كان يسكنه قد رحل، وأن الجسد لم يكن إلا آلة له كعصاه. فلم يكن الجسد هو ما أحبه. ثم دفنها كما رأى غرابًا يدفن غرابًا. جرّب: إذا تعطل شيء فابحث عن السبب خلف الظاهر.",
+      "book": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "translations": {
+        "en": {
+          "title": "The empty chamber in the heart",
+          "body": "The gazelle that raised Hayy goes still, and he sees no wound. So he searches for the hidden fault: he opens her chest and reaches the heart. One chamber is full of clotted blood, the other empty. Whatever lived there has gone, he reasons, and the body was only its tool, as the stick is his. What he had loved was never the body. Then he buries her as he saw a raven do. Try: when something stops working, look past the surface for the cause.",
+          "book": "Hayy ibn Yaqzan",
+          "author": "Ibn Tufayl"
+        },
+        "dr": {
+          "title": "البيت الخاوي فالقلب",
+          "body": "الغزالة اللي ربّات حي سكتات وما بقاتش كتحرك، وما بان ليه حتى جرح. بدا كيقلب على العطب المخبّي: حلّ صدرها ووصل للقلب. لقا فيه بيت عامر بالدم الجامد وبيت خاوي. قال: اللي كان ساكن هنا مشا، والجسم كان غير آلة ديالو بحال العصا ديالي. ماشي الجسم اللي كان كيبغي. ومن بعد دفنها كيف شاف غراب كيدير. جرّب: ملي تخسر شي حاجة، قلّب على السبب اللي مورا الظاهر."
+        }
+      }
+    },
+    {
+      "id": "hayy-first-fire",
+      "category": "science",
+      "lang": "ar",
+      "title": "ماذا تفعل النار؟",
+      "body": "احتكّ قصب يابس يومًا فاشتعلت نار لم يرَ حي مثلها. مدّ يده فأحرقته، ثم أخذ غصنًا من طرفه السليم وحمل النار إلى مأواه. ظل يغذيها ليلًا ونهارًا، ويختبرها بإلقاء الأشياء فيها ليرى ما يسرع احتراقه وما يبطئ. فلما ألقى فيها سمكًا من الساحل حرّكت رائحته شهيته، وهكذا عرف الطبخ. جرّب: أجرِ مع طفلك تجربة آمنة في المطبخ، وخمّنا النتيجة قبل أن تريا.",
+      "book": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "translations": {
+        "en": {
+          "title": "What will the fire do?",
+          "body": "One day dry reeds rub together and catch fire. Hayy has never seen it. He reaches out, gets burned, then takes a branch by its unlit end and carries the fire home. He feeds it day and night and tests it by throwing things in, to see which burn fast and which slowly. When fish from the shore go in, the smell wakes his appetite. That is how he learns to cook. Try: do one safe kitchen experiment with your child, and guess before you look.",
+          "book": "Hayy ibn Yaqzan",
+          "author": "Ibn Tufayl"
+        },
+        "dr": {
+          "title": "العافية شنو كتدير؟",
+          "body": "واحد النهار القصب اليابس تحك وشعلات العافية، وحي عمرو ما شافها. مدّ يدّو وتحرق، ومن بعد شدّ عود من الجهة اللي ما شاعلاش وهزّها لبلاصتو. بقا كيوكّلها ليل ونهار، وكيجربها: كيلوح فيها الحوايج ويشوف شنو كيتحرق دغيا وشنو بشوية. ملي لاح فيها الحوت، الريحة جوّعاتو، وهكا تعلم يطيب. جرّب: دير مع ولدك تجربة ما فيها خطر فالكوزينة، وخمنو قبل ما تشوفو."
+        }
+      }
+    },
+    {
+      "id": "hayy-absal-and-the-island",
+      "category": "culture",
+      "lang": "ar",
+      "title": "حقيقة لا يستعد لها الجميع",
+      "body": "يأتي أبسال إلى الجزيرة طلبًا للعزلة فيلقى حيًّا وهو لا يعرف لغة، فيعلّمه بأن يشير إلى الأشياء وينطق أسماءها. ثم يجدان أن ما بلغه حي بالتأمل يوافق ما عند أبسال من الدين. فيسافر حي ليعلّم قوم أبسال، لكنه كلما تعمّق نفروا منه. فاعتذر إليهم، وأوصاهم بالتزام الشرع، وعاد. جرّب: قبل أن تشرح، اسأل من أمامك عما يعرفه.",
+      "book": "حي بن يقظان",
+      "author": "ابن طفيل",
+      "translations": {
+        "en": {
+          "title": "A truth not everyone is ready for",
+          "body": "Absal comes to the island seeking solitude and meets Hayy, who has no language. He teaches him by pointing at things and naming them. When they compare, what Hayy reached by reflection agrees with the faith Absal holds. Hayy sails off to teach Absal's people, but the deeper he goes, the more they pull away. He apologises, urges them to hold to their religious law, and goes back. Try: before explaining, ask what the other person already knows.",
+          "book": "Hayy ibn Yaqzan",
+          "author": "Ibn Tufayl"
+        },
+        "dr": {
+          "title": "حقيقة ماشي كلشي واجد ليها",
+          "body": "أبسال جا للجزيرة باغي يبقا بوحدو، ولقا حي اللي ما كيعرف حتى لغة. علّمو بحال هكا: كيشير للحاجة وكيقول سميتها. ومن بعد لقاو بلي اللي وصل ليه حي بالتفكير موافق مع الدين اللي عند أبسال. حي مشا يعلّم قوم أبسال، ولكن كل ما غمّق فالهضرة كينفرو منو. طلب منهم السماحة، وصّاهم يشدّو فالشرع، ورجع. جرّب: قبل ما تشرح، سوّل اللي قدامك شنو كيعرف."
+        }
+      }
+    },
+    {
+      "id": "schelling-meet-at-noon",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Where would you meet a stranger?",
+      "body": "You must meet someone in New York tomorrow, but you can't talk first. Where and when? Schelling put such a puzzle to people he knew. Many chose the information booth at Grand Central, and nearly all chose noon. Nothing makes noon better, but it stands out, and each knows the other sees that too. People can agree without speaking if one answer is obvious. Try: ask two relatives separately where they'd wait if you all got lost.",
+      "book": "The Strategy of Conflict",
+      "author": "Thomas C. Schelling",
+      "year": "1960",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Grand_Central_Terminal_Information_Booth.jpg/960px-Grand_Central_Terminal_Information_Booth.jpg",
+      "imageCredit": "The information booth clock at Grand Central, New York, photo by Doug Davey, CC BY-SA 2.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "أين تلتقي بمن لا تستطيع محادثته؟",
+          "body": "عليك أن تلتقي شخصًا في نيويورك غدًا دون أن تتفقا من قبل. أين ومتى؟ طرح شيلينغ لغزًا كهذا على معارفه، فاختار كثيرون مكتب الاستعلامات في محطة غراند سنترال، واختار جلّهم الظهر. ليس الظهر أفضل من غيره، لكنه بارز، وكل منهما يعلم أن الآخر يراه كذلك. جرّب: اسأل قريبين، كلًّا على حدة، أين ينتظر لو تهتم عن بعضكم.",
+          "book": "استراتيجية الصراع",
+          "author": "توماس شيلينغ"
+        },
+        "dr": {
+          "title": "فين تلاقى مع واحد ما هضرتيش معاه؟",
+          "body": "خاصك تلاقى مع شي واحد فنيويورك غدا، وما يمكنش تهضرو قبل. فين وفوقاش؟ شيلينغ عطا بحال هاد اللغز لناس كيعرفهم. بزاف ختارو مكتب المعلومات فمحطة غراند سنترال، وتقريبًا كلهم قالو الطناش. الطناش ماشي حسن، ولكن كتبان، وكل واحد عارف بلي لاخر كيشوفها حتى هو. جرّب: سوّل جوج من العائلة، كل واحد بوحدو، فين يتسنى إلا تلفتو على بعضياتكم."
+        }
+      }
+    },
+    {
+      "id": "schelling-burn-the-bridge",
+      "category": "strategy",
+      "lang": "en",
+      "title": "The strength of tied hands",
+      "body": "We think more freedom means more power. Schelling shows the opposite in bargaining. An army that burns the bridge behind it tells the enemy, without a word, that it won't retreat. A negotiator who truly can't go above a fixed budget is harder to push than one who can. The limit must be real, and the other side must see it. Try: set your top price before you shop, and tell the seller it is fixed.",
+      "book": "The Strategy of Conflict",
+      "author": "Thomas C. Schelling",
+      "year": "1960",
+      "translations": {
+        "ar": {
+          "title": "قوة اليد المقيّدة",
+          "body": "نظن أن مزيدًا من الحرية يعني مزيدًا من القوة، ويبيّن شيلينغ العكس في التفاوض. فالجيش الذي يحرق الجسر خلفه يقول للعدو بلا كلام إنه لن يتراجع. والمفاوض الذي لا يستطيع حقًّا أن يتجاوز ميزانيته أصعب دفعًا ممن يستطيع. لكن القيد يجب أن يكون حقيقيًّا وأن يراه الطرف الآخر. جرّب: حدد أعلى سعر لك قبل الشراء، وأخبر البائع أنه نهائي.",
+          "book": "استراتيجية الصراع",
+          "author": "توماس شيلينغ"
+        },
+        "dr": {
+          "title": "القوة د اليد المربوطة",
+          "body": "كيسحاب لينا اللي عندو الحرية كتر عندو القوة كتر. شيلينغ كيبيّن العكس فالتفاوض. العسكر اللي كيحرق القنطرة من وراه كيقول للعدو بلا هضرة: ما غنرجعش. واللي بصح ما يقدرش يفوت واحد الميزانية، صعيب تزيّر عليه كتر من اللي يقدر. ولكن الحد خاصو يكون بصح، ولاخر يشوفو. جرّب: حدد أعلى تمن ديالك قبل ما تمشي تشري، وقول للبياع راه هو هذا."
+        }
+      }
+    },
+    {
+      "id": "schelling-small-bargains",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Cut a big deal into small ones",
+      "body": "Two sides who don't trust each other face one large exchange. Whoever moves first can be cheated, so nobody moves. Schelling's way out is to split it into a series of small steps. At each one, cheating wins little and would spoil everything still to come. Trust isn't needed at the start, because the next step protects this one. Try: with a new contractor or client, agree on a small first stage with its own payment.",
+      "book": "The Strategy of Conflict",
+      "author": "Thomas C. Schelling",
+      "year": "1960",
+      "translations": {
+        "ar": {
+          "title": "قسّم الصفقة الكبيرة",
+          "body": "طرفان لا يثق أحدهما بالآخر أمام تبادل كبير واحد. من يبدأ قد يُخدع، فلا يبدأ أحد. مخرج شيلينغ أن يُقسم التبادل إلى خطوات صغيرة متتابعة، يكون الغش في كل منها قليل الربح ويُفسد كل ما بقي. فلا حاجة إلى الثقة من البداية، لأن الخطوة القادمة تحمي الحالية. جرّب: مع مقاول أو زبون جديد، اتفقا على مرحلة أولى صغيرة لها أجرها.",
+          "book": "استراتيجية الصراع",
+          "author": "توماس شيلينغ"
+        },
+        "dr": {
+          "title": "قسّم الصفقة الكبيرة",
+          "body": "جوج ما كيتيقوش ببعضياتهم، وقدامهم صفقة وحدة كبيرة. اللي بدا اللول يقدر يتغش، إيوا حتى واحد ما كيبدا. الحل ديال شيلينغ: قسموها على خطوات صغار. فكل خطوة، الغش كيربّح غير شوية وكيخسّر كلشي اللي باقي جاي. ما محتاجينش الثقة من اللول، حيت الخطوة الجاية كتحمي هادي. جرّب: مع شي معلم ولا كليان جديد، تافقو على مرحلة لولة صغيرة وخلاصها بوحدها."
+        }
+      }
+    },
+    {
+      "id": "schelling-noise-downstairs",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Two frightened people with guns",
+      "body": "You hear a noise at night and go down with a gun. There stands a burglar, also armed. He may only want to leave, and you may only want him gone. But he may think you're about to shoot, and you may think he thinks so. Fear of the other's fear can cause what neither wants. Schelling saw nuclear rivals in this scene. Try: in a tense moment, say plainly what you will not do.",
+      "book": "The Strategy of Conflict",
+      "author": "Thomas C. Schelling",
+      "year": "1960",
+      "translations": {
+        "ar": {
+          "title": "خائفان وبيد كل منهما سلاح",
+          "body": "تسمع صوتًا في الليل فتنزل ومعك مسدس، فإذا لص مسلح أمامك. ربما لا يريد إلا الخروج، وربما لا تريد إلا أن يرحل. لكنه قد يظن أنك ستطلق النار، وقد تظن أنه يظن ذلك. فالخوف من خوف الآخر قد يصنع ما لا يريده أحد منكما. ورأى شيلينغ في هذا المشهد خصوم العصر النووي. جرّب: في لحظة توتر، قل بوضوح ما لن تفعله.",
+          "book": "استراتيجية الصراع",
+          "author": "توماس شيلينغ"
+        },
+        "dr": {
+          "title": "جوج خايفين وكل واحد عندو سلاح",
+          "body": "سمعتي الصداع بالليل ونزلتي بالمسدس، ولقيتي شفار حتى هو مسلح. يقدر يكون باغي غير يخرج، ونتا باغيه غير يمشي. ولكن يقدر يسحاب ليه غتضربو، ويقدر يسحاب ليك بلي هو كيسحاب ليه هكاك. الخوف من خوف لاخر يقدر يوقّع اللي حتى واحد ما باغيه. شيلينغ شاف فهاد المشهد الدول اللي عندهم النووي. جرّب: فشي لحظة مزيّرة، قول بالواضح شنو اللي ما غاديش تديرو."
+        }
+      }
+    },
+    {
+      "id": "brooksnsb-two-kinds-of-hard",
+      "category": "tech",
+      "lang": "en",
+      "title": "Two kinds of hard",
+      "body": "Brooks splits software's difficulty in two. Some is accidental: slow machines, clumsy languages, awkward tools. Some is essential: working out exactly what the system must do and how all its parts fit. Better tools remove only the first kind. So he predicted that no single advance would bring a tenfold gain within ten years. The thinking stays hard. Try: on your current task, list what is hard because of tools and what is hard in itself.",
+      "book": "No Silver Bullet",
+      "author": "Fred Brooks",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "نوعان من الصعوبة",
+          "body": "يقسم بروكس صعوبة البرمجيات قسمين. قسم عارض: آلات بطيئة ولغات ثقيلة وأدوات مزعجة. وقسم جوهري: أن تحدد بدقة ما يجب أن يفعله النظام وكيف تتلاءم أجزاؤه. والأدوات الأفضل لا تزيل إلا الأول. لذلك توقع ألا يحقق أي تقدم واحد زيادة بعشرة أضعاف خلال عشر سنوات. جرّب: في مهمتك الحالية، اكتب ما هو صعب بسبب الأدوات وما هو صعب في ذاته.",
+          "book": "لا رصاصة فضية",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "جوج أنواع د الصعوبة",
+          "body": "بروكس كيقسم الصعوبة د البرمجة على جوج. وحدة عارضة: ماكينات ثقال، لغات معكّسين، أدوات ما مقادينش. ووحدة فالأصل: تعرف بالضبط شنو خاص السيستيم يدير وكيفاش الطراف كيتلاقاو. الأدوات المزيانين كيحيدو غير اللولة. داكشي علاش توقع بلي حتى تقدم واحد بوحدو ما غيعطي عشرة د المرات حسن فعشر سنين. جرّب: فالخدمة ديالك دابا، كتب شنو صعيب بسباب الأدوات وشنو صعيب فراسو."
+        }
+      }
+    },
+    {
+      "id": "brooksnsb-buy-before-build",
+      "category": "tech",
+      "lang": "en",
+      "title": "The best code is code never written",
+      "body": "One of Brooks's most radical answers is not to build the software at all. A finished product shares its cost among all its buyers, so even an expensive one is usually cheaper than writing your own, and it arrives today with its manuals. Often it is wiser to adapt your way of working a little than to order a custom system. Try: before you build your next feature, spend 30 minutes looking for one that exists.",
+      "book": "No Silver Bullet",
+      "author": "Fred Brooks",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "أفضل برنامج ما لم تكتبه",
+          "body": "من أجرأ إجابات بروكس ألا تبني البرنامج أصلًا. فالمنتج الجاهز يتقاسم المشترون كلهم كلفته، ولذلك يكون حتى الغالي منه أرخص في العادة من أن تكتبه بنفسك، ويصلك اليوم ومعه دليله. وكثيرًا ما يكون تعديل طريقة عملك قليلًا أحكم من طلب نظام خاص. جرّب: قبل أن تبني الميزة القادمة، ابحث ثلاثين دقيقة عن حل موجود.",
+          "book": "لا رصاصة فضية",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "أحسن كود هو اللي ما كتبتيهش",
+          "body": "واحد من أجرأ الأجوبة د بروكس: ما تبنيش البرنامج كاع. المنتوج الواجد كيتقاسمو التكلفة ديالو كاع اللي شراوه، داكشي علاش حتى الغالي فيهم غالبًا أرخص من اللي تكتبو بيدك، وكيوصلك اليوم ومعاه الشرح ديالو. وبزاف د المرات حسن تبدّل شوية طريقة خدمتك من اللي تطلب سيستيم على قدّك. جرّب: قبل ما تبني الميزة الجاية، قلّب نص ساعة على شي حاجة موجودة."
+        }
+      }
+    },
+    {
+      "id": "brooksnsb-grow-dont-build",
+      "category": "tech",
+      "lang": "en",
+      "title": "Grow software, don't build it",
+      "body": "We talk of building software, as if it were a house drawn in full before the first brick. Brooks prefers growing it, an idea he credits to Harlan Mills. First make the system run, even if it does almost nothing. Then fill it out piece by piece, so there is always something working. He noticed that a team's spirits jump the day even a simple system runs. Try: get the thinnest working version of your next project running this week.",
+      "book": "No Silver Bullet",
+      "author": "Fred Brooks",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "البرمجيات تُنمّى ولا تُبنى",
+          "body": "نقول «بناء» البرمجيات كأنها بيت يُرسم كاملًا قبل أول لبنة. ويفضّل بروكس أن ننمّيها، وينسب الفكرة إلى هارلان ميلز. اجعل النظام يعمل أولًا ولو لم يفعل شيئًا يُذكر، ثم املأه قطعة قطعة، فيبقى عندك دائمًا شيء يعمل. ولاحظ أن حماسة الفريق تقفز يوم يشتغل نظام ولو كان بسيطًا. جرّب: شغّل هذا الأسبوع أصغر نسخة عاملة من مشروعك القادم.",
+          "book": "لا رصاصة فضية",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "البرنامج كيكبر، ما كيتبناش",
+          "body": "كنقولو كنبنيو البرنامج، بحال شي دار مرسومة كاملة قبل الياجورة اللولة. بروكس كيفضل نكبّروه بحال النبتة، وكيقول الفكرة جات من هارلان ميلز. اللول خلي السيستيم يخدم، واخا ما كيدير تقريبًا والو. من بعد عمّرو طرف بطرف، وديما عندك شي حاجة خدامة. ولاحظ بلي الفرقة كتحمس نهار كيخدم شي سيستيم واخا بسيط. جرّب: هاد السيمانة خدّم أصغر نسخة من المشروع الجاي."
+        }
+      }
+    },
+    {
+      "id": "brooksnsb-grow-great-designers",
+      "category": "tech",
+      "lang": "en",
+      "title": "Raise designers like you raise managers",
+      "body": "Good methods can turn poor design into good design, says Brooks, but great design comes from great designers. The best make things that are faster, smaller and simpler, with less effort. Yet companies search hard for future managers and do little for future designers. He wants both found early, guided, and honoured equally. Try: pick the best young designer or engineer near you and offer one hour a month of real feedback.",
+      "book": "No Silver Bullet",
+      "author": "Fred Brooks",
+      "year": "1986",
+      "translations": {
+        "ar": {
+          "title": "ربِّ المصممين كما تربي المديرين",
+          "body": "الطرق الجيدة ترفع التصميم الضعيف إلى جيد، كما يقول بروكس، أما التصميم العظيم فيأتي من مصممين عظماء. أفضلهم يصنعون ما هو أسرع وأصغر وأبسط بجهد أقل. لكن الشركات تجتهد في البحث عن مديري الغد ولا تكاد تفعل شيئًا لمصمميه. ويريد أن يُكتشف الفريقان مبكرًا ويُوجَّها ويُكرَّما بالتساوي. جرّب: اختر أفضل مهندس شاب حولك وامنحه ساعة ملاحظات صادقة كل شهر.",
+          "book": "لا رصاصة فضية",
+          "author": "فريد بروكس"
+        },
+        "dr": {
+          "title": "ربّي المصممين كيف كتربّي المديرين",
+          "body": "الطرق المزيانين كيردّو التصميم الضعيف مزيان، كيقول بروكس، ولكن التصميم العظيم كيجي من مصممين عظام. الأحسن فيهم كيصاوبو حوايج أسرع وأصغر وأبسط، وبجهد قل. والشركات كتقلب بالجهد على المديرين د غدا، وما كتدير تقريبًا والو للمصممين. هو باغي بجوج يتعرفو بكري، ويلقاو اللي يوجّههم، ويتكرّمو بحال بحال. جرّب: ختار أحسن مهندس صغير حداك وعطيه ساعة د الملاحظات كل شهر."
+        }
+      }
+    },
+    {
+      "id": "doucleff-messy-little-helper",
+      "category": "family",
+      "lang": "en",
+      "title": "Let the small child 'help'",
+      "body": "Toddlers love to join in, and we often send them off to play because they slow us down. Doucleff saw Maya mothers in Mexico do the reverse: they welcome the little one, mess and all. The job gets done worse today, but the child learns that the family's work is also theirs. Send them away often enough and at eight they won't offer. Try: tonight let your youngest wash one plate, and don't wash it again in front of them.",
+      "book": "Hunt, Gather, Parent",
+      "author": "Michaeleen Doucleff",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "دع الصغير «يساعد»",
+          "body": "يحب الأطفال الصغار أن يشاركونا، وكثيرًا ما نصرفهم إلى اللعب لأنهم يبطئوننا. رأت دوكليف أمهات من المايا في المكسيك يفعلن العكس: يرحّبن بالصغير رغم الفوضى. ينقص إتقان العمل اليوم، لكن الطفل يتعلم أن عمل البيت عمله أيضًا. وإن صرفته مرارًا فلن يعرض المساعدة في الثامنة. جرّب: دع أصغر أطفالك الليلة يغسل صحنًا، ولا تُعد غسله أمامه.",
+          "book": "اصطد، اجمع، ربِّ",
+          "author": "ميكايلين دوكليف"
+        },
+        "dr": {
+          "title": "خلّي الصغير «يعاون»",
+          "body": "الدراري الصغار كيبغيو يدخلو معانا فالشغل، وبزاف د المرات كنصيفطوهم يلعبو حيت كيعطلونا. دوكليف شافت أمهات د المايا فالمكسيك كيديرو العكس: كيرحبو بالصغير واخا الروينة. الشغل كيخرج ناقص اليوم، ولكن الدري كيتعلم بلي شغل الدار ديالو حتى هو. إلا بقيتي كتجري عليه، فتمن سنين ما غيعرضش عليك يعاون. جرّب: هاد الليلة خلي الصغير يغسل طبسيل، وما تعاودوش قدامو."
+        }
+      }
+    },
+    {
+      "id": "doucleff-acomedido",
+      "category": "family",
+      "lang": "en",
+      "title": "Seeing what needs doing",
+      "body": "Mexican families have a word for a prized skill: acomedido. It isn't doing the chore you were told to do. It is noticing that a hand is needed, and giving it without being asked. Doucleff says a chart of fixed tasks can teach a child to look at the list, not at the people. So call the child over to work beside you instead. Try: skip one order today and say 'Come, let's do this together', then name what you noticed.",
+      "book": "Hunt, Gather, Parent",
+      "author": "Michaeleen Doucleff",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "أن ترى ما يحتاج إلى عمل",
+          "body": "عند الأسر المكسيكية كلمة لمهارة محبوبة: «أكوميديدو». ليست أن تؤدي ما أُمرت به، بل أن تلاحظ أن أحدًا يحتاج إلى يد فتمدّها دون طلب. وترى دوكليف أن جدول المهام الثابتة قد يعلّم الطفل النظر إلى القائمة لا إلى الناس. فادعُ الطفل ليعمل بجانبك. جرّب: استبدل اليوم بأمر واحد قولك «تعال نفعل هذا معًا»، ثم اذكر ما لاحظته.",
+          "book": "اصطد، اجمع، ربِّ",
+          "author": "ميكايلين دوكليف"
+        },
+        "dr": {
+          "title": "تشوف شنو خاص يتدار",
+          "body": "العائلات المكسيكية عندهم كلمة لواحد الشطارة محبوبة: «أكوميديدو». ماشي تدير الشغل اللي قالو ليك، ولكن ترد البال بلي شي واحد محتاج يد، وتعاونو بلا ما يطلبها. دوكليف كتقول بلي الجدول د المهام يقدر يعلّم الدري يشوف فاللائحة، ماشي فالناس. عيّط ليه يخدم حداك حسن. جرّب: اليوم فبلاصة أمر واحد قول «أجي نديروها بجوج»، وقول ليه شنو لاحظتي."
+        }
+      }
+    },
+    {
+      "id": "doucleff-quiet-voice",
+      "category": "family",
+      "lang": "en",
+      "title": "The parents who don't shout",
+      "body": "In the Canadian Arctic, Inuit parents told Doucleff that shouting at a small child is no use: the child is upset, not wicked, and an adult who yells is having a tantrum too. Shouting teaches children to shout and to stop listening. So they go quieter, wait, and later, when all is calm, talk or play the scene again. Try: next time your voice wants to rise, drop it to a whisper and leave the lesson for after dinner.",
+      "book": "Hunt, Gather, Parent",
+      "author": "Michaeleen Doucleff",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "آباء لا يصرخون",
+          "body": "في القطب الكندي قال آباء من الإنويت لدوكليف إن الصراخ في وجه طفل صغير لا ينفع: فالطفل منزعج لا شرير، والكبير الذي يصرخ في نوبة غضب هو أيضًا. والصراخ يعلّم الأطفال الصراخ وترك الإصغاء. لذلك يخفضون أصواتهم وينتظرون، ثم يتحدثون عن الموقف أو يعيدون تمثيله لعبًا بعد الهدوء. جرّب: حين يهمّ صوتك بالارتفاع اهمس، واترك الدرس إلى ما بعد العشاء.",
+          "book": "اصطد، اجمع، ربِّ",
+          "author": "ميكايلين دوكليف"
+        },
+        "dr": {
+          "title": "والدين ما كيغوّتوش",
+          "body": "فالقطب د كندا، والدين من الإنويت قالو لدوكليف بلي الغوات على دري صغير ما كينفع والو: الدري مقلق ماشي خايب، والكبير اللي كيغوّت حتى هو داير النوبة. الغوات كيعلم الدراري يغوّتو وما يبقاوش يسمعو. هما كيهبطو الصوت، كيصبرو، وملي كيبرد الحال كيهضرو على داكشي ولا كيعاودوه باللعب. جرّب: المرة الجاية ملي يبغي صوتك يطلع، وشوش، وخلي الدرس لمن بعد العشا."
+        }
+      }
+    },
+    {
+      "id": "doucleff-three-commands",
+      "category": "family",
+      "lang": "en",
+      "title": "Count your commands for an hour",
+      "body": "Come here. Careful. Not like that. Doucleff noticed how many orders she gave, and how few she heard from Hadza families in Tanzania. Children there choose what to do from moment to moment, while adults watch from a distance and step in for real danger. Her advice is to aim for about three commands an hour. That freedom also comes with duties to others. Try: at the park, count your orders for 20 minutes and keep only those about safety.",
+      "book": "Hunt, Gather, Parent",
+      "author": "Michaeleen Doucleff",
+      "year": "2021",
+      "translations": {
+        "ar": {
+          "title": "عُدّ أوامرك في ساعة",
+          "body": "تعال. انتبه. ليس هكذا. لاحظت دوكليف كثرة أوامرها وقلّة ما سمعته منها عند أسر الهادزا في تنزانيا. فالأطفال هناك يختارون ما يفعلون لحظة بلحظة، والكبار يراقبون من بعيد ويتدخلون عند الخطر الحقيقي. وتنصح بنحو ثلاثة أوامر في الساعة. وهذه الحرية تصحبها واجبات نحو الآخرين. جرّب: في الحديقة عُدّ أوامرك عشرين دقيقة، وأبقِ منها ما يخص السلامة فقط.",
+          "book": "اصطد، اجمع، ربِّ",
+          "author": "ميكايلين دوكليف"
+        },
+        "dr": {
+          "title": "حسب الأوامر ديالك فساعة",
+          "body": "أجي. رد البال. ماشي هكا. دوكليف لاحظات شحال كتعطي د الأوامر، وشحال قلال عند عائلات الهادزا فطنزانيا. الدراري تما كيختارو شنو يديرو لحظة بلحظة، والكبار كيشوفو من بعيد وكيدخلو غير إلا كان الخطر بصح. النصيحة ديالها: قريب تلاتة د الأوامر فالساعة. وهاد الحرية جاية معاها واجبات مع لخرين. جرّب: فالجردة حسب الأوامر ديالك عشرين دقيقة، وخلي غير اللي على السلامة."
+        }
+      }
+    },
+    {
+      "id": "ibnhibban-two-ears-one-mouth",
+      "category": "islam",
+      "lang": "ar",
+      "title": "أذنان وفم واحد",
+      "body": "في باب حفظ اللسان يطلب ابن حبان من العاقل أن ينصف أذنيه من فمه، فقد جُعلت له أذنان وفم واحد ليسمع أكثر مما يقول. والكلمة التي لم تقلها ما زالت في ملكك، فإذا خرجت ملكتك. والندم على الصمت أقل من الندم على الكلام. جرّب: في اجتماعك القادم، دع اثنين يتكلمان قبلك.",
+      "book": "روضة العقلاء ونزهة الفضلاء",
+      "author": "ابن حبان البستي",
+      "year": "~950",
+      "translations": {
+        "en": {
+          "title": "Two ears, one mouth",
+          "body": "In his chapter on guarding the tongue, Ibn Hibban asks the wise person to be fair to the ears against the mouth. We were given two ears and one mouth so that we would listen more than we speak. Words you haven't said are still yours. Once said, they can hold you, and regret for silence is rarer than regret for talk. Try: in your next meeting, let two people speak before you do.",
+          "book": "Rawdat al-'Uqala' (The Garden of the Wise)",
+          "author": "Ibn Hibban al-Busti"
+        },
+        "dr": {
+          "title": "جوج ودنين وفم واحد",
+          "body": "فالباب د حفظ اللسان، ابن حبان كيطلب من العاقل يعدل بين ودنيه وفمو. عندنا جوج ودنين وفم واحد باش نسمعو كتر ما نهضرو. الكلمة اللي ما قلتيهاش باقا فيدك، وملي كتخرج كتولي هي اللي شاداك. والندامة على السكات قل من الندامة على الهضرة. جرّب: فالاجتماع الجاي، خلي جوج يهضرو قبل منك."
+        }
+      }
+    },
+    {
+      "id": "ibnhibban-your-own-faults",
+      "category": "islam",
+      "lang": "ar",
+      "title": "انشغل بعيبك تسترح",
+      "body": "يحذّر ابن حبان من التجسس وسوء الظن. فمن انشغل بعيوب نفسه عن عيوب غيره أراح بدنه ولم يُتعب قلبه. ومن انشغل بعيوب الناس عمي عن عيوب نفسه وصعب عليه إصلاحها. ومن بحث عن خفايا غيره بُحث عن خفاياه. جرّب: إذا هممت بتتبّع حياة أحدهم على الإنترنت، فتوقف وأصلح شيئًا واحدًا في نفسك.",
+      "book": "روضة العقلاء ونزهة الفضلاء",
+      "author": "ابن حبان البستي",
+      "year": "~950",
+      "translations": {
+        "en": {
+          "title": "Mind your own faults and rest",
+          "body": "Ibn Hibban warns against spying on people and thinking ill of them. Whoever is busy with his own faults rests his body and doesn't tire his heart. Whoever is busy with other people's faults goes blind to his own, and they become harder to mend. And he who digs into others' secrets will have his own dug up. Try: when you're about to look into someone's life online, stop and fix one thing of your own instead.",
+          "book": "Rawdat al-'Uqala' (The Garden of the Wise)",
+          "author": "Ibn Hibban al-Busti"
+        },
+        "dr": {
+          "title": "تلهّى فعيوبك ترتاح",
+          "body": "ابن حبان كيحذر من التجسس وسوء الظن. اللي ملهي فعيوب راسو كيريّح بدنو وما كيعيّيش قلبو. واللي ملهي فعيوب الناس كيعمى على عيوبو، وكتولي صعيبة عليه يصلحها. واللي كيقلب على أسرار الناس، غيجي اللي يقلب على أسرارو. جرّب: ملي تبغي تتبع حياة شي واحد فالإنترنت، حبس وصلح حاجة وحدة فراسك."
+        }
+      }
+    },
+    {
+      "id": "ibnhibban-kind-without-flattery",
+      "category": "people",
+      "lang": "ar",
+      "title": "المداراة ليست مداهنة",
+      "body": "يفرّق ابن حبان بين أمرين متشابهين. المداراة أن تلين في معاملتك لتحسن العيش مع الناس دون أن ينقص من دينك شيء. والمداهنة أن تجاريهم فيما يكرهه الله لترضيهم. ويضيف أن من لا يغضي عما يكره من الناس، ولا يترك توقع ما يحب منهم، كان إلى كدر العيش أقرب. جرّب: مع قريب صعب، ليّن نبرتك هذا الأسبوع لا مبدأك.",
+      "book": "روضة العقلاء ونزهة الفضلاء",
+      "author": "ابن حبان البستي",
+      "year": "~950",
+      "translations": {
+        "en": {
+          "title": "Tact is not flattery",
+          "body": "Ibn Hibban separates two things that look alike. Mudarah is tact: you soften your manner to live well with people, and your religion loses nothing. Mudahanah is flattery: you go along with what God dislikes to please them. He adds that whoever can't overlook people's annoying side, and stop counting on their pleasant side, spoils his own life. Try: with one difficult relative, soften your tone this week but not your principle.",
+          "book": "Rawdat al-'Uqala' (The Garden of the Wise)",
+          "author": "Ibn Hibban al-Busti"
+        },
+        "dr": {
+          "title": "المداراة ماشي هي المداهنة",
+          "body": "ابن حبان كيفرّق بين جوج حوايج كيتشابهو. المداراة: كترطّب المعاملة ديالك باش تعيش مزيان مع الناس، ودينك ما كينقص منو والو. المداهنة: كتمشي معاهم فاللي ما كيرضيش الله باش تعجبهم. وكيزيد: اللي ما كيغمضش عينو على اللي كيقلقو فالناس، وكيبقا يتسنى منهم غير الزين، كيخسّر عيشتو. جرّب: مع شي قريب صعيب، رطّب الهضرة هاد السيمانة، ماشي المبدأ."
+        }
+      }
+    },
+    {
+      "id": "ibnhibban-hurry-answers-first",
+      "category": "people",
+      "lang": "ar",
+      "title": "العجلة تجيب قبل أن تفهم",
+      "body": "في باب الرفق يرسم ابن حبان صورة العجول: يقول قبل أن يعلم، ويجيب قبل أن يفهم، ويحمد قبل أن يجرّب، والندم يلازمه. وليس الرفق بطئًا، بل أن تعطي كل أمر وقته حتى لا تضطر إلى نقضه. جرّب: قبل أن ترد على رسالة أزعجتك، اقرأها مرة ثانية وانتظر عشر دقائق.",
+      "book": "روضة العقلاء ونزهة الفضلاء",
+      "author": "ابن حبان البستي",
+      "year": "~950",
+      "translations": {
+        "en": {
+          "title": "Hurry answers before it understands",
+          "body": "In his chapter on gentleness, Ibn Hibban draws a portrait of the hasty person: he speaks before he knows, answers before he understands, and praises before he has tried. Regret keeps him company. Gentleness isn't slowness. It is giving each matter the time it needs, so that you don't have to undo it. Try: before replying to a message that annoyed you, read it a second time and wait ten minutes.",
+          "book": "Rawdat al-'Uqala' (The Garden of the Wise)",
+          "author": "Ibn Hibban al-Busti"
+        },
+        "dr": {
+          "title": "الزربة كتجاوب قبل ما تفهم",
+          "body": "فالباب د الرفق، ابن حبان كيرسم لينا المزروب: كيهضر قبل ما يعرف، كيجاوب قبل ما يفهم، وكيشكر قبل ما يجرّب، والندامة ديما معاه. الرفق ماشي هو التعطال. هو تعطي لكل حاجة وقتها باش ما ترجعش تهدّمها. جرّب: قبل ما تجاوب على شي ميساج قلّقك، عاود قراه مرة ثانية وتسنى عشرة د الدقايق."
+        }
+      }
+    },
+    {
+      "id": "fermat-margin",
+      "category": "science",
+      "lang": "en",
+      "title": "The margin was too small",
+      "body": "Around 1637 Fermat was reading an old Greek book on numbers. Squares can add up to a square: 9 + 16 = 25. In the margin he wrote that this never works for cubes or any higher power, and that he had a marvellous proof the margin was too narrow to hold. After his death his son printed the notes. No one found that proof, and the search took over 350 years. Try: look for two whole cubes that add up to a cube, for ten minutes.",
+      "book": "Fermat's Last Theorem",
+      "author": "Simon Singh",
+      "year": "1997",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Diophantus-II-8-Fermat.jpg/500px-Diophantus-II-8-Fermat.jpg",
+      "imageCredit": "The 1670 Arithmetica, with Fermat's note printed in it, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "الهامش كان ضيقًا",
+          "body": "نحو سنة 1637 كان فيرما يقرأ كتابًا يونانيًّا قديمًا في الأعداد. قد يكون مجموع مربعين مربعًا: 9 + 16 = 25. فكتب في الهامش أن هذا لا يصح أبدًا في المكعبات ولا في أي قوة أعلى، وأن لديه برهانًا رائعًا يضيق عنه الهامش. ونشر ابنه الملاحظات بعد وفاته. لم يجد أحد ذلك البرهان، ودام البحث أكثر من 350 سنة. جرّب: ابحث عشر دقائق عن مكعبين صحيحين مجموعهما مكعب.",
+          "book": "مبرهنة فيرما الأخيرة",
+          "author": "سايمون سينغ"
+        },
+        "dr": {
+          "title": "الهامش كان ضيّق",
+          "body": "قريب 1637 فيرما كان كيقرا كتاب يوناني قديم على الأعداد. جوج مربعات يقدرو يعطيو مربع: 9 + 16 = 25. كتب فالهامش بلي هادشي عمرو ما كيخدم مع المكعبات ولا أي قوة كبر، وبلي عندو برهان عجيب ما غيكفيهش الهامش. ولدو نشر الملاحظات من بعد موتو. حتى واحد ما لقا داك البرهان، والتقلاب دام كتر من 350 عام. جرّب: قلّب عشرة د الدقايق على جوج مكعبات صحاح كيعطيو مكعب."
+        }
+      }
+    },
+    {
+      "id": "fermat-monsieur-le-blanc",
+      "category": "science",
+      "lang": "en",
+      "title": "The mathematician who signed as a man",
+      "body": "In Paris in the 1790s, women couldn't enrol at the new École Polytechnique. Sophie Germain got the lecture notes and sent in work as 'Monsieur Le Blanc'. Later she wrote to Gauss under that name. When French troops neared his city, she asked a general to protect him, and so he learned who she was. He admired her courage all the more. Her idea opened a new road to Fermat's problem. Try: ask who in your team has good ideas nobody hears.",
+      "book": "Fermat's Last Theorem",
+      "author": "Simon Singh",
+      "year": "1997",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Germain.jpeg",
+      "imageCredit": "Portrait of Sophie Germain, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "عالمة وقّعت باسم رجل",
+          "body": "في باريس في تسعينيات القرن الثامن عشر لم تكن النساء يُقبلن في مدرسة البوليتكنيك الجديدة. حصلت صوفي جيرمان على الدروس وأرسلت أعمالها باسم «السيد لو بلان»، ثم راسلت غاوس به. ولما اقترب الجيش الفرنسي من مدينته طلبت من جنرال حمايته، فعرف حقيقتها وزاد إعجابه بشجاعتها. وفتحت فكرتها طريقًا جديدًا إلى مسألة فيرما. جرّب: اسأل من في فريقك له أفكار جيدة لا يسمعها أحد.",
+          "book": "مبرهنة فيرما الأخيرة",
+          "author": "سايمون سينغ"
+        },
+        "dr": {
+          "title": "العالمة اللي سنيات بسمية راجل",
+          "body": "فباريس فالتسعينات د القرن 18، العيالات ما كانوش كيتقبلو فمدرسة البوليتكنيك الجديدة. صوفي جيرمان جابت الدروس وصيفطات خدمتها بسمية «السي لو بلان»، ومن بعد كتبات بيها لغاوس. ملي قرّب العسكر الفرنسي لمدينتو، طلبات من جنرال يحميه، وهكا عرف شكون هي، وعجباتو الشجاعة ديالها كتر. الفكرة ديالها حلّات طريق جديد لمسألة فيرما. جرّب: سوّل شكون ففرقتك عندو أفكار مزيانين وما كيسمعو حتى واحد."
+        }
+      }
+    },
+    {
+      "id": "fermat-bridge-between-islands",
+      "category": "science",
+      "lang": "en",
+      "title": "A bridge between two islands",
+      "body": "In the 1950s two young Japanese mathematicians, Taniyama and Shimura, guessed that two far-apart areas of maths were secretly the same. It seemed to have nothing to do with Fermat. Then in the 1980s Frey and Ribet showed that if the guess held for a wide enough family, Fermat had to be right. Andrew Wiles worked on it almost in secret for seven years. Try: stuck on a problem? Ask someone from a totally different field how they'd see it.",
+      "book": "Fermat's Last Theorem",
+      "author": "Simon Singh",
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "جسر بين جزيرتين",
+          "body": "في خمسينيات القرن العشرين خمّن رياضيان يابانيان شابان، تانياما وشيمورا، أن مجالين متباعدين في الرياضيات هما في السر شيء واحد. ولم يبدُ لذلك صلة بفيرما. ثم بيّن فراي وريبت في الثمانينيات أن التخمين إن صح لعائلة واسعة كافية فلا بد أن فيرما محق. فعمل عليه أندرو وايلز شبه سرًّا سبع سنوات. جرّب: إن علقت في مشكلة فاسأل شخصًا من مجال مختلف تمامًا كيف يراها.",
+          "book": "مبرهنة فيرما الأخيرة",
+          "author": "سايمون سينغ"
+        },
+        "dr": {
+          "title": "قنطرة بين جوج جزر",
+          "body": "فالخمسينات د القرن 20، جوج يابانيين صغار د الرياضيات، تانياما وشيمورا، خمنو بلي جوج مجالات بعاد هما فالسر حاجة وحدة. ما بانش بلي عندها شي علاقة بفيرما. ومن بعد فالثمانينات فراي وريبت بيّنو بلي إلا صح التخمين لعائلة واسعة بما يكفي، فيرما خاصو يكون عندو الحق. أندرو وايلز خدم عليها تقريبًا فالسر سبع سنين. جرّب: حصلتي فشي مشكل؟ سوّل واحد من مجال آخر كاع كيفاش كيشوفو."
+        }
+      }
+    },
+    {
+      "id": "fermat-the-gap",
+      "category": "science",
+      "lang": "en",
+      "title": "The mistake after the applause",
+      "body": "In June 1993 Wiles announced his proof in Cambridge and the news went round the world. Then a referee's question exposed a gap. For more than a year he tried to mend it, in the end with Richard Taylor. In September 1994, close to giving up, he looked at exactly why his method failed, and saw that an approach he had dropped years before fitted the hole. Try: take one failed attempt out of the drawer and ask what it was good for.",
+      "book": "Fermat's Last Theorem",
+      "author": "Simon Singh",
+      "year": "1997",
+      "translations": {
+        "ar": {
+          "title": "الخطأ الذي جاء بعد التصفيق",
+          "body": "في يونيو 1993 أعلن وايلز برهانه في كامبريدج وطاف الخبر العالم. ثم كشف سؤال من أحد المحكّمين ثغرة. حاول سدّها أكثر من سنة، ومعه في آخرها ريتشارد تايلور. وفي سبتمبر 1994، وقد أوشك أن يستسلم، نظر في سبب فشل طريقته بالضبط، فرأى أن نهجًا تركه قبل سنوات يسد الثغرة. جرّب: أخرج محاولة فاشلة من الدرج واسأل فيمَ كانت تنفع.",
+          "book": "مبرهنة فيرما الأخيرة",
+          "author": "سايمون سينغ"
+        },
+        "dr": {
+          "title": "الغلطة اللي جات من بعد التصفيق",
+          "body": "فيونيو 1993 وايلز علن على البرهان ديالو فكامبريدج، والخبر دار الدنيا. ومن بعد سؤال د واحد من اللي كيراجعو بيّن ثقبة. بقا كتر من عام كيحاول يسدها، وفاللخر معاه ريتشارد تايلور. فشتنبر 1994، وهو قريب يستسلم، شاف بالضبط علاش الطريقة ما خدماتش، ولقا بلي طريقة كان خلاها شحال هادي هي اللي كتسد الثقبة. جرّب: جبد شي محاولة فاشلة من المجر وسوّل فاش كانت صالحة."
+        }
+      }
+    },
+    {
+      "id": "mann1491-tisquantum",
+      "category": "history",
+      "lang": "en",
+      "title": "The guide who had crossed the ocean",
+      "body": "Schoolbooks show Tisquantum as the friendly Indian who taught the Pilgrims to plant maize. Mann tells the rest. An English captain kidnapped him in 1614 to sell him in Spain. He reached London, learned English and got home in 1619, to find disease had emptied his village. The Pilgrims settled on that very site. He was no helper by chance, but a man rebuilding a place for himself. Try: ask what a 'minor' character's own story was.",
+      "book": "1491",
+      "author": "Charles C. Mann",
+      "year": "2005",
+      "translations": {
+        "ar": {
+          "title": "الدليل الذي عبر المحيط",
+          "body": "تصوّر كتب المدارس تيسكوانتم هنديًّا ودودًا علّم المهاجرين الإنجليز زراعة الذرة. ويروي مان البقية: خطفه قبطان إنجليزي سنة 1614 ليبيعه في إسبانيا، ثم بلغ لندن وتعلم الإنجليزية، وعاد سنة 1619 ليجد المرض قد أفرغ قريته. وفي موضعها نفسه نزل المهاجرون. لم يكن مساعدًا بالمصادفة، بل رجلًا يبني لنفسه مكانًا من جديد. جرّب: اسأل عن قصة شخصية «ثانوية» من وجهة نظرها.",
+          "book": "1491",
+          "author": "تشارلز مان"
+        },
+        "dr": {
+          "title": "الدليل اللي قطع المحيط",
+          "body": "كتوبة المدرسة كيورّيو تيسكوانتم هندي ظريف علّم المهاجرين الإنجليز يزرعو الدرة. مان كيعاود الباقي: قبطان إنجليزي خطفو ف1614 باش يبيعو فإسبانيا. وصل للندن، تعلم الإنجليزية، ورجع ف1619 ولقا المرض خوا الدوار ديالو. والمهاجرين سكنو فنفس البلاصة. ما كانش غير معاون بالصدفة، كان راجل كيعاود يبني بلاصتو. جرّب: سوّل على القصة د شي شخصية «ثانوية» من جهتها هي."
+        }
+      }
+    },
+    {
+      "id": "mann1491-milpa",
+      "category": "history",
+      "lang": "en",
+      "title": "The field that feeds itself",
+      "body": "A milpa is a Mesoamerican field where maize, beans and squash grow together, often with much else. The maize gives the beans a pole to climb, the beans feed the soil with nitrogen, and the squash shades out weeds. On the plate, beans supply what maize protein lacks. Mann reports that some such fields have been worked for thousands of years. Try: cook grain and beans together and tell your family why each completes the other.",
+      "book": "1491",
+      "author": "Charles C. Mann",
+      "year": "2005",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Milpa_combinada_de_ma%C3%ADz_y_calabaza.jpg/960px-Milpa_combinada_de_ma%C3%ADz_y_calabaza.jpg",
+      "imageCredit": "Maize and squash growing together in Michoacán, Mexico, photo by Feria de Productores, CC BY 2.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "حقل يغذي نفسه",
+          "body": "الميلبا حقل من أمريكا الوسطى تنمو فيه الذرة والفاصولياء والقرع معًا، ومعها غالبًا نباتات أخرى. الذرة عمود تتسلقه الفاصولياء، والفاصولياء تغذي التربة بالنيتروجين، والقرع يظلل الأرض فيمنع الأعشاب. وفي الطبق تعوّض الفاصولياء ما ينقص بروتين الذرة. ويذكر مان أن بعض هذه الحقول زُرع آلاف السنين. جرّب: اطبخ حبوبًا مع بقول واشرح لأسرتك لماذا يكمل أحدهما الآخر.",
+          "book": "1491",
+          "author": "تشارلز مان"
+        },
+        "dr": {
+          "title": "الفدان اللي كيوكّل راسو",
+          "body": "الميلبا فدان من أمريكا الوسطى كتكبر فيه الدرة واللوبيا والقرعة مجموعين، وغالبًا معاهم حوايج خرين. الدرة كتعطي للوبيا عمود تطلع فيه، اللوبيا كتغدّي التراب بالنيتروجين، والقرعة كتظلل الأرض وما كتخليش الربيع ينبت. وفالطبسيل، اللوبيا كتكمّل اللي ناقص فالدرة. مان كيقول بلي شي فدادن منهم تخدمو آلاف السنين. جرّب: طيّب الحبوب مع القطاني وشرح للدار علاش كيتكاملو."
+        }
+      }
+    },
+    {
+      "id": "mann1491-dark-earth",
+      "category": "history",
+      "lang": "en",
+      "title": "The black soil people made",
+      "body": "Most Amazon soil is poor, because heavy rain washes its food away. Yet along the rivers lie patches of rich black earth, full of broken pottery. Mann presents the researchers who say people made it, over centuries, by mixing in charcoal, food scraps and bones. If so, parts of the 'untouched' forest were gardened. How large those societies grew is still debated. Try: start a small compost bin and check the soil with your child in three months.",
+      "book": "1491",
+      "author": "Charles C. Mann",
+      "year": "2005",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Nutrient-enriched_terra_preta_soil.jpg/960px-Nutrient-enriched_terra_preta_soil.jpg",
+      "imageCredit": "Terra preta soil with pieces of old pottery, photo by Bruno Glaser, CC BY 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "التربة السوداء التي صنعها الناس",
+          "body": "معظم تربة الأمازون فقيرة لأن المطر الغزير يجرف غذاءها. لكن على ضفاف الأنهار رقعًا من تراب أسود خصب مليء بكسر الفخار. ويعرض مان رأي باحثين يقولون إن الناس صنعوه عبر قرون بخلط الفحم وبقايا الطعام والعظام. فإن صح فأجزاء من الغابة «البكر» كانت مزروعة. وما زال حجم تلك المجتمعات موضع جدل. جرّب: ابدأ سمادًا منزليًّا صغيرًا وافحص التراب مع طفلك بعد ثلاثة أشهر.",
+          "book": "1491",
+          "author": "تشارلز مان"
+        },
+        "dr": {
+          "title": "التراب الكحل اللي صنعوه الناس",
+          "body": "غالبية التراب د الأمازون ضعيف، حيت الشتا القوية كتدّي ليه الماكلة. ولكن حدا الويدان كاين بلايص فيها تراب كحل غني، عامر بالفخار المهرّس. مان كيورّينا الباحثين اللي كيقولو الناس هما اللي صنعوه فقرون، بالفاخر وبقايا الماكلة والعظام. إلا كان هادشي صحيح، شي طراف من الغابة «البكر» كانت جنانات. وشحال كانو كبار دوك المجتمعات باقي عليها النقاش. جرّب: بدا كومبوست صغير وشوف التراب مع ولدك من بعد تلت شهور."
+        }
+      }
+    },
+    {
+      "id": "mann1491-knots",
+      "category": "history",
+      "lang": "en",
+      "title": "An empire run on knotted string",
+      "body": "The Inca ran the largest empire in the Americas without writing as we know it. They had the khipu: a main cord with many hanging strings, dyed and knotted. In 1912 Leland Locke showed that knots recorded numbers in tens, by type and position. Some scholars Mann presents think khipus may hold words too. That isn't proven yet. Try: with your child, invent a knot code and record this week's reading days on a string.",
+      "book": "1491",
+      "author": "Charles C. Mann",
+      "year": "2005",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Santa_Valley_Quipu_in_the_Lima_Art_Museum.jpg/960px-Santa_Valley_Quipu_in_the_Lima_Art_Museum.jpg",
+      "imageCredit": "A quipu from the Santa Valley, Lima Art Museum, photo by TaphonomyMan, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "إمبراطورية دفاترها خيوط",
+          "body": "أدار الإنكا أكبر إمبراطورية في الأمريكتين دون كتابة كالتي نعرفها. كان لديهم «الكيبو»: حبل رئيسي تتدلى منه خيوط كثيرة مصبوغة ومعقودة. وفي سنة 1912 بيّن ليلاند لوك أن العقد تسجل الأعداد بالعشرات بحسب نوعها وموضعها. ويرى بعض من يعرض مان آراءهم أنها قد تحمل كلمات أيضًا، ولم يثبت ذلك بعد. جرّب: اخترع مع طفلك شفرة عقد وسجّلا بها أيام القراءة هذا الأسبوع.",
+          "book": "1491",
+          "author": "تشارلز مان"
+        },
+        "dr": {
+          "title": "إمبراطورية الدفاتر ديالها خيوط",
+          "body": "الإنكا سيّرو أكبر إمبراطورية فالأمريكتين بلا كتابة بحال اللي كنعرفو. كان عندهم «الكيبو»: حبل كبير مدلّيين منو خيوط بزاف، مصبوغين ومعقودين. ف1912 ليلاند لوك بيّن بلي العقد كيسجلو الأعداد بالعشرات، على حساب النوع والبلاصة. كاين باحثين جابهم مان كيقولو يقدر يكون فيها حتى الكلام، ولكن باقي ما تبتش. جرّب: خترع مع ولدك كود د العقد وسجلو بيه أيام القراية هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "nudge-cafeteria",
+      "category": "people",
+      "lang": "en",
+      "title": "Someone always arranges the shelves",
+      "body": "Imagine a school cafeteria. Put the carrots at eye level and children take more of them. Put the cake there and they take the cake. The food must go in some order, so there is no neutral layout. Whoever sets it up is a 'choice architect', like it or not. A nudge steers people without forbidding anything. Try: put the fruit bowl where your phone usually sits, move the sweets to a high shelf, and watch for a week.",
+      "book": "Nudge",
+      "author": "Richard H. Thaler & Cass R. Sunstein",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "هناك دائمًا من يرتب الرفوف",
+          "body": "تخيّل مقصف مدرسة. ضع الجزر في مستوى النظر فيأخذ الأطفال منه أكثر، وضع الكعك هناك فيأخذون الكعك. لا بد للطعام من ترتيب ما، فلا وجود لترتيب محايد. ومن يرتبه «مهندس اختيارات» شاء أم أبى. والتنبيه يوجّه الناس دون أن يمنع شيئًا. جرّب: ضع طبق الفاكهة حيث تضع هاتفك عادة، وانقل الحلوى إلى رف عالٍ، وراقب أسبوعًا.",
+          "book": "التنبيه (Nudge)",
+          "author": "ريتشارد ثالر وكاس سنستين"
+        },
+        "dr": {
+          "title": "ديما كاين اللي كيرتّب الرفوف",
+          "body": "تخيّل كافيتيريا د المدرسة. حط خيزو قبالة العينين والدراري كياخدو منو كتر. حط الحلوة تما وكياخدو الحلوة. الماكلة خاصها شي ترتيب، إيوا ما كاينش ترتيب محايد. واللي كيرتّب راه «مهندس د الاختيارات»، بغا ولا كره. التنبيه كيوجّه الناس بلا ما يمنع والو. جرّب: حط الديسير فين كتحط التيليفون ديما، وطلّع الحلوة للرف الفوقاني، وشوف سيمانة."
+        }
+      }
+    },
+    {
+      "id": "nudge-cashew-bowl",
+      "category": "mind",
+      "lang": "en",
+      "title": "Why his guests thanked him",
+      "body": "Thaler once had economists over for dinner and put out a bowl of cashews. They were eating so many that he carried the bowl to the kitchen. His guests thanked him! Yet in economic theory, losing a choice shouldn't make you happier. Part of us plans, and part of us just acts. The planner does best by changing the scene, not by fighting. Try: tonight move one temptation out of sight instead of promising to resist it.",
+      "book": "Nudge",
+      "author": "Richard H. Thaler & Cass R. Sunstein",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "لماذا شكره ضيوفه؟",
+          "body": "دعا ثالر مرة اقتصاديين إلى العشاء ووضع وعاء من الكاجو. أكثروا منه حتى حمل الوعاء إلى المطبخ، فشكره الضيوف! مع أن النظرية الاقتصادية تقول إن فقدان خيار لا ينبغي أن يزيدك سعادة. ففينا جزء يخطط وجزء يندفع، وخير ما يفعله المخطط أن يغيّر المشهد لا أن يصارع. جرّب: أبعد الليلة إغراءً واحدًا عن نظرك بدل أن تعد نفسك بمقاومته.",
+          "book": "التنبيه (Nudge)",
+          "author": "ريتشارد ثالر وكاس سنستين"
+        },
+        "dr": {
+          "title": "علاش الضياف شكروه؟",
+          "body": "ثالر عرض على اقتصاديين للعشا وحط ليهم زلافة د الكاجو. بداو كياكلو منها بزاف حتى هزها للكوزينة. والضياف شكروه! واخا النظرية د الاقتصاد كتقول بلي ملي كيتحيد ليك اختيار ما خاصكش تفرح كتر. فينا واحد كيخطط وواحد غير كيدير. واللي كيخطط حسن ليه يبدّل المنظر، ماشي يبقا يتصارع. جرّب: هاد الليلة خبّي حاجة وحدة كتغريك، فبلاصة ما تواعد راسك تقاوم."
+        }
+      }
+    },
+    {
+      "id": "nudge-smiling-bill",
+      "category": "money",
+      "lang": "en",
+      "title": "The bill that backfired, then smiled",
+      "body": "About 300 homes in San Marcos, California, were told how their energy use compared with the neighbours'. The heavy users cut down. But the light users, seeing they were below average, began using more! The fix was tiny: add a smiling face for low use and a frowning one for high. The backward slide went away. Try: when someone in the family does better than usual, say so before you mention any numbers.",
+      "book": "Nudge",
+      "author": "Richard H. Thaler & Cass R. Sunstein",
+      "year": "2008",
+      "translations": {
+        "ar": {
+          "title": "فاتورة أخطأت ثم ابتسمت",
+          "body": "أُخبر نحو 300 بيت في سان ماركوس بكاليفورنيا كيف يقارَن استهلاكها للطاقة بالجيران. فخفّض المسرفون استهلاكهم، لكن المقتصدين حين رأوا أنهم دون المتوسط زادوه! وكان العلاج صغيرًا: وجه مبتسم لمن استهلاكه قليل، ووجه عابس لمن استهلاكه كثير. فزال ذلك التراجع. جرّب: حين يُحسن أحد في الأسرة أكثر من عادته، قل له ذلك قبل أن تذكر أي رقم.",
+          "book": "التنبيه (Nudge)",
+          "author": "ريتشارد ثالر وكاس سنستين"
+        },
+        "dr": {
+          "title": "الفاتورة اللي غلطات ومن بعد ضحكات",
+          "body": "قريب 300 دار فسان ماركوس فكاليفورنيا قالو ليهم شحال كيستهلكو د الطاقة مقارنة مع الجيران. اللي كيستهلكو بزاف نقصو. ولكن اللي كيستهلكو قليل، ملي شافو راسهم تحت المتوسط، زادو! الحل كان صغير: وجه ضاحك للي استهلاكو قليل، ووجه معبّس للي استهلاكو كثير. وداك الرجوع للور حيّد. جرّب: ملي شي واحد فالدار يدير حسن من العادة، قولها ليه قبل ما تجبد الأرقام."
+        }
+      }
+    },
+    {
+      "id": "nudge-save-more-tomorrow",
+      "category": "money",
+      "lang": "en",
+      "title": "Promise tomorrow's raise, not today's pay",
+      "body": "Saving more today feels like a loss, so we keep putting it off. Thaler and Benartzi asked workers to agree now that part of each future raise would go to savings. Their take-home pay never fell, and doing nothing kept them in the plan. In the first company, those who joined went from saving 3.5% of pay to 13.6% after four raises. Try: decide today, in writing, what share of your next raise you'll set aside.",
+      "book": "Nudge",
+      "author": "Richard H. Thaler & Cass R. Sunstein",
+      "year": "2008",
+      "note": "Islamic note: retirement funds often hold interest-bearing bonds. The habit works with any halal savings or investment.",
+      "translations": {
+        "ar": {
+          "title": "عِد بزيادة الغد لا براتب اليوم",
+          "body": "الادخار اليوم يبدو خسارة، فنؤجله. طلب ثالر وبنارتزي من العاملين أن يوافقوا الآن على أن يذهب جزء من كل زيادة قادمة إلى الادخار. فلم ينقص ما يقبضونه قط، وكان عدم فعل شيء يُبقيهم في الخطة. وفي الشركة الأولى ارتفع ادخار المشاركين من 3.5% من الراتب إلى 13.6% بعد أربع زيادات. جرّب: اكتب اليوم أي نسبة من زيادتك القادمة ستدخر.",
+          "book": "التنبيه (Nudge)",
+          "author": "ريتشارد ثالر وكاس سنستين",
+          "note": "ملاحظة إسلامية: كثيرًا ما تضم صناديق التقاعد سندات ربوية. والعادة نفسها تنجح مع أي ادخار أو استثمار حلال."
+        },
+        "dr": {
+          "title": "واعد بالزيادة د غدا، ماشي بخلصة اليوم",
+          "body": "ملي كتوفّر كتر اليوم كيبان ليك خسارة، وداكشي علاش كنأجلو. ثالر وبنارتزي طلبو من الخدامة يقبلو دابا بلي طرف من كل زيادة جاية يمشي للتوفير. الخلصة اللي كيشدّو عمرها ما نقصات، وإلا ما دارو والو كيبقاو فالخطة. فالشركة اللولة، اللي دخلو طلعو من 3.5% د الصالير ل13.6% من بعد ربعة د الزيادات. جرّب: كتب اليوم شحال غتوفّر من الزيادة الجاية.",
+          "note": "ملاحظة إسلامية: صناديق التقاعد بزاف د المرات فيهم سندات بالربا. ونفس العادة كتخدم مع أي توفير ولا استثمار حلال."
+        }
+      }
     }
   ],
   "paths": [
@@ -10709,7 +11514,8 @@
         "tanizaki-soup-bowl",
         "tanizaki-gold-in-dark",
         "wulf-mountain-in-one-picture",
-        "wulf-isotherms"
+        "wulf-isotherms",
+        "calvino-city-of-memory"
       ]
     },
     {
@@ -10869,7 +11675,8 @@
         "perkins-give-early",
         "muqaddimah-taxes",
         "jahiz-handful-of-flour",
-        "jahiz-every-part-of-the-sheep"
+        "jahiz-every-part-of-the-sheep",
+        "nudge-save-more-tomorrow"
       ]
     },
     {
@@ -11111,7 +11918,11 @@
         "turing-useful-guesses",
         "bush-too-early-machine",
         "bush-turkish-bow-trail",
-        "bush-trail-blazers"
+        "bush-trail-blazers",
+        "brooksnsb-two-kinds-of-hard",
+        "brooksnsb-buy-before-build",
+        "brooksnsb-grow-dont-build",
+        "brooksnsb-grow-great-designers"
       ]
     },
     {
@@ -11181,7 +11992,10 @@
         "axelrod-live-and-let-live",
         "mandela-jailer-is-prisoner",
         "wulf-darwin-took-humboldt",
-        "scott-surnames-by-the-page"
+        "scott-surnames-by-the-page",
+        "mann1491-tisquantum",
+        "mann1491-milpa",
+        "mann1491-knots"
       ]
     },
     {
@@ -11255,7 +12069,9 @@
         "wulf-shrinking-lake",
         "wulf-mountain-in-one-picture",
         "scott-tidy-forest",
-        "scott-oak-leaf-calendar"
+        "scott-oak-leaf-calendar",
+        "mann1491-milpa",
+        "mann1491-dark-earth"
       ]
     },
     {
@@ -11284,7 +12100,9 @@
         "petzold-relay",
         "gawande-too-much-airplane",
         "bush-too-early-machine",
-        "raworth-two-rules-one-board"
+        "raworth-two-rules-one-board",
+        "hayy-hands-before-horns",
+        "hayy-first-fire"
       ]
     },
     {
@@ -11379,7 +12197,9 @@
         "franklin-modest-words",
         "berger-caption-changes",
         "ngugi-language-two-jobs",
-        "ngugi-novel-on-toilet-paper"
+        "ngugi-novel-on-toilet-paper",
+        "ibnhibban-two-ears-one-mouth",
+        "ibnhibban-hurry-answers-first"
       ]
     },
     {
@@ -11411,7 +12231,11 @@
         "kalila-weasel-and-snake",
         "zuhayr-character-shows",
         "jahiz-out-of-your-skin",
-        "mernissi-banana-tree"
+        "mernissi-banana-tree",
+        "ibnhibban-two-ears-one-mouth",
+        "ibnhibban-your-own-faults",
+        "ibnhibban-kind-without-flattery",
+        "ibnhibban-hurry-answers-first"
       ]
     },
     {
@@ -11480,7 +12304,11 @@
         "dweck-praise",
         "adab-abu-umayr-bird",
         "ngugi-button-at-school",
-        "mernissi-radio-key"
+        "mernissi-radio-key",
+        "doucleff-messy-little-helper",
+        "doucleff-acomedido",
+        "doucleff-quiet-voice",
+        "doucleff-three-commands"
       ]
     },
     {
@@ -11537,7 +12365,15 @@
         "borges-funes-forgets-nothing",
         "borges-library-of-babel",
         "borges-same-words-new-book",
-        "borges-forking-paths"
+        "borges-forking-paths",
+        "hayy-hands-before-horns",
+        "hayy-gazelle-empty-chamber",
+        "hayy-first-fire",
+        "hayy-absal-and-the-island",
+        "calvino-city-of-memory",
+        "calvino-no-stones-no-arch",
+        "calvino-always-venice",
+        "calvino-leonia-rubbish"
       ]
     },
     {
@@ -11565,7 +12401,96 @@
         "hayek-scattered-knowledge",
         "scott-surnames-by-the-page",
         "scott-brasilia-no-corners",
-        "scott-oak-leaf-calendar"
+        "scott-oak-leaf-calendar",
+        "nudge-smiling-bill",
+        "brooksnsb-grow-dont-build"
+      ]
+    },
+    {
+      "id": "numbers-and-proofs",
+      "title": "The joy of numbers",
+      "subtitle": "From the birth of algebra to a 350-year puzzle",
+      "translations": {
+        "ar": {
+          "title": "متعة الأعداد",
+          "subtitle": "من ميلاد الجبر إلى لغز دام 350 سنة"
+        },
+        "dr": {
+          "title": "المتعة د الأعداد",
+          "subtitle": "من نهار تزاد الجبر حتى للغز اللي دام 350 عام"
+        }
+      },
+      "cards": [
+        "khwarizmi",
+        "khalili-al-khwarizmi",
+        "polya-help-just-enough",
+        "polya-understand-first",
+        "polya-easier-problem",
+        "polya-look-back",
+        "petzold-boole",
+        "fermat-margin",
+        "fermat-monsieur-le-blanc",
+        "fermat-bridge-between-islands",
+        "fermat-the-gap"
+      ]
+    },
+    {
+      "id": "rivals-who-cooperate",
+      "title": "Making deals, keeping peace",
+      "subtitle": "How opponents find agreement without a fight",
+      "translations": {
+        "ar": {
+          "title": "صفقات وسلام",
+          "subtitle": "كيف يصل الخصوم إلى اتفاق دون قتال"
+        },
+        "dr": {
+          "title": "نديرو الصفقات ونحافظو على الصلح",
+          "subtitle": "كيفاش الخصوم كيتافقو بلا مضاربة"
+        }
+      },
+      "cards": [
+        "gettingtoyes-interests",
+        "axelrod-tit-for-tat",
+        "axelrod-live-and-let-live",
+        "axelrod-dont-be-envious",
+        "axelrod-shadow-of-the-future",
+        "schelling-meet-at-noon",
+        "schelling-burn-the-bridge",
+        "schelling-small-bargains",
+        "schelling-noise-downstairs",
+        "suntzu-long-wars",
+        "zuhayr-war-millstone",
+        "zuhayr-two-peacemakers"
+      ]
+    },
+    {
+      "id": "why-we-choose",
+      "title": "Why we choose what we choose",
+      "subtitle": "The small things that steer our decisions",
+      "translations": {
+        "ar": {
+          "title": "لماذا نختار ما نختار؟",
+          "subtitle": "الأشياء الصغيرة التي توجّه قراراتنا"
+        },
+        "dr": {
+          "title": "علاش كنختارو اللي كنختارو؟",
+          "subtitle": "الحوايج الصغار اللي كيوجّهو القرارات ديالنا"
+        }
+      },
+      "cards": [
+        "kahneman-systems",
+        "kahneman-loss",
+        "nudge-cafeteria",
+        "nudge-cashew-bowl",
+        "nudge-smiling-bill",
+        "nudge-save-more-tomorrow",
+        "cialdini-social-proof",
+        "cialdini-reciprocity",
+        "pooreconomics-free-nets",
+        "pooreconomics-lentils",
+        "raworth-nursery-fine",
+        "hooked-model",
+        "duke-resulting"
       ]
     }
   ]

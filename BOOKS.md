@@ -23,7 +23,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Longitude | Dava Sobel | 1995 | book | The clockmaker who solved navigation's greatest problem | started (4 cards) |
 | The Chemical History of a Candle | Michael Faraday | 1861 | lecture | A whole science drawn from one candle | started (4 cards) |
 | Molecular Structure of Nucleic Acids | J. D. Watson & F. H. C. Crick | 1953 | paper | One page that changed biology | next |
-| Fermat's Last Theorem | Simon Singh | 1997 | book | A 350-year puzzle and the people who chased it | next |
+| Fermat's Last Theorem | Simon Singh | 1997 | book | A 350-year puzzle and the people who chased it | started (4 cards) |
 | الشكوك على بطلميوس | ابن الهيثم | 11th c. | book | How to question a great authority with respect and proof | next |
 | The Invention of Nature | Andrea Wulf | 2015 | book | Alexander von Humboldt and the idea of nature as one web; Royal Society prize winner 2016 | started (4 cards) |
 | When Trees Testify | Beronda L. Montgomery | 2026 | book | A plant scientist reads history through trees; on Smithsonian's best science books of 2026 | next |
@@ -37,6 +37,10 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Elegant Universe | Brian Greene | 1999 | book | Space, time and string theory for curious readers; Royal Society prize winner 2000 (then Aventis Prize) | next |
 | The Man Who Loved Only Numbers | Paul Hoffman | 1998 | book | The wandering life of the mathematician Paul Erdős; Royal Society prize winner 1999 (then Rhône-Poulenc Prize) | next |
 | The Wavewatcher's Companion | Gavin Pretor-Pinney | 2010 | book | Waves in the sea, in sound and in the body; Royal Society prize winner 2011 | next |
+| Explaining Humans | Camilla Pang | 2020 | book | A scientist uses chemistry and physics to make sense of people; Royal Society prize winner 2020 | next |
+| A (Very) Short History of Life on Earth | Henry Gee | 2021 | book | 4.6 billion years in 12 short chapters; Royal Society prize winner 2022 | next |
+| Invisible Women | Caroline Criado Perez | 2019 | book | What happens when data leaves out half the people; Royal Society prize winner 2019 | next |
+| عيون الأنباء في طبقات الأطباء | ابن أبي أصيبعة | 13th c. | book | Lives of hundreds of physicians, by a physician of Damascus | next |
 
 ## culture
 
@@ -53,7 +57,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Politics and the English Language | George Orwell | 1946 | essay | How vague words hide weak thinking | started (4 cards) |
 | Taiwan Travelogue | Yáng Shuāng-zǐ | 2020 | book | Food, language and power in 1930s Taiwan; International Booker Prize 2026 | next |
 | معلقة زهير بن أبي سلمى | زهير بن أبي سلمى | 6th c. | poem | Peace and hard-won wisdom in a great Arabic ode | started (4 cards) |
-| Invisible Cities | Italo Calvino | 1972 | book | Imagined cities that teach you to look at real ones | next |
+| Invisible Cities | Italo Calvino | 1972 | book | Imagined cities that teach you to look at real ones | started (4 cards) |
 | The Timeless Way of Building | Christopher Alexander | 1979 | book | Why some places feel alive | next |
 | So Long a Letter | Mariama Bâ | 1979 | book | A Senegalese widow writes to her friend; first Noma Award | next |
 | بين القصرين | نجيب محفوظ | 1956 | book | A Cairo family between home and revolution, first of the Cairo Trilogy | next |
@@ -67,6 +71,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | الإمتاع والمؤانسة | أبو حيان التوحيدي | 10th c. | book | Night conversations with a vizier of Baghdad on language, people and ideas | next |
 | العقد الفريد | ابن عبد ربه الأندلسي | 10th c. | book | An Andalusian encyclopedia of stories, proverbs, speeches and poems | next |
 | 1599: A Year in the Life of William Shakespeare | James Shapiro | 2005 | book | One year that changed a writer; the Baillie Gifford 'Winner of Winners' 2023 | next |
+| حي بن يقظان | ابن طفيل | 12th c. | book | A child alone on an island thinks his way to the truth | started (5 cards) |
 
 ## islam
 
@@ -99,7 +104,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | رحلة ابن فضلان | ابن فضلان | 10th c. | book | From Baghdad to the Volga, seen by an honest eye | started (4 cards) |
 | Alexander: God, King, Man | Edmund Richardson | 2026 | book | Baillie Gifford Prize winner 2026, on Alexander the Great | next |
 | The Travels of Marco Polo | Marco Polo & Rustichello da Pisa | c. 1300 | book | Asia as a merchant saw it | next |
-| 1491 | Charles C. Mann | 2005 | book | The Americas before Columbus | next |
+| 1491 | Charles C. Mann | 2005 | book | The Americas before Columbus | started (4 cards) |
 | Long Walk to Freedom | Nelson Mandela | 1994 | book | Patience and leadership from prison to presidency | started (4 cards) |
 | Open Veins of Latin America | Eduardo Galeano | 1971 | book | Five centuries of a continent's resources, by a Uruguayan writer | next |
 | فتوح البلدان | البلاذري | 9th c. | book | How cities and lands joined the early Islamic state | next |
@@ -109,6 +114,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | نفح الطيب من غصن الأندلس الرطيب | المقري التلمساني | 17th c. | book | The great memory of al-Andalus, by a scholar from Tlemcen | next |
 | Amkoullel, the Fula Boy | Amadou Hampâté Bâ | 1991 | book | A childhood in Mali told by a master of oral tradition | next |
 | Chernobyl: History of a Tragedy | Serhii Plokhy | 2018 | book | How secrecy and haste led to a disaster; Baillie Gifford Prize winner 2018 | next |
+| The Boundless Sea | David Abulafia | 2019 | book | A human history of the oceans; Wolfson History Prize winner 2020 | next |
+| Embers of the Hands | Eleanor Barraclough | 2024 | book | The Viking age through small everyday objects; Wolfson shortlist 2025 | next |
+| معجم البلدان | ياقوت الحموي | 13th c. | book | A great dictionary of places, full of stories about each | next |
 
 ## money
 
@@ -124,7 +132,8 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Shoe Dog | Phil Knight | 2016 | book | How close a famous company came to failing; loans need a note | next |
 | The Use of Knowledge in Society | Friedrich Hayek | 1945 | paper | What prices know that planners don't | started (4 cards) |
 | Doughnut Economics | Kate Raworth | 2017 | book | An economy between a social floor and an ecological ceiling | started (4 cards) |
-| Nudge | Richard H. Thaler & Cass R. Sunstein | 2008 | book | How the way choices are laid out changes what we choose | next |
+| Nudge | Richard H. Thaler & Cass R. Sunstein | 2008 | book | How the way choices are laid out changes what we choose | started (4 cards) |
+| Lords of Finance | Liaquat Ahamed | 2009 | book | Four central bankers and the road to the Great Depression; FT Business Book of the Year 2009; interest needs a note | next |
 
 ## family
 
@@ -138,7 +147,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Dreams of Trespass | Fatima Mernissi | 1994 | book | A girlhood in Fez, told by a Moroccan sociologist | started (4 cards) |
 | Brain Rules for Baby | John Medina | 2010 | book | What brain science says about the first years | next |
 | The Anxious Generation | Jonathan Haidt | 2024 | book | From play-based to phone-based childhood, and the way back | next |
-| Hunt, Gather, Parent | Michaeleen Doucleff | 2021 | book | What Maya, Inuit and Hadza families can teach about helpful children | next |
+| Hunt, Gather, Parent | Michaeleen Doucleff | 2021 | book | What Maya, Inuit and Hadza families can teach about helpful children | started (4 cards) |
+| Thirty Million Words | Dana Suskind | 2015 | book | A surgeon on how talking with babies builds their brains | next |
+| The Scientist in the Crib | Alison Gopnik, Andrew Meltzoff & Patricia Kuhl | 1999 | book | How babies test the world and learn language | next |
 
 ## people
 
@@ -148,7 +159,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Quiet | Susan Cain | 2012 | book | The strengths of people who speak less | next |
 | Give and Take | Adam Grant | 2013 | book | When generosity helps you and when it burns you out | next |
 | Letters from a Stoic | Seneca | 1st c. | letters | Short letters on friendship, time and anger | next |
-| روضة العقلاء ونزهة الفضلاء | ابن حبان البستي | 10th c. | book | Manners and friendship from a hadith scholar | next |
+| روضة العقلاء ونزهة الفضلاء | ابن حبان البستي | 10th c. | book | Manners and friendship from a hadith scholar | started (4 cards) |
 | الأدب الكبير | ابن المقفع | 8th c. | book | How to be with rulers, friends and rivals | started (4 cards) |
 | The Presentation of Self in Everyday Life | Erving Goffman | 1956 | book | Daily life seen as a stage | next |
 | تهذيب الأخلاق | مسكويه | 11th c. | book | How character is trained, with chapters on friendship and justice | next |
@@ -183,8 +194,9 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | Thinking in Systems | Donella H. Meadows | 2008 | book | See loops and delays instead of events | started (4 cards) |
 | The Evolution of Cooperation | Robert Axelrod | 1984 | book | When working together beats fighting, tested by a computer tournament | started (4 cards) |
 | The Fifth Discipline | Peter M. Senge | 1990 | book | How an organisation keeps learning | next |
-| The Strategy of Conflict | Thomas C. Schelling | 1960 | book | Bargaining, promises, threats and how people coordinate without talking | next |
+| The Strategy of Conflict | Thomas C. Schelling | 1960 | book | Bargaining, promises, threats and how people coordinate without talking | started (4 cards) |
 | Turn the Ship Around! | L. David Marquet | 2012 | book | A submarine captain who stopped giving orders and built leaders | next |
+| Right Kind of Wrong | Amy Edmondson | 2023 | book | Which failures teach and which should be prevented; FT Business Book of the Year 2023 | next |
 
 ## tech
 
@@ -192,7 +204,7 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 |---|---|---|---|---|---|
 | Computing Machinery and Intelligence | Alan Turing | 1950 | paper | The question 'can machines think?' made testable | started (4 cards) |
 | As We May Think | Vannevar Bush | 1945 | essay | The web imagined before computers | started (4 cards) |
-| No Silver Bullet | Fred Brooks | 1986 | paper | Why software has no miracle cure | next |
+| No Silver Bullet | Fred Brooks | 1986 | paper | Why software has no miracle cure | started (4 cards) |
 | The Soul of a New Machine | Tracy Kidder | 1981 | book | A team building a computer against the clock | next |
 | The Innovators | Walter Isaacson | 2014 | book | The digital age built by teams | next |
 | Chip War | Chris Miller | 2022 | book | How chips became the world's key resource | next |
@@ -201,3 +213,5 @@ The works to bring next into `learn-feed.json`. Each run takes new works from he
 | The Thinking Machine | Stephen Witt | 2025 | book | How a graphics chip maker came to power AI; FT Business Book of the Year 2025 | next |
 | The Information | James Gleick | 2011 | book | From talking drums to bits; Royal Society prize winner 2012 | next |
 | Stuff Matters | Mark Miodownik | 2013 | book | The science inside steel, paper, glass and concrete; Royal Society prize winner 2014 | next |
+| The Humble Programmer | Edsger W. Dijkstra | 1972 | lecture | Why a good programmer respects the limits of the mind; Turing Award lecture | next |
+| Reflections on Trusting Trust | Ken Thompson | 1984 | lecture | Why you cannot fully trust code you did not write; Turing Award lecture | next |
