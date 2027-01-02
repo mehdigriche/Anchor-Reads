@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-30",
+  "version": 21,
+  "updatedAt": "2027-01-02",
   "cards": [
     {
       "id": "muqaddimah-asabiyya",
@@ -11389,6 +11389,816 @@
           "note": "ملاحظة إسلامية: صناديق التقاعد بزاف د المرات فيهم سندات بالربا. ونفس العادة كتخدم مع أي توفير ولا استثمار حلال."
         }
       }
+    },
+    {
+      "id": "abuyusuf-today-not-tomorrow",
+      "category": "islam",
+      "lang": "ar",
+      "title": "لا تؤخر عمل اليوم إلى غد",
+      "body": "كتب القاضي أبو يوسف هذا الكتاب جوابًا عن أسئلة هارون الرشيد في المال العام. لكنه بدأ قبل الأرقام بنصيحة للخليفة نفسه: لا تؤخر عمل اليوم إلى غد، فإنك إن فعلت أضعت. فوراء كل معاملة مؤجلة إنسان ينتظر حقه، والأجل قد يسبق الأمل. جرّب: اختر معاملة واحدة ينتظرها منك غيرك، وأنهها قبل أن تنام.",
+      "book": "كتاب الخراج",
+      "author": "القاضي أبو يوسف",
+      "year": "8th c.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gold_dinar_of_Harun_al-Rashid%2C_184AH.jpg",
+      "imageCredit": "Gold dinar of Harun al-Rashid, dated 184 AH (800-801), CNG Coins, CC BY-SA 2.5, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "Don't leave today's work for tomorrow",
+          "body": "Judge Abu Yusuf wrote this book to answer Harun al-Rashid's questions about public money. Before any figures, he gave the caliph himself some advice: don't put off today's work until tomorrow, for if you do, you let it go to waste. Behind every delayed file is a person waiting for their due, and our time may end before our hopes do. Try: pick one thing someone is waiting for from you and finish it before you sleep.",
+          "book": "Kitab al-Kharaj (The Book of Land Tax)",
+          "author": "Abu Yusuf"
+        },
+        "dr": {
+          "title": "خدمة اليوم ما تخلّيهاش لغدا",
+          "body": "القاضي أبو يوسف كتب هاد الكتاب باش يجاوب هارون الرشيد على الأسئلة ديالو فالمال العام. ولكن قبل الأرقام، عطى نصيحة للخليفة براسو: ما تأخّرش خدمة اليوم لغدا، حيت إلا درتيها كتضيّع. مورا كل ملف معطّل كاين بنادم كيتسنى حقو، والأجل يقدر يسبق الأمل. جرّب: ختار حاجة وحدة شي حد كيتسناها منك، وكمّلها قبل ما تنعس."
+        }
+      }
+    },
+    {
+      "id": "abuyusuf-sit-with-complaints",
+      "category": "strategy",
+      "lang": "ar",
+      "title": "مجلس واحد يردع الظلم",
+      "body": "اقترح أبو يوسف على هارون الرشيد أن يجلس بنفسه لسماع شكاوى الناس، ولو مجلسًا واحدًا كل شهر أو شهرين. فلن يسمع كل الشكاوى، لكن الخبر سينتشر في البلاد. وحين يعلم الولاة أن الخليفة قد يسمع عنهم، يكفّون عن الظلم خوفًا من أن يصل إليه. جرّب: خصّص نصف ساعة كل شهر يستطيع فيها أي فرد من فريقك أو بيتك أن يشكو إليك مباشرة.",
+      "book": "كتاب الخراج",
+      "author": "القاضي أبو يوسف",
+      "year": "8th c.",
+      "translations": {
+        "en": {
+          "title": "One open session holds back injustice",
+          "body": "Abu Yusuf suggested that Harun al-Rashid sit in person to hear people's complaints, even just once every month or two. He couldn't hear them all, but word would spread across the land. Once governors knew the caliph might hear about them, they would hold back from injustice for fear of it reaching him. Try: set aside half an hour a month when anyone in your team or home can bring you a complaint directly.",
+          "book": "Kitab al-Kharaj (The Book of Land Tax)",
+          "author": "Abu Yusuf"
+        },
+        "dr": {
+          "title": "جلسة وحدة كتوقّف الظلم",
+          "body": "أبو يوسف قترح على هارون الرشيد يجلس براسو يسمع الشكاوي د الناس، واخا غير مرة فالشهر ولا فالشهرين. ما غيسمعش كلشي، ولكن الخبر غيدور فالبلاد. وملي الولاة يعرفو بلي الخليفة يقدر يسمع عليهم، كيحبسو الظلم حيت خايفين يوصل ليه. جرّب: خصّص نص ساعة كل شهر، يقدر فيها أي واحد فالفرقة ولا فالدار يشكي ليك نيشان."
+        }
+      }
+    },
+    {
+      "id": "abuyusuf-no-tax-farming",
+      "category": "money",
+      "lang": "ar",
+      "title": "لا تبع حق الجباية",
+      "body": "كان بعضهم يدفع للدولة مبلغًا مقطوعًا عن ناحية، ثم يجمع خراجها لنفسه. نصح أبو يوسف الخليفة بترك هذا النظام المسمى «القَبالة». فالمتقبِّل يريد أن يربح فوق ما دفع، فيحمّل الفلاحين ما لا يجب عليهم، ولا يبالي بخراب الأرض إن سلِم ربحه. فالمال السريع اليوم يُضعف دخل الغد. جرّب: إذا كلّفت غيرك بعمل، فاسأل: هل يربح أكثر إذا أضرّ بالناس؟",
+      "book": "كتاب الخراج",
+      "author": "القاضي أبو يوسف",
+      "year": "8th c.",
+      "translations": {
+        "en": {
+          "title": "Don't sell the right to collect",
+          "body": "Some men paid the state a lump sum for a district, then collected its land tax for themselves. Abu Yusuf advised the caliph to drop this system, called qabala. The buyer wants to earn more than he paid, so he loads farmers with what they don't owe, and doesn't care if the land is ruined as long as his profit is safe. Quick money today weakens tomorrow's income. Try: when you hand work to someone, ask whether they earn more by hurting people.",
+          "book": "Kitab al-Kharaj (The Book of Land Tax)",
+          "author": "Abu Yusuf"
+        },
+        "dr": {
+          "title": "ما تبيعش الحق د الجباية",
+          "body": "كانو شي ناس كيخلصو للدولة مبلغ مقطوع على شي ناحية، ومن بعد كيجمعو الخراج ديالها لراسهم. أبو يوسف نصح الخليفة يحبس هاد النظام اللي سميتو «القَبالة». اللي شرى باغي يربح كتر من اللي خلّص، وكيثقّل على الفلاحة بداكشي اللي ما عليهمش، وما كيهمّوش تخرب الأرض إلا بقى ربحو. الفلوس د الزربة كتنقص دخل غدا. جرّب: ملي تكلّف شي حد، سوّل: واش كيربح كتر إلا ضرّ الناس؟"
+        }
+      }
+    },
+    {
+      "id": "abuyusuf-old-man-at-door",
+      "category": "islam",
+      "lang": "ar",
+      "title": "أخذنا شبابه فلا نخذله شيخًا",
+      "body": "يروي أبو يوسف أن عمر بن الخطاب مرّ بشيخ كبير ضرير يسأل الناس، فعرف أنه يهودي ألجأته إلى السؤال الجزية والحاجة والسن. فأخذه إلى بيته وأعطاه، ثم أمر خازن بيت المال أن ينظر في حاله وحال أمثاله، ورأى أنه ليس من الإنصاف أن نأخذ من شبابه ثم نخذله عند الهرم. وأسقط عنه الجزية وعن أمثاله. جرّب: اسأل اليوم عن شخص خدم طويلًا ثم نُسي.",
+      "book": "كتاب الخراج",
+      "author": "القاضي أبو يوسف",
+      "year": "8th c.",
+      "translations": {
+        "en": {
+          "title": "Don't abandon him now he is old",
+          "body": "Abu Yusuf relates that Umar ibn al-Khattab passed an old blind man begging. The man was Jewish, driven to it by the jizya tax, need and age. Umar took him home and gave him something, then told the treasurer to look after him and others like him: it isn't fair to take from a man's youth and abandon him when he is old. He lifted the tax from him and those like him. Try: today, ask after someone who served for years and was then forgotten.",
+          "book": "Kitab al-Kharaj (The Book of Land Tax)",
+          "author": "Abu Yusuf"
+        },
+        "dr": {
+          "title": "عطانا شبابو، ما نخلّيوهش فكبرو",
+          "body": "أبو يوسف كيحكي بلي عمر بن الخطاب داز على راجل كبير وعمى كيسعى. كان يهودي، ووصّلاتو لهادشي الجزية والحاجة والكبر. عمر دّاه لدارو وعطاه، ومن بعد قال لمول بيت المال يشوف الحالة ديالو وديال اللي بحالو: ماشي إنصاف ناخدو من شبابو ونخلّيوه فكبرو. وحيّد الجزية عليه وعلى اللي بحالو. جرّب: سوّل اليوم على شي واحد خدم بزاف د السنين ومن بعد تنسى."
+        }
+      }
+    },
+    {
+      "id": "haytham-lamps-and-hole",
+      "category": "science",
+      "lang": "ar",
+      "title": "مصابيح كثيرة وثقب واحد",
+      "body": "هل تختلط الأضواء إذا التقت في الهواء؟ وضع ابن الهيثم عدة مصابيح متفرقة أمام ثقب واحد يؤدي إلى مكان مظلم. فظهرت في الداخل بقع ضوء بعدد المصابيح، وإذا ستر مصباحًا اختفت بقعته وحدها. فاستنتج أن الأضواء تعبر الثقب نفسه ولا يمتزج بعضها ببعض، ولولا ذلك لوصلت مختلطة. جرّب: أعد التجربة الليلة مع طفلك بمصباحين وورقة فيها ثقب صغير.",
+      "book": "كتاب المناظر",
+      "author": "ابن الهيثم",
+      "year": "~1021",
+      "translations": {
+        "en": {
+          "title": "Many lamps, one small hole",
+          "body": "Do lights mix when they meet in the air? Ibn al-Haytham set several lamps apart from each other, facing one hole that led into a dark place. Inside he saw as many spots of light as there were lamps, and when he covered one lamp, only its spot vanished. So the lights cross in the same hole without blending; otherwise they would have arrived mixed. Try: repeat it tonight with your child, using two lamps and a sheet of card with a small hole.",
+          "book": "Kitab al-Manazir (Book of Optics)",
+          "author": "Ibn al-Haytham"
+        },
+        "dr": {
+          "title": "بزاف د اللمبات وتقبة وحدة",
+          "body": "واش الضو كيتخلط ملي كيتلاقى فالهوا؟ ابن الهيثم حط شي مصابيح مفرّقين قدّام تقبة وحدة كتدّي لبلاصة مظلمة. لداخل بانو بقع د الضو قد عدد المصابيح، وملي غطّى مصباح وحد، مشات غير البقعة ديالو. فهم بلي الأضواء كيدوزو من نفس التقبة وما كيتخلطوش، وإلا كانو غيوصلو مخلّطين. جرّب: عاود التجربة الليلة مع ولدك بجوج لمبات وورقة فيها تقبة صغيرة."
+        }
+      }
+    },
+    {
+      "id": "haytham-recognise-by-signs",
+      "category": "mind",
+      "lang": "ar",
+      "title": "العين تكتفي بعلامة",
+      "body": "يفرّق ابن الهيثم بين رؤية الشيء أول مرة ورؤية ما نألفه. فالجديد يحتاج إلى تأمل وتمييز، أما المألوف فيكفي أن تلمح فيه علامة حتى تعرفه كله، كما يعرف القارئ الكلمة المألوفة من هيئتها دون أن يتهجّى حروفها. وهذا سريع ونافع، لكنه يعني أننا كثيرًا ما نتعرّف ولا ننظر. جرّب: تأمّل دقيقةً شيئًا تراه كل يوم، وابحث عن ثلاثة تفاصيل لم تلاحظها.",
+      "book": "كتاب المناظر",
+      "author": "ابن الهيثم",
+      "year": "~1021",
+      "translations": {
+        "en": {
+          "title": "The eye settles for a sign",
+          "body": "Ibn al-Haytham separates seeing a thing for the first time from seeing what we already know. The new needs inspection and judgement. With the familiar, one glimpsed sign is enough to know the whole, as a reader knows a common word by its shape without spelling it out. It is fast and useful, but it means we often recognise without really looking. Try: study something you see every day for one minute and find three details you had never noticed.",
+          "book": "Kitab al-Manazir (Book of Optics)",
+          "author": "Ibn al-Haytham"
+        },
+        "dr": {
+          "title": "العين كتقنع بعلامة",
+          "body": "ابن الهيثم كيفرّق بين ملي كتشوف الحاجة أول مرة وملي كتشوف حاجة والفها. الجديدة خاصها التمعّن والتمييز. أما اللي والفها، علامة وحدة كتكفي باش تعرفها كاملة، بحال اللي كيقرا كلمة معروفة من الشكل ديالها بلا ما يتهجّاها. هادشي سريع ونافع، ولكن كيعني بلي بزاف د المرات كنعرفو بلا ما نشوفو. جرّب: شوف دقيقة فشي حاجة كتشوفها كل نهار، وقلّب على تلاتة د التفاصيل عمرك ما رديتي ليهم البال."
+        }
+      }
+    },
+    {
+      "id": "haytham-silent-reasoning",
+      "category": "science",
+      "lang": "ar",
+      "title": "تستنتج وأنت لا تدري",
+      "body": "يبدو لنا أننا نرى حجم الأشياء مباشرة. لكن ابن الهيثم يبيّن أن العين لا تتلقى وحدها إلا الضوء واللون، وأن الحجم حكم يقارن فيه العقل بين زاوية الشيء وبُعده. لذلك لا نرى الرجل البعيد قزمًا. ويجري هذا الاستنتاج بسرعة كبيرة فلا نشعر به. جرّب: أغمض عينًا وغطِّ بإبهامك سيارة بعيدة، ثم اسأل طفلك لماذا لا نظنها صغيرة.",
+      "book": "كتاب المناظر",
+      "author": "ابن الهيثم",
+      "year": "~1021",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/I.A._Haitham%2C_Diagram_of_the_eye%2C_16th_century_Wellcome_L0011969.jpg/960px-I.A._Haitham%2C_Diagram_of_the_eye%2C_16th_century_Wellcome_L0011969.jpg",
+      "imageCredit": "Diagram of the eye from a 16th-century edition of Ibn al-Haytham, Wellcome Collection, CC BY 4.0, via Wikimedia Commons",
+      "translations": {
+        "en": {
+          "title": "You reason without noticing",
+          "body": "It feels as if we see the size of things directly. Ibn al-Haytham shows that by sense alone the eye gets only light and colour. Size is a judgement: the mind compares the angle a thing fills with how far away it is. That's why a distant man doesn't look like a dwarf. This reasoning runs so fast that we don't feel it. Try: close one eye, cover a distant car with your thumb, then ask your child why we don't think the car is tiny.",
+          "book": "Kitab al-Manazir (Book of Optics)",
+          "author": "Ibn al-Haytham"
+        },
+        "dr": {
+          "title": "كتستنتج وما عارفش راسك",
+          "body": "كيبان لينا بلي كنشوفو الكبر د الحوايج نيشان. ولكن ابن الهيثم كيبيّن بلي العين بوحدها ما كيوصلها غير الضو واللون، والكبر راه حكم: العقل كيقارن الزاوية د الحاجة مع البعد ديالها. داكشي علاش الراجل البعيد ما كيبانش لينا قزم. وهاد الاستنتاج كيدوز بالزربة حتى ما كنحسّوش بيه. جرّب: سدّ عين وغطّي طوموبيل بعيدة بصبعك الكبير، وسوّل ولدك علاش ما كنحسبوهاش صغيرة."
+        }
+      }
+    },
+    {
+      "id": "haytham-big-moon",
+      "category": "science",
+      "lang": "ar",
+      "title": "لماذا يكبر القمر عند الأفق؟",
+      "body": "يبدو القمر عند طلوعه أكبر منه في كبد السماء، مع أن حجمه في العين لا يكاد يتغير. يفسّر ابن الهيثم ذلك بأن ما نراه على الأرض بيننا وبين الأفق يجعل السماء هناك تبدو أبعد، وما ظنناه أبعد وبقي بالزاوية نفسها حكمنا بأنه أكبر. وما زال العلماء يناقشون التفسير الكامل إلى اليوم. جرّب: عند طلوع البدر، غطّه بطرف إصبعك ويدك ممدودة، ثم أعد ذلك بعد ساعات.",
+      "book": "كتاب المناظر",
+      "author": "ابن الهيثم",
+      "year": "~1021",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Supermoon_in_Washington%2C_D.C._%28NHQ201712030001%29.jpg/960px-Supermoon_in_Washington%2C_D.C._%28NHQ201712030001%29.jpg",
+      "imageCredit": "Full moon rising over Washington, 2017, NASA/Bill Ingalls, Wikimedia Commons, public domain",
+      "translations": {
+        "en": {
+          "title": "Why the low moon looks bigger",
+          "body": "The rising moon looks larger than the moon overhead, though its size in the eye hardly changes. Ibn al-Haytham's explanation: the things we see on the ground between us and the horizon make the sky there seem farther away, and if something seems farther yet fills the same angle, we judge it bigger. Scientists still debate the full answer. Try: at the next full moonrise, cover it with a fingertip at arm's length, then repeat some hours later.",
+          "book": "Kitab al-Manazir (Book of Optics)",
+          "author": "Ibn al-Haytham"
+        },
+        "dr": {
+          "title": "علاش القمر كيبان كبير حدا الأفق؟",
+          "body": "القمر ملي كيطلع كيبان كبر من ملي كيكون فوق راسك، واخا الحجم ديالو فالعين تقريبًا ما كيتبدلش. ابن الهيثم كيشرح: الحوايج اللي فالأرض بيننا وبين الأفق كيخلّيو السما تما تبان بعيدة، واللي حسبناه بعيد وبقى بنفس الزاوية كنحكمو عليه كبير. والعلماء مازال كيتناقشو فالتفسير الكامل. جرّب: ملي يطلع البدر، غطّيه براس صبعك ويدّك ممدودة، وعاودها من بعد شي سوايع."
+        }
+      }
+    },
+    {
+      "id": "clausewitz-friction",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Friction makes easy things hard",
+      "body": "Clausewitz pictures a traveller who wants to cover two more stages before night: a few easy hours by post-horse. Then there are no fresh horses, the road is bad and night falls, and he is glad to reach any poor inn. War is like this, he says: everything is simple, but small troubles nobody can foresee pile up. He calls it friction. Try: for your next plan, list three small things that could slow it down, then add time for them.",
+      "book": "On War",
+      "author": "Carl von Clausewitz",
+      "year": "1832",
+      "translations": {
+        "ar": {
+          "title": "الاحتكاك يجعل السهل صعبًا",
+          "body": "يتخيل كلاوزفيتز مسافرًا يريد أن يقطع مرحلتين قبل الليل: بضع ساعات سهلة على خيل البريد. ثم لا يجد خيلًا مستريحة، والطريق سيئ، ويهبط الظلام، فيفرح بأي نُزل متواضع. وهكذا الحرب في رأيه: كل شيء فيها بسيط، لكن متاعب صغيرة لا يتوقعها أحد تتراكم. وسمّى ذلك «الاحتكاك». جرّب: اكتب لخطتك القادمة ثلاثة أمور صغيرة قد تؤخرها، وأضف لها وقتًا.",
+          "book": "عن الحرب",
+          "author": "كارل فون كلاوزفيتز"
+        },
+        "dr": {
+          "title": "الاحتكاك كيرد الساهل صعيب",
+          "body": "كلاوزفيتز كيتخيّل مسافر باغي يقطع جوج مراحل قبل الليل: شي سوايع ساهلين بخيل البريد. ومن بعد ما كيلقاش خيل مرتاحين، والطريق خايبة، وكيطيح الظلام، وكيفرح بأي فندق عيّان. الحرب بحال هكّا: كلشي فيها ساهل، ولكن مشاكل صغار حتى واحد ما كيحسب ليهم كيتجمّعو. هادشي سمّاه «الاحتكاك». جرّب: فالخطة الجاية، كتب تلاتة د الحوايج صغار يقدرو يعطّلوها، وزيد ليهم الوقت."
+        }
+      }
+    },
+    {
+      "id": "clausewitz-fair-critic",
+      "category": "mind",
+      "lang": "en",
+      "title": "Judge with what they knew then",
+      "body": "It is easy to call a general foolish once we know how the battle ended. In his chapter on critical analysis, Clausewitz asks the critic to stand where the commander stood: gather what he knew and why he acted, and set aside what he could not have known, above all the result. Later knowledge can teach us, but it isn't a fair measure of the person. Try: before blaming a past decision, write down what was known on that day.",
+      "book": "On War",
+      "author": "Carl von Clausewitz",
+      "year": "1832",
+      "translations": {
+        "ar": {
+          "title": "احكم بما كانوا يعلمونه حينها",
+          "body": "من السهل أن نصف قائدًا بالحماقة بعد أن عرفنا نهاية المعركة. في فصله عن التحليل النقدي يطلب كلاوزفيتز من الناقد أن يقف موقف القائد: أن يجمع ما كان يعلمه ودوافعه، وأن يترك ما لم يكن بوسعه أن يعلمه، وأوله النتيجة. فالمعرفة اللاحقة قد تعلّمنا، لكنها ليست مقياسًا عادلًا للشخص. جرّب: قبل أن تلوم قرارًا قديمًا، اكتب ما كان معروفًا في ذلك اليوم.",
+          "book": "عن الحرب",
+          "author": "كارل فون كلاوزفيتز"
+        },
+        "dr": {
+          "title": "حكم بداكشي اللي كانو عارفين",
+          "body": "ساهل نقولو على شي جنرال حمق من بعد ما عرفنا كيفاش سالات المعركة. فالفصل ديالو على التحليل النقدي، كلاوزفيتز كيطلب من الناقد يوقف فبلاصة القائد: يجمع داكشي اللي كان عارف وعلاش دار هكّاك، ويخلّي داكشي اللي ما كانش يقدر يعرفو، واللول هو النتيجة. اللي عرفنا من بعد كيعلّمنا، ولكن ماشي ميزان عادل للشخص. جرّب: قبل ما تلوم شي قرار قديم، كتب شنو كان معروف داك النهار."
+        }
+      }
+    },
+    {
+      "id": "clausewitz-culminating-point",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Every advance has a peak",
+      "body": "An attack gets weaker as it moves forward: supply lines stretch, men tire, towns must be guarded. Clausewitz says it reaches a culminating point, where the attacker has just enough strength left to defend what was taken. Go past it and the blow that comes back is usually harder than the one you gave. Skill lies in sensing that point in time. Try: in a project that is going well, decide now what sign will tell you to stop and consolidate.",
+      "book": "On War",
+      "author": "Carl von Clausewitz",
+      "year": "1832",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Minard.png/960px-Minard.png",
+      "imageCredit": "Charles Minard's 1869 chart of Napoleon's army shrinking on the way to Moscow and back in 1812, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "لكل تقدّم ذروة",
+          "body": "يضعف الهجوم كلما تقدّم: تطول خطوط الإمداد، ويتعب الجند، وتحتاج المدن إلى حراسة. ويقول كلاوزفيتز إنه يبلغ نقطة ذروة لا يبقى فيها للمهاجم إلا ما يكفي للدفاع عما أخذه. فإن تجاوزها جاءت الضربة المرتدّة أشد في الغالب من ضربته. والبراعة في الإحساس بهذه النقطة في وقتها. جرّب: في مشروع يسير جيدًا، حدّد الآن العلامة التي ستقول لك: توقّف وثبّت ما أنجزت.",
+          "book": "عن الحرب",
+          "author": "كارل فون كلاوزفيتز"
+        },
+        "dr": {
+          "title": "كل تقدّم عندو القمة ديالو",
+          "body": "الهجوم كيضعاف ملي كيزيد للقدّام: طريق السلعة كتطوال، والعسكر كيعيا، والمدن خاصها اللي يعسّ عليها. كلاوزفيتز كيقول بلي كيوصل لواحد القمة، فيها ما كيبقى للمهاجم غير القوة اللي تكفيه يدافع على داكشي اللي خدا. إلا فاتها، الضربة اللي كترجع ليه غالبًا كتكون قاسحة كتر. والشطارة هي تحس بيها فوقتها. جرّب: فمشروع غادي مزيان، حدّد من دابا العلامة اللي غتقول ليك: وقف وثبّت."
+        }
+      }
+    },
+    {
+      "id": "clausewitz-aim-first",
+      "category": "strategy",
+      "lang": "en",
+      "title": "Know the aim before the first step",
+      "body": "In his last book, on planning a war, Clausewitz says nobody in their right mind should start one without being clear on two things: what they want to achieve by it, and how they intend to carry it out. The first is the political purpose, and the means must serve it. Without it, fighting goes on because it has started. Try: before your next big effort or argument, finish this sentence in writing: \"This will be over when...\"",
+      "book": "On War",
+      "author": "Carl von Clausewitz",
+      "year": "1832",
+      "translations": {
+        "ar": {
+          "title": "اعرف الغاية قبل الخطوة الأولى",
+          "body": "في كتابه الأخير عن التخطيط للحرب، يقول كلاوزفيتز إنه لا ينبغي لعاقل أن يبدأ حربًا قبل أن يتضح له أمران: ماذا يريد أن يحقق بها، وكيف ينوي أن يخوضها. فالأول هو الغاية السياسية، وعلى الوسائل أن تخدمها. وبدونها يستمر القتال لمجرد أنه بدأ. جرّب: قبل جهدك الكبير القادم أو جدالك القادم، أكمل هذه الجملة كتابةً: «سينتهي هذا حين...».",
+          "book": "عن الحرب",
+          "author": "كارل فون كلاوزفيتز"
+        },
+        "dr": {
+          "title": "عرف الهدف قبل الخطوة اللولة",
+          "body": "فالكتاب اللخر ديالو، على التخطيط للحرب، كلاوزفيتز كيقول بلي حتى واحد عاقل ما خاصو يبدا حرب قبل ما يكونو واضحين ليه جوج حوايج: شنو باغي يحقق بيها، وكيفاش ناوي يديرها. اللولة هي الهدف السياسي، والوسائل خاصها تخدمو. بلا بيه، القتال كيبقى غادي غير حيت بدا. جرّب: قبل المجهود الكبير الجاي ولا النقاش الجاي، كمّل هاد الجملة بالكتابة: «هادشي غيسالي ملي...»."
+        }
+      }
+    },
+    {
+      "id": "shonagon-best-hour",
+      "category": "culture",
+      "lang": "en",
+      "title": "The best hour of each season",
+      "body": "Sei Shōnagon, a lady at the Japanese court around the year 1000, opens by giving each season its hour. Spring is best at dawn, when the edge of the hills slowly turns light. Summer is best at night, with fireflies. Autumn belongs to evening and its homing birds, winter to the early morning and its charcoal fires. She doesn't explain; she notices. Try: name the best hour of this season where you live, and go outside for it once this week.",
+      "book": "The Pillow Book",
+      "author": "Sei Shōnagon",
+      "year": "c. 1002",
+      "translations": {
+        "ar": {
+          "title": "أجمل ساعة في كل فصل",
+          "body": "تفتتح سي شوناغون، وهي سيدة في البلاط الياباني نحو سنة 1000، كتابها بأن تعطي كل فصل ساعته. فالربيع أجمله الفجر حين تضيء حافة التلال شيئًا فشيئًا، والصيف أجمله الليل ويراعاته المضيئة. وللخريف المساء وطيوره العائدة، وللشتاء الصباح الباكر ونار الفحم. إنها لا تشرح، بل تلاحظ. جرّب: سمِّ أجمل ساعة في هذا الفصل حيث تسكن، واخرج لها مرة هذا الأسبوع.",
+          "book": "كتاب الوسادة",
+          "author": "سي شوناغون"
+        },
+        "dr": {
+          "title": "أحسن ساعة فكل فصل",
+          "body": "سي شوناغون، مرا كانت فالقصر فاليابان تقريبًا عام 1000، بدات كتابها وعطات لكل فصل الساعة ديالو. الربيع زوين مع الفجر، ملي الطرف د التلال كيبدا يضوي بشوية. الصيف زوين بالليل، مع الحشرات اللي كيضويو. الخريف ديال العشية والطيور اللي راجعين، والشتا ديال الصباح بكري ونار الفاخر. ما كتشرحش، غير كتلاحظ. جرّب: سمّي أحسن ساعة فهاد الفصل فين ساكن، وخرج ليها مرة هاد السيمانة."
+        }
+      }
+    },
+    {
+      "id": "shonagon-annoying-list",
+      "category": "culture",
+      "lang": "en",
+      "title": "A list can be literature",
+      "body": "The Pillow Book is famous for its lists: elegant things, things that make the heart beat faster, annoying things. Among the annoying: you are in a hurry to leave, and a visitor keeps chattering on. A thousand years later we smile, because we know that visitor. A short, honest, exact list can hold a whole life. Try: at dinner, have everyone name three small things that annoyed them today and three that pleased them, as exactly as they can.",
+      "book": "The Pillow Book",
+      "author": "Sei Shōnagon",
+      "year": "c. 1002",
+      "translations": {
+        "ar": {
+          "title": "القائمة قد تكون أدبًا",
+          "body": "يشتهر «كتاب الوسادة» بقوائمه: أشياء أنيقة، وأشياء تجعل القلب يخفق، وأشياء مزعجة. ومن المزعجات: أن تكون مستعجلًا للخروج وضيفك لا يكفّ عن الثرثرة. بعد ألف عام نبتسم لأننا نعرف ذلك الضيف. فقائمة قصيرة صادقة دقيقة قد تحمل حياة كاملة. جرّب: على العشاء، ليذكر كل واحد ثلاثة أشياء صغيرة أزعجته اليوم وثلاثة أسعدته، بأدق ما يستطيع.",
+          "book": "كتاب الوسادة",
+          "author": "سي شوناغون"
+        },
+        "dr": {
+          "title": "حتى الليستة تقدر تكون أدب",
+          "body": "«كتاب الوسادة» معروف بالليستات ديالو: حوايج أنيقين، حوايج كيخلّيو القلب يضرب، وحوايج كيعصّبو. من اللي كيعصّبو: تكون مزروب باغي تخرج، والضيف باقي كيهضر ويهضر. من بعد ألف عام كنضحكو، حيت كنعرفو داك الضيف. ليستة قصيرة وصادقة ومضبوطة تقدر تهز حياة كاملة. جرّب: فالعشا، كل واحد يقول تلاتة د الحوايج صغار عصّبوه اليوم وتلاتة فرّحوه، بالتدقيق."
+        }
+      }
+    },
+    {
+      "id": "shonagon-raise-the-blind",
+      "category": "culture",
+      "lang": "en",
+      "title": "She answered with a gesture",
+      "body": "Snow lay deep and the shutters were closed. The empress asked: \"Shōnagon, what of the snow on Incense-Burner Peak?\" She said nothing, had the shutters opened and raised the blind. The empress laughed, for a line by the Chinese poet Bai Juyi speaks of lifting the blind to look at that peak's snow. The other ladies knew the poem too, but hadn't thought to act on it. Try: learn one line of poetry by heart and find a moment this week where it fits.",
+      "book": "The Pillow Book",
+      "author": "Sei Shōnagon",
+      "year": "c. 1002",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Sei_Shonagon_viewing_the_snow.jpg/960px-Sei_Shonagon_viewing_the_snow.jpg",
+      "imageCredit": "Sei Shōnagon viewing the snow, print by Utagawa Yoshitora, 1872, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "أجابت بحركة لا بكلمة",
+          "body": "كان الثلج كثيفًا والنوافذ مغلقة، فسألت الإمبراطورة: «شوناغون، كيف الثلج على قمة المبخرة؟» لم تقل شيئًا، بل أمرت بفتح النوافذ ورفعت الستار. فضحكت الإمبراطورة، لأن بيتًا للشاعر الصيني باي جويي يتحدث عن رفع الستار لرؤية ثلج تلك القمة. وكانت السيدات يعرفن البيت أيضًا، لكن لم يخطر لهن أن يعملن به. جرّب: احفظ بيت شعر واحدًا، وابحث هذا الأسبوع عن لحظة تناسبه.",
+          "book": "كتاب الوسادة",
+          "author": "سي شوناغون"
+        },
+        "dr": {
+          "title": "جاوبات بحركة ماشي بكلمة",
+          "body": "الثلج كان بزاف والشراجم مسدودين. الإمبراطورة سوّلات: «شوناغون، كيف داير الثلج فوق قمة المبخرة؟» هي ما قالت والو، خلّاتهم يحلّو الشراجم وهزّات الستار. الإمبراطورة ضحكات، حيت الشاعر الصيني باي جويي عندو بيت كيهضر على هزّ الستار باش تشوف ثلج ديك القمة. لعيالات لخرين حتى هوما كانو عارفين البيت، ولكن ما جاتش فبالهم يطبّقوه. جرّب: حفظ بيت د الشعر، وقلّب هاد السيمانة على لحظة تليق ليه."
+        }
+      }
+    },
+    {
+      "id": "shonagon-snow-mountain",
+      "category": "culture",
+      "lang": "en",
+      "title": "The bet on the snow mountain",
+      "body": "After heavy snow, the empress had a snow mountain built in the garden, and her ladies guessed how long it would last. Shōnagon gave the latest date, halfway through the next month, then worried for weeks and had a gardener guard it. It nearly made it. Just before the day, the empress had it cleared away. She had wanted to be right so badly that the game stopped being fun. Try: notice one small thing you are defending only to be right.",
+      "book": "The Pillow Book",
+      "author": "Sei Shōnagon",
+      "year": "c. 1002",
+      "translations": {
+        "ar": {
+          "title": "الرهان على جبل الثلج",
+          "body": "بعد ثلج كثيف أمرت الإمبراطورة ببناء جبل من الثلج في الحديقة، وخمّنت السيدات كم سيبقى. اختارت شوناغون أبعد موعد، منتصف الشهر التالي، ثم قلقت عليه أسابيع وكلّفت بستانيًا بحراسته. وكاد يصمد، لكن الإمبراطورة أمرت بإزالته قبيل الموعد. لقد أرادت أن تكون على صواب حتى فقدت اللعبة متعتها. جرّب: انتبه إلى أمر صغير تدافع عنه فقط لتكون على صواب.",
+          "book": "كتاب الوسادة",
+          "author": "سي شوناغون"
+        },
+        "dr": {
+          "title": "الرهان على جبل د الثلج",
+          "body": "من بعد ثلج كبير، الإمبراطورة خلّاتهم يبنيو جبل د الثلج فالجردة، ولعيالات خمّنو شحال غيبقى. شوناغون عطات أبعد نهار، نص الشهر الجاي، وبقات هازّة ليه الهمّ سيمانات، وكلّفات جرداوي يعسّ عليه. قرّب يوصل، ولكن الإمبراطورة حيّداتو شوية قبل النهار. بغات تكون عندها الصح حتى اللعبة ما بقاتش زوينة. جرّب: رد البال لشي حاجة صغيرة كتدافع عليها غير باش تكون عندك الصح."
+        }
+      }
+    },
+    {
+      "id": "marquez-round-like-orange",
+      "category": "culture",
+      "lang": "en",
+      "title": "He proved it alone, and too late",
+      "body": "In Macondo, a village far from everything, José Arcadio Buendía shuts himself away with a few navigation tools. After long nights he announces that the earth is round, like an orange. His family thinks he has lost his mind. Then Melquíades arrives and praises him: he found by himself what the world had known for centuries. Brilliant, and cut off. Try: before solving a hard problem from zero, spend twenty minutes asking who has already solved it.",
+      "book": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": "1967",
+      "translations": {
+        "ar": {
+          "title": "برهن عليها وحده، ومتأخرًا",
+          "body": "في ماكوندو، القرية البعيدة عن كل شيء، يعتزل خوسيه أركاديو بوينديا مع بضع أدوات للملاحة. وبعد ليالٍ طويلة يعلن أن الأرض مستديرة كالبرتقالة، فتظن أسرته أنه فقد عقله. ثم يصل ملكيادس ويمدحه: لقد وجد وحده ما يعرفه العالم منذ قرون. عبقري، ومعزول. جرّب: قبل أن تحل مشكلة صعبة من الصفر، اقضِ عشرين دقيقة تسأل: من حلّها قبلي؟",
+          "book": "مئة عام من العزلة",
+          "author": "غابرييل غارسيا ماركيز"
+        },
+        "dr": {
+          "title": "برهن عليها بوحدو، ومعطّل",
+          "body": "فماكوندو، قرية بعيدة على كلشي، خوسيه أركاديو بوينديا سدّ على راسو مع شي أدوات د الملاحة. من بعد ليالي طوال قال ليهم الأرض مدوّرة بحال الليمونة. العائلة ديالو حسبوه حماق. ومن بعد جا ملكيادس ومدحو: لقى بوحدو داكشي اللي العالم عارفو هادي قرون. ذكي، ومقطوع على الناس. جرّب: قبل ما تحل شي مشكل صعيب من الزيرو، دوّز عشرين دقيقة كتسوّل شكون حلّو قبل منك."
+        }
+      }
+    },
+    {
+      "id": "marquez-label-the-cow",
+      "category": "culture",
+      "lang": "en",
+      "title": "This is the cow",
+      "body": "A plague of sleeplessness reaches Macondo, and with it a slow loss of memory. People start to label everything: table, chair, clock, wall. Then they fear forgetting what things are for, so the cow's sign says she must be milked every morning. García Márquez shows how much of our world is held up by shared words, and how thin that thread is. Try: write down one thing your family only knows by heart, like a recipe or a grandparent's story.",
+      "book": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": "1967",
+      "translations": {
+        "ar": {
+          "title": "هذه هي البقرة",
+          "body": "يصل وباء الأرق إلى ماكوندو، ومعه فقدان بطيء للذاكرة. فيبدأ الناس بوضع الأسماء على كل شيء: طاولة، كرسي، ساعة، جدار. ثم يخافون أن ينسوا فائدة الأشياء، فتقول لافتة البقرة إنها تُحلب كل صباح. يُرينا غارسيا ماركيز كم يقوم عالمنا على كلمات مشتركة، وكم هو رفيع ذلك الخيط. جرّب: اكتب شيئًا لا تحفظه أسرتك إلا في الذاكرة، كوصفة أو حكاية يرويها الجد.",
+          "book": "مئة عام من العزلة",
+          "author": "غابرييل غارسيا ماركيز"
+        },
+        "dr": {
+          "title": "هادي هي البقرة",
+          "body": "وباء د قلّة النعاس وصل لماكوندو، ومعاه الناس بداو كينساو بشوية. ولّاو كيلصقو السميات على كلشي: طبلة، كرسي، مكانة، حيط. ومن بعد خافو ينساو حتى علاش كيصلحو الحوايج، وكتبو على البقرة بلي خاصها تتحلب كل صباح. غارسيا ماركيز كيورّينا شحال العالم ديالنا واقف على كلمات مشتركة، وشحال داك الخيط رقيق. جرّب: كتب حاجة العائلة حافظاها غير فالراس، بحال شي وصفة ولا حكاية د الجد."
+        }
+      }
+    },
+    {
+      "id": "marquez-gold-fishes",
+      "category": "culture",
+      "lang": "en",
+      "title": "The little gold fishes",
+      "body": "Colonel Aureliano Buendía started thirty-two uprisings and lost them all. In old age he makes tiny gold fishes in his workshop. At first he sells them for gold coins, then turns the coins into more fishes. Later he stops selling: when he has twenty-five, he melts them down and begins again. The work fills his days and leads nowhere. Try: look at one task you repeat every week and ask what would be lost if you stopped.",
+      "book": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": "1967",
+      "translations": {
+        "ar": {
+          "title": "السمكات الذهبية الصغيرة",
+          "body": "أشعل العقيد أوريليانو بوينديا اثنتين وثلاثين انتفاضة وخسرها كلها. وفي شيخوخته يصنع في مشغله سمكات ذهبية صغيرة. في البداية يبيعها بقطع ذهبية، ثم يحوّل القطع إلى سمكات أخرى. وبعد ذلك يتوقف عن البيع: فإذا بلغت خمسًا وعشرين صهرها وبدأ من جديد. العمل يملأ أيامه ولا يوصل إلى شيء. جرّب: انظر إلى مهمة تكررها كل أسبوع، واسأل ماذا ستخسر لو توقفت عنها.",
+          "book": "مئة عام من العزلة",
+          "author": "غابرييل غارسيا ماركيز"
+        },
+        "dr": {
+          "title": "الحوتات الصغار د الدهب",
+          "body": "الكولونيل أوريليانو بوينديا نوّض اتنين وتلاتين انتفاضة وخسرهم كاملين. فكبرو ولّى كيصاوب حوتات صغار د الدهب فالمحل ديالو. فاللول كان كيبيعهم بقطع د الدهب، ويرد القطع حوتات خرين. من بعد حبس البيع: ملي كيوصلو خمسة وعشرين، كيدوّبهم ويعاود من اللول. الخدمة كتعمّر نهارو وما كتوصّلو لوالو. جرّب: شوف شي حاجة كتعاودها كل سيمانة، وسوّل شنو غتخسر إلا حبستيها."
+        }
+      }
+    },
+    {
+      "id": "marquez-denied-massacre",
+      "category": "history",
+      "lang": "en",
+      "title": "The massacre nobody remembers",
+      "body": "In the novel, soldiers fire on striking banana workers. José Arcadio Segundo survives and says three thousand were killed. In Macondo people tell him nothing happened, and the official version agrees. There was a real event behind it: in 1928 the army shot strikers near Santa Marta in Colombia, and the death toll is still disputed. A repeated lie can outlive its witnesses. Try: ask an older relative about one event that no book mentions.",
+      "book": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": "1967",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Huelguistas_de_las_Bananeras.jpg/960px-Huelguistas_de_las_Bananeras.jpg",
+      "imageCredit": "Leaders of the 1928 banana workers' strike in Colombia, Wikimedia Commons, public domain",
+      "translations": {
+        "ar": {
+          "title": "المذبحة التي لا يذكرها أحد",
+          "body": "في الرواية يطلق الجنود النار على عمال الموز المضربين. ينجو خوسيه أركاديو الثاني ويقول إن القتلى ثلاثة آلاف، فيقول له الناس في ماكوندو إن شيئًا لم يحدث، وكذلك تقول الرواية الرسمية. وكان ماركيز يكتب عن حدث حقيقي: ففي 1928 أطلق الجيش النار على مضربين قرب سانتا مارتا في كولومبيا، وعدد القتلى مختلف فيه حتى اليوم. والكذبة المكررة قد تعيش بعد شهودها. جرّب: اسأل قريبًا مسنًا عن حدث لا يذكره كتاب.",
+          "book": "مئة عام من العزلة",
+          "author": "غابرييل غارسيا ماركيز"
+        },
+        "dr": {
+          "title": "المذبحة اللي حتى واحد ما عاقل عليها",
+          "body": "فالرواية، العسكر تيرا على الخدامة د البنان اللي دايرين إضراب. خوسيه أركاديو التاني نجا وقال بلي ماتو تلت آلاف. الناس فماكوندو قالو ليه ما وقع والو، وحتى الرواية الرسمية قالت هكّاك. ماركيز كان كيكتب على حاجة وقعات بصح: ف1928 الجيش تيرا على المضربين حدا سانتا مارتا فكولومبيا، وشحال ماتو باقي فيه الخلاف. الكدبة إلا تعاودات بزاف تقدر تعيش كتر من الشهود. جرّب: سوّل شي كبير فالعائلة على حاجة وقعات وما كاينة فحتى كتاب."
+        }
+      }
+    },
+    {
+      "id": "parker-category-not-purpose",
+      "category": "people",
+      "lang": "en",
+      "title": "\"A birthday\" is not a purpose",
+      "body": "We say \"it's a team meeting\" or \"it's a birthday\" and copy the usual format. Parker says that is a category, not a purpose. Friends planned her a baby shower with the usual games and gifts; later she saw that what she needed was help preparing for the change ahead. A clear purpose decides who comes, where, and what you do. Try: for your next gathering, finish this line: \"We are meeting so that...\" If the answer fits any gathering, go deeper.",
+      "book": "The Art of Gathering",
+      "author": "Priya Parker",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "«عيد ميلاد» ليس غاية",
+          "body": "نقول «إنه اجتماع الفريق» أو «إنه عيد ميلاد» ثم ننسخ الشكل المعتاد. وترى باركر أن هذا تصنيف لا غاية. فقد أعدّت لها صديقاتها حفل استقبال مولود بألعابه وهداياه المعتادة، ثم أدركت لاحقًا أن ما احتاجته هو العون على الاستعداد للتغيير القادم. والغاية الواضحة تحدد من يأتي وأين وماذا نفعل. جرّب: للقائك القادم أكمل: «نجتمع لكي...». فإن صلح الجواب لأي لقاء، فتعمّق أكثر.",
+          "book": "فن التجمّع",
+          "author": "بريا باركر"
+        },
+        "dr": {
+          "title": "«عيد ميلاد» ماشي هدف",
+          "body": "كنقولو «اجتماع د الفرقة» ولا «عيد ميلاد» وكنعاودو نفس الشكل. باركر كتقول بلي هادا غير نوع، ماشي هدف. صحاباتها وجّدو ليها حفلة د البيبي بالألعاب والكادوات العاديين، ومن بعد فهمات بلي اللي كانت محتاجة هو اللي يعاونها توجد للتغيير اللي جاي. الهدف الواضح كيقرّر شكون يجي وفين وشنو نديرو. جرّب: للجمعة الجاية كمّل: «كنتجمعو باش...». إلا الجواب كيصلح لأي جمعة، زيد غوّص."
+        }
+      }
+    },
+    {
+      "id": "parker-chill-host",
+      "category": "people",
+      "lang": "en",
+      "title": "Don't be a 'chill' host",
+      "body": "Many hosts step back so that guests feel free. Parker argues this leaves a gap, and the loudest person in the room fills it. She asks for \"generous authority\": lead firmly, but for the guests' sake. Protect them from the one who takes over, put them on an equal footing, and connect them with each other. Try: at your next dinner, introduce two people by what they share, and gently pass the word to someone who hasn't spoken.",
+      "book": "The Art of Gathering",
+      "author": "Priya Parker",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "لا تترك ضيوفك بلا قيادة",
+          "body": "كثير من المضيفين يتراجعون ليشعر الضيوف بالحرية. وترى باركر أن هذا يترك فراغًا يملؤه صاحب الصوت الأعلى. وهي تدعو إلى «سلطة كريمة»: أن تقود بحزم، لكن لمصلحة الضيوف. احمهم ممن يستولي على المجلس، وسوِّ بينهم، وصِل بعضهم ببعض. جرّب: في عشائك القادم عرّف شخصين بما يجمعهما، وامنح الكلمة بلطف لمن لم يتكلم.",
+          "book": "فن التجمّع",
+          "author": "بريا باركر"
+        },
+        "dr": {
+          "title": "ما تخلّيش ضيافك بلا قايد",
+          "body": "بزاف د اللي كيعرضو كيرجعو اللور باش الضياف يحسّو براحتهم. باركر كتقول بلي هادشي كيخلّي بلاصة خاوية، وكيعمّرها اللي صوتو عالي. هي كتطلب «سلطة كريمة»: قود بالجدّ، ولكن على قبل الضياف. حميهم من اللي كيشد المجلس بوحدو، وساوي بيناتهم، وعرّفهم على بعضياتهم. جرّب: فالعشا الجاي عرّف جوج د الناس على الحاجة اللي كتجمعهم، وعطي الكلمة بلطافة للي ما هضرش."
+        }
+      }
+    },
+    {
+      "id": "parker-no-logistics-first",
+      "category": "people",
+      "lang": "en",
+      "title": "Never open with the parking",
+      "body": "One of Parker's chapters is called \"Never Start a Funeral with Logistics\". People listen most at the start, and we often spend that moment on parking, timetables and thanks. The opening should tell guests why they are there and make them feel they belong. Practical notes can come a little later or be sent before. Try: open your next meeting with one sentence on why it matters or a short true story, and move the housekeeping to second place.",
+      "book": "The Art of Gathering",
+      "author": "Priya Parker",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "لا تبدأ بموقف السيارات",
+          "body": "عنوان أحد فصول باركر: «لا تبدأ جنازة بالترتيبات العملية». فالناس أكثر ما يصغون في البداية، وكثيرًا ما ننفق تلك اللحظة على مواقف السيارات والجداول والشكر. والافتتاح ينبغي أن يقول للحاضرين لماذا هم هنا، وأن يشعرهم بالانتماء. أما الملاحظات العملية فتأتي بعد قليل أو تُرسل مسبقًا. جرّب: افتح اجتماعك القادم بجملة عن أهميته أو بقصة قصيرة حقيقية، واجعل الترتيبات ثانيًا.",
+          "book": "فن التجمّع",
+          "author": "بريا باركر"
+        },
+        "dr": {
+          "title": "ما تبداش بالباركينغ",
+          "body": "واحد الفصل عند باركر سميتو: «عمرك ما تبدا جنازة بالترتيبات». الناس كيسمعو كتر فالبداية، وحنا بزاف د المرات كنضيّعو ديك اللحظة فالباركينغ والبرنامج والشكر. البداية خاصها تقول للناس علاش هوما هنا، وتحسّسهم بلي هاد البلاصة ديالهم. الحوايج العملية يجيو من بعد شوية ولا يتصيفطو قبل. جرّب: بدا الاجتماع الجاي بجملة على علاش مهم ولا بقصة قصيرة وقعات بصح، وخلّي الترتيبات للتاني."
+        }
+      }
+    },
+    {
+      "id": "parker-close-on-purpose",
+      "category": "people",
+      "lang": "en",
+      "title": "End it, don't let it fade",
+      "body": "Most gatherings just leak away: someone checks the time, people drift off. Parker says a strong ending has two parts. First look inward: what happened here, and what did it mean to us? Then turn outward: what do we carry back to our lives? And don't let thanks and logistics be the very last words; say them just before. Try: in the last five minutes of your next family meal or meeting, ask each person for one thing they are taking away.",
+      "book": "The Art of Gathering",
+      "author": "Priya Parker",
+      "year": "2018",
+      "translations": {
+        "ar": {
+          "title": "اختم اللقاء ولا تدعه يذوب",
+          "body": "معظم اللقاءات تتسرّب من تلقاء نفسها: ينظر أحدهم إلى الساعة ثم يتفرق الناس. وترى باركر أن للختام القوي جزأين. أولًا ننظر إلى الداخل: ماذا حدث هنا وماذا عنى لنا؟ ثم نلتفت إلى الخارج: ماذا نحمل معنا إلى حياتنا؟ ولا تجعل الشكر والترتيبات آخر الكلمات، بل قلها قبلها بقليل. جرّب: في آخر خمس دقائق من وجبة عائلية أو اجتماع، اسأل كل شخص عن شيء واحد سيأخذه معه.",
+          "book": "فن التجمّع",
+          "author": "بريا باركر"
+        },
+        "dr": {
+          "title": "سدّ الجمعة، ما تخلّيهاش تدوب",
+          "body": "أغلب الجمعات كيساليو بوحدهم: واحد كيشوف فالمكانة، والناس كيبداو يمشيو. باركر كتقول بلي النهاية القوية فيها جوج د الأجزاء. اللول نشوفو لداخل: شنو وقع هنا وشنو عنى لينا؟ ومن بعد نشوفو لبرّا: شنو غنهزّو معانا لحياتنا؟ وما تخلّيش الشكر والترتيبات هوما آخر كلمة، قولهم شوية قبل. جرّب: فآخر خمس دقايق د شي ماكلة د العائلة ولا اجتماع، سوّل كل واحد على حاجة وحدة غيدّيها معاه."
+        }
+      }
+    },
+    {
+      "id": "haidt-trees-need-wind",
+      "category": "family",
+      "lang": "en",
+      "title": "Trees that never felt the wind",
+      "body": "In Biosphere 2, a sealed glass world in the Arizona desert, trees grew fast, then fell over before they were mature. They had no wind. Bending in the wind is what makes a young tree grow strong roots and tougher wood. Haidt uses this for children: small risks, falls, quarrels and setbacks are the wind they need to grow strong. Try: this week, let your child do one thing alone that you usually do for them, and keep your hands in your pockets.",
+      "book": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "year": "2024",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Rainforest_Biome_Biosphere_2.jpg/960px-Rainforest_Biome_Biosphere_2.jpg",
+      "imageCredit": "The rainforest inside Biosphere 2, Arizona, by Jesuiseduardo, CC BY-SA 4.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "أشجار لم تعرف الريح",
+          "body": "في «بيوسفير 2»، وهو عالم زجاجي مغلق في صحراء أريزونا، نمت الأشجار سريعًا ثم سقطت قبل أن يكتمل نضجها. لم تكن هناك ريح. فالانحناء أمام الريح هو ما يمنح الشجرة الصغيرة جذورًا قوية وخشبًا أصلب. ويطبّق هايدت ذلك على الأطفال: المخاطر الصغيرة والعثرات والخلافات هي الريح التي يحتاجونها ليقووا. جرّب: دع طفلك هذا الأسبوع يفعل وحده شيئًا تفعله عنه عادة، وأبقِ يديك في جيبيك.",
+          "book": "الجيل القلق",
+          "author": "جوناثان هايدت"
+        },
+        "dr": {
+          "title": "شجر عمرو ما حس بالريح",
+          "body": "ف«بيوسفير 2»، عالم د الزاج مسدود فصحرا أريزونا، الشجر كبر بالزربة ومن بعد طاح قبل ما يكمل. ما كانش الريح. ملي الشجرة الصغيرة كتميل مع الريح، كتدير جدور قوية وعود قاسح. هايدت كيقول نفس الشي على الدراري: المخاطر الصغار، الطيحات، المضاربات والفشل هوما الريح اللي محتاجين باش يقواو. جرّب: هاد السيمانة خلّي ولدك يدير بوحدو حاجة كديرها ليه ديما، ودير يدّيك فجيابك."
+        }
+      }
+    },
+    {
+      "id": "haidt-two-mistakes",
+      "category": "family",
+      "lang": "en",
+      "title": "Guarded outside, alone online",
+      "body": "Haidt says adults made two mistakes at once. We overprotected children in the real world, where they need free play and some risk, and underprotected them online, where strangers and endless feeds reach them. He sees this as the main reason for the rise in teenage anxiety, though researchers still debate how much phones explain. Try: draw two columns, \"outside\" and \"online\". Write what your child may do alone in each.",
+      "book": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "year": "2024",
+      "translations": {
+        "ar": {
+          "title": "محروسون خارجًا، وحيدون على الشبكة",
+          "body": "يقول هايدت إن الكبار ارتكبوا خطأين معًا. بالغنا في حماية الأطفال في العالم الحقيقي حيث يحتاجون إلى لعب حر وشيء من المخاطرة، وقصّرنا في حمايتهم على الشبكة حيث يصل إليهم الغرباء والمقاطع التي لا تنتهي. ويرى في ذلك السبب الأهم لازدياد قلق المراهقين، وما زال الباحثون يناقشون قدر أثر الهواتف. جرّب: ارسم عمودين، «في الخارج» و«على الشبكة»، واكتب ما يُسمح لطفلك به وحده في كل منهما.",
+          "book": "الجيل القلق",
+          "author": "جوناثان هايدت"
+        },
+        "dr": {
+          "title": "محضيين برّا، وبوحدهم فالأنترنت",
+          "body": "هايدت كيقول بلي الكبار دارو جوج غلطات فمرة. بالغنا فالحماية د الدراري فالعالم الحقيقي، فين محتاجين اللعب الحر وشوية د المخاطرة، وما حميناهمش كفاية فالأنترنت، فين كيوصلو ليهم البرّانيين والفيديوات اللي ما كيساليوش. كيشوف هادشي هو السبب الكبير د القلق عند المراهقين، والباحثين مازال كيتناقشو شحال التأثير د التيليفون. جرّب: دير جوج خانات، «برّا» و«الأنترنت»، وكتب شنو مسموح لولدك بوحدو فكل وحدة."
+        }
+      }
+    },
+    {
+      "id": "haidt-four-harms",
+      "category": "family",
+      "lang": "en",
+      "title": "What the phone pushes out",
+      "body": "Haidt names four harms of a childhood lived on a phone: less time with friends face to face, less sleep, attention broken into pieces, and addiction, which makes the other three worse. So the first question isn't only \"what is on the screen?\" but \"what did the screen replace?\" Harmless videos can still cost an hour of sleep or play. Try: pick one of the four and fix it this week, such as charging all phones outside the bedrooms, yours too.",
+      "book": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "year": "2024",
+      "translations": {
+        "ar": {
+          "title": "ما الذي يزيحه الهاتف؟",
+          "body": "يذكر هايدت أربعة أضرار لطفولة تُعاش على الهاتف: وقت أقل مع الأصدقاء وجهًا لوجه، ونوم أقل، وانتباه مجزّأ، وإدمان يزيد الثلاثة الأخرى سوءًا. فليس السؤال الأول «ماذا على الشاشة؟» فقط، بل «ماذا أزاحت الشاشة؟». فساعة من مقاطع لا ضرر فيها قد تكلّف ساعة نوم أو لعب. جرّب: اختر واحدًا من الأربعة وأصلحه هذا الأسبوع، كأن تُشحن كل الهواتف خارج غرف النوم، وهاتفك منها.",
+          "book": "الجيل القلق",
+          "author": "جوناثان هايدت"
+        },
+        "dr": {
+          "title": "شنو كيحيّد التيليفون؟",
+          "body": "هايدت كيذكر ربعة د الأضرار ديال طفولة دايزة فالتيليفون: وقت قل مع الصحاب وجه لوجه، نعاس قل، تركيز مقطّع، وإدمان كيزيد التلاتة لخرين. السؤال اللول ماشي غير «شنو فالشاشة؟»، ولكن «شنو حيّدات الشاشة؟». ساعة د الفيديوات اللي ما فيهم باس تقدر تكلّف ساعة د النعاس ولا د اللعب. جرّب: ختار واحد من الربعة وصلّحو هاد السيمانة، بحال تشارجيو كاع التيليفونات برّا بيوت النعاس، وديالك معاهم."
+        }
+      }
+    },
+    {
+      "id": "haidt-trap-together",
+      "category": "family",
+      "lang": "en",
+      "title": "\"But everyone else has one\"",
+      "body": "A parent gives in because the other children have phones, and that child becomes a reason for the next parent. Haidt calls this a collective trap: each family acts sensibly alone, and all end up where few wanted to be. The way out is together. If even a few families of close friends agree to wait, no child is the odd one out. Try: message two parents of your child's friends and suggest one shared rule, such as no smartphones until an agreed age.",
+      "book": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "year": "2024",
+      "translations": {
+        "ar": {
+          "title": "«لكن الجميع لديهم واحد»",
+          "body": "يستسلم الأب لأن بقية الأطفال لديهم هواتف، فيصبح طفله سببًا إضافيًا للأب التالي. يسمّي هايدت ذلك فخًا جماعيًا: كل أسرة تتصرف وحدها بمنطق، فينتهي الجميع حيث لم يرد إلا القليل. والمخرج جماعي أيضًا: إذا اتفقت ولو بضع أسر من الأصدقاء المقربين على الانتظار، فلن يشعر طفل بأنه الوحيد. جرّب: راسل والدَي اثنين من أصدقاء طفلك واقترح قاعدة مشتركة، كألا هاتف ذكيًا قبل سن تتفقون عليها.",
+          "book": "الجيل القلق",
+          "author": "جوناثان هايدت"
+        },
+        "dr": {
+          "title": "«ولكن كلشي عندو»",
+          "body": "الأب كيستسلم حيت الدراري لخرين عندهم التيليفون، وهكّا ولدو كيولّي سبب زايد للأب اللي موراه. هايدت كيسمّي هادشي فخ جماعي: كل عائلة كتصرّف بالمنطق بوحدها، وكلشي كيسالي فبلاصة قلال اللي بغاوها. والخروج منو كيكون مجموعين: إلا تافقو واخا غير شي عائلات د الصحاب القراب يتسناو، حتى شي ولد ما غيحس براسو بوحدو. جرّب: صيفط لوالدين جوج من صحاب ولدك، وقترح قاعدة مشتركة، بحال بلا سمارتفون حتى لواحد العمر."
+        }
+      }
+    },
+    {
+      "id": "thompson-same-twenty-lines",
+      "category": "tech",
+      "lang": "en",
+      "title": "Two programmers, the same 20 lines",
+      "body": "Thompson opened his Turing Award lecture not with himself but with Dennis Ritchie, his partner on Unix. In some ten years he recalled only one failure to coordinate: both had written the same 20-line assembly program. The two matched character for character. Long shared work had given them one way of thinking. Try: you and a teammate solve a small problem apart, then compare. The gaps show what to talk about.",
+      "book": "Reflections on Trusting Trust",
+      "author": "Ken Thompson",
+      "year": "1984",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/LCM_-_DEC_PDP-11-70_-_01.jpg/960px-LCM_-_DEC_PDP-11-70_-_01.jpg",
+      "imageCredit": "DEC PDP-11/70, from the computer family Unix grew up on, by Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "مبرمجان والأسطر العشرون نفسها",
+          "body": "افتتح تومسون محاضرة جائزة تورنغ بالحديث عن دينيس ريتشي، شريكه في يونكس، لا عن نفسه. ففي نحو عشر سنوات معًا لم يتذكر إلا مرة واحدة غاب فيها التنسيق: كتب كلاهما البرنامج نفسه بلغة التجميع في 20 سطرًا. فقارن النسختين فإذا هما متطابقتان حرفًا بحرف. العمل المشترك الطويل منحهما طريقة تفكير واحدة. جرّب: حلّ أنت وزميلك مشكلة صغيرة كلٌّ على حدة، ثم قارنا. فالفروق تُظهر ما ينبغي الحديث عنه.",
+          "book": "تأملات في الثقة بالثقة",
+          "author": "كين تومسون"
+        },
+        "dr": {
+          "title": "جوج مبرمجين ونفس العشرين سطر",
+          "body": "تومسون بدا المحاضرة د جائزة تورينغ بدينيس ريتشي، شريكو فيونيكس، ماشي براسو. فتقريبًا عشر سنين مجموعين، عقل غير على مرة وحدة ما تنسّقوش: بجوج كتبو نفس البرنامج بالأسمبلي، 20 سطر. قارنهم ولقاهم بحال بحال حرف بحرف. الخدمة الطويلة مجموعين عطاتهم نفس طريقة التفكير. جرّب: نتا وزميلك حلّو شي مشكل صغير كل واحد بوحدو، ومن بعد قارنو. الفرق كيبيّن على شنو خاصكم تهضرو."
+        }
+      }
+    },
+    {
+      "id": "thompson-teach-the-compiler",
+      "category": "tech",
+      "lang": "en",
+      "title": "Teach it once, it knows forever",
+      "body": "The C compiler is itself written in C. To add a new symbol, \\v for vertical tab, Thompson first had to write its number, 11, in the code and compile that. The new compiler knew \\v, so he could replace the 11 with plain \\v. Now the number was nowhere in the source, yet every later version knew it. Programs can carry knowledge nobody can read any more. Try: find one \"it just works\" setting in your project and write down where it came from.",
+      "book": "Reflections on Trusting Trust",
+      "author": "Ken Thompson",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "علّمه مرة فيعرف إلى الأبد",
+          "body": "مترجم لغة C مكتوب هو نفسه بلغة C. ولكي يضيف تومسون رمزًا جديدًا، ‎\\v‎ للجدولة العمودية، كتب أولًا رقمه 11 في الشيفرة وترجمها. فصار المترجم الجديد يعرف معنى ‎\\v‎، فأمكنه أن يستبدل بالرقم الرمزَ نفسه. ومنذئذ لم يعد الرقم مكتوبًا في أي مكان من المصدر، لكن كل نسخة لاحقة تعرفه. فقد تحمل البرامج معرفة لم يعد أحد يقرؤها. جرّب: ابحث في مشروعك عن إعداد «يعمل وحسب»، واكتب من أين جاء.",
+          "book": "تأملات في الثقة بالثقة",
+          "author": "كين تومسون"
+        },
+        "dr": {
+          "title": "علّمو مرة، وكيبقى عارف ديما",
+          "body": "الكومبايلر د C مكتوب حتى هو ب C. باش يزيد رمز جديد، ‎\\v‎ للتاب العمودي، تومسون كتب فاللول الرقم ديالو، 11، فالكود وكومبيلاه. الكومبايلر الجديد ولّى عارف شنو هي ‎\\v‎، وقدر يبدّل 11 ب‎\\v‎. من تما الرقم ما بقى مكتوب فحتى بلاصة فالسورس، ولكن كل نسخة من بعد عارفاه. البرامج تقدر تهز معرفة حتى واحد ما بقى كيقراها. جرّب: قلّب فالمشروع ديالك على شي إعداد «خدّام وصافي»، وكتب منين جا."
+        }
+      }
+    },
+    {
+      "id": "thompson-clean-source-dirty-tool",
+      "category": "tech",
+      "lang": "en",
+      "title": "Clean source, hidden back door",
+      "body": "Thompson describes a compiler altered to slip a secret password into Unix login. A second trick makes it add both changes whenever it compiles itself. Delete the bad code from the source: it looks clean, yet each new compiler still carries the trap. Reading source code isn't enough; you also trust every tool that built it. Try: list the tools between your code and your users, such as packages and the build server, and ask who checks each one.",
+      "book": "Reflections on Trusting Trust",
+      "author": "Ken Thompson",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "شيفرة نظيفة وباب خلفي خفي",
+          "body": "يصف تومسون مترجمًا عُدّل ليدسّ كلمة مرور سرية في برنامج الدخول إلى يونكس، وحيلة ثانية تجعله يضيف التعديلين كلما ترجم نفسه. احذف الآن الشيفرة السيئة من المصدر: سيبدو نظيفًا، لكن كل مترجم جديد سيحمل الفخ. والدرس أن قراءة المصدر لا تكفي، فأنت تثق أيضًا بكل أداة بنته. جرّب: اكتب الأدوات التي تفصل بين شيفرتك ومستخدميك، كالمترجم والحزم وخادم البناء، واسأل من يراجع كلًّا منها.",
+          "book": "تأملات في الثقة بالثقة",
+          "author": "كين تومسون"
+        },
+        "dr": {
+          "title": "سورس نقي وباب مخبّي",
+          "body": "تومسون كيوصف كومبايلر تبدّل باش يدسّ مودباس سري فالبرنامج د الدخول ديال يونيكس، وحيلة تانية كتخلّيه يزيد الجوج ملي كيكومبيلي راسو. دابا مسح الكود الخايب من السورس: كيبان نقي، ولكن كل كومبايلر جديد باقي هازّ الفخ. الدرس هو بلي قراية السورس ما كافياش، راك كتيق حتى فكل أداة بناتو. جرّب: كتب الأدوات اللي بين الكود ديالك والناس اللي كيستعملوه، بحال الكومبايلر والباكاجات والسيرفر د البيلد، وسوّل شكون كيراجع كل وحدة."
+        }
+      }
+    },
+    {
+      "id": "thompson-unlocked-door",
+      "category": "tech",
+      "lang": "en",
+      "title": "An unlocked door is not permission",
+      "body": "Thompson ends with young hackers, whom the press of the time treated as whiz kids. He disagrees: breaking into a computer should carry the same shame as breaking into a neighbour's house, and it doesn't matter that the neighbour left the door unlocked. A weak password explains how someone got in; it doesn't excuse them. Try: tell your child this story, then ask whether it's fine to open a friend's phone when it has no code.",
+      "book": "Reflections on Trusting Trust",
+      "author": "Ken Thompson",
+      "year": "1984",
+      "translations": {
+        "ar": {
+          "title": "الباب المفتوح ليس إذنًا",
+          "body": "يختم تومسون بالحديث عن قراصنة شباب كانت صحافة عصره تعاملهم كعباقرة صغار. وهو يخالفها: ينبغي أن يكون اقتحام حاسوب معيبًا كاقتحام بيت الجار، ولا يغيّر من ذلك أن الجار ترك بابه غير مقفل. فكلمة المرور الضعيفة تفسّر كيف دخل أحدهم، لكنها لا تعذره. جرّب: احكِ هذه القصة لطفلك، ثم اسأله: هل يجوز أن تفتح هاتف صديقك إذا لم يكن له رمز؟",
+          "book": "تأملات في الثقة بالثقة",
+          "author": "كين تومسون"
+        },
+        "dr": {
+          "title": "الباب المحلول ماشي إذن",
+          "body": "تومسون كيسالي بالهضرة على هاكرز صغار كانت الصحافة ديال داك الوقت كتشوفهم عباقرة. هو ما متافقش: تدخل لحاسوب د شي حد خاصها تكون حشومة بحال تدخل لدار الجار، وما كيهمّش واش الجار خلّى الباب بلا قفل. المودباس الضعيف كيشرح كيفاش دخل، ولكن ما كيعطيهش العذر. جرّب: عاود هاد القصة لولدك، وسوّلو: واش عادي تحل تيليفون صاحبك إلا ما كانش فيه الكود؟"
+        }
+      }
+    },
+    {
+      "id": "gawande-look-at-the-feet",
+      "category": "science",
+      "lang": "en",
+      "title": "The doctor who looked at her feet",
+      "body": "Gawande watches a geriatrician with an old woman. He spends much of the visit on her feet: untrimmed nails and sores suggest she can't bend to reach them, and that she may fall. For her, a fall was the greatest danger. Gawande lists three main risks: poor balance, more than four prescription medicines, and weak muscles. Try: with an older relative, count their medicines and watch how they rise from a chair, then raise it at the next check-up.",
+      "book": "Being Mortal",
+      "author": "Atul Gawande",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "الطبيب الذي نظر إلى قدميها",
+          "body": "يراقب غواندي طبيب شيخوخة يفحص امرأة مسنة. فيقضي الطبيب كثيرًا من الزيارة في فحص قدميها: فالأظافر الطويلة والتقرحات توحي بأنها لا تستطيع الانحناء إليهما، وأنها قد تسقط. والسقوط كان أكبر خطر عليها. ويذكر غواندي ثلاثة عوامل رئيسة: ضعف التوازن، وأكثر من أربعة أدوية موصوفة، وضعف العضلات. جرّب: عُدّ أدوية قريب مسن، ولاحظ كيف ينهض من الكرسي، واذكر ذلك لطبيبه.",
+          "book": "لأن الإنسان فانٍ",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "الطبيب اللي شاف فرجليها",
+          "body": "غواندي كيتفرّج فطبيب د الناس الكبار كيفحص مرا كبيرة. الطبيب دوّز وقت كبير كيشوف فرجليها: الظفار الطوال والجروح كيبيّنو بلي ما كتقدرش تحنى ليهم، وبلي تقدر تطيح. والطيحة كانت أكبر خطر عليها. غواندي كيعطي تلاتة د الأسباب: التوازن ضعيف، كتر من ربعة د الدوايات، والعضلات عيّانين. جرّب: حسب الدوايات د شي كبير فالعائلة، وشوف كيفاش كينوض من الكرسي، وقولها للطبيب."
+        }
+      }
+    },
+    {
+      "id": "gawande-time-changes-wants",
+      "category": "mind",
+      "lang": "en",
+      "title": "When time feels short, people come first",
+      "body": "Why do many older people want fewer contacts and seem content? Gawande turns to the psychologist Laura Carstensen. When life feels endless, we look for new people and new chances. When we sense that time is limited, we turn to those we love and to everyday pleasures. It isn't only age: young people who are seriously ill shift in the same way. Try: imagine you have one free evening left this month. Write the name that comes first, then call them.",
+      "book": "Being Mortal",
+      "author": "Atul Gawande",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "حين يقصر الوقت يتقدّم الأحبة",
+          "body": "لماذا يريد كثير من كبار السن معارف أقل ويبدون راضين؟ يعود غواندي إلى عالمة النفس لورا كارستنسن. فحين تبدو الحياة بلا نهاية نبحث عن وجوه وفرص جديدة، وحين نشعر أن الوقت محدود نلتفت إلى من نحب وإلى المتع اليومية. وليس العمر وحده السبب: فالشباب المصابون بمرض خطير يتغيرون بالطريقة نفسها. جرّب: تخيّل أن لك أمسية حرة واحدة هذا الشهر. اكتب أول اسم يخطر لك، ثم اتصل به.",
+          "book": "لأن الإنسان فانٍ",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "ملي الوقت كيقصار، الحباب هوما اللولين",
+          "body": "علاش بزاف د الناس الكبار باغيين معارف قلال وكيبانو راضيين؟ غواندي كيرجع لعالمة النفس لورا كارستنسن. ملي الحياة كتبان بلا نهاية، كنقلّبو على ناس جداد وفرص جداد. وملي كنحسّو بلي الوقت محدود، كنرجعو للي كنبغيو وللحوايج الصغار د كل نهار. ماشي غير العمر: حتى الشباب اللي مراض بزاف كيتبدلو بنفس الطريقة. جرّب: تخيّل عندك غير عشية وحدة خاوية هاد الشهر. كتب أول سمية جات فبالك، وعيّط ليه."
+        }
+      }
+    },
+    {
+      "id": "gawande-hundred-parakeets",
+      "category": "science",
+      "lang": "en",
+      "title": "A hundred birds in the nursing home",
+      "body": "In 1991 Dr Bill Thomas took over a nursing home in New York State and saw three plagues: boredom, loneliness, helplessness. He brought in plants, dogs, cats and a hundred parakeets. Residents cared for them. Over two years, compared with a nearby home, prescriptions fell to half and deaths by 15%. Nobody could say why. Gawande's reading: we need something to live for. Try: ask an older relative to look after something real, not just to rest.",
+      "book": "Being Mortal",
+      "author": "Atul Gawande",
+      "year": "2014",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Budgerigar-_Mount_Hope.jpg/960px-Budgerigar-_Mount_Hope.jpg",
+      "imageCredit": "Budgerigars (parakeets) in flight, Australia, by JJ Harrison, CC BY-SA 3.0, via Wikimedia Commons",
+      "translations": {
+        "ar": {
+          "title": "مئة طائر في دار المسنين",
+          "body": "في 1991 تولّى الطبيب بيل توماس دارًا للمسنين في ولاية نيويورك، ورأى ثلاثة أوبئة: الملل والوحدة والعجز. فأدخل النباتات والكلاب والقطط ومئة ببغاء صغير، وبدأ النزلاء يعتنون بها. وعلى مدى عامين، مقارنة بدار قريبة، هبطت الوصفات إلى النصف والوفيات 15%. ولم تستطع الدراسة أن تحدد السبب. ويفهم غواندي منها أننا نحتاج إلى ما نعيش لأجله. جرّب: اطلب من قريب مسن أن يعتني بشيء حقيقي، لا أن يرتاح فقط.",
+          "book": "لأن الإنسان فانٍ",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "ميات طير فدار العجزة",
+          "body": "ف1991 الطبيب بيل توماس شد دار د العجزة فولاية نيويورك وشاف تلاتة د الأوبئة: الملل، الوحدة، وما بيدّهم ما يديرو. جاب النباتات والكلاب والمشاش وميات ببغاء صغير، والناس بداو كيتهلاو فيهم. فعامين، بالمقارنة مع دار قريبة، الدوايات نزلو للنص والوفيات ب15%. الدراسة ما قدراتش تقول علاش. غواندي كيفهم بلي خاصنا حاجة نعيشو على قبلها. جرّب: طلب من شي كبير فالعائلة يتهلّى فشي حاجة بصح، ماشي غير يرتاح."
+        }
+      }
+    },
+    {
+      "id": "gawande-ice-cream-football",
+      "category": "family",
+      "lang": "en",
+      "title": "Chocolate ice cream and football",
+      "body": "Before risky surgery on her father's spine, the doctor Susan Block asked him what he would need for life to be worth living. His answer surprised her: to eat chocolate ice cream and watch football on TV. When a complication forced a fast decision, she asked the surgeons if he could still do both. They said yes, and she told them to go ahead. Try: ask your parents the same question now, calmly, while nobody is ill, and write down the answer.",
+      "book": "Being Mortal",
+      "author": "Atul Gawande",
+      "year": "2014",
+      "translations": {
+        "ar": {
+          "title": "مثلجات الشوكولاتة وكرة القدم",
+          "body": "قبل جراحة خطرة في العمود الفقري لوالدها، سألته الطبيبة سوزان بلوك عما يحتاجه لتبقى الحياة جديرة بأن تُعاش. ففاجأها جوابه: أن يأكل مثلجات الشوكولاتة ويشاهد كرة القدم الأمريكية على التلفاز. وحين فرضت مضاعفات قرارًا سريعًا، سألت الجراحين: هل سيظل قادرًا على هذين؟ قالوا نعم، فطلبت منهم المتابعة. جرّب: اسأل والديك السؤال نفسه الآن بهدوء، وهما في عافية، واكتب الجواب.",
+          "book": "لأن الإنسان فانٍ",
+          "author": "أتول غواندي"
+        },
+        "dr": {
+          "title": "لاگلاص د الشوكولا والكورة",
+          "body": "قبل عملية خطيرة فالظهر د باها، الطبيبة سوزان بلوك سوّلاتو شنو خاصو باش الحياة تبقى تستاهل. الجواب فاجأها: ياكل لاگلاص د الشوكولا ويتفرج فالكورة الأمريكية فالتلفازة. ملي وقع مشكل وخاص قرار بالزربة، سوّلات الجراحين: واش غيبقى يقدر يدير هاد الجوج؟ قالو ليها آه، وقالت ليهم كمّلو. جرّب: سوّل والديك نفس السؤال دابا، بالهدوء، وهوما بصحتهم، وكتب الجواب."
+        }
+      }
     }
   ],
   "paths": [
@@ -11922,7 +12732,11 @@
         "brooksnsb-two-kinds-of-hard",
         "brooksnsb-buy-before-build",
         "brooksnsb-grow-dont-build",
-        "brooksnsb-grow-great-designers"
+        "brooksnsb-grow-great-designers",
+        "thompson-same-twenty-lines",
+        "thompson-teach-the-compiler",
+        "thompson-clean-source-dirty-tool",
+        "thompson-unlocked-door"
       ]
     },
     {
@@ -11953,7 +12767,10 @@
         "outlive-zone2",
         "outlive-vo2max",
         "outlive-strength",
-        "outlive-stability"
+        "outlive-stability",
+        "haytham-recognise-by-signs",
+        "haytham-silent-reasoning",
+        "gawande-look-at-the-feet"
       ]
     },
     {
@@ -12102,7 +12919,9 @@
         "bush-too-early-machine",
         "raworth-two-rules-one-board",
         "hayy-hands-before-horns",
-        "hayy-first-fire"
+        "hayy-first-fire",
+        "haytham-lamps-and-hole",
+        "thompson-same-twenty-lines"
       ]
     },
     {
@@ -12131,7 +12950,8 @@
         "abughudda-sulaym-pen",
         "hamming-great-thoughts-friday",
         "bennabi-half-hour",
-        "abughudda-biruni-last-question"
+        "abughudda-biruni-last-question",
+        "abuyusuf-today-not-tomorrow"
       ]
     },
     {
@@ -12235,7 +13055,11 @@
         "ibnhibban-two-ears-one-mouth",
         "ibnhibban-your-own-faults",
         "ibnhibban-kind-without-flattery",
-        "ibnhibban-hurry-answers-first"
+        "ibnhibban-hurry-answers-first",
+        "parker-category-not-purpose",
+        "parker-chill-host",
+        "parker-no-logistics-first",
+        "parker-close-on-purpose"
       ]
     },
     {
@@ -12308,7 +13132,11 @@
         "doucleff-messy-little-helper",
         "doucleff-acomedido",
         "doucleff-quiet-voice",
-        "doucleff-three-commands"
+        "doucleff-three-commands",
+        "haidt-trees-need-wind",
+        "haidt-two-mistakes",
+        "haidt-four-harms",
+        "haidt-trap-together"
       ]
     },
     {
@@ -12337,7 +13165,8 @@
         "sagan-kepler-eight-minutes",
         "sagan-light-is-the-past",
         "sagan-star-stuff",
-        "sagan-cosmic-calendar"
+        "sagan-cosmic-calendar",
+        "haytham-big-moon"
       ]
     },
     {
@@ -12373,7 +13202,11 @@
         "calvino-city-of-memory",
         "calvino-no-stones-no-arch",
         "calvino-always-venice",
-        "calvino-leonia-rubbish"
+        "calvino-leonia-rubbish",
+        "marquez-round-like-orange",
+        "marquez-label-the-cow",
+        "marquez-gold-fishes",
+        "marquez-denied-massacre"
       ]
     },
     {
@@ -12403,7 +13236,10 @@
         "scott-brasilia-no-corners",
         "scott-oak-leaf-calendar",
         "nudge-smiling-bill",
-        "brooksnsb-grow-dont-build"
+        "brooksnsb-grow-dont-build",
+        "clausewitz-friction",
+        "clausewitz-culminating-point",
+        "clausewitz-aim-first"
       ]
     },
     {
@@ -12490,7 +13326,95 @@
         "pooreconomics-lentils",
         "raworth-nursery-fine",
         "hooked-model",
-        "duke-resulting"
+        "duke-resulting",
+        "clausewitz-fair-critic",
+        "gawande-time-changes-wants"
+      ]
+    },
+    {
+      "id": "justice-and-good-rule",
+      "title": "Justice and good rule",
+      "subtitle": "What fair leaders do with power and public money",
+      "translations": {
+        "ar": {
+          "title": "العدل وحسن الحكم",
+          "subtitle": "ما يفعله القادة العادلون بالسلطة والمال العام"
+        },
+        "dr": {
+          "title": "العدل والحكم المزيان",
+          "subtitle": "شنو كيديرو القادة العادلين بالسلطة وبفلوس الناس"
+        }
+      },
+      "cards": [
+        "muqaddimah-injustice",
+        "ibntaymiyya-leadership",
+        "ibntaymiyya-best-for-post",
+        "ibntaymiyya-shura",
+        "abuyusuf-today-not-tomorrow",
+        "abuyusuf-sit-with-complaints",
+        "abuyusuf-no-tax-farming",
+        "abuyusuf-old-man-at-door",
+        "muqaddimah-taxes",
+        "smith-tax-maxims",
+        "mandela-regent-listens-last",
+        "sen-famine-democracy"
+      ]
+    },
+    {
+      "id": "living-well-to-the-end",
+      "title": "Living well to the end",
+      "subtitle": "Ageing, health and what matters most",
+      "translations": {
+        "ar": {
+          "title": "أن نعيش جيدًا حتى النهاية",
+          "subtitle": "الشيخوخة والصحة وما يهم حقًا"
+        },
+        "dr": {
+          "title": "نعيشو مزيان حتى اللخر",
+          "subtitle": "الكبر والصحة وشنو اللي مهم بصح"
+        }
+      },
+      "cards": [
+        "saadi-short-life",
+        "perkins-time-buckets",
+        "perkins-health-buys",
+        "outlive-healthspan",
+        "outlive-strength",
+        "outlive-stability",
+        "gawande-look-at-the-feet",
+        "gawande-time-changes-wants",
+        "gawande-hundred-parakeets",
+        "gawande-ice-cream-football",
+        "perkins-give-early",
+        "abughudda-biruni-last-question"
+      ]
+    },
+    {
+      "id": "small-beauties",
+      "title": "Notice small beauties",
+      "subtitle": "Japan and beyond: light, paper, snow and seasons",
+      "translations": {
+        "ar": {
+          "title": "انتبه إلى الجمال الصغير",
+          "subtitle": "من اليابان وغيرها: الضوء والورق والثلج والفصول"
+        },
+        "dr": {
+          "title": "رد البال للزين الصغير",
+          "subtitle": "من اليابان وبلايص خرين: الضو والكاغط والثلج والفصول"
+        }
+      },
+      "cards": [
+        "shonagon-best-hour",
+        "shonagon-annoying-list",
+        "shonagon-raise-the-blind",
+        "shonagon-snow-mountain",
+        "tanizaki-own-pen",
+        "tanizaki-paper",
+        "tanizaki-soup-bowl",
+        "tanizaki-gold-in-dark",
+        "gombrich-japanese-prints",
+        "gombrich-sfumato",
+        "calvino-city-of-memory"
       ]
     }
   ]
